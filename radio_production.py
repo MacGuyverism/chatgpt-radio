@@ -202,8 +202,10 @@ def main():
         print("Test episode complete; live storage untouched", flush=True)
         return
     releases = Releases(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SECRET_KEY"], http)
-    if os.environ.get("RADIO_EVENT") == "schedule" and not releases.claim(day):
-        print("Scheduled edition already claimed or released", flush=True)
+    # The production workflow serializes scheduled and manual runs.
+    if releases.already_published(day):
+        releases.status(day, "Ready")
+        print(f"{day}: Already published", flush=True)
         return
     releases.prune(day)
     _, release = schedule(day)
@@ -230,6 +232,7 @@ def main():
         raise
     else:
         state = "Ready"
+        print(f"{day}: Published", flush=True)
     finally:
         done.set()
         worker.join()

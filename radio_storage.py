@@ -46,16 +46,17 @@ class Releases:
     def write(self, path, value, upsert=True):
         self.object(path, json.dumps(value).encode(), method="POST", upsert=upsert)
 
-    def claim(self, day):
-        if (self.read("latest.json") or {}).get("date") == str(day):
+    def already_published(self, day):
+        latest = self.read("latest.json") or {}
+        if latest.get("date") == str(day):
+            return True
+        # The archive is written after verifying media, before the latest pointer.
+        archive = self.read("archive.json", {"episodes": []})
+        entry = next((item for item in archive["episodes"] if item["date"] == str(day)), None)
+        if entry is None:
             return False
-        try:
-            self.write(f"claims/{day}.json", {"date": str(day)}, upsert=False)
-        except urllib.error.HTTPError as exc:
-            body = exc.read().decode("utf-8", errors="replace").lower()
-            if exc.code == 409 or (exc.code == 400 and "duplicate" in body):
-                return False
-            raise
+        if latest.get("date", "") < str(day):
+            self.write("latest.json", entry)
         return True
 
     def status(self, day, state):
