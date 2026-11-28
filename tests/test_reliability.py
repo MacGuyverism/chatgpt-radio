@@ -82,16 +82,24 @@ class ReleaseTest(unittest.TestCase):
         self.store = FakeStorage()
         self.release = Releases("https://example.supabase.co", "fixture", self.store)
 
-    def test_duplicate_claim_skips_before_production(self):
-        self.assertTrue(self.release.claim(self.day))
-        self.assertFalse(self.release.claim(self.day))
+    def test_stale_claim_does_not_block_and_archive_repairs_latest(self):
+        self.release.write(f"claims/{self.day}.json", {"date": str(self.day)})
+        self.assertFalse(self.release.already_published(self.day))
+        entry = {"date": str(self.day), "path": "episodes/verified.mp3"}
+        self.release.write("archive.json", {"episodes": [entry]})
+        self.assertTrue(self.release.already_published(self.day))
+        self.assertEqual(self.release.read("latest.json"), entry)
+
+    def test_manual_and_scheduled_skip_published_edition(self):
         env = {"RADIO_EVENT": "schedule", "RADIO_TEST_ONLY": "0",
                "SUPABASE_URL": "https://example.supabase.co", "SUPABASE_SECRET_KEY": "fixture"}
-        with patch.dict(os.environ, env), patch.object(radio_production, "Releases") as factory, \
-             patch.object(radio_production, "produce") as produce:
-            factory.return_value.claim.return_value = False
-            radio_production.main()
-        produce.assert_not_called()
+        for event in ("schedule", "workflow_dispatch"):
+            with patch.dict(os.environ, dict(env, RADIO_EVENT=event)), \
+                 patch.object(radio_production, "Releases") as factory, \
+                 patch.object(radio_production, "produce") as produce:
+                factory.return_value.already_published.return_value = True
+                radio_production.main()
+                produce.assert_not_called()
 
     def test_schedule_observes_eastern_dst(self):
         for day, utc_hour in ((dt.date(2025, 3, 8), 12), (self.day, 11)):
