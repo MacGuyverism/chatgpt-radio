@@ -97,6 +97,9 @@ class Releases:
         current = [entry] + [e for e in archive if e["date"] >= str(cutoff)]
         self.write("archive.json", {"schema_version": 1, "episodes": current})
         self.write("latest.json", entry)
+        if self.read("latest.json") != entry:
+            raise RuntimeError("Supabase latest edition verification failed")
+        print(f"{day}: Published verified MP3 to Supabase ({len(audio)} bytes): {entry['audio_url']}", flush=True)
         self.prune(day)
 
     def list_objects(self, prefix):

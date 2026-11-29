@@ -8,7 +8,7 @@ from radio_storage import EASTERN
 if __name__ == "__main__":
     now = dt.datetime.now(EASTERN)
     os.environ.setdefault("RADIO_TEST_ONLY", "1")
-    if os.environ["RADIO_TEST_ONLY"] == "1" or (now.hour == 6 and now.minute >= 15):
+    if dt.time(6, 15) <= now.time() < dt.time(7):
         main()
     else:
         print(f"Skipping alternate UTC tick at {now.isoformat()}")

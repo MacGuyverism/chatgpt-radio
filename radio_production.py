@@ -275,7 +275,6 @@ def main():
         raise
     else:
         state = "Ready"
-        print(f"{day}: Published", flush=True)
     finally:
         done.set()
         worker.join()
