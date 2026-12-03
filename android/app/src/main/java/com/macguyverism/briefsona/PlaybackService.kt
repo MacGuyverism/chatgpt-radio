@@ -46,7 +46,7 @@ class PlaybackService : MediaSessionService() {
         session = MediaSession.Builder(this, controls).setSessionActivity(open)
             .setCallback(object : MediaSession.Callback {
                 override fun onConnect(session: MediaSession, controller: MediaSession.ControllerInfo): MediaSession.ConnectionResult {
-                    val commands = controls.availableCommands.buildUpon()
+                    val commands = MediaSession.ConnectionResult.DEFAULT_PLAYER_COMMANDS.buildUpon()
                     if (controller.packageName != packageName) {
                         commands.remove(Player.COMMAND_CHANGE_MEDIA_ITEMS).remove(Player.COMMAND_SET_MEDIA_ITEM)
                     }
