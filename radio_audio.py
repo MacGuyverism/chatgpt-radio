@@ -66,10 +66,18 @@ def chunks(text):
     if current:
         yield current
 
-def render_episode(generated,out,final,ai,templates=None,deliveries=None):
+def render_episode(generated,out,final,ai,templates=None,deliveries=None,*,ads_before=None):
     parts=[]
     boundaries=[]
     for i,(title,text) in enumerate(generated):
+        # Server-selected audio only. Production defaults to an ad-free edition.
+        if ads_before and i in ads_before:
+            if i == 0:
+                raise ValueError("Advertising must fall between segments")
+            ad = out / f"advertising-{i:02d}.wav"
+            normalize(ads_before[i], ad, -16)
+            boundaries.append(("Advertisement", len(parts), ""))
+            parts.append(ad)
         template = templates[i] if templates is not None else title
         name,voice,style,speed = deliveries[i] if deliveries is not None else (*presenters[template or "Opening headlines"], 1.0)
         boundaries.append((title, len(parts), name))
