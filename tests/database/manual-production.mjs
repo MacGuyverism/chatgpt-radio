@@ -1,0 +1,28 @@
+import {PGlite} from '@electric-sql/pglite';
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const db=new PGlite();
+await db.exec(`create role anon; create role authenticated; create role service_role bypassrls; create schema auth; create table auth.users(id uuid primary key); create function auth.uid() returns uuid language sql as $$select current_setting('request.jwt.claim.sub')::uuid$$; create schema storage; create table storage.buckets(id text,name text, public boolean,file_size_limit bigint); create table storage.objects(bucket_id text,name text); create function storage.foldername(text) returns text[] language sql as $$select string_to_array($1,'/')$$;`);
+const dir=new URL('../../supabase/migrations/',import.meta.url).pathname;
+for (const file of ['20261126000000_private_station_backups.sql','202612030001_station_production.sql','202612030002_manual_jobs.sql','202612030003_publish_job.sql']) await db.exec(fs.readFileSync(dir+file,'utf8'));
+const owner=crypto.randomUUID(),station=crypto.randomUUID(),key=crypto.randomUUID();
+await db.exec(`set request.jwt.claim.sub='${owner}'; insert into auth.users values ('${owner}'); insert into briefsona_station_backups(id,revision,profile) values ('${station}',1,'{"id":"${station}"}'); set role authenticated;`);
+const request=async k=>(await db.query('select request_briefsona_production($1,1,$2) as id',[station,k])).rows[0].id;
+const id=await request(key); assert.equal(await request(key),id);assert.equal(await request(crypto.randomUUID()),id);
+await db.exec('reset role');
+const claim=async()=>(await db.query('select * from claim_briefsona_job()')).rows;
+const [job]=await claim();assert.equal(job.id,id);assert.equal((await claim()).length,0);
+await db.exec("update briefsona_jobs set lease_until=now()-interval '1 second'");
+const [retry]=await claim();assert.notEqual(retry.lease_token,job.lease_token);assert.deepEqual(retry.snapshot,job.snapshot);
+assert.equal((await db.query('select heartbeat_briefsona_job($1,$2) as ok',[id,job.lease_token])).rows[0].ok,false);
+console.log('PASS duplicate requests, occupied job, expired lease, immutable snapshot, stale heartbeat');
+
+const publish=async token=>(await db.query('select publish_briefsona_job($1,$2) as ok',[id,token])).rows[0].ok;
+assert.equal(await publish(job.lease_token),false);
+await assert.rejects(publish(retry.lease_token),/upload incomplete/);
+for(const file of ['edition.mp3','chapters.json']) await db.query("insert into storage.objects values ('briefsona-editions',$1)",[[owner,station,id,retry.lease_token,file].join('/')]);
+assert.equal(await publish(retry.lease_token),true);
+assert.equal(await request(key),id);
+await assert.rejects(request(crypto.randomUUID()),/Release interval active/);
+console.log('PASS publication fencing, partial upload rejection, complete publication and six-hour release restriction');
+await db.close();
