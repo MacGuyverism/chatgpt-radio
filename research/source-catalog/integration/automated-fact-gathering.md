@@ -9,3 +9,11 @@ Briefsona's question is whether it can use an exact source route to gather facts
 - The availability marker is not a production allowlist. Existing licensing classifications and scripture-reading rights are separate.
 
 See [all source-level statuses](../exports/source-workflow-status.csv) and [licensing evidence](../exports/licensing_evidence.csv). The fact_gathering_reviews table keeps endpoint-level decisions, and the fact_gathering_endpoints view applies current catalog checks.
+
+## Exact-URL decision register
+
+The [complete decision register](../exports/endpoint-reporting-decisions.csv) is the decision layer, including all restricted and unresolved endpoints, their latest catalog assessment date, and the last actual policy-review date where recorded. An absent, unclear or non-applicable site-wide or route-specific grant is not permission. A dated scope review identifies both the applicable publisher/host policy and the exact route evidence, the individual fields allowed from that URL, access limits, credit, and the corroboration rule. If newer conflicting evidence arrives, the route returns to review rather than inheriting an earlier approval. Review the stated limitations and official policy links again before deploying. The record distinguishes source verification, rights, and whether each claim has actually been corroborated; it does not pre-confirm future claims.
+
+For approved facts-only routes, raw bytes may be parsed only in memory. Only allowed factual fields go to the AI; no article or feed payloads, no persistent raw cache and no model training or vendor reuse. Do not turn a copyright grant into an automation grant. Scripture text routes remain separately classified; a factual verse reference does not permit reading the verse text from that endpoint.
+
+Resolve an entered URL using the normalized exact endpoint only. Review unknown paths, query variants and redirects separately; never retrieve an unknown URL just because it shares a hostname with a known source. This catalog behavior is testable offline and is not yet a production app change.

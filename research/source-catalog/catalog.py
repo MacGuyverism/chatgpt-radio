@@ -164,6 +164,27 @@ def apply_fact_gathering_reviews(db):
             r.update(source_id=sid,endpoint_id=eid,review_id=uid(eid,"fact-gathering",reviewed_at))
             insert(db,"fact_gathering_reviews",adapt("fact_gathering_reviews",r))
 
+def apply_endpoint_reporting_scopes(db):
+    for file in sorted((HERE/"endpoint-reporting-reviews").glob("*.json")):
+        batch=json.loads(file.read_text(encoding="utf-8"))
+        for profile in batch["scopes"]:
+            row=dict(profile)
+            slug=row.pop("slug")
+            url=norm_url(row.pop("endpoint_url"))
+            eid=db.execute("""
+              SELECT endpoint_id FROM source_endpoints e JOIN sources s USING(source_id)
+              WHERE s.slug=? AND e.endpoint_url=?
+            """, (slug,url)).fetchone()
+            if not eid:
+                raise ValueError(f"Endpoint scope references an unknown exact route: {slug}, {url}")
+            row.update(endpoint_id=eid[0])
+            stamp=row.setdefault("reviewed_at",batch["as_of"])
+            prior=db.execute("SELECT reviewed_at FROM endpoint_reporting_scopes WHERE endpoint_id=?",eid).fetchone()
+            if not prior or stamp>prior[0]:
+                insert(db,"endpoint_reporting_scopes",adapt("endpoint_reporting_scopes",row),("endpoint_id",))
+            else:
+                raise ValueError(f"Duplicate or out-of-order endpoint scope: {slug}, {url}")
+
 def write_csv(path, cur):
     path.parent.mkdir(parents=True,exist_ok=True)
     with path.open("w",encoding="utf-8",newline="") as f:
@@ -176,6 +197,9 @@ def validate(db):
     assert db.execute("PRAGMA integrity_check").fetchone()[0]=="ok"
     assert not list(db.execute("PRAGMA foreign_key_check"))
     for sql in (
+        "SELECT endpoint_id FROM endpoint_reporting_decisions WHERE review_date='' OR length(trim(decision_reason))=0",
+        "SELECT endpoint_id FROM endpoint_reporting_decisions WHERE reporting_status='AVAILABLE' AND (permitted_facts IS NULL OR site_policy_url IS NULL OR route_evidence_url IS NULL OR credited_as IS NULL OR corroboration_rule IS NULL OR raw_persistence_seconds!=0)",
+        "SELECT endpoint_url FROM endpoint_reporting_decisions GROUP BY endpoint_url HAVING count(*)<>1",
         "SELECT slug FROM sources WHERE production_eligible!=0",
         "SELECT slug FROM sources s WHERE verification_status='VERIFIED' AND NOT EXISTS (SELECT 1 FROM source_endpoints e WHERE e.source_id=s.source_id AND e.verification_status='VERIFIED')",
         "SELECT slug FROM sources s WHERE licensing_status IN ('APPROVED','APPROVED_WITH_CONDITIONS') AND NOT EXISTS (SELECT 1 FROM licensing_evidence l WHERE l.source_id=s.source_id AND l.review_conclusion=s.licensing_status)",
@@ -186,9 +210,19 @@ def validate(db):
         if bad: raise ValueError(f"Catalog QA failed: {sql}; {bad}")
 
 def exports(db):
+    write_csv(HERE/"exports"/"endpoint-reporting-decisions.csv",db.execute("""
+      SELECT * FROM endpoint_reporting_decisions ORDER BY slug,endpoint_url
+    """))
     write_csv(HERE/"exports"/"fact-gathering.csv",db.execute("""
-      SELECT * FROM fact_gathering_endpoints
-      ORDER BY CASE WHEN fact_gathering_status='AVAILABLE' THEN 0 ELSE 1 END,slug,endpoint_url
+      SELECT d.slug,d.name,d.source_id,d.endpoint_id,d.endpoint_url,d.endpoint_type,
+             d.full_workflow_status,d.verification_status,d.authentication_type,
+             d.reporting_status AS fact_gathering_status,
+             d.site_policy_url,d.route_evidence_url,d.review_date AS reviewed_at,d.permitted_facts,
+             d.decision_reason AS fact_scope_and_conditions,d.minimum_refresh_seconds,
+             d.raw_persistence_seconds AS raw_content_retention_limit_seconds,
+             d.credited_as AS attribution_text,d.production_eligible
+      FROM endpoint_reporting_decisions d
+      ORDER BY CASE WHEN d.reporting_status='AVAILABLE' THEN 0 ELSE 1 END,d.slug,d.endpoint_url
     """))
     for table,base in MAP.items():
         write_csv(HERE/"exports"/(base+".csv"),db.execute(f"SELECT * FROM {table} ORDER BY 1,2"))
@@ -201,13 +235,13 @@ def exports(db):
           WHEN s.licensing_status='REVIEW_REQUIRED' THEN 'Full workflow: not cleared; see separate automated fact-gathering status'
           ELSE 'Full workflow: do not ingest' END AS automation_disposition,
         CASE
-          WHEN EXISTS (SELECT 1 FROM fact_gathering_endpoints f WHERE f.source_id=s.source_id AND f.fact_gathering_status='AVAILABLE') THEN 'AVAILABLE'
+          WHEN EXISTS (SELECT 1 FROM endpoint_reporting_decisions f WHERE f.source_id=s.source_id AND f.reporting_status='AVAILABLE') THEN 'AVAILABLE'
           WHEN EXISTS (SELECT 1 FROM fact_gathering_endpoints f WHERE f.source_id=s.source_id AND f.fact_gathering_status='REFERENCE_CORPUS_ONLY') THEN 'REFERENCE_CORPUS_ONLY'
           WHEN s.licensing_status IN ('PROHIBITED','PAID_ONLY','UNAVAILABLE') THEN 'NOT_AVAILABLE'
           WHEN NOT EXISTS (SELECT 1 FROM source_endpoints e WHERE e.source_id=s.source_id AND e.verification_status='VERIFIED') THEN 'NEEDS_VERIFICATION'
           ELSE 'REVIEW_REQUIRED'
         END AS automated_fact_gathering_status,
-        (SELECT count(*) FROM fact_gathering_endpoints f WHERE f.source_id=s.source_id AND f.fact_gathering_status='AVAILABLE') AS available_fact_endpoints,
+        (SELECT count(*) FROM endpoint_reporting_decisions f WHERE f.source_id=s.source_id AND f.reporting_status='AVAILABLE') AS available_fact_endpoints,
         s.production_eligible
       FROM sources s ORDER BY s.slug"""))
     write_csv(HERE/"licensing-review.csv",db.execute("""
@@ -396,13 +430,13 @@ def export_licensing_summary(db):
     cleared = sum(columns.get(status, (0, 0))[1] for status in order[:2])
     enabled = db.execute("SELECT count(*) FROM sources WHERE production_eligible=1").fetchone()[0]
     fact_sources,fact_endpoints = db.execute("""
-      SELECT count(DISTINCT source_id),count(*) FROM fact_gathering_endpoints WHERE fact_gathering_status='AVAILABLE'
+      SELECT count(DISTINCT source_id),count(*) FROM endpoint_reporting_decisions WHERE reporting_status='AVAILABLE'
     """).fetchone()
     lines = [
         "# Source licensing audit", "",
         "This summary is generated from the current SQLite catalog. Historical batch decisions are linked separately below.", "",
         f"**{total}** sources cataloged; **{verified}** endpoint-verified; **{cleared}** endpoint-verified with documented scoped commercial rights; **{enabled}** production-enabled.", "",
-        f"**{fact_sources}** source providers have **{fact_endpoints}** verified endpoints available for [automated fact gathering](exports/fact-gathering.csv) under documented conditions. This separate count does not authorize verbatim reproduction or enable production.", "",
+        f"**{fact_sources}** source providers have **{fact_endpoints}** verified endpoints available for [automated fact gathering](exports/endpoint-reporting-decisions.csv) under documented conditions. This separate count does not authorize verbatim reproduction or enable production.", "",
         "| Licensing status | All sources | Endpoint-verified sources |",
         "|---|---:|---:|",
     ]
@@ -491,7 +525,22 @@ def export_source_credits(db):
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--validate-only",action="store_true")
+    parser.add_argument("--lookup-endpoint", metavar="URL", help="Look up an exact cataloged URL without fetching it")
     args=parser.parse_args()
+    if args.lookup_endpoint:
+        if args.validate_only:
+            parser.error("--lookup-endpoint and --validate-only cannot be combined")
+        try:
+            url=norm_url(args.lookup_endpoint)
+        except ValueError:
+            print(json.dumps({"reporting_status":"INVALID_OR_CREDENTIAL_URL","automatic_retrieval":False}))
+            return
+        with sqlite3.connect(f"file:{SOURCE_DB}?mode=ro",uri=True) as db:
+            db.row_factory=sqlite3.Row
+            row=db.execute("SELECT * FROM endpoint_reporting_decisions WHERE endpoint_url=?",(url,)).fetchone()
+            result=dict(row) if row is not None else {"reporting_status":"UNREVIEWED_URL","automatic_retrieval":False}
+        print(json.dumps(result,ensure_ascii=False,indent=2))
+        return
     if args.validate_only:
         db=sqlite3.connect(SOURCE_DB)
         db.execute("PRAGMA foreign_keys=ON")
@@ -530,6 +579,7 @@ def main():
                     "blocker":document.get("blocker")}, ("task_id",))
     apply_licensing_audits(db)
     apply_fact_gathering_reviews(db)
+    apply_endpoint_reporting_scopes(db)
     export_source_credits(db)
     for area, ids in area_members.items():
         if not ids: continue

@@ -4,7 +4,7 @@ Research-only staging, not a production allowlist. The database contains provide
 
 ## Files and reproduction
 
-- `briefsona_sources.sqlite3`: UTF-8 SQLite snapshot. `schema.sql` is the authoritative v2 DDL, and `schema-version.txt` matches SQLite's `user_version`.
+- `briefsona_sources.sqlite3`: UTF-8 SQLite snapshot. `schema.sql` is the authoritative v3 DDL, and `schema-version.txt` matches SQLite's `user_version`.
 - `inputs/*.json`: reviewed, metadata-only research batches. Keep stable slugs and append new observations to `checks` when re-verifying an existing source.
 - `exports/*.csv`: normalized UTF-8 exchange files. Empty cells are SQL NULL unless the schema declares a text default; consult the SQLite snapshot when the distinction matters.
 - `research-progress.md`, `coverage-gaps.csv`, `licensing-review.csv`: generated status and triage views.
@@ -39,4 +39,6 @@ For the distinction between citing a source, reporting independently checked fac
 
 ## Automated factual research
 
-See [the fact-gathering workflow](integration/automated-fact-gathering.md). Filter the [fact-gathering export](exports/fact-gathering.csv) or SQLite fact_gathering_endpoints view to fact_gathering_status=AVAILABLE. Availability is limited to the exact route and documented facts; it does not grant permission to copy articles, enable production or use other publisher endpoints. The fact-gathering-reviews directory holds dated narrow-scope decisions.
+See [the fact-gathering workflow](integration/automated-fact-gathering.md). Filter the [fact-gathering export](exports/fact-gathering.csv) or SQLite endpoint_reporting_decisions view to reporting_status=AVAILABLE (or fact_gathering_status=AVAILABLE in the short export). Availability is limited to the exact route and documented facts; it does not grant permission to copy articles, enable production or use other publisher endpoints. The fact-gathering-reviews directory holds dated narrow-scope decisions.
+
+The [complete endpoint decision register](exports/endpoint-reporting-decisions.csv) includes rejected, pending, and original-wording routes. For a local, offline lookup: run `python catalog.py --lookup-endpoint 'https://example.org/exact/path?functional=parameter'`. Unknown routes return UNREVIEWED_URL. No lookup contacts the site, and no approval is inherited from a provider, domain, API family, similar path, or different query. The original lower-level fact_gathering_endpoints view stores evidence inputs; only endpoint_reporting_decisions is the current fact-workflow decision register.

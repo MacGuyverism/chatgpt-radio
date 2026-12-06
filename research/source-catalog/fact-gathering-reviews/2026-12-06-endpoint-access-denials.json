@@ -1,0 +1,61 @@
+{
+  "as_of": "2026-12-06T04:22:17Z",
+  "reviews": [
+    {
+      "slug": "international-olympic-committee",
+      "endpoint_url": "https://www.olympics.com/ioc/news",
+      "status": "EDITORIAL_ONLY",
+      "policy_url": "https://www.olympics.com/en/terms-of-service",
+      "scope": "Site terms restrict automated extraction and use of Olympic content with AI systems, absent express authorization."
+    },
+    {
+      "slug": "jolpica-f1",
+      "endpoint_url": "https://api.jolpi.ca/ergast/f1/current/last/results/",
+      "status": "EDITORIAL_ONLY",
+      "policy_url": "https://github.com/jolpica/jolpica-f1/blob/main/TERMS.md",
+      "scope": "The API terms limit offered access to noncommercial use. Commercial approval is not documented; do not gather these data automatically for the paid app."
+    },
+    {
+      "slug": "national-hockey-league",
+      "endpoint_url": "https://www.nhl.com/news/",
+      "status": "EDITORIAL_ONLY",
+      "policy_url": "https://www.nhl.com/info/terms-of-service",
+      "scope": "Site terms bar unauthorized automated scraping or compiling. No approved automated newsroom route is documented."
+    },
+    {
+      "slug": "u-s-soccer-federation",
+      "endpoint_url": "https://www.ussoccer.com/stories",
+      "status": "EDITORIAL_ONLY",
+      "policy_url": "https://www.ussoccer.com/terms-of-use",
+      "scope": "Site terms exclude data-mining, robots and other extraction tools from the permitted use."
+    },
+    {
+      "slug": "u-s-anti-doping-agency",
+      "endpoint_url": "https://www.usada.org/news/",
+      "status": "EDITORIAL_ONLY",
+      "policy_url": "https://www.usada.org/terms-of-use/",
+      "scope": "Site terms restrict commercial use and prohibit scraping. No separate automation permission is recorded."
+    },
+    {
+      "slug": "quran-com",
+      "endpoint_url": "https://quran.com/daily",
+      "status": "EDITORIAL_ONLY",
+      "policy_url": "https://quran.com/terms-and-conditions",
+      "scope": "The website terms prohibit scraping. The distinct developer API is not cleared by this website review."
+    },
+    {
+      "slug": "banidb",
+      "endpoint_url": "https://api.banidb.com/v2/hukamnamas/today",
+      "status": "EDITORIAL_ONLY",
+      "policy_url": "https://www.banidb.com/tos/",
+      "scope": "The API terms limit the offered use to noncommercial scope. Original-wording scripture and commercial automation require separate permission."
+    },
+    {
+      "slug": "hinduism-one",
+      "endpoint_url": "https://the-hinduism.com/daily/",
+      "status": "EDITORIAL_ONLY",
+      "policy_url": "https://the-hinduism.com/terms/",
+      "scope": "Website terms exclude commercial use and automated extraction beyond normal search indexing. No application feed permission documented."
+    }
+  ]
+}

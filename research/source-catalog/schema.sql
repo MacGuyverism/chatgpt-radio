@@ -1,4 +1,4 @@
--- Briefsona source catalog schema v2. Run on a new SQLite 3 database.
+-- Briefsona source catalog schema v3. Run on a new SQLite 3 database.
 -- SQLite foreign-key enforcement is per connection: every client must turn it on.
 -- IDs are application-supplied, canonical lowercase UUIDs (except category slugs).
 -- UTC timestamps use ISO 8601 with a trailing Z. Unknown timestamps are NULL.
@@ -6,7 +6,7 @@
 PRAGMA foreign_keys = ON;
 PRAGMA encoding = 'UTF-8';
 BEGIN IMMEDIATE;
-PRAGMA user_version = 2;
+PRAGMA user_version = 3;
 
 CREATE TABLE sources (
     source_id TEXT PRIMARY KEY NOT NULL CHECK (
@@ -484,6 +484,119 @@ WITH latest_review AS (
     LEFT JOIN rights_rows l ON l.endpoint_id=e.endpoint_id AND l.rn=1
 )
 SELECT * FROM joined;
+
+-- Exact-endpoint original-report scopes. Absence of a scope cannot authorize collection.
+CREATE TABLE endpoint_reporting_scopes (
+    endpoint_id TEXT PRIMARY KEY NOT NULL REFERENCES source_endpoints(endpoint_id) ON DELETE RESTRICT,
+    reviewed_at TEXT NOT NULL CHECK (datetime(reviewed_at) IS NOT NULL),
+    lane TEXT NOT NULL CHECK (lane IN ('FACTS','ORIGINAL_WORDING')),
+    decision TEXT NOT NULL DEFAULT 'REVIEW_AUTOMATION' CHECK (decision IN ('ALLOW_SCOPED','REVIEW_AUTOMATION')),
+    site_policy_url TEXT CHECK (site_policy_url LIKE 'https://_%'),
+    route_evidence_url TEXT CHECK (route_evidence_url LIKE 'https://_%'),
+    additional_policy_urls TEXT NOT NULL DEFAULT '[]' CHECK (json_valid(additional_policy_urls) AND json_type(additional_policy_urls)='array'),
+    permitted_facts TEXT,
+    corroboration_code TEXT CHECK (corroboration_code IN ('RECORD','CLAIM','INDEPENDENT','LIVE')),
+    ai_conditions TEXT,
+    credit_text TEXT,
+    explanation TEXT,
+    CHECK (decision!='ALLOW_SCOPED' OR (lane='FACTS' AND site_policy_url IS NOT NULL
+        AND route_evidence_url IS NOT NULL AND length(trim(coalesce(permitted_facts,'')))>0
+        AND corroboration_code IS NOT NULL AND length(trim(coalesce(ai_conditions,'')))>0))
+);
+
+CREATE VIEW endpoint_reporting_decisions AS
+WITH bases AS (
+    SELECT f.*, e.documentation_url, e.authentication_type, e.last_checked_at,
+           e.rate_limit_count,e.rate_limit_period_seconds,e.monthly_free_quota,
+           p.lane,p.site_policy_url,p.route_evidence_url,p.additional_policy_urls,p.reviewed_at scope_reviewed_at,
+           p.permitted_facts,p.corroboration_code,p.ai_conditions,p.credit_text,p.explanation,p.decision scope_decision,
+           (SELECT max(l.reviewed_at) FROM licensing_evidence l
+                WHERE l.source_id=f.source_id AND (l.endpoint_id=f.endpoint_id OR l.endpoint_id IS NULL)) latest_policy_review,
+           (SELECT l.review_notes FROM licensing_evidence l
+                WHERE l.source_id=f.source_id AND (l.endpoint_id=f.endpoint_id OR l.endpoint_id IS NULL)
+                  AND length(trim(coalesce(l.review_notes,'')))>0
+                ORDER BY l.reviewed_at DESC, l.endpoint_id IS NULL, l.evidence_id LIMIT 1) latest_policy_reason,
+           (SELECT json_group_array(url) FROM (SELECT DISTINCT l.evidence_url AS url FROM licensing_evidence l
+                WHERE l.source_id=f.source_id AND (l.endpoint_id=f.endpoint_id OR l.endpoint_id IS NULL)
+                ORDER BY url)) catalog_policy_urls,
+           (SELECT json_group_array(url) FROM (SELECT DISTINCT l.evidence_url AS url FROM licensing_evidence l
+                WHERE l.endpoint_id=f.endpoint_id ORDER BY url)) exact_endpoint_policy_urls,
+           (SELECT json_group_array(url) FROM (SELECT DISTINCT l.evidence_url AS url FROM licensing_evidence l
+                WHERE l.source_id=f.source_id AND l.endpoint_id IS NULL ORDER BY url)) publisher_policy_record_urls,
+           (SELECT l.attribution_required FROM licensing_evidence l WHERE l.endpoint_id=f.endpoint_id
+                AND l.review_conclusion IN ('APPROVED','APPROVED_WITH_CONDITIONS')
+                AND l.attribution_required<>'UNKNOWN' ORDER BY l.reviewed_at DESC,l.evidence_id LIMIT 1) known_attribution_requirement,
+           EXISTS (SELECT 1 FROM licensing_evidence l WHERE l.source_id=f.source_id
+                AND (l.endpoint_id=f.endpoint_id OR l.endpoint_id IS NULL)
+                AND l.reviewed_at>=coalesce(f.reviewed_at,'') AND l.automated_access_allowed='NO') automation_denied,
+           EXISTS (SELECT 1 FROM licensing_evidence l WHERE l.source_id=f.source_id
+                AND (l.endpoint_id=f.endpoint_id OR l.endpoint_id IS NULL)
+                AND l.reviewed_at>=coalesce(f.reviewed_at,'') AND l.ai_processing_allowed='NO') ai_denied
+    FROM fact_gathering_endpoints f JOIN source_endpoints e USING(endpoint_id)
+    LEFT JOIN endpoint_reporting_scopes p USING(endpoint_id)
+), statuses AS (
+    SELECT *, CASE
+        WHEN lane='ORIGINAL_WORDING' OR fact_gathering_status='REFERENCE_CORPUS_ONLY' THEN 'SEPARATE_CONTENT_REVIEW'
+        WHEN automation_denied OR ai_denied OR
+             (fact_gathering_status='EDITORIAL_ONLY' AND review_basis='FACT_WORKFLOW_REVIEW')
+            THEN 'NOT_AVAILABLE'
+        WHEN fact_gathering_status IN ('PAID_ONLY','UNAVAILABLE') THEN 'NOT_AVAILABLE'
+        WHEN fact_gathering_status='AVAILABLE' AND scope_decision='ALLOW_SCOPED'
+            AND NOT automation_denied AND NOT ai_denied
+            AND coalesce(latest_policy_review,'')<=scope_reviewed_at
+            AND coalesce(reviewed_at,'')<=scope_reviewed_at THEN 'AVAILABLE'
+        ELSE 'REVIEW_REQUIRED' END AS reporting_status
+    FROM bases
+)
+SELECT slug,name,source_id,endpoint_id,endpoint_url,endpoint_type,reporting_status,
+    CASE reporting_status WHEN 'AVAILABLE' THEN 'YES_WITH_CONDITIONS'
+         WHEN 'NOT_AVAILABLE' THEN 'NO_FOR_THIS_WORKFLOW'
+         WHEN 'SEPARATE_CONTENT_REVIEW' THEN 'NO_FOR_FACT_WORKFLOW_SEPARATE_CONTENT_REVIEW'
+         ELSE 'UNRESOLVED_DO_NOT_AUTOMATE' END AS may_gather_facts_for_original_attributed_report,
+    full_workflow_status,verification_status,
+    max(coalesce(scope_reviewed_at,''),coalesce(reviewed_at,''),coalesce(latest_policy_review,''),coalesce(last_checked_at,'')) AS review_date,
+    latest_policy_review,scope_reviewed_at,last_checked_at,
+    CASE WHEN site_policy_url IS NOT NULL THEN 'APPLICABLE_POLICY_IDENTIFIED'
+         WHEN publisher_policy_record_urls<>'[]' THEN 'PUBLISHER_EVIDENCE_RECORDED_SCOPE_NOT_CLEARED'
+         ELSE 'SITE_WIDE_SCOPE_NOT_CONFIRMED' END site_wide_check,
+    site_policy_url,publisher_policy_record_urls,
+    coalesce(route_evidence_url,documentation_url,policy_url) route_evidence_url,
+    exact_endpoint_policy_urls,catalog_policy_urls,
+    coalesce(additional_policy_urls,'[]') additional_policy_urls,
+    supporting_policy_urls,
+    CASE WHEN reporting_status='AVAILABLE' THEN permitted_facts ELSE NULL END AS permitted_facts,
+    endpoint_type AS catalog_access_method,authentication_type,
+    CASE WHEN reporting_status='AVAILABLE' THEN 'HTTP_GET_EXACT_ROUTE'
+         WHEN automation_denied THEN 'PROHIBITED' ELSE 'NOT_AUTHORIZED_BY_CATALOG' END AS automated_access_check,
+    CASE WHEN reporting_status='AVAILABLE' THEN minimum_refresh_seconds ELSE NULL END minimum_refresh_seconds,
+    rate_limit_count,rate_limit_period_seconds,monthly_free_quota,
+    CASE WHEN reporting_status='AVAILABLE'
+         THEN 'IN_MEMORY_PARSE_ONLY; no raw archive or shared raw-content cache; respect stricter origin directives'
+         ELSE 'NO_AUTOMATED_RAW_COLLECTION' END AS raw_content_retention,
+    CASE WHEN reporting_status='AVAILABLE' THEN 0 ELSE NULL END AS raw_persistence_seconds,
+    raw_content_retention_limit_seconds AS recorded_source_retention_ceiling_seconds,
+    CASE WHEN reporting_status='AVAILABLE' THEN ai_conditions
+         WHEN ai_denied THEN 'PROHIBITED_BY_RECORDED_TERMS' ELSE 'NOT_AUTHORIZED_BY_CATALOG' END AS ai_processing_check,
+    CASE WHEN reporting_status='AVAILABLE' THEN corroboration_code ELSE NULL END AS corroboration_code,
+    CASE WHEN reporting_status!='AVAILABLE' THEN 'Do not count as automated corroboration. Human follow-up only where allowed.'
+         WHEN corroboration_code='RECORD' THEN 'Check the authoritative record and scope; one record supports its own contents, not independent confirmation.'
+         WHEN corroboration_code='CLAIM' THEN 'Attribute the announcement or allegation; corroborate disputed claims independently before treating them as established.'
+         WHEN corroboration_code='INDEPENDENT' THEN 'Confirm material claims against an independent primary or authoritative record before reporting.'
+         WHEN corroboration_code='LIVE' THEN 'Recheck latest authoritative notice and timestamp before airing; confirm against independent evidence when material claims conflict.'
+    END AS corroboration_rule,
+    CASE WHEN reporting_status!='AVAILABLE' THEN 'NOT_APPLICABLE_TO_FACTS_WORKFLOW'
+         WHEN known_attribution_requirement='YES' THEN 'PUBLISHER_OR_CATALOG_CONDITION'
+         ELSE 'BRIEFSONA_EDITORIAL_CREDIT_REQUIRED' END AS credit_rule,
+    CASE WHEN reporting_status='AVAILABLE' THEN
+         coalesce(nullif(credit_text,''),nullif(attribution_text,''),'Source: '||name||'. Include the official item or dataset link.') END AS credited_as,
+    CASE WHEN reporting_status='AVAILABLE' THEN fact_scope_and_conditions
+         WHEN explanation IS NOT NULL THEN explanation
+         WHEN fact_gathering_status='REFERENCE_CORPUS_ONLY' THEN fact_scope_and_conditions
+         WHEN lower(fact_scope_and_conditions) NOT LIKE 'no clearance for automated factual research%' THEN fact_scope_and_conditions
+         ELSE coalesce(latest_policy_reason,'No applicable site and route permission established. Do not retrieve automatically.')
+    END AS decision_reason,
+    production_eligible
+FROM statuses;
 
 INSERT INTO categories(category_id,category_name,description) VALUES
     ('local-news', 'Local News', 'Municipal, county and community reporting and primary announcements.'),
