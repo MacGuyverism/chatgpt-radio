@@ -31,6 +31,7 @@ import kotlin.math.roundToInt
 internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.ui.unit.Dp, records: List<StationRecord>, morning: StationProfile,
     playable: Boolean, status: String, retrievePublished: (() -> Unit)?, loadStation: () -> Unit, content: @Composable () -> Unit) {
     val context = LocalContext.current
+    val templates = remember(context) { BroadcastTemplates(context.assets) }
     val dao = remember(context) { StationDatabase.get(context) }
     val scope = rememberCoroutineScope()
     var draftJson by rememberSaveable { mutableStateOf<String?>(null) }
@@ -93,10 +94,19 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
         Box(Modifier.fillMaxWidth()) {
             Text("STATIONS", Modifier.align(Alignment.Center), style = MaterialTheme.typography.headlineSmall,
                 color = MaterialTheme.colorScheme.primary)
-            IconButton(onClick = { edit(StationProfile()) }, modifier = Modifier.align(Alignment.CenterEnd)
+            var choosing by remember { mutableStateOf(false) }
+            Box(Modifier.align(Alignment.CenterEnd)) {
+            IconButton(onClick = { choosing = true }, modifier = Modifier
                 .semantics { contentDescription = "Add station" }) {
                 Text("+", color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.headlineSmall)
             }
+            DropdownMenu(choosing, { choosing = false }, modifier = Modifier.align(Alignment.CenterEnd)) {
+                DropdownMenuItem(text = { Text("Blank station") }, onClick = { choosing = false; edit(StationProfile()) })
+                templates.stationNames.forEach { name ->
+                    DropdownMenuItem(text = { Text(name) }, onClick = { choosing = false; edit(templates.station(name)) })
+                }
+            }
+        }
         }
         val profiles = listOf(morning) + records.filter { it.id != morning.id }.map { it.decode() }
         val summary = productionSummary(status)
@@ -123,8 +133,8 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
                     }
                     HorizontalDivider()
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        Text(if (loaded && profile.mode == StationMode.SCHEDULED) "Daily · $releaseTime" else profile.mode.label,
-                            Modifier.weight(1f))
+                        val schedule = if (loaded && profile.mode == StationMode.SCHEDULED) " · Daily · $releaseTime" else ""
+                        Text("Production mode · ${profile.mode.label}$schedule", Modifier.weight(1f))
                         if (loaded) Text(summary, color = if (summary == "Ready") green else colors.primary)
                     }
                     if (loaded) {
@@ -181,10 +191,10 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
                             chooseSegment = false
                             segmentJson = StationSegment(name = "").json().toString()
                         })
-                        segmentTemplates.forEach { (name, instructions) ->
+                        templates.segmentNames.forEach { name ->
                             DropdownMenuItem(text = { Text("Template · $name") }, onClick = {
                                 chooseSegment = false
-                                segmentJson = StationSegment(name = name, instructions = instructions).json().toString()
+                                segmentJson = templates.segment(name).json().toString()
                             })
                         }
                         val stations = (listOf(lineup, morning) + records.map { it.decode() }).distinctBy { it.id }

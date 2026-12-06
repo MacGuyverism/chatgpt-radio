@@ -118,7 +118,26 @@ def finalize_shuffled_introductions(generated, profile):
     return result
 
 
-def produce(day):
+def selected_research(profile, read_facts):
+    """read_facts supplies approved, AI-safe fact records for the owner and endpoint."""
+    by_segment = {}
+    fetched = {}
+    for segment in profile["segments"][1:-1]:
+        if not segment.get("enabled", True):
+            continue
+        ids = segment.get("endpoint_ids", [])
+        if not isinstance(ids, list) or len(ids) > 5 or any(not isinstance(i, str) for i in ids):
+            raise ValueError("Invalid endpoint selection")
+        facts = []
+        for endpoint in dict.fromkeys(ids):
+            if endpoint not in fetched:
+                fetched[endpoint] = read_facts(endpoint)
+            facts.extend(fetched[endpoint])
+        by_segment[segment["id"]] = facts
+    return by_segment
+
+
+def produce(day, *, read_facts=None):
     raw_profile = os.environ.get("RADIO_STATION_PROFILE")
     profile = json.loads(raw_profile) if raw_profile else None
     sections = station_sections(profile)
@@ -127,7 +146,15 @@ def produce(day):
     out = Path(os.environ.get("RADIO_BUILD_DIR", "build"))
     out.mkdir(parents=True, exist_ok=True)
     prepare_cues(out)
-    headlines = enrich_articles(collect_feeds(http, dt.datetime.now(dt.timezone.utc)))
+    scoped = profile and any(row.get("template_id") for row in profile["segments"])
+    evidence = {}
+    if scoped:
+        if read_facts is None:
+            raise RuntimeError("Station research adapter required")
+        evidence = selected_research(profile, read_facts)
+        headlines = [record for records in evidence.values() for record in records]
+    else:
+        headlines = enrich_articles(collect_feeds(http, dt.datetime.now(dt.timezone.utc)))
     (out / "sources.json").write_text(json.dumps([{k:v for k,v in h.items() if k != "article"} for h in headlines], indent=2))
     if not headlines:
         raise RuntimeError("No verified article content; previous broadcast remains available")
@@ -157,7 +184,8 @@ def produce(day):
     if shuffle_requested:
         instructions += (" Reports may air in a different order. Write each as a standalone segment "
                          "and avoid references or handoffs to preceding or following presenters.")
-    for section in sections:
+    selected_rows = [row for row in profile["segments"] if row.get("enabled", True)] if scoped else []
+    for slot, section in enumerate(sections):
         title, template, target, guidance = section.title, section.template, section.words, section.guidance
         relevant = [
             h for h in stories if h["category"] == {
@@ -168,7 +196,16 @@ def produce(day):
                 "Business and markets": "Markets",
                 "Science and technology": "Science"
             }.get(template, "")]
-        if template is None:
+        if scoped:
+            if slot == 0:
+                relevant = [{"title": story["title"]} for story in stories]
+            elif slot == len(sections) - 1:
+                relevant = []
+            else:
+                relevant = cluster_stories(evidence[selected_rows[slot]["id"]])
+                if not relevant and selected_rows[slot].get("template_id") != "Daily Detour":
+                    continue
+        elif template is None:
             relevant = stories
         elif template == "Opening headlines":
             relevant = [{"category": story["category"], "title": story["title"]} for story in stories]

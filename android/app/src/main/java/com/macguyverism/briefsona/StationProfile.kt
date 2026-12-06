@@ -19,10 +19,12 @@ internal data class StationSegment(
     val randomPosition: Boolean = false,
     val definitionId: String = id,
     val reporterId: String? = null,
+    val templateId: String? = null,
+    val endpointIds: List<String> = emptyList(),
     val stationOverride: String = ""
 ) {
     fun json() = JSONObject().put("id", id).put("name", name).put("duration_seconds", durationSeconds ?: JSONObject.NULL)
-        .put("definition_id", definitionId).put("reporter_id", reporterId).put("station_override", stationOverride)
+        .put("endpoint_ids", JSONArray(endpointIds)).put("template_id", templateId).put("definition_id", definitionId).put("reporter_id", reporterId).put("station_override", stationOverride)
         .put("random_position", randomPosition).put("cue", cue ?: JSONObject.NULL).put("enabled", enabled).put("instructions", instructions)
 
     companion object {
@@ -31,6 +33,8 @@ internal data class StationSegment(
             durationSeconds = if (json.isNull("duration_seconds")) null else json.getInt("duration_seconds"),
             cue = json.optString("cue").takeUnless { json.isNull("cue") },
             enabled = json.optBoolean("enabled", true), instructions = json.optString("instructions"),
+            endpointIds = json.optJSONArray("endpoint_ids")?.let { ids -> List(ids.length()) { ids.getString(it) } }.orEmpty(),
+            templateId = json.optString("template_id").takeIf { it.isNotBlank() },
             definitionId = json.optString("definition_id", json.getString("id")),
             reporterId = json.optString("reporter_id").takeIf { it.isNotBlank() },
             stationOverride = json.optString("station_override"),
