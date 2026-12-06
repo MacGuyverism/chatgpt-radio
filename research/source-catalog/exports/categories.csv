@@ -1,0 +1,22 @@
+category_id,category_name,description
+astronomy-space,Astronomy & Space,"Astronomy, astrophysics, observational science and space missions."
+business-news,Business News,"Companies, industries, labor organizations and business policy."
+cybersecurity,Cybersecurity,"Defensive research, security advisories and vulnerability information."
+daily-detour,Daily Detour,Credible unusual stories and documented entertaining material.
+entertainment,Entertainment,"Film, music, television, arts and cultural news."
+financial-markets,Financial Markets,"Market data, filings, economic indicators and market announcements."
+health-medicine,Health & Medicine,"Public health, medical research and clinical information."
+history,History,"Archives, museums, historical scholarship and primary material."
+interesting-facts,Interesting Facts,Well-documented facts and general reference.
+international-news,International News,Coverage outside the listener’s country and cross-border reporting.
+local-news,Local News,"Municipal, county and community reporting and primary announcements."
+national-news,National News,News with national editorial scope.
+personal-finance,Personal Finance,"Consumer finance, budgeting, retirement and financial literacy."
+politics,Politics,"Elections, legislation, public policy, and credible political reporting and analysis."
+positive-news,Positive News,"Constructive developments, public service and humanitarian stories."
+regional-news,Regional News,"State, provincial, and cross-jurisdiction regional reporting."
+religion-faith,Religion & Faith,"News and resources across traditions, denominations and beliefs."
+science,Science,"Research, discoveries and scientific institutions."
+sports,Sports,"Teams, leagues, scores, standings and schedules."
+technology,Technology,"Hardware, software and the technology industry."
+weather,Weather,"Conditions, forecasts and severe-weather alerts."

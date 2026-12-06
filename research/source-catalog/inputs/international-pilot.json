@@ -1,0 +1,153 @@
+{
+  "research_area": "International postal-region pilot: Canada and Australia",
+  "priority": 3,
+  "as_of": "2026-12-06T01:00:17Z",
+  "next_action": "Verify provider policy and data currency; retry ABS without bypassing access controls at a later review.",
+  "records": [
+    {
+      "source": {
+        "name": "Environment and Climate Change Canada",
+        "publisher": "Environment and Climate Change Canada",
+        "homepage_url": "https://www.canada.ca/en/environment-climate-change.html",
+        "description": "Official air quality health index forecasts via the MSC GeoMet API.",
+        "source_class": "GOVERNMENT",
+        "country_code": "CA",
+        "language_code": "en-CA",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.weather.gc.ca/collections/aqhi-forecasts-realtime/items?limit=2&f=json",
+          "endpoint_name": "Air Quality Health Index forecasts (bounded GeoJSON sample)",
+          "endpoint_type": "REST_API",
+          "documentation_url": "https://www.canada.ca/en/environment-climate-change/services/weather-general-tools-resources/weather-tools-specialized-data/msc-geomet-api-geospatial-web-services.html",
+          "last_checked_at": "2026-12-06T01:00:17Z",
+          "last_success_at": "2026-12-06T01:00:17Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "extraction_notes": "The dataset record identifies Open Government Licence - Canada. Sample contains forecast dates preceding the check; freshness at the listener’s point and endpoint-specific retention or source conditions remain to be established."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "weather",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "CA",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.canada.ca/en/environment-climate-change/services/weather-general-tools-resources/weather-tools-specialized-data/msc-geomet-api-geospatial-web-services.html",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.weather.gc.ca/collections/aqhi-forecasts-realtime/items?limit=2&f=json",
+          "evidence_url": "https://open.canada.ca/data/dataset/a563e47d-6eb9-4f7f-933c-222ae49fe57f",
+          "document_title": "Government of Canada dataset record and licence",
+          "license_name": "Open Government Licence - Canada",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "The dataset record identifies Open Government Licence - Canada. Sample contains forecast dates preceding the check; freshness at the listener’s point and endpoint-specific retention or source conditions remain to be established."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.weather.gc.ca/collections/aqhi-forecasts-realtime/items?limit=2&f=json",
+          "evidence_url": "https://api.weather.gc.ca/collections/aqhi-forecasts-realtime/items?limit=2&f=json",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 2,
+          "newest_item_date": "2026-12-03T01:00:00Z",
+          "notes": "The dataset record identifies Open Government Licence - Canada. Sample contains forecast dates preceding the check; freshness at the listener’s point and endpoint-specific retention or source conditions remain to be established."
+        },
+        {
+          "endpoint_url": "https://api.weather.gc.ca/collections/aqhi-forecasts-realtime/items?limit=2&f=json",
+          "evidence_url": "https://open.canada.ca/data/dataset/a563e47d-6eb9-4f7f-933c-222ae49fe57f",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "notes": "The dataset record identifies Open Government Licence - Canada. Sample contains forecast dates preceding the check; freshness at the listener’s point and endpoint-specific retention or source conditions remain to be established."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Australian Bureau of Statistics",
+        "publisher": "Australian Bureau of Statistics",
+        "homepage_url": "https://www.abs.gov.au/",
+        "description": "Official Australian statistics and geography via ABS Data API.",
+        "source_class": "GOVERNMENT",
+        "country_code": "AU",
+        "language_code": "en-AU",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "PENDING"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.data.abs.gov.au/codelist/abs/CL_LGA_2021",
+          "endpoint_name": "ABS Australian local government area codes",
+          "endpoint_type": "XML",
+          "documentation_url": "https://www.abs.gov.au/statistics/application-programming-interfaces-apis/data-api-user-guide/using-api",
+          "last_checked_at": "2026-12-06T01:00:17Z",
+          "last_http_status": 503,
+          "verification_status": "FAILED",
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Documented data API example returned HTTP 503. No response parsed, no retry, and no outage scope established. Review dataset exceptions before relying on the ABS general CC BY copyright policy."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "international-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "AU",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.abs.gov.au/statistics/application-programming-interfaces-apis/data-api-user-guide/using-api",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.data.abs.gov.au/codelist/abs/CL_LGA_2021",
+          "evidence_url": "https://www.abs.gov.au/website-privacy-copyright-and-disclaimer",
+          "document_title": "ABS copyright notice",
+          "license_name": "CC BY 4.0 general policy, with exceptions",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Documented data API example returned HTTP 503. No response parsed, no retry, and no outage scope established. Review dataset exceptions before relying on the ABS general CC BY copyright policy."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.data.abs.gov.au/codelist/abs/CL_LGA_2021",
+          "evidence_url": "https://api.data.abs.gov.au/codelist/abs/CL_LGA_2021",
+          "check_type": "ACCESSIBILITY",
+          "result": "FAILED",
+          "http_status": 503,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "notes": "Documented data API example returned HTTP 503. No response parsed, no retry, and no outage scope established. Review dataset exceptions before relying on the ABS general CC BY copyright policy."
+        },
+        {
+          "endpoint_url": "https://api.data.abs.gov.au/codelist/abs/CL_LGA_2021",
+          "evidence_url": "https://www.abs.gov.au/website-privacy-copyright-and-disclaimer",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "notes": "Documented data API example returned HTTP 503. No response parsed, no retry, and no outage scope established. Review dataset exceptions before relying on the ABS general CC BY copyright policy."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2158 @@
+{
+  "as_of": "2026-12-06T00:58:20Z",
+  "research_area": "United States national primary publishers",
+  "priority": 2,
+  "next_action": "Close rights gaps and fill remaining categories from primary sources.",
+  "records": [
+    {
+      "source": {
+        "name": "National Aeronautics and Space Administration",
+        "publisher": "National Aeronautics and Space Administration",
+        "parent_organization": "U.S. Government",
+        "homepage_url": "https://www.nasa.gov/",
+        "description": "Official RSS endpoint for astronomy-space,science,technology.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "GLOBAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.nasa.gov/news-release/feed/",
+          "endpoint_name": "Official RSS endpoint",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.nasa.gov/rss-feeds/",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "astronomy-space",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "science",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "technology",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.nasa.gov/rss-feeds/",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://www.nasa.gov/news-release/feed/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.nasa.gov/news-release/feed/",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://www.nasa.gov/news-release/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-05T05:05:00Z",
+          "evidence_url": "https://www.nasa.gov/news-release/feed/"
+        },
+        {
+          "endpoint_url": "https://www.nasa.gov/news-release/feed/",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Bureau of Labor Statistics",
+        "publisher": "Bureau of Labor Statistics",
+        "parent_organization": "U.S. Department of Labor",
+        "homepage_url": "https://www.bls.gov/",
+        "description": "Official RSS endpoint for financial-markets,business-news.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.bls.gov/feed/bls_latest.rss",
+          "endpoint_name": "Official RSS endpoint",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.bls.gov/help/hlp_rss.htm",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 172800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "financial-markets",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 90,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.bls.gov/help/hlp_rss.htm",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.bls.gov/feed/bls_latest.rss",
+          "evidence_url": "https://www.bls.gov/opub/copyright-information.htm",
+          "document_title": "Official agency policy",
+          "license_name": "Agency public-use material as scoped by publisher",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "UNKNOWN",
+          "restrictions": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed.",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.bls.gov/feed/bls_latest.rss",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.bls.gov/feed/bls_latest.rss",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://www.bls.gov/feed/bls_latest.rss",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 1,
+          "newest_item_date": "2026-12-04T13:31:54Z",
+          "evidence_url": "https://www.bls.gov/feed/bls_latest.rss"
+        },
+        {
+          "endpoint_url": "https://www.bls.gov/feed/bls_latest.rss",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://www.bls.gov/opub/copyright-information.htm",
+          "notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "U.S. Census Bureau",
+        "publisher": "U.S. Census Bureau",
+        "parent_organization": "U.S. Department of Commerce",
+        "homepage_url": "https://www.census.gov/",
+        "description": "Official RSS endpoint for financial-markets,business-news,national-news.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.census.gov/economic-indicators/indicator.xml",
+          "endpoint_name": "Official RSS endpoint",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.census.gov/about/contact-us/feeds.html",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": false,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "financial-markets",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "national-news",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.census.gov/about/contact-us/feeds.html",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://www.census.gov/economic-indicators/indicator.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.census.gov/economic-indicators/indicator.xml",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://www.census.gov/economic-indicators/indicator.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 18,
+          "newest_item_date": "2026-12-03T15:00:00Z",
+          "evidence_url": "https://www.census.gov/economic-indicators/indicator.xml"
+        },
+        {
+          "endpoint_url": "https://www.census.gov/economic-indicators/indicator.xml",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.census.gov/about/policies/privacy/privacy-policy.html",
+          "notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Bureau of Economic Analysis",
+        "publisher": "Bureau of Economic Analysis",
+        "parent_organization": "U.S. Department of Commerce",
+        "homepage_url": "https://www.bea.gov/",
+        "description": "Official RSS endpoint for financial-markets,business-news.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://apps.bea.gov/rss/rss.xml",
+          "endpoint_name": "Official RSS endpoint",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.bea.gov/contact-us",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 172800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "financial-markets",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 90,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.bea.gov/contact-us",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://apps.bea.gov/rss/rss.xml",
+          "evidence_url": "https://www.bea.gov/help/faq/147",
+          "document_title": "Official agency policy",
+          "license_name": "Agency public-use material as scoped by publisher",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "UNKNOWN",
+          "restrictions": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed.",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://apps.bea.gov/rss/rss.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://apps.bea.gov/rss/rss.xml",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://apps.bea.gov/rss/rss.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 51,
+          "newest_item_date": "2026-12-02T13:30:00Z",
+          "evidence_url": "https://apps.bea.gov/rss/rss.xml"
+        },
+        {
+          "endpoint_url": "https://apps.bea.gov/rss/rss.xml",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://www.bea.gov/help/faq/147",
+          "notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Federal Reserve Board",
+        "publisher": "Federal Reserve Board",
+        "parent_organization": "Federal Reserve System",
+        "homepage_url": "https://www.federalreserve.gov/",
+        "description": "Official RSS endpoint for financial-markets,personal-finance,business-news.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.federalreserve.gov/feeds/press_all.xml",
+          "endpoint_name": "Official RSS endpoint",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.federalreserve.gov/feeds/feeds.htm",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 172800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "financial-markets",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "personal-finance",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.federalreserve.gov/feeds/feeds.htm",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.federalreserve.gov/feeds/press_all.xml",
+          "evidence_url": "https://www.federalreserve.gov/disclaimer.htm",
+          "document_title": "Official agency policy",
+          "license_name": "Agency public-use material as scoped by publisher",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "UNKNOWN",
+          "restrictions": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed.",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.federalreserve.gov/feeds/press_all.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.federalreserve.gov/feeds/press_all.xml",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://www.federalreserve.gov/feeds/press_all.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 20,
+          "newest_item_date": "2026-12-04T21:30:00Z",
+          "evidence_url": "https://www.federalreserve.gov/feeds/press_all.xml"
+        },
+        {
+          "endpoint_url": "https://www.federalreserve.gov/feeds/press_all.xml",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://www.federalreserve.gov/disclaimer.htm",
+          "notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "U.S. Securities and Exchange Commission",
+        "publisher": "U.S. Securities and Exchange Commission",
+        "parent_organization": "U.S. Government",
+        "homepage_url": "https://www.sec.gov/",
+        "description": "Official JSON endpoint for financial-markets,business-news,personal-finance.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://data.sec.gov/submissions/CIK0000320193.json",
+          "endpoint_name": "Official filing metadata: sample issuer",
+          "endpoint_type": "JSON",
+          "documentation_url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+          "rate_limit_count": 10,
+          "rate_limit_period_seconds": 1,
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 172800,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "full_content_available": false,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Filing metadata only. Identify organization and contact in User-Agent, maximum 10 requests/s across the requester, respect content exclusions and avoid endorsement."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "financial-markets",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "personal-finance",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://data.sec.gov/submissions/CIK0000320193.json",
+          "evidence_url": "https://www.sec.gov/about/webmaster-frequently-asked-questions",
+          "document_title": "Official agency policy",
+          "license_name": "Agency public-use material as scoped by publisher",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "UNKNOWN",
+          "restrictions": "Filing metadata only. Identify organization and contact in User-Agent, maximum 10 requests/s across the requester, respect content exclusions and avoid endorsement.",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "Filing metadata only. Identify organization and contact in User-Agent, maximum 10 requests/s across the requester, respect content exclusions and avoid endorsement."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://data.sec.gov/submissions/CIK0000320193.json",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://data.sec.gov/submissions/CIK0000320193.json",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://data.sec.gov/submissions/CIK0000320193.json",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 1001,
+          "newest_item_date": "2026-12-03",
+          "evidence_url": "https://data.sec.gov/submissions/CIK0000320193.json"
+        },
+        {
+          "endpoint_url": "https://data.sec.gov/submissions/CIK0000320193.json",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://www.sec.gov/about/webmaster-frequently-asked-questions",
+          "notes": "Filing metadata only. Identify organization and contact in User-Agent, maximum 10 requests/s across the requester, respect content exclusions and avoid endorsement."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Federal Trade Commission",
+        "publisher": "Federal Trade Commission",
+        "parent_organization": "U.S. Government",
+        "homepage_url": "https://search.ftc.gov/",
+        "description": "Official RSS endpoint for personal-finance,business-news,politics.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.ftc.gov/feeds/press-release.xml",
+          "endpoint_name": "Official RSS endpoint",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.ftc.gov/stay-connected/rss",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "personal-finance",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "politics",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.ftc.gov/stay-connected/rss",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://www.ftc.gov/feeds/press-release.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.ftc.gov/feeds/press-release.xml",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://www.ftc.gov/feeds/press-release.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-03T12:00:00Z",
+          "evidence_url": "https://www.ftc.gov/feeds/press-release.xml"
+        },
+        {
+          "endpoint_url": "https://www.ftc.gov/feeds/press-release.xml",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://search.ftc.gov/policy-notices/website-policy",
+          "notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "National Oceanic and Atmospheric Administration",
+        "publisher": "National Oceanic and Atmospheric Administration",
+        "parent_organization": "U.S. Department of Commerce",
+        "homepage_url": "https://www.noaa.gov/",
+        "description": "Official RSS endpoint for science,national-news,weather.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.noaa.gov/rss.xml",
+          "endpoint_name": "Official RSS endpoint",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.noaa.gov/rss-feeds",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "science",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "national-news",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "weather",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.noaa.gov/rss-feeds",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://www.noaa.gov/rss.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.noaa.gov/rss.xml",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://www.noaa.gov/rss.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-04T16:21:37Z",
+          "evidence_url": "https://www.noaa.gov/rss.xml"
+        },
+        {
+          "endpoint_url": "https://www.noaa.gov/rss.xml",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.noaa.gov/disclaimer",
+          "notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "U.S. Geological Survey",
+        "publisher": "U.S. Geological Survey",
+        "parent_organization": "U.S. Department of the Interior",
+        "homepage_url": "https://www.usgs.gov/",
+        "description": "Official JSON endpoint for science,national-news.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "GLOBAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+          "endpoint_name": "Global earthquake metadata: past day",
+          "endpoint_type": "JSON",
+          "documentation_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php",
+          "refresh_interval_seconds": 60,
+          "retention_period_seconds": 86400,
+          "publication_frequency": "CONTINUOUS",
+          "supports_etag": false,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "science",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "national-news",
+          "relevance_score": 90,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+          "evidence_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+          "document_title": "Official agency policy",
+          "license_name": "Agency public-use material as scoped by publisher",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "UNKNOWN",
+          "restrictions": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed.",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 241,
+          "newest_item_date": "2026-12-06T00:51:40Z",
+          "evidence_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson"
+        },
+        {
+          "endpoint_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+          "notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Centers for Disease Control and Prevention",
+        "publisher": "Centers for Disease Control and Prevention",
+        "parent_organization": "U.S. Department of Health and Human Services",
+        "homepage_url": "https://www.cdc.gov/",
+        "description": "Official RSS endpoint for health-medicine,international-news.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://wwwnc.cdc.gov/travel/rss/notices.xml",
+          "endpoint_name": "Official RSS endpoint",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://wwwnc.cdc.gov/travel/page/rss",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "health-medicine",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "international-news",
+          "relevance_score": 90,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://wwwnc.cdc.gov/travel/page/rss",
+          "confidence_level": "HIGH",
+          "notes": "U.S. publisher; sample covers international travel notices."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://wwwnc.cdc.gov/travel/rss/notices.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://wwwnc.cdc.gov/travel/rss/notices.xml",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://wwwnc.cdc.gov/travel/rss/notices.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 26,
+          "newest_item_date": "2026-12-02T05:00:00Z",
+          "evidence_url": "https://wwwnc.cdc.gov/travel/rss/notices.xml"
+        },
+        {
+          "endpoint_url": "https://wwwnc.cdc.gov/travel/rss/notices.xml",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.cdc.gov/other/agencymaterials.html",
+          "notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "National Institutes of Health",
+        "publisher": "National Institutes of Health",
+        "parent_organization": "U.S. Department of Health and Human Services",
+        "homepage_url": "https://www.nih.gov/",
+        "description": "Official RSS endpoint for health-medicine,science.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.grants.nih.gov/grants/guide/newsfeed/fundingopps.xml",
+          "endpoint_name": "Official RSS endpoint",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.grants.nih.gov/news-events/subscribe-follow/email-updates-and-rss-feeds",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "health-medicine",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "science",
+          "relevance_score": 90,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.grants.nih.gov/news-events/subscribe-follow/email-updates-and-rss-feeds",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://www.grants.nih.gov/grants/guide/newsfeed/fundingopps.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.grants.nih.gov/grants/guide/newsfeed/fundingopps.xml",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://www.grants.nih.gov/grants/guide/newsfeed/fundingopps.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 13,
+          "newest_item_date": "2026-12-04T16:36:28Z",
+          "evidence_url": "https://www.grants.nih.gov/grants/guide/newsfeed/fundingopps.xml"
+        },
+        {
+          "endpoint_url": "https://www.grants.nih.gov/grants/guide/newsfeed/fundingopps.xml",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.nih.gov/web-policies-notices",
+          "notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Library of Congress",
+        "publisher": "Library of Congress",
+        "parent_organization": "U.S. Congress",
+        "homepage_url": "https://www.loc.gov/",
+        "description": "Official JSON endpoint for history,interesting-facts.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.loc.gov/collections/chronicling-america/?fo=json",
+          "endpoint_name": "Chronicling America collection metadata",
+          "endpoint_type": "JSON",
+          "documentation_url": "https://www.loc.gov/apis/",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Rights apply on a collection/item basis. Do not process full text until item-level rights and applicable terms are verified."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "history",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "interesting-facts",
+          "relevance_score": 90,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.loc.gov/apis/",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://www.loc.gov/collections/chronicling-america/?fo=json",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.loc.gov/collections/chronicling-america/?fo=json",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://www.loc.gov/collections/chronicling-america/?fo=json",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 40,
+          "evidence_url": "https://www.loc.gov/collections/chronicling-america/?fo=json"
+        },
+        {
+          "endpoint_url": "https://www.loc.gov/collections/chronicling-america/?fo=json",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.loc.gov/collections/chronicling-america/about-this-collection/rights-and-access/",
+          "notes": "Rights apply on a collection/item basis. Do not process full text until item-level rights and applicable terms are verified."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "U.S. Government Publishing Office",
+        "publisher": "U.S. Government Publishing Office",
+        "parent_organization": "U.S. Congress",
+        "homepage_url": "https://www.govinfo.gov/",
+        "description": "Official RSS endpoint for politics,history,national-news.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.govinfo.gov/rss/crec.xml",
+          "endpoint_name": "Official RSS endpoint",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.govinfo.gov/feeds",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": false,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "politics",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "history",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "national-news",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.govinfo.gov/feeds",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://www.govinfo.gov/rss/crec.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.govinfo.gov/rss/crec.xml",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://www.govinfo.gov/rss/crec.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 100,
+          "newest_item_date": "2026-12-05T07:19:00Z",
+          "evidence_url": "https://www.govinfo.gov/rss/crec.xml"
+        },
+        {
+          "endpoint_url": "https://www.govinfo.gov/rss/crec.xml",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.govinfo.gov/about/policies",
+          "notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Federal Register",
+        "publisher": "Federal Register",
+        "parent_organization": "National Archives and Records Administration",
+        "homepage_url": "https://www.archives.gov/",
+        "description": "Official JSON endpoint for politics,national-news,business-news.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=5",
+          "endpoint_name": "Official JSON endpoint",
+          "endpoint_type": "JSON",
+          "documentation_url": "https://www.federalregister.gov/developers/documentation/api/v1",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Further review required; an endpoint test is not commercial permission. Future publication dates are not released content."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "politics",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "national-news",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.federalregister.gov/developers/documentation/api/v1",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=5",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=5",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=5",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 5,
+          "evidence_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=5"
+        },
+        {
+          "endpoint_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=5",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.archives.gov/federal-register/faqs",
+          "notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "U.S. Department of Labor",
+        "publisher": "U.S. Department of Labor",
+        "parent_organization": "U.S. Government",
+        "homepage_url": "https://beta.dol.gov/",
+        "description": "Official RSS endpoint for business-news,politics,national-news.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.dol.gov/rss/releases.xml",
+          "endpoint_name": "Official RSS endpoint",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.dol.gov/rss",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "business-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "politics",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "national-news",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.dol.gov/rss",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://www.dol.gov/rss/releases.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.dol.gov/rss/releases.xml",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://www.dol.gov/rss/releases.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-04T12:00:00Z",
+          "evidence_url": "https://www.dol.gov/rss/releases.xml"
+        },
+        {
+          "endpoint_url": "https://www.dol.gov/rss/releases.xml",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://beta.dol.gov/about/notices/website-content-and-publication-practices/public-domain-copyright-trademarks-patents",
+          "notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "U.S. Energy Information Administration",
+        "publisher": "U.S. Energy Information Administration",
+        "parent_organization": "U.S. Department of Energy",
+        "homepage_url": "https://www.eia.gov/",
+        "description": "Official RSS endpoint for financial-markets,business-news,science.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.eia.gov/rss/todayinenergy.xml",
+          "endpoint_name": "Official RSS endpoint",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.eia.gov/tools/rssfeeds/",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 172800,
+          "publication_frequency": "DAILY",
+          "publication_timezone": "America/New_York",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "financial-markets",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "science",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.eia.gov/tools/rssfeeds/",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.eia.gov/rss/todayinenergy.xml",
+          "evidence_url": "https://www.eia.gov/about/copyrights_reuse.php",
+          "document_title": "Official agency policy",
+          "license_name": "Agency public-use material as scoped by publisher",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "UNKNOWN",
+          "restrictions": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed.",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.eia.gov/rss/todayinenergy.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.eia.gov/rss/todayinenergy.xml",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://www.eia.gov/rss/todayinenergy.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 15,
+          "newest_item_date": "2026-12-03T14:00:00Z",
+          "evidence_url": "https://www.eia.gov/rss/todayinenergy.xml"
+        },
+        {
+          "endpoint_url": "https://www.eia.gov/rss/todayinenergy.xml",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://www.eia.gov/about/copyrights_reuse.php",
+          "notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "U.S. Treasury Fiscal Data",
+        "publisher": "U.S. Treasury Fiscal Data",
+        "parent_organization": "Bureau of the Fiscal Service",
+        "homepage_url": "https://fiscaldata.treasury.gov/",
+        "description": "Official JSON endpoint for financial-markets,politics,business-news.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?sort=-record_date&page%5Bsize%5D=5",
+          "endpoint_name": "Official JSON endpoint",
+          "endpoint_type": "JSON",
+          "documentation_url": "https://fiscaldata.treasury.gov/api-documentation/",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "financial-markets",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "politics",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://fiscaldata.treasury.gov/api-documentation/",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?sort=-record_date&page%5Bsize%5D=5",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?sort=-record_date&page%5Bsize%5D=5",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?sort=-record_date&page%5Bsize%5D=5",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 5,
+          "newest_item_date": "2026-12-03",
+          "evidence_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?sort=-record_date&page%5Bsize%5D=5"
+        },
+        {
+          "endpoint_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?sort=-record_date&page%5Bsize%5D=5",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://fiscaldata.treasury.gov/about-us/",
+          "notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "U.S. Department of Justice",
+        "publisher": "U.S. Department of Justice",
+        "parent_organization": "U.S. Government",
+        "homepage_url": "https://www.justice.gov/",
+        "description": "Official RSS endpoint for politics,business-news,national-news.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.justice.gov/news/rss?type%5B0%5D=image_gallery&type%5B1%5D=press_release&type%5B2%5D=speech&type%5B3%5D=youtube_video&field_component=376&search_api_language=en&show_public_archived=0&require_all=0",
+          "endpoint_name": "Official RSS endpoint",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.justice.gov/atr/news-feeds",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "politics",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "national-news",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.justice.gov/atr/news-feeds",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://www.justice.gov/news/rss?type%5B0%5D=image_gallery&type%5B1%5D=press_release&type%5B2%5D=speech&type%5B3%5D=youtube_video&field_component=376&search_api_language=en&show_public_archived=0&require_all=0",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.justice.gov/news/rss?type%5B0%5D=image_gallery&type%5B1%5D=press_release&type%5B2%5D=speech&type%5B3%5D=youtube_video&field_component=376&search_api_language=en&show_public_archived=0&require_all=0",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://www.justice.gov/news/rss?type%5B0%5D=image_gallery&type%5B1%5D=press_release&type%5B2%5D=speech&type%5B3%5D=youtube_video&field_component=376&search_api_language=en&show_public_archived=0&require_all=0",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 25,
+          "newest_item_date": "2026-12-04T12:00:00Z",
+          "evidence_url": "https://www.justice.gov/news/rss?type%5B0%5D=image_gallery&type%5B1%5D=press_release&type%5B2%5D=speech&type%5B3%5D=youtube_video&field_component=376&search_api_language=en&show_public_archived=0&require_all=0"
+        },
+        {
+          "endpoint_url": "https://www.justice.gov/news/rss?type%5B0%5D=image_gallery&type%5B1%5D=press_release&type%5B2%5D=speech&type%5B3%5D=youtube_video&field_component=376&search_api_language=en&show_public_archived=0&require_all=0",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.justice.gov/legalpolicies",
+          "notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Federal Emergency Management Agency",
+        "publisher": "Federal Emergency Management Agency",
+        "parent_organization": "U.S. Department of Homeland Security",
+        "homepage_url": "https://www.fema.gov/",
+        "description": "Official JSON endpoint for national-news,regional-news,weather.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$orderby=declarationDate%20desc&$top=5",
+          "endpoint_name": "Official JSON endpoint",
+          "endpoint_type": "JSON",
+          "documentation_url": "https://www.fema.gov/about/openfema/data-sets",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "national-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "regional-news",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "weather",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.fema.gov/about/openfema/data-sets",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$orderby=declarationDate%20desc&$top=5",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$orderby=declarationDate%20desc&$top=5",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$orderby=declarationDate%20desc&$top=5",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 5,
+          "newest_item_date": "2026-12-02",
+          "evidence_url": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$orderby=declarationDate%20desc&$top=5"
+        },
+        {
+          "endpoint_url": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$orderby=declarationDate%20desc&$top=5",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.fema.gov/about/openfema/terms-conditions",
+          "notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "U.S. Food and Drug Administration",
+        "publisher": "U.S. Food and Drug Administration",
+        "parent_organization": "U.S. Department of Health and Human Services",
+        "homepage_url": "https://www.fda.gov/",
+        "description": "Official RSS endpoint for health-medicine,business-news.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "endpoint_name": "Official RSS endpoint",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.fda.gov/about-fda/contact-fda/subscribe-podcasts-and-news-feeds",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 172800,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "health-medicine",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 90,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.fda.gov/about-fda/contact-fda/subscribe-podcasts-and-news-feeds",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "evidence_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "document_title": "Official agency policy",
+          "license_name": "Agency public-use material as scoped by publisher",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "UNKNOWN",
+          "restrictions": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed.",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 20,
+          "newest_item_date": "2026-12-03T16:11:03Z",
+          "evidence_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
+        },
+        {
+          "endpoint_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+          "notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "U.S. Consumer Product Safety Commission",
+        "publisher": "U.S. Consumer Product Safety Commission",
+        "parent_organization": "U.S. Government",
+        "homepage_url": "https://www.cpsc.gov/",
+        "description": "Official RSS endpoint for personal-finance,health-medicine,business-news.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed/Recalls-RSS",
+          "endpoint_name": "Official RSS endpoint",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "personal-finance",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "health-medicine",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed/Recalls-RSS",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed/Recalls-RSS",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed/Recalls-RSS",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 40,
+          "evidence_url": "https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed/Recalls-RSS"
+        },
+        {
+          "endpoint_url": "https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed/Recalls-RSS",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.cpsc.gov/About-CPSC/Policies",
+          "notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "MIT News",
+        "publisher": "MIT News",
+        "parent_organization": "Massachusetts Institute of Technology",
+        "homepage_url": "https://news.mit.edu/",
+        "description": "Official RSS endpoint for science,technology,astronomy-space,health-medicine.",
+        "source_class": "UNIVERSITY",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://news.mit.edu/rss/feed",
+          "endpoint_name": "Official RSS endpoint",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://news.mit.edu/rss",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Syndication guidance is not a commercial AI audio license."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "science",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "technology",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "astronomy-space",
+          "relevance_score": 85,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "health-medicine",
+          "relevance_score": 80,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://news.mit.edu/rss",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://news.mit.edu/rss/feed",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://news.mit.edu/rss/feed",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://news.mit.edu/rss/feed",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 50,
+          "newest_item_date": "2026-12-03T22:10:00Z",
+          "evidence_url": "https://news.mit.edu/rss/feed"
+        },
+        {
+          "endpoint_url": "https://news.mit.edu/rss/feed",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://news.mit.edu/terms-of-use",
+          "notes": "Syndication guidance is not a commercial AI audio license."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Harvard Gazette",
+        "publisher": "Harvard Gazette",
+        "parent_organization": "Harvard University",
+        "homepage_url": "https://news.harvard.edu/",
+        "description": "Official RSS endpoint for science,health-medicine,history,positive-news.",
+        "source_class": "UNIVERSITY",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://news.harvard.edu/gazette/feed/",
+          "endpoint_name": "Official RSS endpoint",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://news.harvard.edu/gazette/rss-feeds/",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "science",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "health-medicine",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "history",
+          "relevance_score": 85,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "positive-news",
+          "relevance_score": 80,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://news.harvard.edu/gazette/rss-feeds/",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://news.harvard.edu/gazette/feed/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://news.harvard.edu/gazette/feed/",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://news.harvard.edu/gazette/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 50,
+          "newest_item_date": "2026-12-04T21:14:16Z",
+          "evidence_url": "https://news.harvard.edu/gazette/feed/"
+        },
+        {
+          "endpoint_url": "https://news.harvard.edu/gazette/feed/",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://news.harvard.edu/gazette/about-harvard-gazette/",
+          "notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Yale News",
+        "publisher": "Yale News",
+        "parent_organization": "Yale University",
+        "homepage_url": "https://www.yale.edu/",
+        "description": "Official RSS endpoint for science,interesting-facts.",
+        "source_class": "UNIVERSITY",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://news.yale.edu/topics/social-sciences/rss",
+          "endpoint_name": "Official RSS endpoint",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://news.yale.edu/rss-feeds",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T00:58:20Z",
+          "last_checked_at": "2026-12-06T00:58:20Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "science",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "interesting-facts",
+          "relevance_score": 90,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://news.yale.edu/rss-feeds",
+          "confidence_level": "HIGH",
+          "notes": "Coverage refers to the publisher and documented endpoint; no local eligibility inferred."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://news.yale.edu/topics/social-sciences/rss",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://news.yale.edu/topics/social-sciences/rss",
+          "notes": "Bounded sample; timestamp is batch verification-window end."
+        },
+        {
+          "endpoint_url": "https://news.yale.edu/topics/social-sciences/rss",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-04T21:07:07Z",
+          "evidence_url": "https://news.yale.edu/topics/social-sciences/rss"
+        },
+        {
+          "endpoint_url": "https://news.yale.edu/topics/social-sciences/rss",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.yale.edu/privacy-policy",
+          "notes": "Further review required; an endpoint test is not commercial permission."
+        }
+      ]
+    }
+  ]
+}

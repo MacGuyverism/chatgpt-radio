@@ -1,0 +1,52 @@
+country_code,region_code,area,gap,verified_candidate_ownership_groups,next_action
+US,AK,Alaska,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,AL,Alabama,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,AR,Arkansas,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,AZ,Arizona,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,CA,California,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,CO,Colorado,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,CT,Connecticut,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,DC,District of Columbia,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,DE,Delaware,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,FL,Florida,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,GA,Georgia,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,HI,Hawaii,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,IA,Iowa,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,ID,Idaho,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,IL,Illinois,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,IN,Indiana,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,KS,Kansas,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,KY,Kentucky,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,LA,Louisiana,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,MA,Massachusetts,Second ownership group not represented by current candidates,1,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,MD,Maryland,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,ME,Maine,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,MI,Michigan,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,MN,Minnesota,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,MO,Missouri,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,MS,Mississippi,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,MT,Montana,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,NC,North Carolina,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,ND,North Dakota,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,NE,Nebraska,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,NH,New Hampshire,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,NJ,New Jersey,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,NM,New Mexico,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,NV,Nevada,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,NY,New York,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,OH,Ohio,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,OK,Oklahoma,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,OR,Oregon,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,PA,Pennsylvania,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,RI,Rhode Island,Municipality/county-level ownership and qualification still need audit,16,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,SC,South Carolina,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,SD,South Dakota,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,TN,Tennessee,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,TX,Texas,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,UT,Utah,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,VA,Virginia,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,VT,Vermont,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,WA,Washington,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,WI,Wisconsin,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,WV,West Virginia,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence
+US,WY,Wyoming,No endpoint-verified local candidate without a known prohibition,0,Audit municipality/county sources and ownership; check postal and coverage evidence

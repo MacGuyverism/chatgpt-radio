@@ -1,0 +1,831 @@
+{
+  "research_area": "Specialist United States publishers and labor sources",
+  "priority": 2,
+  "as_of": "2026-12-06T00:59:46Z",
+  "next_action": "Expand sports, faith and reputable national editorial diversity without assuming publication or league rights.",
+  "records": [
+    {
+      "as_of": "2026-12-06T00:59:42Z",
+      "source": {
+        "name": "Cornell Chronicle",
+        "publisher": "Cornell Chronicle",
+        "parent_organization": "Cornell University",
+        "homepage_url": "https://news.cornell.edu/",
+        "description": "Official source metadata for technology,science.",
+        "source_class": "UNIVERSITY",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "topics": [],
+      "endpoints": [
+        {
+          "endpoint_url": "https://news.cornell.edu/taxonomy/term/24043/feed",
+          "endpoint_name": "Official news feed",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://news.cornell.edu/rss-feeds",
+          "last_success_at": "2026-12-06T00:59:42Z",
+          "last_checked_at": "2026-12-06T00:59:42Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "No verified commercial audio/AI permissions for the intended workflow."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "technology",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "science",
+          "relevance_score": 90,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://news.cornell.edu/rss-feeds",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://news.cornell.edu/taxonomy/term/24043/feed",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 50,
+          "newest_item_date": "2026-12-04T17:12:58Z",
+          "evidence_url": "https://news.cornell.edu/taxonomy/term/24043/feed"
+        },
+        {
+          "endpoint_url": "https://news.cornell.edu/taxonomy/term/24043/feed",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.cornell.edu/privacy",
+          "notes": "No verified commercial audio/AI permissions for the intended workflow."
+        }
+      ]
+    },
+    {
+      "as_of": "2026-12-06T00:59:42Z",
+      "source": {
+        "name": "United States Conference of Catholic Bishops",
+        "publisher": "United States Conference of Catholic Bishops",
+        "homepage_url": "https://www.usccb.org/",
+        "description": "Official source metadata for religion-faith,national-news.",
+        "source_class": "NONPROFIT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "topics": [
+        {
+          "topic": "christianity",
+          "relevance_score": 95
+        },
+        {
+          "topic": "roman catholic",
+          "relevance_score": 95
+        }
+      ],
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.usccb.org/news.rss",
+          "endpoint_name": "Official news feed",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.usccb.org/subscribe/rss",
+          "last_success_at": "2026-12-06T00:59:42Z",
+          "last_checked_at": "2026-12-06T00:59:42Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "English news feed only. Do not extend to daily scripture readings, which have separate permissions."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "national-news",
+          "relevance_score": 90,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.usccb.org/subscribe/rss",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://www.usccb.org/news.rss",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-02T09:30:00Z",
+          "evidence_url": "https://www.usccb.org/news.rss"
+        },
+        {
+          "endpoint_url": "https://www.usccb.org/news.rss",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.usccb.org/subscribe/rss",
+          "notes": "English news feed only. Do not extend to daily scripture readings, which have separate permissions."
+        }
+      ]
+    },
+    {
+      "as_of": "2026-12-06T00:59:42Z",
+      "source": {
+        "name": "University of Minnesota Athletics",
+        "publisher": "University of Minnesota Athletics",
+        "parent_organization": "University of Minnesota",
+        "homepage_url": "https://gophersports.com/",
+        "description": "Official source metadata for sports.",
+        "source_class": "UNIVERSITY",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "topics": [
+        {
+          "topic": "collegiate sports",
+          "relevance_score": 95
+        },
+        {
+          "topic": "ncaa big ten",
+          "relevance_score": 95
+        }
+      ],
+      "endpoints": [
+        {
+          "endpoint_url": "https://gophersports.com/api/v2/rss/xml?path=general",
+          "endpoint_name": "Official news feed",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://gophersports.com/rss_feeds?sidearmRedirect=true",
+          "last_success_at": "2026-12-06T00:59:42Z",
+          "last_checked_at": "2026-12-06T00:59:42Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "No verified commercial audio/AI permissions for the intended workflow."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "sports",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MN",
+          "region_name": "Minnesota",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://gophersports.com/rss_feeds?sidearmRedirect=true",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://gophersports.com/api/v2/rss/xml?path=general",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-02T12:11:00Z",
+          "evidence_url": "https://gophersports.com/api/v2/rss/xml?path=general"
+        },
+        {
+          "endpoint_url": "https://gophersports.com/api/v2/rss/xml?path=general",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://gophersports.com/rss_feeds?sidearmRedirect=true",
+          "notes": "No verified commercial audio/AI permissions for the intended workflow."
+        }
+      ]
+    },
+    {
+      "as_of": "2026-12-06T00:59:42Z",
+      "source": {
+        "name": "International Brotherhood of Teamsters",
+        "publisher": "International Brotherhood of Teamsters",
+        "homepage_url": "https://teamster.org/",
+        "description": "Official source metadata for business-news.",
+        "source_class": "NONPROFIT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "topics": [
+        {
+          "topic": "labor unions",
+          "relevance_score": 95
+        },
+        {
+          "topic": "transportation",
+          "relevance_score": 95
+        },
+        {
+          "topic": "logistics",
+          "relevance_score": 95
+        }
+      ],
+      "endpoints": [
+        {
+          "endpoint_url": "https://teamster.org/feed/",
+          "endpoint_name": "Official news feed",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://teamster.org/category/press-releases/",
+          "last_success_at": "2026-12-06T00:59:42Z",
+          "last_checked_at": "2026-12-06T00:59:42Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "No verified commercial audio/AI permissions for the intended workflow."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "business-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://teamster.org/category/press-releases/",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://teamster.org/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 12,
+          "newest_item_date": "2026-12-04T17:55:33Z",
+          "evidence_url": "https://teamster.org/feed/"
+        },
+        {
+          "endpoint_url": "https://teamster.org/feed/",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://teamster.org/privacy-policy/",
+          "notes": "No verified commercial audio/AI permissions for the intended workflow."
+        }
+      ]
+    },
+    {
+      "as_of": "2026-12-06T00:59:42Z",
+      "source": {
+        "name": "United Auto Workers",
+        "publisher": "United Auto Workers",
+        "homepage_url": "https://uaw.org/",
+        "description": "Official source metadata for business-news.",
+        "source_class": "NONPROFIT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "topics": [
+        {
+          "topic": "labor unions",
+          "relevance_score": 95
+        },
+        {
+          "topic": "automotive industry",
+          "relevance_score": 95
+        }
+      ],
+      "endpoints": [
+        {
+          "endpoint_url": "https://uaw.org/feed/",
+          "endpoint_name": "Official news feed",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://uaw.org/press/press-releases/",
+          "last_success_at": "2026-12-06T00:59:42Z",
+          "last_checked_at": "2026-12-06T00:59:42Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "No verified commercial audio/AI permissions for the intended workflow."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "business-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://uaw.org/press/press-releases/",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://uaw.org/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-04T13:42:46Z",
+          "evidence_url": "https://uaw.org/feed/"
+        },
+        {
+          "endpoint_url": "https://uaw.org/feed/",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://uaw.org/press/press-releases/",
+          "notes": "No verified commercial audio/AI permissions for the intended workflow."
+        }
+      ]
+    },
+    {
+      "as_of": "2026-12-06T00:59:42Z",
+      "source": {
+        "name": "USDA National Agricultural Statistics Service",
+        "publisher": "USDA National Agricultural Statistics Service",
+        "parent_organization": "U.S. Department of Agriculture",
+        "homepage_url": "https://data.nass.usda.gov/",
+        "description": "Official source metadata for financial-markets,business-news.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "topics": [
+        {
+          "topic": "agricultural statistics",
+          "relevance_score": 95
+        }
+      ],
+      "endpoints": [
+        {
+          "endpoint_url": "https://data.nass.usda.gov/rss/news.xml",
+          "endpoint_name": "Official news feed",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://data.nass.usda.gov/newsroom/syndication/news",
+          "last_success_at": "2026-12-06T00:59:42Z",
+          "last_checked_at": "2026-12-06T00:59:42Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 172800,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Publisher allows reuse of public-domain USDA-NASS information and requests USDA-NASS credit. Exclude third-party information and separately marked material."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "financial-markets",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 90,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://data.nass.usda.gov/newsroom/syndication/news",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://data.nass.usda.gov/rss/news.xml",
+          "evidence_url": "https://data.nass.usda.gov/Data_and_Statistics/Citation_Request/index.php",
+          "document_title": "USDA-NASS Citation Request",
+          "license_name": "Publisher-designated U.S. public-domain information",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES",
+          "attribution_text": "USDA-NASS",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "Publisher allows reuse of public-domain USDA-NASS information and requests USDA-NASS credit. Exclude third-party information and separately marked material."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://data.nass.usda.gov/rss/news.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 393,
+          "newest_item_date": "2026-12-01T05:00:00Z",
+          "evidence_url": "https://data.nass.usda.gov/rss/news.xml"
+        },
+        {
+          "endpoint_url": "https://data.nass.usda.gov/rss/news.xml",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://data.nass.usda.gov/Data_and_Statistics/Citation_Request/index.php",
+          "notes": "Publisher allows reuse of public-domain USDA-NASS information and requests USDA-NASS credit. Exclude third-party information and separately marked material."
+        }
+      ]
+    },
+    {
+      "as_of": "2026-12-06T00:59:42Z",
+      "source": {
+        "name": "USDA Rural Development",
+        "publisher": "USDA Rural Development",
+        "parent_organization": "U.S. Department of Agriculture",
+        "homepage_url": "https://www.rd.usda.gov/",
+        "description": "Official source metadata for positive-news,business-news,regional-news.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "topics": [],
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.rd.usda.gov/rss.xml",
+          "endpoint_name": "Official news feed",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.rd.usda.gov/newsroom/rss",
+          "last_success_at": "2026-12-06T00:59:42Z",
+          "last_checked_at": "2026-12-06T00:59:42Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "No verified commercial audio/AI permissions for the intended workflow."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "positive-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "regional-news",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.rd.usda.gov/newsroom/rss",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://www.rd.usda.gov/rss.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-03T18:58:22Z",
+          "evidence_url": "https://www.rd.usda.gov/rss.xml"
+        },
+        {
+          "endpoint_url": "https://www.rd.usda.gov/rss.xml",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.rd.usda.gov/newsroom/rss",
+          "notes": "No verified commercial audio/AI permissions for the intended workflow."
+        }
+      ]
+    },
+    {
+      "as_of": "2026-12-06T00:59:45Z",
+      "source": {
+        "name": "National Vulnerability Database",
+        "publisher": "National Vulnerability Database",
+        "parent_organization": "National Institute of Standards and Technology",
+        "homepage_url": "https://nvd.nist.gov/",
+        "description": "Official source metadata for cybersecurity,technology.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "topics": [
+        {
+          "topic": "defensive security advisories",
+          "relevance_score": 95
+        },
+        {
+          "topic": "patch management",
+          "relevance_score": 95
+        }
+      ],
+      "endpoints": [
+        {
+          "endpoint_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?resultsPerPage=2",
+          "endpoint_name": "NIST defensive advisories metadata sample",
+          "endpoint_type": "JSON",
+          "documentation_url": "https://nvd.nist.gov/developers/vulnerabilities",
+          "last_success_at": "2026-12-06T00:59:45Z",
+          "last_checked_at": "2026-12-06T00:59:45Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Defensive advisory metadata only. Small default sample parsed; no freshness inference."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "cybersecurity",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "technology",
+          "relevance_score": 90,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://nvd.nist.gov/developers/vulnerabilities",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?resultsPerPage=2",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 2,
+          "evidence_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?resultsPerPage=2"
+        },
+        {
+          "endpoint_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?resultsPerPage=2",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.nist.gov/itl/nvd/nvd-news",
+          "notes": "Defensive advisory metadata only. Small default sample parsed; no freshness inference."
+        }
+      ]
+    },
+    {
+      "as_of": "2026-12-06T00:59:46Z",
+      "source": {
+        "name": "NASA Jet Propulsion Laboratory",
+        "publisher": "NASA Jet Propulsion Laboratory",
+        "parent_organization": "California Institute of Technology",
+        "homepage_url": "https://www.jpl.nasa.gov/",
+        "description": "Official source metadata for astronomy-space,science,technology.",
+        "source_class": "RESEARCH",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "GLOBAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "topics": [],
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.jpl.nasa.gov/feeds/news/",
+          "endpoint_name": "Official news feed",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.jpl.nasa.gov/rss/",
+          "last_success_at": "2026-12-06T00:59:46Z",
+          "last_checked_at": "2026-12-06T00:59:46Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": true,
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "No verified commercial audio/AI permissions for the intended workflow."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "astronomy-space",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "science",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "technology",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.jpl.nasa.gov/rss/",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://www.jpl.nasa.gov/feeds/news/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 100,
+          "newest_item_date": "2026-12-02T17:30:00Z",
+          "evidence_url": "https://www.jpl.nasa.gov/feeds/news/"
+        },
+        {
+          "endpoint_url": "https://www.jpl.nasa.gov/feeds/news/",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+          "notes": "No verified commercial audio/AI permissions for the intended workflow."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "United Food and Commercial Workers International Union",
+        "publisher": "United Food and Commercial Workers International Union",
+        "homepage_url": "https://www.ufcw.org/",
+        "description": "Official labor union announcements and press materials.",
+        "country_code": "US",
+        "language_code": "en-US",
+        "source_class": "NONPROFIT",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "PENDING"
+      },
+      "categories": [
+        {
+          "category_id": "business-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.ufcw.org/",
+          "confidence_level": "MEDIUM"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://www.ufcw.org/about/privacy-policy/",
+          "document_title": "Publisher terms",
+          "commercial_use_allowed": "NO",
+          "summary_distribution_allowed": "NO",
+          "review_conclusion": "PROHIBITED",
+          "review_notes": "Terms §§2(c), 4(a) and 4(b) prohibit unauthorized commercial website use and broadcasting their content; no automated probe was attempted."
+        }
+      ],
+      "checks": [
+        {
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://www.ufcw.org/about/privacy-policy/",
+          "notes": "Terms §§2(c), 4(a) and 4(b) prohibit unauthorized commercial website use and broadcasting their content; no automated probe was attempted."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Pew Research Center",
+        "publisher": "Pew Research Center",
+        "homepage_url": "https://www.pewresearch.org/",
+        "description": "Public opinion and methodological research.",
+        "country_code": "US",
+        "language_code": "en-US",
+        "source_class": "NONPROFIT",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "PENDING"
+      },
+      "categories": [
+        {
+          "category_id": "politics",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.pewresearch.org/",
+          "confidence_level": "MEDIUM"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://www.pewresearch.org/about/terms-and-conditions/",
+          "document_title": "Publisher terms",
+          "commercial_use_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Terms distinguish redistribution/broadcast and unauthorized automation. No official endpoint was verified."
+        }
+      ],
+      "checks": [
+        {
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.pewresearch.org/about/terms-and-conditions/",
+          "notes": "Terms distinguish redistribution/broadcast and unauthorized automation. No official endpoint was verified."
+        }
+      ]
+    }
+  ]
+}

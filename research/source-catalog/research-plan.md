@@ -1,0 +1,33 @@
+# Briefsona research plan
+
+Build toward 10,000 verified sources, then continue international expansion and maintenance. Track reach separately from endpoint verification, freshness, rights and effective production eligibility. These milestones guide research, not admission: quality, geographic diversity and commercially usable documentation come first.
+
+| Discovery category | Initial target |
+|---|---:|
+| Local news | 5,000 |
+| Regional news | 1,000 |
+| National and international news | 500 |
+| Politics and government | 500 |
+| Finance and business | 400 |
+| Science, astronomy and technology | 500 |
+| Health and medicine | 300 |
+| Sports and entertainment | 500 |
+| Weather | 100 |
+| Religion and faith | 300 |
+| History and interesting facts | 400 |
+| Positive news and humor | 200 |
+| Other specialized sources | 300 |
+| Total | 10,000 |
+
+## Research queue
+
+1. Continue rural and smaller-community U.S. coverage across all 50 states and Washington, D.C. Score geography by actual editorial or legal jurisdiction, not a publisher HQ. Look for two independent owners per place when available. Seek municipalities, counties, local newspapers/radio/TV, state governments and legislatures, emergency management, police and fire announcements, school districts, transportation agencies, local public events, commerce and community organizations. Check the local outlet plus primary issuer; syndicated stories and commonly owned publications do not establish independent corroboration.
+2. Cover all 21 segments with reputable original sources. For politics, seek separate editorial perspectives and primary records. Markets: verified timestamped indicators, filings and official announcements rather than late quotes labeled as live. Business: companies, regulators, industry and labor, including Teamsters, UAW and UFCW where rights allow. Health/science: agencies, peer-reviewed work and recognized institutions. Weather: structured observations, forecasts and alerts. Sports: official leagues and teams for scores, schedules and standings; do not infer licensing from public availability. Cybersecurity: legitimate defensive advisories and metadata only. Faith: represent multiple traditions, denominations and perspectives. Positive News and Daily Detour: check original documentation and distinguish genuine events from satire and fiction.
+3. Scale Canada, United Kingdom, Australia, and other countries, with their own languages, postal codes, and region conventions. No residential data required.
+4. Recheck expired and discontinued sources; close licensing and coverage gaps; expand and replace sources as needed.
+
+## Releases and progress
+
+Milestone 1: schema, procedure and about 100 researched candidates. Milestone 2: 1,000 sources and meaningful depth across all segments. Milestone 3: 5,000 sources and substantial U.S. coverage. Milestone 4: 10,000 verified sources with remaining gaps and a PostgreSQL/Supabase migration handoff. Milestone 5: continue international expansion, source checks and maintenance. Aim for roughly 100 newly researched sources in a batch where practical; never mark untested or restricted sources as approved to meet this pace.
+
+Start each release from the current catalog branch head. No production code, services, database, workflow dispatch, merge, costs, account creation, or API key enrollment. Use named batch input files, retain older evidence, preserve stable source identities, generate snapshots/exports, and validate before an atomic, non-force branch update. Publish actual counts and coverage after each batch. Before larger releases, check GitHub file/API limits and use an authorized Git client for larger binary batches if required; if publishing is blocked, retain a versioned copy and disclose what did not publish. Escalate significant legal uncertainty; proceed with other sources independently.

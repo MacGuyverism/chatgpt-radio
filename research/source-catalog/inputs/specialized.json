@@ -1,0 +1,759 @@
+{
+  "research_area": "Documented weather, cultural and international public-data APIs",
+  "priority": 2,
+  "as_of": "2026-12-06T00:58:23Z",
+  "next_action": "Verify actual Rijksmuseum collection record and scope mixed-license storage; extend Canadian, UK and Australian data sources after United States coverage.",
+  "records": [
+    {
+      "source": {
+        "name": "National Weather Service",
+        "publisher": "National Weather Service",
+        "parent_organization": "National Oceanic and Atmospheric Administration",
+        "homepage_url": "https://www.weather.gov/",
+        "description": "Official domestic forecasts, observations and weather alerts. The sampled forecast serves a Rhode Island grid.",
+        "coverage_level": "NATIONAL",
+        "country_code": "US",
+        "source_class": "GOVERNMENT",
+        "language_code": "en",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.weather.gov/gridpoints/BOX/51,78/forecast",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Pascoag area NWS grid forecast",
+          "documentation_url": "https://www.weather.gov/documentation/services-web-api",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 3600,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "publication_schedule": null,
+          "rate_limit_count": null,
+          "rate_limit_period_seconds": null,
+          "last_checked_at": "2026-12-06T00:58:23Z",
+          "last_success_at": "2026-12-06T00:58:23Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": true,
+          "full_content_available": null,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Check exception notices, credit NWS as source, do not imply NOAA endorsement, do not present rewritten forecasts as official, and honor cache headers and undocumented request throttling."
+        },
+        {
+          "endpoint_url": "https://api.weather.gov/alerts/active?status=actual&area=RI",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Rhode Island active actual alerts",
+          "documentation_url": "https://www.weather.gov/documentation/services-web-api",
+          "refresh_interval_seconds": 300,
+          "retention_period_seconds": 300,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "publication_schedule": null,
+          "rate_limit_count": null,
+          "rate_limit_period_seconds": null,
+          "last_checked_at": "2026-12-06T00:57:38Z",
+          "last_success_at": "2026-12-06T00:57:38Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "full_content_available": null,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Valid GeoJSON with zero current alerts; standard API headers and throttling apply."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "weather",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.weather.gov/documentation/services-web-api",
+          "confidence_level": "HIGH",
+          "notes": "Country specifies publishing jurisdiction; Global refers to editorial/collection scope."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.weather.gov/gridpoints/BOX/51,78/forecast",
+          "evidence_url": "https://www.weather.gov/index.php/disclaimer/",
+          "document_title": "Official source policy or API documentation",
+          "license_name": "U.S. public domain unless noted, plus NWS disclaimer and API guidance",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T00:58:23Z",
+          "restrictions": "Check exception notices, credit NWS as source, do not imply NOAA endorsement, do not present rewritten forecasts as official, and honor cache headers and undocumented request throttling.",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES",
+          "attribution_text": "Credit the National Weather Service. A Briefsona summary is not an official NWS forecast.",
+          "review_notes": "Workflow conclusion scoped to machine-readable content covered by policy only; payload fields with excluded rights are not cleared. Check exception notices, credit NWS as source, do not imply NOAA endorsement, do not present rewritten forecasts as official, and honor cache headers and undocumented request throttling."
+        },
+        {
+          "endpoint_url": "https://api.weather.gov/alerts/active?status=actual&area=RI",
+          "evidence_url": "https://www.weather.gov/index.php/disclaimer/",
+          "document_title": "Official source policy or API documentation",
+          "license_name": "U.S. public domain unless noted, plus NWS disclaimer and API guidance",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T00:58:23Z",
+          "restrictions": "Check exception notices, credit NWS as source, do not imply NOAA endorsement, do not present rewritten forecasts as official, and honor cache headers and undocumented request throttling.",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES",
+          "attribution_text": "Credit the National Weather Service. A Briefsona summary is not an official NWS forecast.",
+          "review_notes": "Workflow conclusion scoped to machine-readable content covered by policy only; payload fields with excluded rights are not cleared. Check exception notices, credit NWS as source, do not imply NOAA endorsement, do not present rewritten forecasts as official, and honor cache headers and undocumented request throttling."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.weather.gov/gridpoints/BOX/51,78/forecast",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "checked_at": "2026-12-06T00:58:23Z",
+          "evidence_url": "https://api.weather.gov/gridpoints/BOX/51,78/forecast"
+        },
+        {
+          "endpoint_url": "https://api.weather.gov/gridpoints/BOX/51,78/forecast",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 14,
+          "checked_at": "2026-12-06T00:58:23Z",
+          "evidence_url": "https://api.weather.gov/gridpoints/BOX/51,78/forecast",
+          "notes": "Returned usable structured records."
+        },
+        {
+          "endpoint_url": "https://api.weather.gov/gridpoints/BOX/51,78/forecast",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "checked_at": "2026-12-06T00:58:23Z",
+          "evidence_url": "https://www.weather.gov/index.php/disclaimer/",
+          "notes": "Check exception notices, credit NWS as source, do not imply NOAA endorsement, do not present rewritten forecasts as official, and honor cache headers and undocumented request throttling."
+        },
+        {
+          "endpoint_url": "https://api.weather.gov/gridpoints/BOX/51,78/forecast",
+          "check_type": "FRESHNESS",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T00:58:23Z",
+          "evidence_url": "https://www.weather.gov/documentation/services-web-api",
+          "notes": "A single probe does not establish observed update cadence; use the publisher documentation and release schedule."
+        },
+        {
+          "endpoint_url": "https://api.weather.gov/alerts/active?status=actual&area=RI",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 0,
+          "checked_at": "2026-12-06T00:57:38Z",
+          "evidence_url": "https://api.weather.gov/alerts/active?status=actual&area=RI",
+          "notes": "Valid type and empty feature list; zero active alerts is expected when none exist."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Cleveland Museum of Art",
+        "publisher": "Cleveland Museum of Art",
+        "parent_organization": null,
+        "homepage_url": "https://www.clevelandart.org/",
+        "description": "Open collection metadata and marked public-domain artworks for art history and unusual documented objects.",
+        "coverage_level": "GLOBAL",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://openaccess-api.clevelandart.org/api/artworks/?cc0&limit=2",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Artwork metadata search (filtered sample)",
+          "documentation_url": "https://openaccess-api.clevelandart.org/",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 7776000,
+          "publication_frequency": "DAILY",
+          "publication_timezone": "America/New_York",
+          "publication_schedule": {
+            "local_time": "05:00",
+            "precision": "usually by",
+            "timezone_assumption": "institution local time; confirm before enforcing"
+          },
+          "rate_limit_count": null,
+          "rate_limit_period_seconds": null,
+          "last_checked_at": "2026-12-06T00:57:38Z",
+          "last_success_at": "2026-12-06T00:57:38Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "full_content_available": null,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Only access the documented open data API. Dataset metadata is CC0; render no third-party media and restrict any referenced images to documented CC0. Do not use trademarks or imply endorsement."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "history",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "interesting-facts",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "daily-detour",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://openaccess-api.clevelandart.org/",
+          "confidence_level": "HIGH",
+          "notes": "Country specifies publishing jurisdiction; Global refers to editorial/collection scope."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://openaccess-api.clevelandart.org/api/artworks/?cc0&limit=2",
+          "evidence_url": "https://www.clevelandart.org/terms-and-conditions",
+          "document_title": "Official source policy or API documentation",
+          "license_name": "Creative Commons Zero 1.0 (CC0)",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T00:57:38Z",
+          "restrictions": "Only access the documented open data API. Dataset metadata is CC0; render no third-party media and restrict any referenced images to documented CC0. Do not use trademarks or imply endorsement.",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "UNKNOWN",
+          "attribution_text": null,
+          "review_notes": "Workflow conclusion scoped to machine-readable content covered by policy only; payload fields with excluded rights are not cleared. Only access the documented open data API. Dataset metadata is CC0; render no third-party media and restrict any referenced images to documented CC0. Do not use trademarks or imply endorsement."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://openaccess-api.clevelandart.org/api/artworks/?cc0&limit=2",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "checked_at": "2026-12-06T00:57:38Z",
+          "evidence_url": "https://openaccess-api.clevelandart.org/api/artworks/?cc0&limit=2"
+        },
+        {
+          "endpoint_url": "https://openaccess-api.clevelandart.org/api/artworks/?cc0&limit=2",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 2,
+          "checked_at": "2026-12-06T00:57:38Z",
+          "evidence_url": "https://openaccess-api.clevelandart.org/api/artworks/?cc0&limit=2",
+          "notes": "Returned usable structured records."
+        },
+        {
+          "endpoint_url": "https://openaccess-api.clevelandart.org/api/artworks/?cc0&limit=2",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "checked_at": "2026-12-06T00:57:38Z",
+          "evidence_url": "https://www.clevelandart.org/terms-and-conditions",
+          "notes": "Only access the documented open data API. Dataset metadata is CC0; render no third-party media and restrict any referenced images to documented CC0. Do not use trademarks or imply endorsement."
+        },
+        {
+          "endpoint_url": "https://openaccess-api.clevelandart.org/api/artworks/?cc0&limit=2",
+          "check_type": "FRESHNESS",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T00:57:38Z",
+          "evidence_url": "https://openaccess-api.clevelandart.org/",
+          "notes": "A single probe does not establish observed update cadence; use the publisher documentation and release schedule."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "The Metropolitan Museum of Art",
+        "publisher": "The Metropolitan Museum of Art",
+        "parent_organization": null,
+        "homepage_url": "https://www.metmuseum.org/",
+        "description": "Open Access collection metadata along with object identification and provenance.",
+        "coverage_level": "GLOBAL",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Collection object (Open Access sample)",
+          "documentation_url": "https://www.metmuseum.org/hubs/open-access",
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 7776000,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": null,
+          "publication_schedule": null,
+          "rate_limit_count": null,
+          "rate_limit_period_seconds": null,
+          "last_checked_at": "2026-12-06T00:58:21Z",
+          "last_success_at": "2026-12-06T00:58:21Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "full_content_available": null,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Use only documented Open Access basic data and items scoped to CC0; no third-party images, no protected branding, no implication of affiliation. API provider can impose limits."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "history",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "interesting-facts",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "daily-detour",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.metmuseum.org/hubs/open-access",
+          "confidence_level": "HIGH",
+          "notes": "Country specifies publishing jurisdiction; Global refers to editorial/collection scope."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535",
+          "evidence_url": "https://www.metmuseum.org/policies/terms-and-conditions",
+          "document_title": "Official source policy or API documentation",
+          "license_name": "Creative Commons Zero 1.0 (CC0) for Open Access-designated records",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T00:58:21Z",
+          "restrictions": "Use only documented Open Access basic data and items scoped to CC0; no third-party images, no protected branding, no implication of affiliation. API provider can impose limits.",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "UNKNOWN",
+          "attribution_text": null,
+          "review_notes": "Workflow conclusion scoped to machine-readable content covered by policy only; payload fields with excluded rights are not cleared. Use only documented Open Access basic data and items scoped to CC0; no third-party images, no protected branding, no implication of affiliation. API provider can impose limits."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "checked_at": "2026-12-06T00:58:21Z",
+          "evidence_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535"
+        },
+        {
+          "endpoint_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 1,
+          "checked_at": "2026-12-06T00:58:21Z",
+          "evidence_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535",
+          "notes": "Returned usable structured records."
+        },
+        {
+          "endpoint_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "checked_at": "2026-12-06T00:58:21Z",
+          "evidence_url": "https://www.metmuseum.org/policies/terms-and-conditions",
+          "notes": "Use only documented Open Access basic data and items scoped to CC0; no third-party images, no protected branding, no implication of affiliation. API provider can impose limits."
+        },
+        {
+          "endpoint_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535",
+          "check_type": "FRESHNESS",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T00:58:21Z",
+          "evidence_url": "https://www.metmuseum.org/hubs/open-access",
+          "notes": "A single probe does not establish observed update cadence; use the publisher documentation and release schedule."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Art Institute of Chicago",
+        "publisher": "Art Institute of Chicago",
+        "parent_organization": null,
+        "homepage_url": "https://www.artic.edu/",
+        "description": "Structured artwork metadata, collection facts and historical objects.",
+        "coverage_level": "GLOBAL",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.artic.edu/api/v1/artworks?limit=2",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Artwork data (bounded list sample)",
+          "documentation_url": "https://api.artic.edu/docs/",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": null,
+          "publication_schedule": null,
+          "rate_limit_count": 60,
+          "rate_limit_period_seconds": 60,
+          "last_checked_at": "2026-12-06T00:57:38Z",
+          "last_success_at": "2026-12-06T00:57:38Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "full_content_available": null,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "API response distinguishes licences by field and sends Cache-Control: no-cache, private. Shared storage, site terms conflicts and AI workflow treatment need resolution; do not enable. Public anonymous quota 60 requests per minute."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "history",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "interesting-facts",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "daily-detour",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://api.artic.edu/docs/",
+          "confidence_level": "HIGH",
+          "notes": "Country specifies publishing jurisdiction; Global refers to editorial/collection scope."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.artic.edu/api/v1/artworks?limit=2",
+          "evidence_url": "https://api.artic.edu/docs/",
+          "document_title": "Official source policy or API documentation",
+          "license_name": "CC0 1.0 for designated API fields; CC BY 4.0 descriptions where labeled; website terms apply",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T00:57:38Z",
+          "restrictions": "API response distinguishes licences by field and sends Cache-Control: no-cache, private. Shared storage, site terms conflicts and AI workflow treatment need resolution; do not enable. Public anonymous quota 60 requests per minute.",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "attribution_text": null,
+          "review_notes": "Workflow conclusion scoped to machine-readable content covered by policy only; payload fields with excluded rights are not cleared. API response distinguishes licences by field and sends Cache-Control: no-cache, private. Shared storage, site terms conflicts and AI workflow treatment need resolution; do not enable. Public anonymous quota 60 requests per minute."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.artic.edu/api/v1/artworks?limit=2",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "checked_at": "2026-12-06T00:57:38Z",
+          "evidence_url": "https://api.artic.edu/api/v1/artworks?limit=2"
+        },
+        {
+          "endpoint_url": "https://api.artic.edu/api/v1/artworks?limit=2",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 2,
+          "checked_at": "2026-12-06T00:57:38Z",
+          "evidence_url": "https://api.artic.edu/api/v1/artworks?limit=2",
+          "notes": "Returned usable structured records."
+        },
+        {
+          "endpoint_url": "https://api.artic.edu/api/v1/artworks?limit=2",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T00:57:38Z",
+          "evidence_url": "https://api.artic.edu/docs/",
+          "notes": "API response distinguishes licences by field and sends Cache-Control: no-cache, private. Shared storage, site terms conflicts and AI workflow treatment need resolution; do not enable. Public anonymous quota 60 requests per minute."
+        },
+        {
+          "endpoint_url": "https://api.artic.edu/api/v1/artworks?limit=2",
+          "check_type": "FRESHNESS",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T00:57:38Z",
+          "evidence_url": "https://api.artic.edu/docs/",
+          "notes": "A single probe does not establish observed update cadence; use the publisher documentation and release schedule."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Rijksmuseum",
+        "publisher": "Rijksmuseum",
+        "parent_organization": null,
+        "homepage_url": "https://www.rijksmuseum.nl/en",
+        "description": "OAI-PMH metadata for collection objects, with XML metadata format discovery.",
+        "coverage_level": "GLOBAL",
+        "country_code": "NL",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "PENDING"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://data.rijksmuseum.nl/oai?verb=ListMetadataFormats",
+          "endpoint_type": "XML",
+          "endpoint_name": "List supported OAI-PMH collection metadata formats",
+          "documentation_url": "https://data.rijksmuseum.nl/docs/oai-pmh/",
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "Europe/Amsterdam",
+          "publication_schedule": null,
+          "rate_limit_count": null,
+          "rate_limit_period_seconds": null,
+          "last_checked_at": "2026-12-06T00:57:40Z",
+          "last_success_at": null,
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "full_content_available": null,
+          "verification_status": "PENDING",
+          "extraction_notes": "Sample verified API protocol and supported formats only, not an actual rights-marked item record. Inspect per-record metadata before classifying eligibility."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "history",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "interesting-facts",
+          "relevance_score": 90,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "NL",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://data.rijksmuseum.nl/docs/oai-pmh/",
+          "confidence_level": "HIGH",
+          "notes": "Country specifies publishing jurisdiction; Global refers to editorial/collection scope."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://data.rijksmuseum.nl/oai?verb=ListMetadataFormats",
+          "evidence_url": "https://data.rijksmuseum.nl/policy/",
+          "document_title": "Official source policy or API documentation",
+          "license_name": "Per-record CC0, Public Domain or another rights statement",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T00:57:40Z",
+          "restrictions": "Sample verified API protocol and supported formats only, not an actual rights-marked item record. Inspect per-record metadata before classifying eligibility.",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "attribution_text": null,
+          "review_notes": "Workflow conclusion scoped to machine-readable content covered by policy only; payload fields with excluded rights are not cleared. Sample verified API protocol and supported formats only, not an actual rights-marked item record. Inspect per-record metadata before classifying eligibility."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://data.rijksmuseum.nl/oai?verb=ListMetadataFormats",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "checked_at": "2026-12-06T00:57:40Z",
+          "evidence_url": "https://data.rijksmuseum.nl/oai?verb=ListMetadataFormats"
+        },
+        {
+          "endpoint_url": "https://data.rijksmuseum.nl/oai?verb=ListMetadataFormats",
+          "check_type": "PARSING",
+          "result": "INCONCLUSIVE",
+          "http_status": 200,
+          "sample_item_count": 2,
+          "checked_at": "2026-12-06T00:57:40Z",
+          "evidence_url": "https://data.rijksmuseum.nl/oai?verb=ListMetadataFormats",
+          "notes": "Returned metadata format definitions only, not actual collection records."
+        },
+        {
+          "endpoint_url": "https://data.rijksmuseum.nl/oai?verb=ListMetadataFormats",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T00:57:40Z",
+          "evidence_url": "https://data.rijksmuseum.nl/policy/",
+          "notes": "Sample verified API protocol and supported formats only, not an actual rights-marked item record. Inspect per-record metadata before classifying eligibility."
+        },
+        {
+          "endpoint_url": "https://data.rijksmuseum.nl/oai?verb=ListMetadataFormats",
+          "check_type": "FRESHNESS",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T00:57:40Z",
+          "evidence_url": "https://data.rijksmuseum.nl/docs/oai-pmh/",
+          "notes": "A single probe does not establish observed update cadence; use the publisher documentation and release schedule."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Office for National Statistics",
+        "publisher": "Office for National Statistics",
+        "parent_organization": null,
+        "homepage_url": "https://www.ons.gov.uk/",
+        "description": "Official UK economic, demographic and social statistics and release metadata; no API key.",
+        "coverage_level": "NATIONAL",
+        "country_code": "GB",
+        "source_class": "GOVERNMENT",
+        "language_code": "en",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.beta.ons.gov.uk/v1/datasets?limit=2",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "UK dataset metadata (bounded list sample)",
+          "documentation_url": "https://developer.ons.gov.uk/",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 172800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "Europe/London",
+          "publication_schedule": null,
+          "rate_limit_count": null,
+          "rate_limit_period_seconds": null,
+          "last_checked_at": "2026-12-06T00:57:40Z",
+          "last_success_at": "2026-12-06T00:57:40Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": true,
+          "full_content_available": null,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Exclude third-party material and branding, do not imply endorsement or misrepresent; attribute to the Office for National Statistics and link the Open Government Licence. Read each dataset release schedule."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "financial-markets",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 90,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "international-news",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "GB",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://developer.ons.gov.uk/",
+          "confidence_level": "HIGH",
+          "notes": "Country specifies publishing jurisdiction; Global refers to editorial/collection scope."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.beta.ons.gov.uk/v1/datasets?limit=2",
+          "evidence_url": "https://www.ons.gov.uk/help/terms-conditions",
+          "document_title": "Official source policy or API documentation",
+          "license_name": "UK Open Government Licence for included Crown content",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T00:57:40Z",
+          "restrictions": "Exclude third-party material and branding, do not imply endorsement or misrepresent; attribute to the Office for National Statistics and link the Open Government Licence. Read each dataset release schedule.",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES",
+          "attribution_text": "Source: Office for National Statistics, licensed under the Open Government Licence v3.0.",
+          "review_notes": "Workflow conclusion scoped to machine-readable content covered by policy only; payload fields with excluded rights are not cleared. Exclude third-party material and branding, do not imply endorsement or misrepresent; attribute to the Office for National Statistics and link the Open Government Licence. Read each dataset release schedule."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.beta.ons.gov.uk/v1/datasets?limit=2",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "checked_at": "2026-12-06T00:57:40Z",
+          "evidence_url": "https://api.beta.ons.gov.uk/v1/datasets?limit=2"
+        },
+        {
+          "endpoint_url": "https://api.beta.ons.gov.uk/v1/datasets?limit=2",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 2,
+          "checked_at": "2026-12-06T00:57:40Z",
+          "evidence_url": "https://api.beta.ons.gov.uk/v1/datasets?limit=2",
+          "notes": "Returned usable structured records."
+        },
+        {
+          "endpoint_url": "https://api.beta.ons.gov.uk/v1/datasets?limit=2",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "checked_at": "2026-12-06T00:57:40Z",
+          "evidence_url": "https://www.ons.gov.uk/help/terms-conditions",
+          "notes": "Exclude third-party material and branding, do not imply endorsement or misrepresent; attribute to the Office for National Statistics and link the Open Government Licence. Read each dataset release schedule."
+        },
+        {
+          "endpoint_url": "https://api.beta.ons.gov.uk/v1/datasets?limit=2",
+          "check_type": "FRESHNESS",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T00:57:40Z",
+          "evidence_url": "https://developer.ons.gov.uk/",
+          "notes": "A single probe does not establish observed update cadence; use the publisher documentation and release schedule."
+        }
+      ]
+    }
+  ]
+}

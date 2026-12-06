@@ -1,0 +1,94 @@
+slug,name,licensing_status,evidence_url,review_notes
+art-institute-of-chicago,Art Institute of Chicago,REVIEW_REQUIRED,https://api.artic.edu/docs/,"Workflow conclusion scoped to machine-readable content covered by policy only; payload fields with excluded rights are not cleared. API response distinguishes licences by field and sends Cache-Control: no-cache, private. Shared storage, site terms conflicts and AI workflow treatment need resolution; do not enable. Public anonymous quota 60 requests per minute."
+australian-bureau-of-statistics,Australian Bureau of Statistics,REVIEW_REQUIRED,https://www.abs.gov.au/website-privacy-copyright-and-disclaimer,"Documented data API example returned HTTP 503. No response parsed, no retry, and no outage scope established. Review dataset exceptions before relying on the ABS general CC BY copyright policy."
+centers-for-disease-control-and-prevention,Centers for Disease Control and Prevention,REVIEW_REQUIRED,,
+city-of-central-falls,City of Central Falls,REVIEW_REQUIRED,,
+city-of-cranston,City of Cranston,REVIEW_REQUIRED,,
+city-of-east-providence,City of East Providence,REVIEW_REQUIRED,,
+city-of-newport,City of Newport,REVIEW_REQUIRED,,
+city-of-pawtucket,City of Pawtucket,REVIEW_REQUIRED,,
+city-of-providence,City of Providence,REVIEW_REQUIRED,,
+city-of-warwick,City of Warwick,REVIEW_REQUIRED,,
+city-of-woonsocket,City of Woonsocket,REVIEW_REQUIRED,,
+cornell-chronicle,Cornell Chronicle,REVIEW_REQUIRED,,
+ecori-news,ecoRI News,REVIEW_REQUIRED,,
+environment-and-climate-change-canada,Environment and Climate Change Canada,REVIEW_REQUIRED,https://open.canada.ca/data/dataset/a563e47d-6eb9-4f7f-933c-222ae49fe57f,The dataset record identifies Open Government Licence - Canada. Sample contains forecast dates preceding the check; freshness at the listener’s point and endpoint-specific retention or source conditions remain to be established.
+federal-emergency-management-agency,Federal Emergency Management Agency,REVIEW_REQUIRED,,
+federal-register,Federal Register,REVIEW_REQUIRED,,
+federal-trade-commission,Federal Trade Commission,REVIEW_REQUIRED,,
+harvard-gazette,Harvard Gazette,REVIEW_REQUIRED,,
+international-brotherhood-of-teamsters,International Brotherhood of Teamsters,REVIEW_REQUIRED,,
+library-of-congress,Library of Congress,REVIEW_REQUIRED,,
+mit-news,MIT News,REVIEW_REQUIRED,,
+motif-magazine,Motif Magazine,REVIEW_REQUIRED,,
+nasa-jet-propulsion-laboratory,NASA Jet Propulsion Laboratory,REVIEW_REQUIRED,,
+national-aeronautics-and-space-administration,National Aeronautics and Space Administration,REVIEW_REQUIRED,,
+national-institutes-of-health,National Institutes of Health,REVIEW_REQUIRED,,
+national-oceanic-and-atmospheric-administration,National Oceanic and Atmospheric Administration,REVIEW_REQUIRED,,
+national-vulnerability-database,National Vulnerability Database,REVIEW_REQUIRED,,
+newport-buzz,Newport Buzz,REVIEW_REQUIRED,,
+ocean-state-media,Ocean State Media,REVIEW_REQUIRED,,
+pew-research-center,Pew Research Center,REVIEW_REQUIRED,https://www.pewresearch.org/about/terms-and-conditions/,Terms distinguish redistribution/broadcast and unauthorized automation. No official endpoint was verified.
+providence-business-news,Providence Business News,REVIEW_REQUIRED,,
+rhode-island-attorney-general,Rhode Island Attorney General,REVIEW_REQUIRED,https://www.ri.gov/rex/downloads/RSSguidelines.pdf,"Describes how state websites can display the feeds and strongly encourages other users to adopt those attribution guidelines. Does not establish commercial narration, AI processing, or caching rights."
+rhode-island-board-of-elections,Rhode Island Board of Elections,REVIEW_REQUIRED,https://www.ri.gov/rex/downloads/RSSguidelines.pdf,"Describes how state websites can display the feeds and strongly encourages other users to adopt those attribution guidelines. Does not establish commercial narration, AI processing, or caching rights."
+rhode-island-current,Rhode Island Current,REVIEW_REQUIRED,https://rhodeislandcurrent.com/republishing-guidelines/,Published republication guidelines use CC BY-NC-ND 4.0. This does not license commercial adaptations or establish rights for the proposed factual automated workflow.
+rhode-island-department-of-health,Rhode Island Department of Health,REVIEW_REQUIRED,https://www.ri.gov/rex/downloads/RSSguidelines.pdf,"Describes how state websites can display the feeds and strongly encourages other users to adopt those attribution guidelines. Does not establish commercial narration, AI processing, or caching rights."
+rhode-island-department-of-labor-and-training,Rhode Island Department of Labor and Training,REVIEW_REQUIRED,https://www.ri.gov/rex/downloads/RSSguidelines.pdf,"Describes how state websites can display the feeds and strongly encourages other users to adopt those attribution guidelines. Does not establish commercial narration, AI processing, or caching rights."
+rhode-island-emergency-management-agency,Rhode Island Emergency Management Agency,REVIEW_REQUIRED,https://www.ri.gov/rex/downloads/RSSguidelines.pdf,"Describes how state websites can display the feeds and strongly encourages other users to adopt those attribution guidelines. Does not establish commercial narration, AI processing, or caching rights."
+rhode-island-monthly,Rhode Island Monthly,REVIEW_REQUIRED,,
+rhode-island-office-of-the-general-treasurer,Rhode Island Office of the General Treasurer,REVIEW_REQUIRED,https://www.ri.gov/rex/downloads/RSSguidelines.pdf,"Describes how state websites can display the feeds and strongly encourages other users to adopt those attribution guidelines. Does not establish commercial narration, AI processing, or caching rights."
+rhode-island-office-of-the-governor,Rhode Island Office of the Governor,REVIEW_REQUIRED,https://www.ri.gov/rex/downloads/RSSguidelines.pdf,"Describes how state websites can display the feeds and strongly encourages other users to adopt those attribution guidelines. Does not establish commercial narration, AI processing, or caching rights."
+rhode-island-secretary-of-state-open-meetings,Rhode Island Secretary of State Open Meetings,REVIEW_REQUIRED,https://treasury.ri.gov/open-government/open-meetings-information,State Treasury promotes RSS streaming for website users. Website syndication is not equivalent to commercial audio redistribution rights.
+rhode-island-secretary-of-state-open-meetings,Rhode Island Secretary of State Open Meetings,REVIEW_REQUIRED,https://www.ri.gov/rex/downloads/RSSguidelines.pdf,"Describes how state websites can display the feeds and strongly encourages other users to adopt those attribution guidelines. Does not establish commercial narration, AI processing, or caching rights."
+rhode-island-state-government-news,Rhode Island State Government News,REVIEW_REQUIRED,https://www.ri.gov/rex/downloads/RSSguidelines.pdf,"Describes how state websites can display the feeds and strongly encourages other users to adopt those attribution guidelines. Does not establish commercial narration, AI processing, or caching rights."
+rhode-island-state-police,Rhode Island State Police,REVIEW_REQUIRED,https://www.ri.gov/rex/downloads/RSSguidelines.pdf,"Describes how state websites can display the feeds and strongly encourages other users to adopt those attribution guidelines. Does not establish commercial narration, AI processing, or caching rights."
+rijksmuseum,Rijksmuseum,REVIEW_REQUIRED,https://data.rijksmuseum.nl/policy/,"Workflow conclusion scoped to machine-readable content covered by policy only; payload fields with excluded rights are not cleared. Sample verified API protocol and supported formats only, not an actual rights-marked item record. Inspect per-record metadata before classifying eligibility."
+the-connecticut-mirror,The Connecticut Mirror,REVIEW_REQUIRED,https://ctmirror.org/republication-guidelines/,"Publisher republication guidelines and CC BY-ND terms do not establish automated retrieval, AI processing, or adaptation rights for this workflow."
+the-good-5-cent-cigar,The Good 5 Cent Cigar,REVIEW_REQUIRED,,
+the-local-insider,The Local Insider,REVIEW_REQUIRED,,
+the-new-bedford-light,The New Bedford Light,REVIEW_REQUIRED,,
+town-of-barrington,Town of Barrington,REVIEW_REQUIRED,,
+town-of-bristol,Town of Bristol,REVIEW_REQUIRED,,
+town-of-burrillville,Town of Burrillville,REVIEW_REQUIRED,,
+town-of-charlestown,Town of Charlestown,REVIEW_REQUIRED,,
+town-of-coventry,Town of Coventry,REVIEW_REQUIRED,,
+town-of-cumberland,Town of Cumberland,REVIEW_REQUIRED,,
+town-of-east-greenwich,Town of East Greenwich,REVIEW_REQUIRED,,
+town-of-exeter,Town of Exeter,REVIEW_REQUIRED,,
+town-of-foster,Town of Foster,REVIEW_REQUIRED,,
+town-of-glocester,Town of Glocester,REVIEW_REQUIRED,,
+town-of-hopkinton,Town of Hopkinton,REVIEW_REQUIRED,,
+town-of-jamestown,Town of Jamestown,REVIEW_REQUIRED,,
+town-of-johnston,Town of Johnston,REVIEW_REQUIRED,,
+town-of-lincoln,Town of Lincoln,REVIEW_REQUIRED,,
+town-of-little-compton,Town of Little Compton,REVIEW_REQUIRED,,
+town-of-middletown,Town of Middletown,REVIEW_REQUIRED,,
+town-of-narragansett,Town of Narragansett,REVIEW_REQUIRED,,
+town-of-new-shoreham,Town of New Shoreham,REVIEW_REQUIRED,,
+town-of-north-kingstown,Town of North Kingstown,REVIEW_REQUIRED,,
+town-of-north-providence,Town of North Providence,REVIEW_REQUIRED,,
+town-of-north-smithfield,Town of North Smithfield,REVIEW_REQUIRED,,
+town-of-portsmouth,Town of Portsmouth,REVIEW_REQUIRED,,
+town-of-richmond,Town of Richmond,REVIEW_REQUIRED,,
+town-of-scituate,Town of Scituate,REVIEW_REQUIRED,,
+town-of-smithfield,Town of Smithfield,REVIEW_REQUIRED,,
+town-of-south-kingstown,Town of South Kingstown,REVIEW_REQUIRED,,
+town-of-tiverton,Town of Tiverton,REVIEW_REQUIRED,,
+town-of-warren,Town of Warren,REVIEW_REQUIRED,,
+town-of-west-greenwich,Town of West Greenwich,REVIEW_REQUIRED,,
+town-of-west-warwick,Town of West Warwick,REVIEW_REQUIRED,,
+town-of-westerly,Town of Westerly,REVIEW_REQUIRED,,
+u-s-census-bureau,U.S. Census Bureau,REVIEW_REQUIRED,,
+u-s-consumer-product-safety-commission,U.S. Consumer Product Safety Commission,REVIEW_REQUIRED,,
+u-s-department-of-justice,U.S. Department of Justice,REVIEW_REQUIRED,,
+u-s-department-of-labor,U.S. Department of Labor,REVIEW_REQUIRED,,
+u-s-government-publishing-office,U.S. Government Publishing Office,REVIEW_REQUIRED,,
+u-s-treasury-fiscal-data,U.S. Treasury Fiscal Data,REVIEW_REQUIRED,,
+united-auto-workers,United Auto Workers,REVIEW_REQUIRED,,
+united-states-conference-of-catholic-bishops,United States Conference of Catholic Bishops,REVIEW_REQUIRED,,
+university-of-minnesota-athletics,University of Minnesota Athletics,REVIEW_REQUIRED,,
+usda-rural-development,USDA Rural Development,REVIEW_REQUIRED,,
+valley-breeze,Valley Breeze,REVIEW_REQUIRED,,
+what-s-up-newp,What’s Up Newp,REVIEW_REQUIRED,,
+yale-news,Yale News,REVIEW_REQUIRED,,

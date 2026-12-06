@@ -1,0 +1,1645 @@
+{
+  "research_area": "Southern New England independent/local publications",
+  "priority": 1,
+  "as_of": "2026-12-06T00:57:00Z",
+  "next_action": "Confirm ownership, editor-reported radius and licenses of uncategorized publishers; develop local diversity coverage.",
+  "records": [
+    {
+      "source": {
+        "name": "The Local Insider",
+        "publisher": "The Local Insider",
+        "description": "Pawtucket,Cumberland,Lincoln,Smithfield,Woonsocket news and editorial coverage.",
+        "homepage_url": "https://thelocalinsidernews.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://thelocalinsidernews.com/feed/",
+          "endpoint_name": "Publisher RSS feed",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T00:57:00Z",
+          "last_success_at": "2026-12-06T00:57:00Z",
+          "last_http_status": 200,
+          "supports_etag": 1,
+          "supports_last_modified": 1,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Later product polling and temporary caching require rights clearance; no article archives."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Pawtucket",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://thelocalinsidernews.com/welcome-to-the-local-insider/",
+          "confidence_level": "HIGH",
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Cumberland",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://thelocalinsidernews.com/welcome-to-the-local-insider/",
+          "confidence_level": "HIGH",
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Lincoln",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://thelocalinsidernews.com/welcome-to-the-local-insider/",
+          "confidence_level": "HIGH",
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Smithfield",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://thelocalinsidernews.com/welcome-to-the-local-insider/",
+          "confidence_level": "HIGH",
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Woonsocket",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://thelocalinsidernews.com/welcome-to-the-local-insider/",
+          "confidence_level": "HIGH",
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://thelocalinsidernews.com/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-05T05:26:38Z",
+          "http_status": 200,
+          "evidence_url": "https://thelocalinsidernews.com/feed/",
+          "notes": "Bounded one-off RSS test returned dated metadata."
+        },
+        {
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://thelocalinsidernews.com/welcome-to-the-local-insider/",
+          "notes": "Use evidenced jurisdiction; no inferred coverage radius."
+        },
+        {
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://thelocalinsidernews.com/robots.txt",
+          "notes": "Publication access is not commercial permission; further policy review needed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "ecoRI News",
+        "publisher": "ecoRI News",
+        "description": "Regional Rhode Island news and editorial coverage.",
+        "homepage_url": "https://ecori.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://ecori.org/feed/",
+          "endpoint_name": "Publisher RSS feed",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T00:57:00Z",
+          "last_success_at": "2026-12-06T00:57:00Z",
+          "last_http_status": 200,
+          "supports_etag": 1,
+          "supports_last_modified": 1,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Later product polling and temporary caching require rights clearance; no article archives."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://ecori.org/about/",
+          "confidence_level": "HIGH",
+          "notes": "Core statewide coverage; broader editorial region not yet verified."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://ecori.org/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-04T20:04:54Z",
+          "http_status": 200,
+          "evidence_url": "https://ecori.org/feed/",
+          "notes": "Bounded one-off RSS test returned dated metadata."
+        },
+        {
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://ecori.org/about/",
+          "notes": "Use evidenced jurisdiction; no inferred coverage radius."
+        },
+        {
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://ecori.org/robots.txt",
+          "notes": "Publication access is not commercial permission; further policy review needed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Uprise RI",
+        "publisher": "Uprise RI",
+        "description": "Regional Rhode Island news and editorial coverage.",
+        "homepage_url": "https://upriseri.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "notes": "One-off successful parsing, where logged, is not permission. No further automated polling."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://upriseri.com/rss.xml",
+          "endpoint_name": "Publisher RSS feed",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T00:57:00Z",
+          "last_success_at": "2026-12-06T00:57:00Z",
+          "last_http_status": 200,
+          "supports_etag": 0,
+          "supports_last_modified": 0,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "retention_period_seconds": 0,
+          "extraction_notes": "Do not poll. One-off discovery observation only."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "politics",
+          "relevance_score": 90
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://upriseri.com/newsletter",
+          "confidence_level": "HIGH",
+          "notes": "Core statewide coverage; broader editorial region not yet verified."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://upriseri.com/rss.xml",
+          "evidence_url": "https://upriseri.com/terms/",
+          "document_title": "Publisher terms or republication guidelines",
+          "commercial_use_allowed": "NO",
+          "automated_access_allowed": "NO",
+          "ai_processing_allowed": "UNKNOWN",
+          "review_conclusion": "PROHIBITED",
+          "review_notes": "Automated scraping, crawling and systematic downloads require written permission; site also restricts model training. Inference and an RSS exception were not established."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://upriseri.com/rss.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": 50,
+          "newest_item_date": "2026-12-05T19:00:32Z",
+          "http_status": 200,
+          "evidence_url": "https://upriseri.com/rss.xml",
+          "notes": "Bounded one-off RSS test returned dated metadata."
+        },
+        {
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://upriseri.com/newsletter",
+          "notes": "Use evidenced jurisdiction; no inferred coverage radius."
+        },
+        {
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://upriseri.com/terms/",
+          "notes": "Automated scraping, crawling and systematic downloads require written permission; site also restricts model training. Inference and an RSS exception were not established."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Newport Buzz",
+        "publisher": "Newport Buzz",
+        "parent_organization": null,
+        "description": "Newport news and editorial coverage.",
+        "homepage_url": "https://thenewportbuzz.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://thenewportbuzz.com/feed",
+          "endpoint_name": "Publisher RSS feed",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T00:57:00Z",
+          "last_success_at": "2026-12-06T00:57:00Z",
+          "last_http_status": 200,
+          "supports_etag": 1,
+          "supports_last_modified": 1,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Later product polling and temporary caching require rights clearance; no article archives."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Newport",
+          "center_postal_code": "02840",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://thenewportbuzz.com/about",
+          "confidence_level": "HIGH",
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://thenewportbuzz.com/feed",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-05T20:12:04Z",
+          "http_status": 200,
+          "evidence_url": "https://thenewportbuzz.com/feed",
+          "notes": "Bounded one-off RSS test returned dated metadata."
+        },
+        {
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://thenewportbuzz.com/about",
+          "notes": "Use evidenced jurisdiction; no inferred coverage radius."
+        },
+        {
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://thenewportbuzz.com/robots.txt",
+          "notes": "Crawler-specific restriction observed. Rights for the intended workflow not established."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Providence Business News",
+        "publisher": "Providence Business News",
+        "description": "Regional Rhode Island news and editorial coverage.",
+        "homepage_url": "https://pbn.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://pbn.com/feed/",
+          "endpoint_name": "Publisher RSS feed",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T00:57:00Z",
+          "last_success_at": "2026-12-06T00:57:00Z",
+          "last_http_status": 200,
+          "supports_etag": 1,
+          "supports_last_modified": 1,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Later product polling and temporary caching require rights clearance; no article archives."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 95
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://pbn.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Core statewide coverage; broader editorial region not yet verified."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://pbn.com/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-04T20:09:11Z",
+          "http_status": 200,
+          "evidence_url": "https://pbn.com/feed/",
+          "notes": "Bounded one-off RSS test returned dated metadata."
+        },
+        {
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://pbn.com/",
+          "notes": "Use evidenced jurisdiction; no inferred coverage radius."
+        },
+        {
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://pbn.com/robots.txt",
+          "notes": "Crawler-specific restriction observed. Rights for the intended workflow not established."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "WPRI 12",
+        "publisher": "Nexstar Media Group",
+        "parent_organization": "Nexstar Media Group",
+        "description": "Regional Rhode Island news and editorial coverage.",
+        "homepage_url": "https://www.wpri.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "notes": "One-off successful parsing, where logged, is not permission. No further automated polling."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.wpri.com/feed/",
+          "endpoint_name": "Publisher RSS feed",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T00:57:00Z",
+          "last_success_at": "2026-12-06T00:57:00Z",
+          "last_http_status": 200,
+          "supports_etag": 1,
+          "supports_last_modified": 1,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "retention_period_seconds": 0,
+          "extraction_notes": "Do not poll. One-off discovery observation only."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://www.wpri.com/about-us/",
+          "confidence_level": "HIGH",
+          "notes": "Core statewide coverage; broader editorial region not yet verified."
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-MA",
+          "region_name": "Massachusetts",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://www.wpri.com/about-us/",
+          "confidence_level": "MEDIUM",
+          "notes": "Southeastern Massachusetts only; do not treat as statewide editorial coverage."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.wpri.com/feed/",
+          "evidence_url": "https://www.nexstar.tv/terms-of-use/",
+          "document_title": "Publisher terms or republication guidelines",
+          "commercial_use_allowed": "NO",
+          "automated_access_allowed": "NO",
+          "ai_processing_allowed": "NO",
+          "review_conclusion": "PROHIBITED",
+          "review_notes": "Nexstar terms bar automated extraction, AI use and commercial exploitation."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.wpri.com/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": 30,
+          "newest_item_date": "2026-12-06T00:25:13Z",
+          "http_status": 200,
+          "evidence_url": "https://www.wpri.com/feed/",
+          "notes": "Bounded one-off RSS test returned dated metadata."
+        },
+        {
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.wpri.com/about-us/",
+          "notes": "Use evidenced jurisdiction; no inferred coverage radius."
+        },
+        {
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://www.nexstar.tv/terms-of-use/",
+          "notes": "Nexstar terms bar automated extraction, AI use and commercial exploitation."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Rhode Island Monthly",
+        "publisher": "Rhode Island Monthly",
+        "description": "Regional Rhode Island news and editorial coverage.",
+        "homepage_url": "https://www.rimonthly.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.rimonthly.com/feed/",
+          "endpoint_name": "Publisher RSS feed",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T00:57:00Z",
+          "last_success_at": "2026-12-06T00:57:00Z",
+          "last_http_status": 200,
+          "supports_etag": 1,
+          "supports_last_modified": 1,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Later product polling and temporary caching require rights clearance; no article archives."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "entertainment",
+          "relevance_score": 85
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://www.rimonthly.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Core statewide coverage; broader editorial region not yet verified."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://www.rimonthly.com/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-04T20:58:50Z",
+          "http_status": 200,
+          "evidence_url": "https://www.rimonthly.com/feed/",
+          "notes": "Bounded one-off RSS test returned dated metadata."
+        },
+        {
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.rimonthly.com/",
+          "notes": "Use evidenced jurisdiction; no inferred coverage radius."
+        },
+        {
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.rimonthly.com/robots.txt",
+          "notes": "Crawler-specific restriction observed. Rights for the intended workflow not established."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "The Good 5 Cent Cigar",
+        "publisher": "The Good 5 Cent Cigar",
+        "parent_organization": null,
+        "description": "Kingston news and editorial coverage.",
+        "homepage_url": "https://rhodycigar.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://rhodycigar.com/feed/",
+          "endpoint_name": "Publisher RSS feed",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T00:57:00Z",
+          "last_success_at": "2026-12-06T00:57:00Z",
+          "last_http_status": 200,
+          "supports_etag": 1,
+          "supports_last_modified": 1,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Later product polling and temporary caching require rights clearance; no article archives."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Kingston",
+          "center_postal_code": "02881",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://rhodycigar.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://rhodycigar.com/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-03T14:49:02Z",
+          "http_status": 200,
+          "evidence_url": "https://rhodycigar.com/feed/",
+          "notes": "Bounded one-off RSS test returned dated metadata."
+        },
+        {
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://rhodycigar.com/",
+          "notes": "Use evidenced jurisdiction; no inferred coverage radius."
+        },
+        {
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://rhodycigar.com/robots.txt",
+          "notes": "Publication access is not commercial permission; further policy review needed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "The New Bedford Light",
+        "publisher": "The New Bedford Light",
+        "parent_organization": null,
+        "description": "New Bedford news and editorial coverage.",
+        "homepage_url": "https://newbedfordlight.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://newbedfordlight.org/feed/",
+          "endpoint_name": "Publisher RSS feed",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T00:57:00Z",
+          "last_success_at": "2026-12-06T00:57:00Z",
+          "last_http_status": 200,
+          "supports_etag": 1,
+          "supports_last_modified": 1,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Later product polling and temporary caching require rights clearance; no article archives."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MA",
+          "region_name": "Massachusetts",
+          "municipality_name": "New Bedford",
+          "center_postal_code": "02740",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://newbedfordlight.org/about-us/",
+          "confidence_level": "HIGH",
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://newbedfordlight.org/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-03T22:37:02Z",
+          "http_status": 200,
+          "evidence_url": "https://newbedfordlight.org/feed/",
+          "notes": "Bounded one-off RSS test returned dated metadata."
+        },
+        {
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://newbedfordlight.org/about-us/",
+          "notes": "Use evidenced jurisdiction; no inferred coverage radius."
+        },
+        {
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://newbedfordlight.org/robots.txt",
+          "notes": "Publication access is not commercial permission; further policy review needed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "New Bedford Guide",
+        "publisher": "New Bedford Guide",
+        "parent_organization": null,
+        "description": "New Bedford news and editorial coverage.",
+        "homepage_url": "https://www.newbedfordguide.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "notes": "One-off successful parsing, where logged, is not permission. No further automated polling."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.newbedfordguide.com/feed",
+          "endpoint_name": "Publisher RSS feed",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T00:57:00Z",
+          "last_success_at": "2026-12-06T00:57:00Z",
+          "last_http_status": 200,
+          "supports_etag": 1,
+          "supports_last_modified": 1,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "retention_period_seconds": 0,
+          "extraction_notes": "Do not poll. One-off discovery observation only."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MA",
+          "region_name": "Massachusetts",
+          "municipality_name": "New Bedford",
+          "center_postal_code": "02740",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.newbedfordguide.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.newbedfordguide.com/feed",
+          "evidence_url": "https://www.newbedfordguide.com/terms-of-use",
+          "document_title": "Publisher terms or republication guidelines",
+          "commercial_use_allowed": "NO",
+          "automated_access_allowed": "NO",
+          "ai_processing_allowed": "NO",
+          "review_conclusion": "PROHIBITED",
+          "review_notes": "Publisher reserves text-and-data mining rights and prohibits bulk extraction and use in AI tools to create new articles absent permission."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.newbedfordguide.com/feed",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-05T20:10:49Z",
+          "http_status": 200,
+          "evidence_url": "https://www.newbedfordguide.com/feed",
+          "notes": "Bounded one-off RSS test returned dated metadata."
+        },
+        {
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.newbedfordguide.com/",
+          "notes": "Use evidenced jurisdiction; no inferred coverage radius."
+        },
+        {
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://www.newbedfordguide.com/terms-of-use",
+          "notes": "Publisher reserves text-and-data mining rights and prohibits bulk extraction and use in AI tools to create new articles absent permission."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Fall River Reporter",
+        "publisher": "Fall River Reporter",
+        "parent_organization": null,
+        "description": "Fall River news and editorial coverage.",
+        "homepage_url": "https://fallriverreporter.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "notes": "One-off successful parsing, where logged, is not permission. No further automated polling."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://fallriverreporter.com/feed/",
+          "endpoint_name": "Publisher RSS feed",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T00:57:00Z",
+          "last_success_at": "2026-12-06T00:57:00Z",
+          "last_http_status": 200,
+          "supports_etag": 1,
+          "supports_last_modified": 1,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "retention_period_seconds": 0,
+          "extraction_notes": "Do not poll. One-off discovery observation only."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MA",
+          "region_name": "Massachusetts",
+          "municipality_name": "Fall River",
+          "center_postal_code": "02720",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://fallriverreporter.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://fallriverreporter.com/feed/",
+          "evidence_url": "https://fallriverreporter.com/terms-of-use/",
+          "document_title": "Publisher terms or republication guidelines",
+          "commercial_use_allowed": "NO",
+          "automated_access_allowed": "NO",
+          "ai_processing_allowed": "NO",
+          "review_conclusion": "PROHIBITED",
+          "review_notes": "Publisher reserves text-and-data mining rights and prohibits bulk extraction and use in AI tools to create new articles absent permission."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://fallriverreporter.com/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-05T23:28:47Z",
+          "http_status": 200,
+          "evidence_url": "https://fallriverreporter.com/feed/",
+          "notes": "Bounded one-off RSS test returned dated metadata."
+        },
+        {
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://fallriverreporter.com/",
+          "notes": "Use evidenced jurisdiction; no inferred coverage radius."
+        },
+        {
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://fallriverreporter.com/terms-of-use/",
+          "notes": "Publisher reserves text-and-data mining rights and prohibits bulk extraction and use in AI tools to create new articles absent permission."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "WBSM",
+        "publisher": "Townsquare Media",
+        "parent_organization": "Townsquare Media",
+        "description": "New Bedford news and editorial coverage.",
+        "homepage_url": "https://wbsm.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "notes": "One-off successful parsing, where logged, is not permission. No further automated polling."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://wbsm.com/feed/",
+          "endpoint_name": "Publisher RSS feed",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T00:57:00Z",
+          "last_success_at": "2026-12-06T00:57:00Z",
+          "last_http_status": 200,
+          "supports_etag": 1,
+          "supports_last_modified": 0,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "retention_period_seconds": 0,
+          "extraction_notes": "Do not poll. One-off discovery observation only."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MA",
+          "region_name": "Massachusetts",
+          "municipality_name": "New Bedford",
+          "center_postal_code": "02740",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://wbsm.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://wbsm.com/feed/",
+          "evidence_url": "https://wbsm.com/terms/",
+          "document_title": "Publisher terms or republication guidelines",
+          "commercial_use_allowed": "NO",
+          "automated_access_allowed": "NO",
+          "ai_processing_allowed": "UNKNOWN",
+          "review_conclusion": "PROHIBITED",
+          "review_notes": "Townsquare terms limit content to personal use and prohibit unauthorized commercial endeavor or scripted system use."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://wbsm.com/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": 35,
+          "newest_item_date": "2026-12-05T03:49:09Z",
+          "http_status": 200,
+          "evidence_url": "https://wbsm.com/feed/",
+          "notes": "Bounded one-off RSS test returned dated metadata."
+        },
+        {
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://wbsm.com/",
+          "notes": "Use evidenced jurisdiction; no inferred coverage radius."
+        },
+        {
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://wbsm.com/terms/",
+          "notes": "Townsquare terms limit content to personal use and prohibit unauthorized commercial endeavor or scripted system use."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "The Connecticut Mirror",
+        "publisher": "Connecticut News Project",
+        "parent_organization": "Connecticut News Project",
+        "description": "Regional Connecticut news and editorial coverage.",
+        "homepage_url": "https://ctmirror.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://ctmirror.org/feed/",
+          "endpoint_name": "Publisher RSS feed",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T00:57:00Z",
+          "last_success_at": "2026-12-06T00:57:00Z",
+          "last_http_status": 200,
+          "supports_etag": 1,
+          "supports_last_modified": 1,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Later product polling and temporary caching require rights clearance; no article archives."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "politics",
+          "relevance_score": 90
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-CT",
+          "region_name": "Connecticut",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://ctmirror.org/about/",
+          "confidence_level": "HIGH",
+          "notes": "Core statewide coverage; broader editorial region not yet verified."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://ctmirror.org/feed/",
+          "evidence_url": "https://ctmirror.org/republication-guidelines/",
+          "document_title": "Publisher terms or republication guidelines",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Publisher republication guidelines and CC BY-ND terms do not establish automated retrieval, AI processing, or adaptation rights for this workflow."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://ctmirror.org/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": 40,
+          "newest_item_date": "2026-12-04T22:30:00Z",
+          "http_status": 200,
+          "evidence_url": "https://ctmirror.org/feed/",
+          "notes": "Bounded one-off RSS test returned dated metadata."
+        },
+        {
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://ctmirror.org/about/",
+          "notes": "Use evidenced jurisdiction; no inferred coverage radius."
+        },
+        {
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://ctmirror.org/republication-guidelines/",
+          "notes": "Publisher republication guidelines and CC BY-ND terms do not establish automated retrieval, AI processing, or adaptation rights for this workflow."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "CT Examiner",
+        "publisher": "CT Examiner",
+        "description": "Regional Connecticut news and editorial coverage.",
+        "homepage_url": "https://ctexaminer.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "notes": "One-off successful parsing, where logged, is not permission. No further automated polling."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://ctexaminer.com/feed/",
+          "endpoint_name": "Publisher RSS feed",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T00:57:00Z",
+          "last_success_at": "2026-12-06T00:57:00Z",
+          "last_http_status": 200,
+          "supports_etag": 1,
+          "supports_last_modified": 1,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "retention_period_seconds": 0,
+          "extraction_notes": "Do not poll. One-off discovery observation only."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-CT",
+          "region_name": "Connecticut",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://ctexaminer.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Core statewide coverage; broader editorial region not yet verified."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://ctexaminer.com/feed/",
+          "evidence_url": "https://ctexaminer.com/terms-conditions/",
+          "document_title": "Publisher terms or republication guidelines",
+          "commercial_use_allowed": "NO",
+          "automated_access_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "review_conclusion": "PROHIBITED",
+          "review_notes": "Site terms grant only personal, noncommercial use; no separate commercial feed terms were identified."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://ctexaminer.com/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-05T16:22:04Z",
+          "http_status": 200,
+          "evidence_url": "https://ctexaminer.com/feed/",
+          "notes": "Bounded one-off RSS test returned dated metadata."
+        },
+        {
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://ctexaminer.com/",
+          "notes": "Use evidenced jurisdiction; no inferred coverage radius."
+        },
+        {
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://ctexaminer.com/terms-conditions/",
+          "notes": "Site terms grant only personal, noncommercial use; no separate commercial feed terms were identified."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Rhode Island Current",
+        "publisher": "States Newsroom",
+        "parent_organization": "States Newsroom",
+        "description": "Regional Rhode Island news and editorial coverage.",
+        "homepage_url": "https://rhodeislandcurrent.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://rhodeislandcurrent.com/feed/localFeed/",
+          "endpoint_name": "Publisher RSS feed",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T00:57:00Z",
+          "last_success_at": "2026-12-06T00:57:00Z",
+          "last_http_status": 200,
+          "supports_etag": 1,
+          "supports_last_modified": 1,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Later product polling and temporary caching require rights clearance; no article archives."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "politics",
+          "relevance_score": 90
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://rhodeislandcurrent.com/about/",
+          "confidence_level": "HIGH",
+          "notes": "Core statewide coverage; broader editorial region not yet verified."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://rhodeislandcurrent.com/feed/localFeed/",
+          "evidence_url": "https://rhodeislandcurrent.com/republishing-guidelines/",
+          "document_title": "Publisher terms or republication guidelines",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Published republication guidelines use CC BY-NC-ND 4.0. This does not license commercial adaptations or establish rights for the proposed factual automated workflow."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://rhodeislandcurrent.com/feed/localFeed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": 100,
+          "newest_item_date": "2026-12-04T20:48:43Z",
+          "http_status": 200,
+          "evidence_url": "https://rhodeislandcurrent.com/feed/localFeed/",
+          "notes": "Bounded one-off RSS test returned dated metadata."
+        },
+        {
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://rhodeislandcurrent.com/about/",
+          "notes": "Use evidenced jurisdiction; no inferred coverage radius."
+        },
+        {
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://rhodeislandcurrent.com/republishing-guidelines/",
+          "notes": "Published republication guidelines use CC BY-NC-ND 4.0. This does not license commercial adaptations or establish rights for the proposed factual automated workflow."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Valley Breeze",
+        "publisher": "Valley Breeze",
+        "description": "Burrillville,Cumberland,Lincoln,North Smithfield,Smithfield,Woonsocket news and editorial coverage.",
+        "homepage_url": "https://www.valleybreeze.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "PENDING"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.valleybreeze.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
+          "endpoint_name": "Publisher RSS feed",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-06T00:57:00Z",
+          "last_http_status": 200,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Later product polling and temporary caching require rights clearance; no article archives."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Burrillville",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.shop.valleybreeze.com/town-collection",
+          "confidence_level": "HIGH",
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Cumberland",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.shop.valleybreeze.com/town-collection",
+          "confidence_level": "HIGH",
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Lincoln",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.shop.valleybreeze.com/town-collection",
+          "confidence_level": "HIGH",
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "North Smithfield",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.shop.valleybreeze.com/town-collection",
+          "confidence_level": "HIGH",
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Smithfield",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.shop.valleybreeze.com/town-collection",
+          "confidence_level": "HIGH",
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Woonsocket",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.shop.valleybreeze.com/town-collection",
+          "confidence_level": "HIGH",
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://www.valleybreeze.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
+          "check_type": "PARSING",
+          "result": "INCONCLUSIVE",
+          "sample_item_count": 0,
+          "newest_item_date": null,
+          "http_status": 200,
+          "evidence_url": "https://www.valleybreeze.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&k%5B%5D=%23topstory",
+          "notes": "Empty or incomplete response; usable feed not established."
+        },
+        {
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.shop.valleybreeze.com/town-collection",
+          "notes": "Use evidenced jurisdiction; no inferred coverage radius."
+        },
+        {
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.valleybreeze.com/",
+          "notes": "Publication access is not commercial permission; further policy review needed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Ocean State Media",
+        "publisher": "Ocean State Media",
+        "description": "Regional Rhode Island news and editorial coverage.",
+        "homepage_url": "https://www.oceanstatemedia.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "PENDING"
+      },
+      "endpoints": [],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://www.oceanstatemedia.org/news",
+          "confidence_level": "HIGH",
+          "notes": "Core statewide coverage; broader editorial region not yet verified."
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-MA",
+          "region_name": "Massachusetts",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://www.oceanstatemedia.org/news",
+          "confidence_level": "MEDIUM",
+          "notes": "Southeastern Massachusetts only; do not treat as statewide editorial coverage."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.oceanstatemedia.org/news",
+          "notes": "Use evidenced jurisdiction; no inferred coverage radius."
+        },
+        {
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.oceanstatemedia.org/",
+          "notes": "Publication access is not commercial permission; further policy review needed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "What’s Up Newp",
+        "publisher": "What’s Up Newp",
+        "parent_organization": null,
+        "description": "Newport news and editorial coverage.",
+        "homepage_url": "https://whatsupnewp.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "PENDING"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://whatsupnewp.com/feed/",
+          "endpoint_name": "Publisher RSS feed",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-06T00:57:00Z",
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Later product polling and temporary caching require rights clearance; no article archives."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Newport",
+          "center_postal_code": "02840",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://whatsupnewp.com/about-us/",
+          "confidence_level": "HIGH",
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://whatsupnewp.com/feed/",
+          "check_type": "PARSING",
+          "result": "INCONCLUSIVE",
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "evidence_url": "https://whatsupnewp.com/feed/",
+          "notes": "Empty or incomplete response; usable feed not established."
+        },
+        {
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://whatsupnewp.com/about-us/",
+          "notes": "Use evidenced jurisdiction; no inferred coverage radius."
+        },
+        {
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://whatsupnewp.com/",
+          "notes": "Publication access is not commercial permission; further policy review needed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Motif Magazine",
+        "publisher": "Motif Magazine",
+        "description": "Regional Rhode Island news and editorial coverage.",
+        "homepage_url": "https://motifri.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "PENDING"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://motifri.com/feed/",
+          "endpoint_name": "Publisher RSS feed",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-06T00:57:00Z",
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Later product polling and temporary caching require rights clearance; no article archives."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "entertainment",
+          "relevance_score": 85
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://motifri.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Core statewide coverage; broader editorial region not yet verified."
+        }
+      ],
+      "evidence": [],
+      "checks": [
+        {
+          "endpoint_url": "https://motifri.com/feed/",
+          "check_type": "PARSING",
+          "result": "INCONCLUSIVE",
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "evidence_url": "https://motifri.com/feed/",
+          "notes": "Empty or incomplete response; usable feed not established."
+        },
+        {
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://motifri.com/",
+          "notes": "Use evidenced jurisdiction; no inferred coverage radius."
+        },
+        {
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://motifri.com/",
+          "notes": "Publication access is not commercial permission; further policy review needed."
+        }
+      ]
+    }
+  ]
+}
