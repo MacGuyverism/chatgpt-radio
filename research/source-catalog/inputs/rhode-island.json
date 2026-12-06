@@ -62,7 +62,9 @@
           "county_name": "Bristol",
           "center_postal_code": "02806",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/barrington/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02806 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.733037,
+          "center_longitude": -71.319676
         }
       ],
       "evidence": [],
@@ -176,7 +178,9 @@
           "county_name": "Bristol",
           "center_postal_code": "02809",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/bristol/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02809 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.67573,
+          "center_longitude": -71.273331
         }
       ],
       "evidence": [],
@@ -290,7 +294,9 @@
           "county_name": "Providence",
           "center_postal_code": "02830",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/burrillville/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02830 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.975622,
+          "center_longitude": -71.656388
         }
       ],
       "evidence": [],
@@ -403,7 +409,9 @@
           "county_name": "Providence",
           "center_postal_code": "02863",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/central_falls/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02863 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.890064,
+          "center_longitude": -71.393481
         }
       ],
       "evidence": [],
@@ -496,7 +504,9 @@
           "county_name": "Washington",
           "center_postal_code": "02813",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/charlestown/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02813 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.393499,
+          "center_longitude": -71.671345
         }
       ],
       "evidence": [],
@@ -638,7 +648,9 @@
           "county_name": "Kent",
           "center_postal_code": "02816",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/coventry/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02816 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.696499,
+          "center_longitude": -71.622662
         }
       ],
       "evidence": [],
@@ -751,7 +763,9 @@
           "county_name": "Providence",
           "center_postal_code": "02910",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/cranston/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02910 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.774999,
+          "center_longitude": -71.435594
         }
       ],
       "evidence": [],
@@ -864,7 +878,9 @@
           "county_name": "Providence",
           "center_postal_code": "02864",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/cumberland/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02864 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.96746,
+          "center_longitude": -71.420572
         }
       ],
       "evidence": [],
@@ -977,7 +993,9 @@
           "county_name": "Kent",
           "center_postal_code": "02818",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/east_greenwich/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02818 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.642919,
+          "center_longitude": -71.485719
         }
       ],
       "evidence": [],
@@ -1088,7 +1106,9 @@
           "county_name": "Providence",
           "center_postal_code": "02914",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/east_providence/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02914 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.813577,
+          "center_longitude": -71.366468
         }
       ],
       "evidence": [],
@@ -1181,7 +1201,9 @@
           "county_name": "Washington",
           "center_postal_code": "02822",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/exeter/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02822 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.576035,
+          "center_longitude": -71.591958
         }
       ],
       "evidence": [],
@@ -1292,7 +1314,9 @@
           "county_name": "Providence",
           "center_postal_code": "02825",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/foster/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02825 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.782067,
+          "center_longitude": -71.726833
         }
       ],
       "evidence": [],
@@ -1434,7 +1458,9 @@
           "county_name": "Providence",
           "center_postal_code": "02814",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/glocester/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02814 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.895784,
+          "center_longitude": -71.705238
         }
       ],
       "evidence": [],
@@ -1547,7 +1573,9 @@
           "county_name": "Washington",
           "center_postal_code": "02833",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/hopkinton/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02833 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.485769,
+          "center_longitude": -71.785311
         }
       ],
       "evidence": [],
@@ -1640,7 +1668,9 @@
           "county_name": "Newport",
           "center_postal_code": "02835",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/jamestown/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02835 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.510088,
+          "center_longitude": -71.378366
         }
       ],
       "evidence": [],
@@ -1751,7 +1781,9 @@
           "county_name": "Providence",
           "center_postal_code": "02919",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/johnston/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02919 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.82744,
+          "center_longitude": -71.519879
         }
       ],
       "evidence": [],
@@ -1844,7 +1876,9 @@
           "county_name": "Providence",
           "center_postal_code": "02865",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/lincoln/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02865 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.915455,
+          "center_longitude": -71.449815
         }
       ],
       "evidence": [],
@@ -1957,7 +1991,9 @@
           "county_name": "Newport",
           "center_postal_code": "02837",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/little_compton/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02837 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.518769,
+          "center_longitude": -71.167247
         }
       ],
       "evidence": [],
@@ -2071,7 +2107,9 @@
           "county_name": "Newport",
           "center_postal_code": "02842",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/middletown/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02842 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.517086,
+          "center_longitude": -71.273419
         }
       ],
       "evidence": [],
@@ -2185,7 +2223,9 @@
           "county_name": "Washington",
           "center_postal_code": "02885",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/narragansett/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02885 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.72147,
+          "center_longitude": -71.265492
         }
       ],
       "evidence": [],
@@ -2296,7 +2336,9 @@
           "county_name": "Washington",
           "center_postal_code": "02807",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/new_shoreham/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02807 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.177622,
+          "center_longitude": -71.576075
         }
       ],
       "evidence": [],
@@ -2392,7 +2434,9 @@
           "county_name": "Newport",
           "center_postal_code": "02840",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/newport/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02840 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.476681,
+          "center_longitude": -71.319627
         }
       ],
       "evidence": [
@@ -2660,7 +2704,9 @@
           "county_name": "Washington",
           "center_postal_code": "02852",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/north_kingstown/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02852 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.588565,
+          "center_longitude": -71.459811
         }
       ],
       "evidence": [],
@@ -2754,7 +2800,9 @@
           "county_name": "Providence",
           "center_postal_code": "02911",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/north_providence/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02911 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.854888,
+          "center_longitude": -71.472812
         }
       ],
       "evidence": [],
@@ -2868,7 +2916,9 @@
           "county_name": "Providence",
           "center_postal_code": "02876",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/north_smithfield/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02876 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.997042,
+          "center_longitude": -71.585178
         }
       ],
       "evidence": [],
@@ -2981,7 +3031,9 @@
           "county_name": "Providence",
           "center_postal_code": "02860",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/pawtucket/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02860 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.870562,
+          "center_longitude": -71.388681
         }
       ],
       "evidence": [],
@@ -3103,7 +3155,9 @@
           "county_name": "Newport",
           "center_postal_code": "02871",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/portsmouth/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02871 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.586609,
+          "center_longitude": -71.259211
         }
       ],
       "evidence": [],
@@ -3234,7 +3288,9 @@
           "county_name": "Providence",
           "center_postal_code": "02903",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/providence/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02903 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.81929,
+          "center_longitude": -71.410281
         }
       ],
       "evidence": [],
@@ -3377,7 +3433,9 @@
           "county_name": "Washington",
           "center_postal_code": "02898",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/richmond/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02898 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.51764,
+          "center_longitude": -71.668521
         }
       ],
       "evidence": [],
@@ -3488,7 +3546,9 @@
           "county_name": "Providence",
           "center_postal_code": "02857",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/scituate/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02857 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.822761,
+          "center_longitude": -71.633605
         }
       ],
       "evidence": [],
@@ -3579,7 +3639,9 @@
           "county_name": "Providence",
           "center_postal_code": "02917",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/smithfield/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02917 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.906005,
+          "center_longitude": -71.524032
         }
       ],
       "evidence": [],
@@ -3689,7 +3751,9 @@
           "county_name": "Washington",
           "center_postal_code": "02879",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/south_kingstown/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02879 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.428836,
+          "center_longitude": -71.538376
         }
       ],
       "evidence": [
@@ -3879,7 +3943,9 @@
           "county_name": "Newport",
           "center_postal_code": "02878",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/tiverton/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02878 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.607239,
+          "center_longitude": -71.182936
         }
       ],
       "evidence": [],
@@ -4021,7 +4087,9 @@
           "county_name": "Bristol",
           "center_postal_code": "02885",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/warren/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02885 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.72147,
+          "center_longitude": -71.265492
         }
       ],
       "evidence": [],
@@ -4134,7 +4202,9 @@
           "county_name": "Kent",
           "center_postal_code": "02886",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/warwick/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02886 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.701655,
+          "center_longitude": -71.455613
         }
       ],
       "evidence": [],
@@ -4265,7 +4335,9 @@
           "county_name": "Kent",
           "center_postal_code": "02817",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/west_greenwich/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02817 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.628605,
+          "center_longitude": -71.658874
         }
       ],
       "evidence": [],
@@ -4407,7 +4479,9 @@
           "county_name": "Kent",
           "center_postal_code": "02893",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/west_warwick/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02893 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.679601,
+          "center_longitude": -71.521114
         }
       ],
       "evidence": [],
@@ -4518,7 +4592,9 @@
           "county_name": "Washington",
           "center_postal_code": "02891",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/westerly/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02891 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.357746,
+          "center_longitude": -71.789667
         }
       ],
       "evidence": [],
@@ -4630,7 +4706,9 @@
           "county_name": "Providence",
           "center_postal_code": "02895",
           "geographic_evidence_url": "https://www.ri.gov/towns/view/woonsocket/",
-          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
+          "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source. Center only: 2026 U.S. Census ZCTA 02895 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 42.001708,
+          "center_longitude": -71.499947
         }
       ],
       "evidence": [

@@ -56,7 +56,9 @@
           "coverage_type": "MUNICIPALITY",
           "geographic_evidence_url": "https://pvdeye.org/",
           "confidence_level": "MEDIUM",
-          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage. Center only: 2026 U.S. Census ZCTA 02903 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.81929,
+          "center_longitude": -71.410281
         }
       ],
       "evidence": [
@@ -169,7 +171,9 @@
           "coverage_type": "MUNICIPALITY",
           "geographic_evidence_url": "https://www.brown.edu/news",
           "confidence_level": "MEDIUM",
-          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage. Center only: 2026 U.S. Census ZCTA 02912 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.825524,
+          "center_longitude": -71.403275
         }
       ],
       "evidence": [
@@ -282,7 +286,9 @@
           "coverage_type": "REGION",
           "geographic_evidence_url": "https://www.uri.edu/news/",
           "confidence_level": "MEDIUM",
-          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage. Center only: 2026 U.S. Census ZCTA 02881 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.482429,
+          "center_longitude": -71.52651
         }
       ],
       "evidence": [
@@ -395,7 +401,9 @@
           "coverage_type": "MUNICIPALITY",
           "geographic_evidence_url": "https://news.providence.edu/",
           "confidence_level": "MEDIUM",
-          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage. Center only: 2026 U.S. Census ZCTA 02918 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.843839,
+          "center_longitude": -71.435018
         }
       ],
       "evidence": [
@@ -508,7 +516,9 @@
           "coverage_type": "MUNICIPALITY",
           "geographic_evidence_url": "https://www.rwu.edu/news",
           "confidence_level": "MEDIUM",
-          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage. Center only: 2026 U.S. Census ZCTA 02809 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.67573,
+          "center_longitude": -71.273331
         }
       ],
       "evidence": [
@@ -621,7 +631,9 @@
           "coverage_type": "MUNICIPALITY",
           "geographic_evidence_url": "https://today.salve.edu/",
           "confidence_level": "MEDIUM",
-          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage. Center only: 2026 U.S. Census ZCTA 02840 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.476681,
+          "center_longitude": -71.319627
         }
       ],
       "evidence": [
@@ -734,7 +746,9 @@
           "coverage_type": "MUNICIPALITY",
           "geographic_evidence_url": "https://www.umassd.edu/news/",
           "confidence_level": "MEDIUM",
-          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage. Center only: 2026 U.S. Census ZCTA 02747 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.658,
+          "center_longitude": -71.01346
         }
       ],
       "evidence": [
@@ -847,7 +861,9 @@
           "coverage_type": "MUNICIPALITY",
           "geographic_evidence_url": "https://www.thecowl.com/",
           "confidence_level": "MEDIUM",
-          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage. Center only: 2026 U.S. Census ZCTA 02918 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.843839,
+          "center_longitude": -71.435018
         }
       ],
       "evidence": [
@@ -960,7 +976,9 @@
           "coverage_type": "MUNICIPALITY",
           "geographic_evidence_url": "https://www.anchorweb.org/",
           "confidence_level": "MEDIUM",
-          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage. Center only: 2026 U.S. Census ZCTA 02908 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.839025,
+          "center_longitude": -71.43925
         }
       ],
       "evidence": [
@@ -1073,7 +1091,9 @@
           "coverage_type": "MUNICIPALITY",
           "geographic_evidence_url": "https://www.conncoll.edu/news/",
           "confidence_level": "MEDIUM",
-          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage. Center only: 2026 U.S. Census ZCTA 06320 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.348837,
+          "center_longitude": -72.102029
         }
       ],
       "evidence": [
@@ -1186,7 +1206,9 @@
           "coverage_type": "MUNICIPALITY",
           "geographic_evidence_url": "https://www.neaq.org/news/",
           "confidence_level": "MEDIUM",
-          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage. Center only: 2026 U.S. Census ZCTA 02110 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 42.358223,
+          "center_longitude": -71.05192
         }
       ],
       "evidence": [
@@ -1299,8 +1321,10 @@
           "coverage_type": "COUNTY",
           "geographic_evidence_url": "https://southcoastcf.org/",
           "confidence_level": "MEDIUM",
-          "notes": "Bristol County is an evidenced focal area in the foundation’s South Coast service region; not a statewide general news source.",
-          "county_name": "Bristol"
+          "notes": "Bristol County is an evidenced focal area in the foundation’s South Coast service region; not a statewide general news source. Center only: 2026 U.S. Census ZCTA 02740 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "county_name": "Bristol",
+          "center_latitude": 41.638171,
+          "center_longitude": -70.938398
         }
       ],
       "evidence": [
@@ -1528,8 +1552,30 @@
           "coverage_type": "COUNTY",
           "geographic_evidence_url": "https://www.newportthisweek.com/",
           "confidence_level": "MEDIUM",
-          "notes": "Publisher coverage centers on Newport and Middletown; do not infer regular reporting in the entire county or assign arbitrary radius.",
-          "county_name": "Newport"
+          "notes": "Publisher coverage centers on Newport and Middletown; do not infer regular reporting in the entire county or assign arbitrary radius. Center only: 2026 U.S. Census ZCTA 02840 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "county_name": "Newport",
+          "center_latitude": 41.476681,
+          "center_longitude": -71.319627
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://directory.globalprojectoasis.org/newport-this-week/",
+          "confidence_level": "MEDIUM",
+          "notes": "Project Oasis media directory identifies this community in the publication’s editorial service area. No inference from print pickup locations.",
+          "municipality_name": "Middletown"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://directory.globalprojectoasis.org/newport-this-week/",
+          "confidence_level": "MEDIUM",
+          "notes": "Project Oasis media directory identifies this community in the publication’s editorial service area. No inference from print pickup locations.",
+          "municipality_name": "Jamestown"
         }
       ],
       "evidence": [
@@ -1640,7 +1686,9 @@
           "coverage_type": "MUNICIPALITY",
           "geographic_evidence_url": "https://www.jamestownpress.com/",
           "confidence_level": "MEDIUM",
-          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage. Center only: 2026 U.S. Census ZCTA 02835 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.510088,
+          "center_longitude": -71.378366
         }
       ],
       "evidence": [

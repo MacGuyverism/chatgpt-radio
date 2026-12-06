@@ -334,7 +334,9 @@
           "coverage_type": "MUNICIPALITY",
           "geographic_evidence_url": "https://thenewportbuzz.com/about",
           "confidence_level": "HIGH",
-          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed. Center only: 2026 U.S. Census ZCTA 02840 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.476681,
+          "center_longitude": -71.319627
         }
       ],
       "evidence": [],
@@ -666,7 +668,9 @@
           "coverage_type": "MUNICIPALITY",
           "geographic_evidence_url": "https://rhodycigar.com/",
           "confidence_level": "MEDIUM",
-          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed. Center only: 2026 U.S. Census ZCTA 02881 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.482429,
+          "center_longitude": -71.52651
         }
       ],
       "evidence": [],
@@ -744,7 +748,9 @@
           "coverage_type": "MUNICIPALITY",
           "geographic_evidence_url": "https://newbedfordlight.org/about-us/",
           "confidence_level": "HIGH",
-          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed. Center only: 2026 U.S. Census ZCTA 02740 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.638171,
+          "center_longitude": -70.938398
         }
       ],
       "evidence": [],
@@ -822,7 +828,9 @@
           "coverage_type": "MUNICIPALITY",
           "geographic_evidence_url": "https://www.newbedfordguide.com/",
           "confidence_level": "MEDIUM",
-          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed. Center only: 2026 U.S. Census ZCTA 02740 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.638171,
+          "center_longitude": -70.938398
         }
       ],
       "evidence": [
@@ -911,7 +919,39 @@
           "coverage_type": "MUNICIPALITY",
           "geographic_evidence_url": "https://fallriverreporter.com/",
           "confidence_level": "MEDIUM",
-          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed. Center only: 2026 U.S. Census ZCTA 02720 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.727137,
+          "center_longitude": -71.109858
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-MA",
+          "region_name": "Massachusetts",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://fallriverreporter.com/help-wanted-fall-river-reporter-journalist/",
+          "confidence_level": "HIGH",
+          "notes": "Publisher explicitly names this municipality in its local reporting assignment. No radius assumed.",
+          "municipality_name": "Somerset"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-MA",
+          "region_name": "Massachusetts",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://fallriverreporter.com/help-wanted-fall-river-reporter-journalist/",
+          "confidence_level": "HIGH",
+          "notes": "Publisher explicitly names this municipality in its local reporting assignment. No radius assumed.",
+          "municipality_name": "Swansea"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-MA",
+          "region_name": "Massachusetts",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://fallriverreporter.com/help-wanted-fall-river-reporter-journalist/",
+          "confidence_level": "HIGH",
+          "notes": "Publisher explicitly names this municipality in its local reporting assignment. No radius assumed.",
+          "municipality_name": "Seekonk"
         }
       ],
       "evidence": [
@@ -1000,7 +1040,9 @@
           "coverage_type": "MUNICIPALITY",
           "geographic_evidence_url": "https://wbsm.com/",
           "confidence_level": "MEDIUM",
-          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed. Center only: 2026 U.S. Census ZCTA 02740 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.638171,
+          "center_longitude": -70.938398
         }
       ],
       "evidence": [
@@ -1537,7 +1579,19 @@
           "coverage_type": "MUNICIPALITY",
           "geographic_evidence_url": "https://whatsupnewp.com/about-us/",
           "confidence_level": "HIGH",
-          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed."
+          "notes": "Published community/campus coverage; ZIP only where known and no editorial radius assumed. Center only: 2026 U.S. Census ZCTA 02840 internal point, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip; not a USPS boundary or source reach.",
+          "center_latitude": 41.476681,
+          "center_longitude": -71.319627
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "COUNTY",
+          "geographic_evidence_url": "https://whatsupnewp.com/about-us/",
+          "confidence_level": "HIGH",
+          "notes": "Publisher identifies Newport County as its editorial service area; retain Newport city separately. No radius assumed.",
+          "county_name": "Newport"
         }
       ],
       "evidence": [],
