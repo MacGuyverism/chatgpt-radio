@@ -169,6 +169,16 @@ def validate(db):
 def exports(db):
     for table,base in MAP.items():
         write_csv(HERE/"exports"/(base+".csv"),db.execute(f"SELECT * FROM {table} ORDER BY 1,2"))
+    write_csv(HERE/"exports"/"source-workflow-status.csv",db.execute("""
+      SELECT s.slug,s.name,s.homepage_url,
+        'Citation and independently verified facts assessed separately' AS editorial_status,
+        s.verification_status AS endpoint_verification_status,s.licensing_status AS commercial_automation_status,
+        CASE WHEN s.licensing_status IN ('APPROVED','APPROVED_WITH_CONDITIONS')
+          THEN 'Documented scoped rights; stays off until implementation and release checks'
+          WHEN s.licensing_status='REVIEW_REQUIRED' THEN 'Permitted editorial lead only; no automatic ingestion'
+          ELSE 'Do not ingest' END AS automation_disposition,
+        s.production_eligible
+      FROM sources s ORDER BY s.slug"""))
     write_csv(HERE/"licensing-review.csv",db.execute("""
         SELECT s.slug,s.name,s.licensing_status,le.evidence_url,le.review_notes
         FROM sources s LEFT JOIN licensing_evidence le USING(source_id)
@@ -204,6 +214,7 @@ def exports(db):
         counts.append((name,n(f"SELECT count(*) FROM sources WHERE licensing_status='{status}'")))
     counts.append(("Endpoint verified, excluding known prohibited/paid/unavailable",n("SELECT count(*) FROM sources WHERE verification_status='VERIFIED' AND licensing_status NOT IN ('PROHIBITED','PAID_ONLY','UNAVAILABLE')")))
     counts.append(("Production eligible",n("SELECT count(*) FROM sources WHERE production_eligible=1")))
+    counts.append(("Endpoint verified and documented scoped rights",n("SELECT count(*) FROM sources WHERE verification_status='VERIFIED' AND licensing_status IN ('APPROVED','APPROVED_WITH_CONDITIONS')")))
     lines=["# Research progress","","Counts are from the SQLite snapshot. Verified means usable data was checked, not clearance to use it commercially.","",
         "| Metric | Count |","|---|---:|",*(f"| {k} | {v} |" for k,v in counts),
         "","## Verified source coverage","","Category counts overlap. Geographic counts reflect explicit submitted coverage records, not inferred coverage.","","| Segment | Verified sources |","|---|---:|"]
@@ -218,6 +229,12 @@ def exports(db):
     for row in db.execute("""SELECT s.name, e.endpoint_url,e.verification_status FROM source_endpoints e JOIN sources s USING(source_id)
                           WHERE e.endpoint_type IN ('REST_API','JSON','DATASET') ORDER BY s.slug LIMIT 30"""):
         lines.append(f"| {row[0]} | <{row[1]}> | {row[2]} |")
+    technical_nonblocked = n("SELECT count(*) FROM sources WHERE verification_status='VERIFIED' AND licensing_status NOT IN ('PROHIBITED','PAID_ONLY','UNAVAILABLE')")
+    cleared_verified = n("SELECT count(*) FROM sources WHERE verification_status='VERIFIED' AND licensing_status IN ('APPROVED','APPROVED_WITH_CONDITIONS')")
+    lines += ["","## Milestone 1 verification","","The initial verified discovery target is 100 distinct usable endpoint sources, excluding known prohibited, paid-only or unavailable workflows. This bar is separate from commercial-use clearance and production readiness.",
+              f"- Endpoint verification: **{technical_nonblocked}/100** excluding known disqualifiers.",
+              f"- Technically verified and supported by scoped commercial-use evidence: **{cleared_verified}**.",
+              "- [Editorial citation vs. automated use](integration/editorial-use.md) · [Source-level status matrix](exports/source-workflow-status.csv).", ""]
     lines+=["","## Coverage gaps, blockers, next batch","", "See [coverage-gaps.csv](coverage-gaps.csv) and [licensing-review.csv](licensing-review.csv).",
              "Local ZIP and radius need evidence of an editorial footprint. Do not estimate these from the publisher’s office.",
              "Start with rural and smaller municipalities in Rhode Island and nearby states, classify actual editorial ownership, then continue across the United States.",

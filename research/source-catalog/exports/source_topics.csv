@@ -2,6 +2,7 @@ source_id,topic,relevance_score
 0208d225-be0e-59c4-8c22-3b0cc96b5321,municipal government,100
 028161e7-ff2b-570f-93f0-bc32fc869761,municipal government,100
 035e72db-5247-5fc8-b999-d3a56341b6b7,municipal government,100
+075d64ce-19b9-577e-ab75-e21e5b2d4e55,executive office,100
 0a98772d-aad5-5547-a578-4d9b773a9dc3,municipal government,100
 13e5c85c-7269-51cf-9c8f-bb57596a6e27,municipal government,100
 17798e9c-2dbb-5453-8652-d2d96fe05c0a,municipal government,100
@@ -11,6 +12,8 @@ source_id,topic,relevance_score
 26078358-2c3a-5429-8ab0-2d2ef1fbe2e2,municipal government,100
 317aac7c-57d6-5a4f-b56a-544024a7b54b,municipal government,100
 33229a7f-da91-511f-95ce-e066a4cad8a2,municipal government,100
+373170c7-3bf5-5aae-aaad-c1d7e8c2caaf,housing,100
+37357ae0-31e5-5f94-8a72-d5a47704e8c5,legislature,100
 3e24f49e-0e9e-55da-901a-2a1fa842ed0c,agricultural statistics,95
 4041ec8b-6786-5aed-952f-5802e7e7721c,municipal government,100
 474c8db6-76ce-5a58-a9fb-efeb29392df9,municipal government,100
@@ -19,21 +22,27 @@ source_id,topic,relevance_score
 52a98cde-a7cc-5697-af5a-8aa355e3819c,municipal government,100
 56824a86-ce00-50a2-8f7e-08c5de7d4746,municipal government,100
 57303326-7111-58ca-9f8c-621fbc7fbe43,state justice,100
+57ec12de-2fa5-5ae5-b11b-24d8626d254a,state justice,100
 5998720b-02b2-591c-81ed-2b3e79595ab8,municipal government,100
+5d4228dd-f9d3-5036-b951-2ed0333b52bf,public education,100
 5e588112-32f0-5ace-86cc-56cce12baf9e,defensive security advisories,95
 5e588112-32f0-5ace-86cc-56cce12baf9e,patch management,95
 61e799b0-4c3c-59eb-b156-121d00d8d55d,public safety,100
 62f4912b-40d9-5585-a39a-dbeb5ed4f7e9,municipal government,100
 654aa201-d5f5-54ca-afeb-45cecfd979dd,municipal government,100
+6a4a0ebb-6a9d-50c6-b647-8ef2e2f9cdb4,environmental management,100
 6c758b4d-1dbe-5d38-b94f-b08d8c0c0353,executive office,100
+6d80ef69-a556-5c5a-8949-05bc1098ea41,environmental protection,100
 741cda14-5285-53b2-80b4-26225374709a,municipal government,100
 7b52d985-b5f9-5c7d-b2a1-cda4c7d9462b,municipal government,100
 7b567e6f-24b4-52dc-9a5e-cba53c229ace,municipal government,100
+7cb960b9-2d38-5f61-ae65-d1ae7b023cfc,courts,100
 8ef79cf6-cfaa-57d3-b4c1-f73c28025b73,municipal government,100
 91048029-f228-5d90-bd5f-d09d6e1f7081,municipal government,100
 9340ffd1-50f9-5672-b88d-8248f727f5bc,municipal government,100
 96d41cc6-88a6-54c1-ab71-65df82fc14fe,christianity,95
 96d41cc6-88a6-54c1-ab71-65df82fc14fe,roman catholic,95
+9f78ed4a-e0c0-5566-ae96-147b8d9357e9,public education,100
 a6f1d792-cd2c-5291-a575-ff359e8f7b00,municipal government,100
 acd60e97-629f-50ab-86af-65e7bcc62c86,automotive industry,95
 acd60e97-629f-50ab-86af-65e7bcc62c86,labor unions,95
@@ -41,15 +50,18 @@ af80283b-f836-5cd7-a6e6-d46d3d2cc422,municipal government,100
 b258ef17-b847-5e78-8736-225343f9bb53,municipal government,100
 b36e4b30-04a3-5f82-84c2-924a11db665e,municipal government,100
 b6ac5663-922d-5f31-8270-df87159d2a35,municipal government,100
+b965fca2-05cb-56c8-9ba4-89ffde3ee9d4,economic development,100
 be5838dd-48c2-5e26-af16-6e2fbab98731,labor and employment,100
 c09c1272-5d28-5f4a-acc8-06779146b070,labor unions,95
 c09c1272-5d28-5f4a-acc8-06779146b070,logistics,95
 c09c1272-5d28-5f4a-acc8-06779146b070,transportation,95
+c12ac6ef-db5b-5ca0-a3d5-61e0b5a0cacd,higher education,100
 c1bc7680-ca91-5215-a072-cd299ec18916,municipal government,100
 ca7a2fbc-1817-5f7d-993e-ddc67c15720e,collegiate sports,95
 ca7a2fbc-1817-5f7d-993e-ddc67c15720e,ncaa big ten,95
 d36213bd-547c-57a6-8047-c7ee4f649af1,municipal government,100
 d4b8fd6d-03f7-5482-8201-6b13adcf78b5,elections,100
+d6aee5ca-3a25-5ba5-ad67-92f83874ed12,higher education,100
 df2ec2c8-b693-5dd0-be91-97a83d47526e,municipal government,100
 e000575f-5797-5143-9775-1a1569a770da,public health,100
 e7898e3b-32f5-557c-bd70-0685cb4cad0e,open meetings,100
@@ -58,5 +70,7 @@ e8119393-61fd-5f8f-9ddd-cea616693e2b,municipal government,100
 eb8c72bd-ce91-58b9-bce1-c8adf720b938,government announcements,100
 f02d416a-6e77-5a22-9264-8570cd42d2a5,municipal government,100
 f5ab79ef-f31d-50b9-93b2-edc523db959d,municipal government,100
+f67138dd-1e60-58c2-9883-2647924d706f,housing,100
 fbc21bc0-5022-583e-943a-123203fc2084,municipal government,100
 fbd15d40-ecbd-544d-b933-8cba3c0404e1,municipal government,100
+fc451f8e-8688-5152-99ac-21b07499c204,transportation,100

@@ -11,6 +11,37 @@
   },
   "sources": [
     {
+      "source_id": "fe41aa0f-35ac-5002-ab9e-afa7105a5899",
+      "slug": "archives-of-american-art",
+      "name": "Archives of American Art",
+      "licensing_status": "APPROVED_WITH_CONDITIONS",
+      "catalog_label": "USABLE_WITH_MENTION",
+      "production_eligible": false,
+      "briefsona_spoken_mention_required": true,
+      "briefsona_visible_credit_required": true,
+      "require_story_or_dataset_url": true,
+      "spoken_attribution": "Archives of American Art’s published collection records show",
+      "display_credit": "Source: Archives of American Art",
+      "source_url": "https://www.aaa.si.edu/",
+      "publisher_attribution": "NOT_REQUIRED",
+      "item_fields": [
+        "canonical_record_url",
+        "record_title",
+        "accession_number"
+      ],
+      "usage_notes": "Documented Smithsonian EDAN bulk collection metadata; Archives of American Art unit. Only CC0 metadata; do not use media or restricted fields.",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licensed_endpoints": [
+        {
+          "endpoint_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/aaa/00.txt",
+          "policy_url": "https://www.si.edu/openaccess/faq",
+          "license_name": "CC0, structured in-scope data only",
+          "reviewed_at": "2026-12-06T02:29:46Z",
+          "scope": "Documented Smithsonian EDAN bulk collection metadata; Archives of American Art unit. Only CC0 metadata; do not use media or restricted fields. Broad CC0 scope supports data reuse; verify field rights and use no external assets."
+        }
+      ]
+    },
+    {
       "source_id": "ced5acec-eaa9-548b-b394-1eea49afa190",
       "slug": "bureau-of-economic-analysis",
       "name": "Bureau of Economic Analysis",
@@ -99,6 +130,133 @@
           "license_name": "CC0 1.0",
           "reviewed_at": "2026-12-06T01:13:05Z",
           "scope": "Use only clearly designated CC0 artwork metadata from Open Access API. No third-party resources, linked restricted works or marks; honor provider limits. Policy explicitly permits commercial copying, modification and performance of CC0 material. Source credit is editorial, not legally required for CC0. Supporting evidence: https://openaccess-api.clevelandart.org/"
+        }
+      ]
+    },
+    {
+      "source_id": "a2bae6b2-241d-5a5e-bc4c-9ec0fd7d6d77",
+      "slug": "commodity-futures-trading-commission",
+      "name": "Commodity Futures Trading Commission",
+      "licensing_status": "APPROVED_WITH_CONDITIONS",
+      "catalog_label": "USABLE_WITH_MENTION",
+      "production_eligible": false,
+      "briefsona_spoken_mention_required": true,
+      "briefsona_visible_credit_required": true,
+      "require_story_or_dataset_url": true,
+      "spoken_attribution": "The Commodity Futures Trading Commission’s data show",
+      "display_credit": "Source: Commodity Futures Trading Commission; as-of report date.",
+      "source_url": "https://www.cftc.gov/",
+      "publisher_attribution": "REQUESTED",
+      "item_fields": [
+        "canonical_record_url",
+        "report_date",
+        "reference_period"
+      ],
+      "usage_notes": "CFTC public-domain policy permits free copying and distribution of its government information with acknowledgment requested; applies the restriction to CFTC-published aggregate numbers in this specific official open reporting table only. Exclude reporting-firm original positions, third-party attachments/marks and nonofficial sources. Broad government-data reuse supports transient cache and nontraining factual AI summaries by inference; not expressly named. This is a weekly report, not live pricing. Include the actual report date and distinguish market announcements from estimated trading changes.",
+      "license_url": "https://www.cftc.gov/WebPolicy/index.htm",
+      "licensed_endpoints": [
+        {
+          "endpoint_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?%24order=report_date_as_yyyy_mm_dd%20DESC&%24limit=3",
+          "policy_url": "https://www.cftc.gov/WebPolicy/index.htm",
+          "license_name": "U.S. government works / agency reuse terms, scoped",
+          "reviewed_at": "2026-12-06T02:30:27Z",
+          "scope": "CFTC public-domain policy permits free copying and distribution of its government information with acknowledgment requested; applies the restriction to CFTC-published aggregate numbers in this specific official open reporting table only. Exclude reporting-firm original positions, third-party attachments/marks and nonofficial sources. Broad government-data reuse supports transient cache and nontraining factual AI summaries by inference; not expressly named. This is a weekly report, not live pricing."
+        }
+      ]
+    },
+    {
+      "source_id": "a86730ea-c015-5f06-bb6f-6568674c9cbd",
+      "slug": "cooper-hewitt-smithsonian-design-museum",
+      "name": "Cooper Hewitt, Smithsonian Design Museum",
+      "licensing_status": "APPROVED_WITH_CONDITIONS",
+      "catalog_label": "USABLE_WITH_MENTION",
+      "production_eligible": false,
+      "briefsona_spoken_mention_required": true,
+      "briefsona_visible_credit_required": true,
+      "require_story_or_dataset_url": true,
+      "spoken_attribution": "Cooper Hewitt, Smithsonian Design Museum’s published collection records show",
+      "display_credit": "Source: Cooper Hewitt, Smithsonian Design Museum",
+      "source_url": "https://www.cooperhewitt.org/",
+      "publisher_attribution": "REQUESTED",
+      "item_fields": [
+        "canonical_record_url",
+        "record_title",
+        "accession_number"
+      ],
+      "usage_notes": "Open dataset object example only; not separately licensed images, visitor studies, or tracking data. Older collection snapshot suited to history, not current reporting.",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licensed_endpoints": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/cooperhewitt/collection/master/objects/187/042/35/18704235.json",
+          "policy_url": "https://www.cooperhewitt.org/open-source-at-cooper-hewitt/",
+          "license_name": "CC0 1.0 (museum collection metadata only)",
+          "reviewed_at": "2026-12-06T02:29:04Z",
+          "scope": "Open dataset object example only; not separately licensed images, visitor studies, or tracking data. Older collection snapshot suited to history, not current reporting. Explicit open dataset grant covers scoped factual redistribution and adaptation; not a blanket publisher licence or an AI-specific provision."
+        }
+      ]
+    },
+    {
+      "source_id": "86edac4e-47fe-5ead-98b7-b2eb39fb6372",
+      "slug": "crossref",
+      "name": "Crossref",
+      "licensing_status": "APPROVED_WITH_CONDITIONS",
+      "catalog_label": "USABLE_WITH_MENTION",
+      "production_eligible": false,
+      "briefsona_spoken_mention_required": true,
+      "briefsona_visible_credit_required": true,
+      "require_story_or_dataset_url": true,
+      "spoken_attribution": "The publication metadata indexed by Crossref identifies",
+      "display_credit": "Source: Crossref",
+      "source_url": "https://www.crossref.org/",
+      "publisher_attribution": "NO_SPECIFIC_REQUIREMENT_FOUND",
+      "item_fields": [
+        "canonical_record_url",
+        "doi",
+        "credited_author",
+        "original_publisher",
+        "publication_date"
+      ],
+      "usage_notes": "Crossref classifies bibliographic facts as public domain and makes most metadata unrestricted but explicitly excludes publisher/author-copyrighted abstracts. Scope only DOI, bibliographic title, date parts and type; no abstracts or article full text, no third-party assets. Use reputable published-record validation and reject future date anomalies; do not read deposited dates as publication timestamps. Temporary cache/nontraining inference are inferred from unrestricted factual reuse; obey current public rate/concurrency limits and backoff. Link the DOI and attribute substantive findings to the original researchers, not Crossref. No abstracts, full text, or linked media.",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licensed_endpoints": [
+        {
+          "endpoint_url": "https://api.crossref.org/works?rows=3&sort=published&order=desc&select=DOI,title,published,type",
+          "policy_url": "https://www.crossref.org/documentation/retrieve-metadata/",
+          "license_name": "CC0 / bibliographic public-domain facts only",
+          "reviewed_at": "2026-12-06T02:30:30Z",
+          "scope": "Crossref classifies bibliographic facts as public domain and makes most metadata unrestricted but explicitly excludes publisher/author-copyrighted abstracts. Scope only DOI, bibliographic title, date parts and type; no abstracts or article full text, no third-party assets. Use reputable published-record validation and reject future date anomalies; do not read deposited dates as publication timestamps. Temporary cache/nontraining inference are inferred from unrestricted factual reuse; obey current public rate/concurrency limits and backoff."
+        }
+      ]
+    },
+    {
+      "source_id": "fcf047b7-5b6c-57be-802f-21f7677ff813",
+      "slug": "environment-agency-england",
+      "name": "Environment Agency (England)",
+      "licensing_status": "APPROVED_WITH_CONDITIONS",
+      "catalog_label": "USABLE_WITH_MENTION",
+      "production_eligible": false,
+      "briefsona_spoken_mention_required": true,
+      "briefsona_visible_credit_required": true,
+      "require_story_or_dataset_url": true,
+      "spoken_attribution": "Environment Agency (England)’s published data show",
+      "display_credit": "This uses Environment Agency flood and river level data from the real-time data API (Beta).",
+      "source_url": "https://www.gov.uk/government/organisations/environment-agency",
+      "publisher_attribution": "REQUIRED",
+      "item_fields": [
+        "canonical_dataset_record_url",
+        "dataset_name",
+        "reference_date",
+        "publication_date"
+      ],
+      "usage_notes": "Explicit publisher OGL grant and no registration. Preserve warning meaning, original timestamp and official link, exclude third-party content, no implication of official forecast or endorsement; alerts are not sole emergency guidance. Feed is updated every 15 minutes.",
+      "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "licensed_endpoints": [
+        {
+          "endpoint_url": "https://environment.data.gov.uk/flood-monitoring/id/floods?_limit=5",
+          "policy_url": "https://environment.data.gov.uk/flood-monitoring/doc/reference",
+          "license_name": "Open Government Licence v3.0",
+          "reviewed_at": "2026-12-06T02:28:56Z",
+          "scope": "Explicit publisher OGL grant and no registration. Preserve warning meaning, original timestamp and official link, exclude third-party content, no implication of official forecast or endorsement; alerts are not sole emergency guidance. Feed is updated every 15 minutes."
         }
       ]
     },
@@ -224,6 +382,162 @@
       ]
     },
     {
+      "source_id": "e81644a7-81e0-5d5f-8b25-b5af2690550c",
+      "slug": "grand-canyon-national-park",
+      "name": "Grand Canyon National Park",
+      "licensing_status": "APPROVED_WITH_CONDITIONS",
+      "catalog_label": "USABLE_WITH_MENTION",
+      "production_eligible": false,
+      "briefsona_spoken_mention_required": true,
+      "briefsona_visible_credit_required": true,
+      "require_story_or_dataset_url": true,
+      "spoken_attribution": "The National Park Service says in an announcement from Grand Canyon National Park",
+      "display_credit": "Source: National Park Service, Grand Canyon National Park; reference original United States Government material in notices.",
+      "source_url": "https://www.nps.gov/grca/",
+      "publisher_attribution": "REQUESTED",
+      "item_fields": [
+        "canonical_record_url",
+        "publication_date",
+        "credited_unit"
+      ],
+      "usage_notes": "NPS identifies unmarked NPS-authored material as U.S. public domain and asks credit; commercial republication notice must reference original U.S. Government material. Limit to Grand Canyon NPS text facts; credit NPS and insert applicable notice in program notes; exclude Arrowhead/seals, third-party content and likenesses, no endorsement. Automated RSS is officially documented; temporary caching and nontraining AI use are inferred only for this limited scope. Sample confirmed archive material; require current checks for advisories. Use only agency-authored text, link the original notice, and preserve original-source attribution.",
+      "license_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+      "licensed_endpoints": [
+        {
+          "endpoint_url": "https://www.nps.gov/feeds/getNewsRSS.htm?id=grca",
+          "policy_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+          "license_name": "U.S. government works / agency reuse terms, scoped",
+          "reviewed_at": "2026-12-06T02:30:27Z",
+          "scope": "NPS identifies unmarked NPS-authored material as U.S. public domain and asks credit; commercial republication notice must reference original U.S. Government material. Limit to Grand Canyon NPS text facts; credit NPS and insert applicable notice in program notes; exclude Arrowhead/seals, third-party content and likenesses, no endorsement. Automated RSS is officially documented; temporary caching and nontraining AI use are inferred only for this limited scope. Sample confirmed archive material; require current checks for advisories."
+        }
+      ]
+    },
+    {
+      "source_id": "a14211d2-1148-5ce9-abe4-99b2a98155e6",
+      "slug": "j-paul-getty-museum",
+      "name": "J. Paul Getty Museum",
+      "licensing_status": "APPROVED_WITH_CONDITIONS",
+      "catalog_label": "USABLE_WITH_MENTION",
+      "production_eligible": false,
+      "briefsona_spoken_mention_required": true,
+      "briefsona_visible_credit_required": true,
+      "require_story_or_dataset_url": true,
+      "spoken_attribution": "J. Paul Getty Museum’s published collection records show",
+      "display_credit": "Source: J. Paul Getty Museum",
+      "source_url": "https://www.getty.edu/museum/",
+      "publisher_attribution": "NOT_REQUIRED",
+      "item_fields": [
+        "canonical_record_url",
+        "record_title",
+        "accession_number"
+      ],
+      "usage_notes": "Current official Linked Art object sample. Use only CC0-marked or clearly CC0 factual fields. Exclude CC BY or unclear texts, linked assets, trademarks and any media.",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licensed_endpoints": [
+        {
+          "endpoint_url": "https://data.getty.edu/museum/collection/object/c88b3df0-de91-4f5b-a9ef-7b2b9a6d8abb",
+          "policy_url": "https://data.getty.edu/museum/collection/docs/",
+          "license_name": "CC0 1.0 (museum collection metadata only)",
+          "reviewed_at": "2026-12-06T02:29:21Z",
+          "scope": "Current official Linked Art object sample. Use only CC0-marked or clearly CC0 factual fields. Exclude CC BY or unclear texts, linked assets, trademarks and any media. Explicit open dataset grant covers scoped factual redistribution and adaptation; not a blanket publisher licence or an AI-specific provision."
+        }
+      ]
+    },
+    {
+      "source_id": "7dd3286e-c0bd-525a-be69-d7a4849fca80",
+      "slug": "museum-of-modern-art",
+      "name": "Museum of Modern Art",
+      "licensing_status": "APPROVED_WITH_CONDITIONS",
+      "catalog_label": "USABLE_WITH_MENTION",
+      "production_eligible": false,
+      "briefsona_spoken_mention_required": true,
+      "briefsona_visible_credit_required": true,
+      "require_story_or_dataset_url": true,
+      "spoken_attribution": "Museum of Modern Art’s published collection records show",
+      "display_credit": "Source: Museum of Modern Art",
+      "source_url": "https://www.moma.org/",
+      "publisher_attribution": "NOT_REQUIRED",
+      "item_fields": [
+        "canonical_record_url",
+        "record_title",
+        "accession_number"
+      ],
+      "usage_notes": "Artworks metadata; do not treat curatorial-unverified records as authoritative, use editorial validation and no linked images.",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licensed_endpoints": [
+        {
+          "endpoint_url": "https://media.githubusercontent.com/media/MuseumofModernArt/collection/main/Artworks.csv",
+          "policy_url": "https://github.com/MuseumofModernArt/collection/blob/main/LICENSE.md",
+          "license_name": "CC0 1.0 (museum collection metadata only)",
+          "reviewed_at": "2026-12-06T02:29:21Z",
+          "scope": "Artworks metadata; do not treat curatorial-unverified records as authoritative, use editorial validation and no linked images. Explicit open dataset grant covers scoped factual redistribution and adaptation; not a blanket publisher licence or an AI-specific provision."
+        }
+      ]
+    },
+    {
+      "source_id": "f1615f75-f6c3-5fca-8453-7fc522771289",
+      "slug": "national-gallery-of-art",
+      "name": "National Gallery of Art",
+      "licensing_status": "APPROVED_WITH_CONDITIONS",
+      "catalog_label": "USABLE_WITH_MENTION",
+      "production_eligible": false,
+      "briefsona_spoken_mention_required": true,
+      "briefsona_visible_credit_required": true,
+      "require_story_or_dataset_url": true,
+      "spoken_attribution": "National Gallery of Art’s published collection records show",
+      "display_credit": "Source: National Gallery of Art",
+      "source_url": "https://www.nga.gov/",
+      "publisher_attribution": "REQUESTED",
+      "item_fields": [
+        "canonical_record_url",
+        "record_title",
+        "accession_number"
+      ],
+      "usage_notes": "Collection object metadata; provider publishes usually daily. Do not use the linked images.",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licensed_endpoints": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/data/objects.csv",
+          "policy_url": "https://www.nga.gov/artworks/free-images-and-open-access",
+          "license_name": "CC0 1.0 (museum collection metadata only)",
+          "reviewed_at": "2026-12-06T02:29:01Z",
+          "scope": "Collection object metadata; provider publishes usually daily. Do not use the linked images. Explicit open dataset grant covers scoped factual redistribution and adaptation; not a blanket publisher licence or an AI-specific provision."
+        }
+      ]
+    },
+    {
+      "source_id": "a9cbb3be-1923-5c0e-bd46-ebddcedb1824",
+      "slug": "national-hurricane-center",
+      "name": "National Hurricane Center",
+      "licensing_status": "APPROVED_WITH_CONDITIONS",
+      "catalog_label": "USABLE_WITH_MENTION",
+      "production_eligible": false,
+      "briefsona_spoken_mention_required": true,
+      "briefsona_visible_credit_required": true,
+      "require_story_or_dataset_url": true,
+      "spoken_attribution": "The National Hurricane Center’s advisory says",
+      "display_credit": "Source: NOAA National Hurricane Center; edited text is a Briefsona summary, not an official advisory.",
+      "source_url": "https://www.nhc.noaa.gov/",
+      "publisher_attribution": "REQUESTED",
+      "item_fields": [
+        "canonical_record_url",
+        "advisory_issued_at",
+        "advisory_number",
+        "valid_until"
+      ],
+      "usage_notes": "NOAA-authored textual facts from the Atlantic outlook feed only. NOAA requires credits, transparent labeling for edits including generative AI, no implied endorsement and no misrepresentation as official; exclude all third-party maps, imagery or separately licensed items. NOAA or named program source credit required. Short cache inferred for scoped public-domain data; refresh is a conservative starting point distinct from authoritative hazard update timing. Label Briefsona AI-assisted edits, credit NOAA and NHC, and link to the current official advisory. Do not imply an official warning is being issued by Briefsona.",
+      "license_url": "https://www.noaa.gov/office-education/outreach-communication/faq",
+      "licensed_endpoints": [
+        {
+          "endpoint_url": "https://www.nhc.noaa.gov/index-at.xml",
+          "policy_url": "https://www.noaa.gov/office-education/outreach-communication/faq",
+          "license_name": "U.S. government works / agency reuse terms, scoped",
+          "reviewed_at": "2026-12-06T02:30:31Z",
+          "scope": "NOAA-authored textual facts from the Atlantic outlook feed only. NOAA requires credits, transparent labeling for edits including generative AI, no implied endorsement and no misrepresentation as official; exclude all third-party maps, imagery or separately licensed items. NOAA or named program source credit required. Short cache inferred for scoped public-domain data; refresh is a conservative starting point distinct from authoritative hazard update timing."
+        }
+      ]
+    },
+    {
       "source_id": "03c3bb39-4ba3-549f-9be9-79d95fe1eed1",
       "slug": "national-institutes-of-health",
       "name": "National Institutes of Health",
@@ -325,6 +639,40 @@
       ]
     },
     {
+      "source_id": "6e6b2016-3fa8-5068-9958-df42d6612670",
+      "slug": "nsw-rural-fire-service",
+      "name": "NSW Rural Fire Service",
+      "licensing_status": "APPROVED_WITH_CONDITIONS",
+      "catalog_label": "USABLE_WITH_MENTION",
+      "production_eligible": false,
+      "briefsona_spoken_mention_required": true,
+      "briefsona_visible_credit_required": true,
+      "require_story_or_dataset_url": true,
+      "spoken_attribution": "The New South Wales Rural Fire Service reports",
+      "display_credit": "© State of New South Wales (NSW Rural Fire Service). For current information go to www.rfs.nsw.gov.au.",
+      "source_url": "https://www.rfs.nsw.gov.au/",
+      "publisher_attribution": "REQUIRED",
+      "item_fields": [
+        "canonical_dataset_record_url",
+        "dataset_name",
+        "reference_date",
+        "publication_date",
+        "last_updated_at",
+        "incident_status"
+      ],
+      "usage_notes": "Official feed page supports redistribution and identifies CC BY with exceptions. Preserve dates and severity, link official current information, review warning republication guidance, retain notices, avoid third-party material or sole-source safety messaging. Documents 30-minute incident updates. Historical or sample incidents are not current emergency advice.",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "licensed_endpoints": [
+        {
+          "endpoint_url": "https://www.rfs.nsw.gov.au/feeds/majorIncidents.json",
+          "policy_url": "https://www.rfs.nsw.gov.au/news-and-media/stay-up-to-date/feeds",
+          "license_name": "Creative Commons Attribution 4.0 International",
+          "reviewed_at": "2026-12-06T02:28:59Z",
+          "scope": "Official feed page supports redistribution and identifies CC BY with exceptions. Preserve dates and severity, link official current information, review warning republication guidance, retain notices, avoid third-party material or sole-source safety messaging. Documents 30-minute incident updates."
+        }
+      ]
+    },
+    {
       "source_id": "8be52557-b3bd-52d4-81db-1324731687df",
       "slug": "office-for-national-statistics",
       "name": "Office for National Statistics",
@@ -352,6 +700,38 @@
           "license_name": "UK Open Government Licence v3.0",
           "reviewed_at": "2026-12-06T01:13:05Z",
           "scope": "Use only OGL-licensed Crown records, not excluded third-party assets, marks or personal data. ONS terms explicitly acknowledge apps editing and caching feeds; OGL allows commercial adaptation and redistribution. Credit the source and link the licence, avoid endorsement, respect rate limits and use the published release lifecycle. Broad adaptation rights cover original summaries without an AI-specific clause. Supporting evidence: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ ; https://developer.ons.gov.uk/bots/"
+        }
+      ]
+    },
+    {
+      "source_id": "64972af4-6d69-5edb-8fa1-a2f695aff9f1",
+      "slug": "statistics-canada",
+      "name": "Statistics Canada",
+      "licensing_status": "APPROVED_WITH_CONDITIONS",
+      "catalog_label": "USABLE_WITH_MENTION",
+      "production_eligible": false,
+      "briefsona_spoken_mention_required": true,
+      "briefsona_visible_credit_required": true,
+      "require_story_or_dataset_url": true,
+      "spoken_attribution": "Statistics Canada’s published data show",
+      "display_credit": "Source: Statistics Canada, {product_name}, {reference_date}.",
+      "source_url": "https://www.statcan.gc.ca/en/start",
+      "publisher_attribution": "REQUIRED",
+      "item_fields": [
+        "canonical_dataset_record_url",
+        "product_name",
+        "reference_date",
+        "adaptation_notice"
+      ],
+      "usage_notes": "Scope to Statistics Canada-owned/licensed non-confidential releases with appropriate source credit and indication of adaptation; exclude third-party content and verify item exceptions. Publisher documents automated Atom and business-day 08:30 Eastern release at https://www.statcan.gc.ca/o1/en/about. Supply the product name and reference date, and disclose when the data have been adapted.",
+      "license_url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "licensed_endpoints": [
+        {
+          "endpoint_url": "https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom",
+          "policy_url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+          "license_name": "Statistics Canada Open Licence",
+          "reviewed_at": "2026-12-06T02:28:56Z",
+          "scope": "Scope to Statistics Canada-owned/licensed non-confidential releases with appropriate source credit and indication of adaptation; exclude third-party content and verify item exceptions. Publisher documents automated Atom and business-day 08:30 Eastern release at https://www.statcan.gc.ca/o1/en/about."
         }
       ]
     },
@@ -662,6 +1042,38 @@
       ]
     },
     {
+      "source_id": "52a74126-5725-59ed-af8d-23fd654d3813",
+      "slug": "uk-government-digital-service",
+      "name": "UK Government Digital Service",
+      "licensing_status": "APPROVED_WITH_CONDITIONS",
+      "catalog_label": "USABLE_WITH_MENTION",
+      "production_eligible": false,
+      "briefsona_spoken_mention_required": true,
+      "briefsona_visible_credit_required": true,
+      "require_story_or_dataset_url": true,
+      "spoken_attribution": "UK Government Digital Service’s published data show",
+      "display_credit": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.gov.uk/",
+      "publisher_attribution": "REQUIRED",
+      "item_fields": [
+        "canonical_dataset_record_url",
+        "dataset_name",
+        "reference_date",
+        "publication_date"
+      ],
+      "usage_notes": "Use published factual holiday calendar in scope, acknowledge source and OGL, exclude third-party materials, logos and marks, and avoid implying official status. Dual documented examples checked; data are statutory scheduled dates, not a live news ticker.",
+      "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "licensed_endpoints": [
+        {
+          "endpoint_url": "https://www.gov.uk/api/content/bank-holidays",
+          "policy_url": "https://www.gov.uk/help/reuse-govuk-content",
+          "license_name": "Open Government Licence v3.0",
+          "reviewed_at": "2026-12-06T02:28:56Z",
+          "scope": "Use published factual holiday calendar in scope, acknowledge source and OGL, exclude third-party materials, logos and marks, and avoid implying official status. Dual documented examples checked; data are statutory scheduled dates, not a live news ticker."
+        }
+      ]
+    },
+    {
       "source_id": "3e24f49e-0e9e-55da-901a-2a1fa842ed0c",
       "slug": "usda-national-agricultural-statistics-service",
       "name": "USDA National Agricultural Statistics Service",
@@ -718,6 +1130,68 @@
           "license_name": "USDA Rural Development public-information copying/distribution policy",
           "reviewed_at": "2026-12-06T01:13:05Z",
           "scope": "Policy expressly allows copying/distribution of website public information and requests byline/photo/image credit; its official RSS page https://www.rd.usda.gov/newsroom/rss offers machine access. Restrict to agency-created public-information factual text in the feed, use attribution, exclude third-party materials/photos/logos and externally linked content, respect access limits, and write an original summary. Caching and AI analysis are supported by broad public reuse as a scoped inference, not named as an express grant."
+        }
+      ]
+    },
+    {
+      "source_id": "7f380a63-b708-5f9d-b7b0-a59c692a36e7",
+      "slug": "whitney-museum-of-american-art",
+      "name": "Whitney Museum of American Art",
+      "licensing_status": "APPROVED_WITH_CONDITIONS",
+      "catalog_label": "USABLE_WITH_MENTION",
+      "production_eligible": false,
+      "briefsona_spoken_mention_required": true,
+      "briefsona_visible_credit_required": true,
+      "require_story_or_dataset_url": true,
+      "spoken_attribution": "Whitney Museum of American Art’s published collection records show",
+      "display_credit": "Source: Whitney Museum of American Art",
+      "source_url": "https://whitney.org/",
+      "publisher_attribution": "NOT_REQUIRED",
+      "item_fields": [
+        "canonical_record_url",
+        "record_title",
+        "accession_number"
+      ],
+      "usage_notes": "Use only official CC0 metadata, not artwork images or marks; publishes data nightly.",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licensed_endpoints": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/whitneymuseum/open-access/main/artworks.csv",
+          "policy_url": "https://whitney.org/open-access",
+          "license_name": "CC0 1.0 (museum collection metadata only)",
+          "reviewed_at": "2026-12-06T02:29:01Z",
+          "scope": "Use only official CC0 metadata, not artwork images or marks; publishes data nightly. Explicit open dataset grant covers scoped factual redistribution and adaptation; not a blanket publisher licence or an AI-specific provision."
+        }
+      ]
+    },
+    {
+      "source_id": "7e632c73-f837-52dc-b4f8-a8330a6a43e6",
+      "slug": "wikidata",
+      "name": "Wikidata",
+      "licensing_status": "APPROVED_WITH_CONDITIONS",
+      "catalog_label": "USABLE_WITH_MENTION",
+      "production_eligible": false,
+      "briefsona_spoken_mention_required": true,
+      "briefsona_visible_credit_required": true,
+      "require_story_or_dataset_url": true,
+      "spoken_attribution": "The Wikidata entry, cross-checked against primary references, records",
+      "display_credit": "Source: Wikidata",
+      "source_url": "https://www.wikidata.org/",
+      "publisher_attribution": "NOT_REQUIRED",
+      "item_fields": [
+        "canonical_record_url",
+        "record_title",
+        "accession_number"
+      ],
+      "usage_notes": "CC0 structured statements/entity metadata only, not linked third-party works, Commons media, or prose. Corroborate facts independently before broadcasting.",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licensed_endpoints": [
+        {
+          "endpoint_url": "https://www.wikidata.org/wiki/Special:EntityData/Q90.json",
+          "policy_url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+          "license_name": "CC0, structured in-scope data only",
+          "reviewed_at": "2026-12-06T02:29:46Z",
+          "scope": "CC0 structured statements/entity metadata only, not linked third-party works, Commons media, or prose. Corroborate facts independently before broadcasting. Broad CC0 scope supports data reuse; verify field rights and use no external assets."
         }
       ]
     }

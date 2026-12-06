@@ -1,0 +1,2068 @@
+{
+  "research_area": "United States official national and state structured-data pilot",
+  "priority": 2,
+  "as_of": "2026-12-06T02:31:00Z",
+  "next_action": "Confirm rights for state portal and third-party data, implement conditions only by approval, verify dated data currency, and fill local geographic gaps.",
+  "records": [
+    {
+      "source": {
+        "name": "Federal Deposit Insurance Corporation",
+        "publisher": "Federal Deposit Insurance Corporation",
+        "parent_organization": "U.S. Government",
+        "description": "Institution facts from the BankFind failures API",
+        "homepage_url": "https://www.fdic.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "production_eligible": false,
+        "notes": "Only institution names, state/city, certificate ID and failure date requested through the official data API. The FDIC archive copyright notice is limited to archive material; it does not alone clear all BankFind API content or use rights. Report dated facts, never depict FDIC insurance marks or imply endorsement."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.fdic.gov/banks/failures?fields=NAME,CITY,ST,CERT,FAILDATE&sort_by=FAILDATE&sort_order=DESC&limit=3&format=json",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Institution facts from the BankFind failures API",
+          "documentation_url": "https://api.fdic.gov/banks/docs/",
+          "authentication_required": false,
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "last_success_at": "2026-12-06T02:30:27Z",
+          "last_checked_at": "2026-12-06T02:30:27Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Only institution names, state/city, certificate ID and failure date requested through the official data API. The FDIC archive copyright notice is limited to archive material; it does not alone clear all BankFind API content or use rights. Report dated facts, never depict FDIC insurance marks or imply endorsement."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "financial-markets",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "personal-finance",
+          "relevance_score": 83,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 71,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://api.fdic.gov/banks/docs/",
+          "confidence_level": "HIGH",
+          "notes": "Institution facts from the BankFind failures API"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.fdic.gov/banks/failures?fields=NAME,CITY,ST,CERT,FAILDATE&sort_by=FAILDATE&sort_order=DESC&limit=3&format=json",
+          "evidence_url": "https://archive.fdic.gov/Content%20and%20Copyright",
+          "document_title": "FDIC Archive Content and Copyright",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:27Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Only institution names, state/city, certificate ID and failure date requested through the official data API. The FDIC archive copyright notice is limited to archive material; it does not alone clear all BankFind API content or use rights. Report dated facts, never depict FDIC insurance marks or imply endorsement."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.fdic.gov/banks/failures?fields=NAME,CITY,ST,CERT,FAILDATE&sort_by=FAILDATE&sort_order=DESC&limit=3&format=json",
+          "evidence_url": "https://api.fdic.gov/banks/failures?fields=NAME,CITY,ST,CERT,FAILDATE&sort_by=FAILDATE&sort_order=DESC&limit=3&format=json",
+          "checked_at": "2026-12-06T02:30:27Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "notes": "One unauthenticated documented endpoint GET with bounded limits where supported."
+        },
+        {
+          "endpoint_url": "https://api.fdic.gov/banks/failures?fields=NAME,CITY,ST,CERT,FAILDATE&sort_by=FAILDATE&sort_order=DESC&limit=3&format=json",
+          "evidence_url": "https://api.fdic.gov/banks/failures?fields=NAME,CITY,ST,CERT,FAILDATE&sort_by=FAILDATE&sort_order=DESC&limit=3&format=json",
+          "checked_at": "2026-12-06T02:30:27Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 3,
+          "notes": "Verified 3 machine-readable records; no record payload archived."
+        },
+        {
+          "endpoint_url": "https://api.fdic.gov/banks/failures?fields=NAME,CITY,ST,CERT,FAILDATE&sort_by=FAILDATE&sort_order=DESC&limit=3&format=json",
+          "evidence_url": "https://archive.fdic.gov/Content%20and%20Copyright",
+          "checked_at": "2026-12-06T02:30:27Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "notes": "Only institution names, state/city, certificate ID and failure date requested through the official data API. The FDIC archive copyright notice is limited to archive material; it does not alone clear all BankFind API content or use rights. Report dated facts, never depict FDIC insurance marks or imply endorsement."
+        }
+      ],
+      "as_of": "2026-12-06T02:31:00Z"
+    },
+    {
+      "source": {
+        "name": "National Highway Traffic Safety Administration",
+        "publisher": "National Highway Traffic Safety Administration",
+        "parent_organization": "U.S. Department of Transportation",
+        "description": "Vehicle recall records by public make, model and model year",
+        "homepage_url": "https://www.nhtsa.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "production_eligible": false,
+        "notes": "Documented model-year recall API; no VIN or personal data used. API use policy warns that bulk VIN lookup is not permitted and traffic controls must be respected. It describes access, not a commercial audio, caching or AI license for manufacturer-submitted recall text. Limit future review to agency campaign metadata and independently report facts; do not infer freshness from an intentionally older sample vehicle."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=acura&model=rdx&modelYear=2012",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Vehicle recall records by public make, model and model year",
+          "documentation_url": "https://www.nhtsa.gov/nhtsa-datasets-and-apis",
+          "authentication_required": false,
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "last_success_at": "2026-12-06T02:30:27Z",
+          "last_checked_at": "2026-12-06T02:30:27Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Documented model-year recall API; no VIN or personal data used. API use policy warns that bulk VIN lookup is not permitted and traffic controls must be respected. It describes access, not a commercial audio, caching or AI license for manufacturer-submitted recall text. Limit future review to agency campaign metadata and independently report facts; do not infer freshness from an intentionally older sample vehicle."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "national-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "personal-finance",
+          "relevance_score": 83,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.nhtsa.gov/nhtsa-datasets-and-apis",
+          "confidence_level": "HIGH",
+          "notes": "Vehicle recall records by public make, model and model year"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=acura&model=rdx&modelYear=2012",
+          "evidence_url": "https://api.nhtsa.gov/",
+          "document_title": "API Use Policy",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:27Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Documented model-year recall API; no VIN or personal data used. API use policy warns that bulk VIN lookup is not permitted and traffic controls must be respected. It describes access, not a commercial audio, caching or AI license for manufacturer-submitted recall text. Limit future review to agency campaign metadata and independently report facts; do not infer freshness from an intentionally older sample vehicle."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=acura&model=rdx&modelYear=2012",
+          "evidence_url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=acura&model=rdx&modelYear=2012",
+          "checked_at": "2026-12-06T02:30:27Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "notes": "One unauthenticated documented endpoint GET with bounded limits where supported."
+        },
+        {
+          "endpoint_url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=acura&model=rdx&modelYear=2012",
+          "evidence_url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=acura&model=rdx&modelYear=2012",
+          "checked_at": "2026-12-06T02:30:27Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 2,
+          "newest_item_date": "2019-06-03T00:00:00Z",
+          "notes": "Verified 2 machine-readable records; no record payload archived. Time normalized to midnight UTC for source calendar date, not publication time."
+        },
+        {
+          "endpoint_url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=acura&model=rdx&modelYear=2012",
+          "evidence_url": "https://api.nhtsa.gov/",
+          "checked_at": "2026-12-06T02:30:27Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "notes": "Documented model-year recall API; no VIN or personal data used. API use policy warns that bulk VIN lookup is not permitted and traffic controls must be respected. It describes access, not a commercial audio, caching or AI license for manufacturer-submitted recall text. Limit future review to agency campaign metadata and independently report facts; do not infer freshness from an intentionally older sample vehicle."
+        }
+      ],
+      "as_of": "2026-12-06T02:31:00Z"
+    },
+    {
+      "source": {
+        "name": "Commodity Futures Trading Commission",
+        "publisher": "Commodity Futures Trading Commission",
+        "parent_organization": "U.S. Government",
+        "description": "Weekly Traders in Financial Futures aggregate positioning data",
+        "homepage_url": "https://www.cftc.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "production_eligible": false,
+        "notes": "CFTC public-domain policy permits free copying and distribution of its government information with acknowledgment requested; applies the restriction to CFTC-published aggregate numbers in this specific official open reporting table only. Exclude reporting-firm original positions, third-party attachments/marks and nonofficial sources. Broad government-data reuse supports transient cache and nontraining factual AI summaries by inference; not expressly named. This is a weekly report, not live pricing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?%24order=report_date_as_yyyy_mm_dd%20DESC&%24limit=3",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Weekly Traders in Financial Futures aggregate positioning data",
+          "documentation_url": "https://publicreporting.cftc.gov/Commitments-of-Traders/TFF-Futures-Only/gpe5-46if",
+          "authentication_required": false,
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 0,
+          "publication_frequency": "WEEKLY",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T02:30:27Z",
+          "last_checked_at": "2026-12-06T02:30:27Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "CFTC public-domain policy permits free copying and distribution of its government information with acknowledgment requested; applies the restriction to CFTC-published aggregate numbers in this specific official open reporting table only. Exclude reporting-firm original positions, third-party attachments/marks and nonofficial sources. Broad government-data reuse supports transient cache and nontraining factual AI summaries by inference; not expressly named. This is a weekly report, not live pricing."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "financial-markets",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 83,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://publicreporting.cftc.gov/Commitments-of-Traders/TFF-Futures-Only/gpe5-46if",
+          "confidence_level": "HIGH",
+          "notes": "Weekly Traders in Financial Futures aggregate positioning data"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?%24order=report_date_as_yyyy_mm_dd%20DESC&%24limit=3",
+          "evidence_url": "https://www.cftc.gov/WebPolicy/index.htm",
+          "document_title": "CFTC Web Policy",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES",
+          "reviewed_at": "2026-12-06T02:30:27Z",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "CFTC public-domain policy permits free copying and distribution of its government information with acknowledgment requested; applies the restriction to CFTC-published aggregate numbers in this specific official open reporting table only. Exclude reporting-firm original positions, third-party attachments/marks and nonofficial sources. Broad government-data reuse supports transient cache and nontraining factual AI summaries by inference; not expressly named. This is a weekly report, not live pricing.",
+          "license_name": "U.S. government works / agency reuse terms, scoped",
+          "restrictions": "CFTC public-domain policy permits free copying and distribution of its government information with acknowledgment requested; applies the restriction to CFTC-published aggregate numbers in this specific official open reporting table only. Exclude reporting-firm original positions, third-party attachments/marks and nonofficial sources. Broad government-data reuse supports transient cache and nontraining factual AI summaries by inference; not expressly named. This is a weekly report, not live pricing.",
+          "attribution_text": "Source: Commodity Futures Trading Commission; as-of report date."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?%24order=report_date_as_yyyy_mm_dd%20DESC&%24limit=3",
+          "evidence_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?%24order=report_date_as_yyyy_mm_dd%20DESC&%24limit=3",
+          "checked_at": "2026-12-06T02:30:27Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "notes": "One unauthenticated documented endpoint GET with bounded limits where supported."
+        },
+        {
+          "endpoint_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?%24order=report_date_as_yyyy_mm_dd%20DESC&%24limit=3",
+          "evidence_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?%24order=report_date_as_yyyy_mm_dd%20DESC&%24limit=3",
+          "checked_at": "2026-12-06T02:30:27Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 3,
+          "newest_item_date": "2026-12-01T00:00:00Z",
+          "notes": "Verified 3 machine-readable records; no record payload archived. Time normalized to midnight UTC for source calendar date, not publication time."
+        },
+        {
+          "endpoint_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?%24order=report_date_as_yyyy_mm_dd%20DESC&%24limit=3",
+          "evidence_url": "https://www.cftc.gov/WebPolicy/index.htm",
+          "checked_at": "2026-12-06T02:30:27Z",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "notes": "CFTC public-domain policy permits free copying and distribution of its government information with acknowledgment requested; applies the restriction to CFTC-published aggregate numbers in this specific official open reporting table only. Exclude reporting-firm original positions, third-party attachments/marks and nonofficial sources. Broad government-data reuse supports transient cache and nontraining factual AI summaries by inference; not expressly named. This is a weekly report, not live pricing."
+        }
+      ],
+      "as_of": "2026-12-06T02:31:00Z"
+    },
+    {
+      "source": {
+        "name": "USAspending.gov",
+        "publisher": "USAspending.gov",
+        "parent_organization": "U.S. Treasury Bureau of the Fiscal Service",
+        "description": "Aggregate top-tier federal agency budget authority, obligations and outlays",
+        "homepage_url": "https://www.usaspending.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "production_eligible": false,
+        "notes": "Official unauthenticated open-data API publishes machine-readable agency aggregate budget facts. Scope differs from the Fiscal Data API, whose explicit license does not automatically apply to USAspending. Do not pass through linked justifications or contractor records. Freshness is not inferred from fiscal period fields."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.usaspending.gov/api/v2/references/toptier_agencies/",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Aggregate top-tier federal agency budget authority, obligations and outlays",
+          "documentation_url": "https://api.usaspending.gov/docs/endpoints",
+          "authentication_required": false,
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "last_success_at": "2026-12-06T02:30:27Z",
+          "last_checked_at": "2026-12-06T02:30:27Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Official unauthenticated open-data API publishes machine-readable agency aggregate budget facts. Scope differs from the Fiscal Data API, whose explicit license does not automatically apply to USAspending. Do not pass through linked justifications or contractor records. Freshness is not inferred from fiscal period fields."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "politics",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 83,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "national-news",
+          "relevance_score": 71,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://api.usaspending.gov/docs/endpoints",
+          "confidence_level": "HIGH",
+          "notes": "Aggregate top-tier federal agency budget authority, obligations and outlays"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.usaspending.gov/api/v2/references/toptier_agencies/",
+          "evidence_url": "https://www.usaspending.gov/federal-spending-guide",
+          "document_title": "Analyst's Guide to Federal Spending Data",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:27Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Official unauthenticated open-data API publishes machine-readable agency aggregate budget facts. Scope differs from the Fiscal Data API, whose explicit license does not automatically apply to USAspending. Do not pass through linked justifications or contractor records. Freshness is not inferred from fiscal period fields."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.usaspending.gov/api/v2/references/toptier_agencies/",
+          "evidence_url": "https://api.usaspending.gov/api/v2/references/toptier_agencies/",
+          "checked_at": "2026-12-06T02:30:27Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "notes": "One unauthenticated documented endpoint GET with bounded limits where supported."
+        },
+        {
+          "endpoint_url": "https://api.usaspending.gov/api/v2/references/toptier_agencies/",
+          "evidence_url": "https://api.usaspending.gov/api/v2/references/toptier_agencies/",
+          "checked_at": "2026-12-06T02:30:27Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 111,
+          "notes": "Verified 111 machine-readable records; no record payload archived."
+        },
+        {
+          "endpoint_url": "https://api.usaspending.gov/api/v2/references/toptier_agencies/",
+          "evidence_url": "https://www.usaspending.gov/federal-spending-guide",
+          "checked_at": "2026-12-06T02:30:27Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "notes": "Official unauthenticated open-data API publishes machine-readable agency aggregate budget facts. Scope differs from the Fiscal Data API, whose explicit license does not automatically apply to USAspending. Do not pass through linked justifications or contractor records. Freshness is not inferred from fiscal period fields."
+        }
+      ],
+      "as_of": "2026-12-06T02:31:00Z"
+    },
+    {
+      "source": {
+        "name": "Grand Canyon National Park",
+        "publisher": "Grand Canyon National Park",
+        "parent_organization": "National Park Service",
+        "description": "Official Grand Canyon park news releases and public updates",
+        "homepage_url": "https://www.nps.gov/grca/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "production_eligible": false,
+        "notes": "NPS identifies unmarked NPS-authored material as U.S. public domain and asks credit; commercial republication notice must reference original U.S. Government material. Limit to Grand Canyon NPS text facts; credit NPS and insert applicable notice in program notes; exclude Arrowhead/seals, third-party content and likenesses, no endorsement. Automated RSS is officially documented; temporary caching and nontraining AI use are inferred only for this limited scope. Sample confirmed archive material; require current checks for advisories."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.nps.gov/feeds/getNewsRSS.htm?id=grca",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Official Grand Canyon park news releases and public updates",
+          "documentation_url": "https://www.nps.gov/grca/planyourvisit/rss-feed-info.htm",
+          "authentication_required": false,
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "last_success_at": "2026-12-06T02:30:27Z",
+          "last_checked_at": "2026-12-06T02:30:27Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "NPS identifies unmarked NPS-authored material as U.S. public domain and asks credit; commercial republication notice must reference original U.S. Government material. Limit to Grand Canyon NPS text facts; credit NPS and insert applicable notice in program notes; exclude Arrowhead/seals, third-party content and likenesses, no endorsement. Automated RSS is officially documented; temporary caching and nontraining AI use are inferred only for this limited scope. Sample confirmed archive material; require current checks for advisories."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "history",
+          "relevance_score": 83,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "positive-news",
+          "relevance_score": 71,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-AZ",
+          "region_name": "Arizona",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://www.nps.gov/grca/planyourvisit/rss-feed-info.htm",
+          "confidence_level": "HIGH",
+          "notes": "Official Grand Canyon park news releases and public updates"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.nps.gov/feeds/getNewsRSS.htm?id=grca",
+          "evidence_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+          "document_title": "National Park Service Disclaimer",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES",
+          "reviewed_at": "2026-12-06T02:30:27Z",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "NPS identifies unmarked NPS-authored material as U.S. public domain and asks credit; commercial republication notice must reference original U.S. Government material. Limit to Grand Canyon NPS text facts; credit NPS and insert applicable notice in program notes; exclude Arrowhead/seals, third-party content and likenesses, no endorsement. Automated RSS is officially documented; temporary caching and nontraining AI use are inferred only for this limited scope. Sample confirmed archive material; require current checks for advisories.",
+          "license_name": "U.S. government works / agency reuse terms, scoped",
+          "restrictions": "NPS identifies unmarked NPS-authored material as U.S. public domain and asks credit; commercial republication notice must reference original U.S. Government material. Limit to Grand Canyon NPS text facts; credit NPS and insert applicable notice in program notes; exclude Arrowhead/seals, third-party content and likenesses, no endorsement. Automated RSS is officially documented; temporary caching and nontraining AI use are inferred only for this limited scope. Sample confirmed archive material; require current checks for advisories.",
+          "attribution_text": "Source: National Park Service, Grand Canyon National Park; reference original United States Government material in notices."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.nps.gov/feeds/getNewsRSS.htm?id=grca",
+          "evidence_url": "https://www.nps.gov/feeds/getNewsRSS.htm?id=grca",
+          "checked_at": "2026-12-06T02:30:27Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "notes": "One unauthenticated documented endpoint GET with bounded limits where supported."
+        },
+        {
+          "endpoint_url": "https://www.nps.gov/feeds/getNewsRSS.htm?id=grca",
+          "evidence_url": "https://www.nps.gov/feeds/getNewsRSS.htm?id=grca",
+          "checked_at": "2026-12-06T02:30:27Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 234,
+          "notes": "Verified 234 machine-readable records; no record payload archived."
+        },
+        {
+          "endpoint_url": "https://www.nps.gov/feeds/getNewsRSS.htm?id=grca",
+          "evidence_url": "https://www.nps.gov/aboutus/disclaimer.htm",
+          "checked_at": "2026-12-06T02:30:27Z",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "notes": "NPS identifies unmarked NPS-authored material as U.S. public domain and asks credit; commercial republication notice must reference original U.S. Government material. Limit to Grand Canyon NPS text facts; credit NPS and insert applicable notice in program notes; exclude Arrowhead/seals, third-party content and likenesses, no endorsement. Automated RSS is officially documented; temporary caching and nontraining AI use are inferred only for this limited scope. Sample confirmed archive material; require current checks for advisories."
+        }
+      ],
+      "as_of": "2026-12-06T02:31:00Z"
+    },
+    {
+      "source": {
+        "name": "U.S. Environmental Protection Agency",
+        "publisher": "U.S. Environmental Protection Agency",
+        "parent_organization": "U.S. Government",
+        "description": "Safer Choice and Design for the Environment product data",
+        "homepage_url": "https://www.epa.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "production_eligible": false,
+        "notes": "Official bounded Envirofacts example returned product names, company identifiers and qualification metadata. EPA's generic policies distinguish EPA-authored geospatial data from possibly protected documents and privately contributed materials; this mixed product dataset is not the geospatial category. Retain only research metadata pending exact rights and never promote labels as an endorsement."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://data.epa.gov/dmapservice/saferchoice.t_safer_choice_and_design_for_the_environment/1:20/csv",
+          "endpoint_type": "DATASET",
+          "endpoint_name": "Safer Choice and Design for the Environment product data",
+          "documentation_url": "https://www.epa.gov/enviro/envirofacts-data-service-api",
+          "authentication_required": false,
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "last_success_at": "2026-12-06T02:30:27Z",
+          "last_checked_at": "2026-12-06T02:30:27Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Official bounded Envirofacts example returned product names, company identifiers and qualification metadata. EPA's generic policies distinguish EPA-authored geospatial data from possibly protected documents and privately contributed materials; this mixed product dataset is not the geospatial category. Retain only research metadata pending exact rights and never promote labels as an endorsement."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "health-medicine",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "science",
+          "relevance_score": 83,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 71,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.epa.gov/enviro/envirofacts-data-service-api",
+          "confidence_level": "HIGH",
+          "notes": "Safer Choice and Design for the Environment product data"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://data.epa.gov/dmapservice/saferchoice.t_safer_choice_and_design_for_the_environment/1:20/csv",
+          "evidence_url": "https://www.epa.gov/web-policies-and-procedures/epa-disclaimers",
+          "document_title": "EPA Disclaimers",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:27Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Official bounded Envirofacts example returned product names, company identifiers and qualification metadata. EPA's generic policies distinguish EPA-authored geospatial data from possibly protected documents and privately contributed materials; this mixed product dataset is not the geospatial category. Retain only research metadata pending exact rights and never promote labels as an endorsement."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://data.epa.gov/dmapservice/saferchoice.t_safer_choice_and_design_for_the_environment/1:20/csv",
+          "evidence_url": "https://data.epa.gov/dmapservice/saferchoice.t_safer_choice_and_design_for_the_environment/1:20/csv",
+          "checked_at": "2026-12-06T02:30:27Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "notes": "One unauthenticated documented endpoint GET with bounded limits where supported."
+        },
+        {
+          "endpoint_url": "https://data.epa.gov/dmapservice/saferchoice.t_safer_choice_and_design_for_the_environment/1:20/csv",
+          "evidence_url": "https://data.epa.gov/dmapservice/saferchoice.t_safer_choice_and_design_for_the_environment/1:20/csv",
+          "checked_at": "2026-12-06T02:30:27Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 20,
+          "notes": "Verified 20 machine-readable records; no record payload archived."
+        },
+        {
+          "endpoint_url": "https://data.epa.gov/dmapservice/saferchoice.t_safer_choice_and_design_for_the_environment/1:20/csv",
+          "evidence_url": "https://www.epa.gov/web-policies-and-procedures/epa-disclaimers",
+          "checked_at": "2026-12-06T02:30:27Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "notes": "Official bounded Envirofacts example returned product names, company identifiers and qualification metadata. EPA's generic policies distinguish EPA-authored geospatial data from possibly protected documents and privately contributed materials; this mixed product dataset is not the geospatial category. Retain only research metadata pending exact rights and never promote labels as an endorsement."
+        }
+      ],
+      "as_of": "2026-12-06T02:31:00Z"
+    },
+    {
+      "source": {
+        "name": "National Hurricane Center",
+        "publisher": "National Hurricane Center",
+        "parent_organization": "NOAA National Weather Service",
+        "description": "Official Atlantic tropical-weather RSS and outlooks",
+        "homepage_url": "https://www.nhc.noaa.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "production_eligible": false,
+        "notes": "NOAA-authored textual facts from the Atlantic outlook feed only. NOAA requires credits, transparent labeling for edits including generative AI, no implied endorsement and no misrepresentation as official; exclude all third-party maps, imagery or separately licensed items. NOAA or named program source credit required. Short cache inferred for scoped public-domain data; refresh is a conservative starting point distinct from authoritative hazard update timing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.nhc.noaa.gov/index-at.xml",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Official Atlantic tropical-weather RSS and outlooks",
+          "documentation_url": "https://www.nhc.noaa.gov/mobile/rss.html",
+          "authentication_required": false,
+          "refresh_interval_seconds": 900,
+          "retention_period_seconds": 0,
+          "publication_frequency": "CONTINUOUS",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T02:30:31Z",
+          "last_checked_at": "2026-12-06T02:30:31Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "NOAA-authored textual facts from the Atlantic outlook feed only. NOAA requires credits, transparent labeling for edits including generative AI, no implied endorsement and no misrepresentation as official; exclude all third-party maps, imagery or separately licensed items. NOAA or named program source credit required. Short cache inferred for scoped public-domain data; refresh is a conservative starting point distinct from authoritative hazard update timing."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "weather",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "national-news",
+          "relevance_score": 83,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "international-news",
+          "relevance_score": 71,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.nhc.noaa.gov/mobile/rss.html",
+          "confidence_level": "HIGH",
+          "notes": "Atlantic tropical weather area; United States is the provider country, not the full coverage."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.nhc.noaa.gov/index-at.xml",
+          "evidence_url": "https://www.noaa.gov/office-education/outreach-communication/faq",
+          "document_title": "NOAA Content Reuse Guidance",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES",
+          "reviewed_at": "2026-12-06T02:30:31Z",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "NOAA-authored textual facts from the Atlantic outlook feed only. NOAA requires credits, transparent labeling for edits including generative AI, no implied endorsement and no misrepresentation as official; exclude all third-party maps, imagery or separately licensed items. NOAA or named program source credit required. Short cache inferred for scoped public-domain data; refresh is a conservative starting point distinct from authoritative hazard update timing.",
+          "license_name": "U.S. government works / agency reuse terms, scoped",
+          "restrictions": "NOAA-authored textual facts from the Atlantic outlook feed only. NOAA requires credits, transparent labeling for edits including generative AI, no implied endorsement and no misrepresentation as official; exclude all third-party maps, imagery or separately licensed items. NOAA or named program source credit required. Short cache inferred for scoped public-domain data; refresh is a conservative starting point distinct from authoritative hazard update timing.",
+          "attribution_text": "Source: NOAA National Hurricane Center; edited text is a Briefsona summary, not an official advisory."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.nhc.noaa.gov/index-at.xml",
+          "evidence_url": "https://www.nhc.noaa.gov/index-at.xml",
+          "checked_at": "2026-12-06T02:30:31Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "notes": "One unauthenticated documented endpoint GET with bounded limits where supported."
+        },
+        {
+          "endpoint_url": "https://www.nhc.noaa.gov/index-at.xml",
+          "evidence_url": "https://www.nhc.noaa.gov/index-at.xml",
+          "checked_at": "2026-12-06T02:30:31Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 1,
+          "newest_item_date": "2026-12-06T01:05:33Z",
+          "notes": "Verified 1 machine-readable records; no record payload archived. RSS publication timestamp parsed."
+        },
+        {
+          "endpoint_url": "https://www.nhc.noaa.gov/index-at.xml",
+          "evidence_url": "https://www.noaa.gov/office-education/outreach-communication/faq",
+          "checked_at": "2026-12-06T02:30:31Z",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "notes": "NOAA-authored textual facts from the Atlantic outlook feed only. NOAA requires credits, transparent labeling for edits including generative AI, no implied endorsement and no misrepresentation as official; exclude all third-party maps, imagery or separately licensed items. NOAA or named program source credit required. Short cache inferred for scoped public-domain data; refresh is a conservative starting point distinct from authoritative hazard update timing."
+        }
+      ],
+      "as_of": "2026-12-06T02:31:00Z"
+    },
+    {
+      "source": {
+        "name": "Federal Aviation Administration",
+        "publisher": "Federal Aviation Administration",
+        "parent_organization": "U.S. Department of Transportation",
+        "description": "National Airspace System airport status programmatic XML",
+        "homepage_url": "https://www.faa.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "production_eligible": false,
+        "notes": "FAA's NAS Status user guide documents the XML view, and a test returned structured airport-status blocks. This data reflects a point in time, not schedules or airport closures beyond that time. Product-level commercial reuse, short-cache rules and any third-party operational data remain unconfirmed; no operational flight or navigation use."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://nasstatus.faa.gov/api/airport-status-information",
+          "endpoint_type": "XML",
+          "endpoint_name": "National Airspace System airport status programmatic XML",
+          "documentation_url": "https://nasstatus.faa.gov/static/media/NASStatusUserGuide.cccc6d48.pdf#page=29",
+          "authentication_required": false,
+          "refresh_interval_seconds": 300,
+          "retention_period_seconds": 0,
+          "publication_frequency": "CONTINUOUS",
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "last_success_at": "2026-12-06T02:30:30Z",
+          "last_checked_at": "2026-12-06T02:30:30Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "FAA's NAS Status user guide documents the XML view, and a test returned structured airport-status blocks. This data reflects a point in time, not schedules or airport closures beyond that time. Product-level commercial reuse, short-cache rules and any third-party operational data remain unconfirmed; no operational flight or navigation use."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "national-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 83,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "technology",
+          "relevance_score": 71,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://nasstatus.faa.gov/static/media/NASStatusUserGuide.cccc6d48.pdf#page=29",
+          "confidence_level": "HIGH",
+          "notes": "National Airspace System airport status programmatic XML"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://nasstatus.faa.gov/api/airport-status-information",
+          "evidence_url": "https://www.faa.gov/web_policies",
+          "document_title": "FAA Web Policies and Notices",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:30Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "FAA's NAS Status user guide documents the XML view, and a test returned structured airport-status blocks. This data reflects a point in time, not schedules or airport closures beyond that time. Product-level commercial reuse, short-cache rules and any third-party operational data remain unconfirmed; no operational flight or navigation use."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://nasstatus.faa.gov/api/airport-status-information",
+          "evidence_url": "https://nasstatus.faa.gov/api/airport-status-information",
+          "checked_at": "2026-12-06T02:30:30Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "notes": "One unauthenticated documented endpoint GET with bounded limits where supported."
+        },
+        {
+          "endpoint_url": "https://nasstatus.faa.gov/api/airport-status-information",
+          "evidence_url": "https://nasstatus.faa.gov/api/airport-status-information",
+          "checked_at": "2026-12-06T02:30:30Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 5,
+          "notes": "Verified 5 machine-readable records; no record payload archived."
+        },
+        {
+          "endpoint_url": "https://nasstatus.faa.gov/api/airport-status-information",
+          "evidence_url": "https://www.faa.gov/web_policies",
+          "checked_at": "2026-12-06T02:30:30Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "notes": "FAA's NAS Status user guide documents the XML view, and a test returned structured airport-status blocks. This data reflects a point in time, not schedules or airport closures beyond that time. Product-level commercial reuse, short-cache rules and any third-party operational data remain unconfirmed; no operational flight or navigation use."
+        }
+      ],
+      "as_of": "2026-12-06T02:31:00Z"
+    },
+    {
+      "source": {
+        "name": "New York State Department of Labor",
+        "publisher": "New York State Department of Labor",
+        "parent_organization": "State of New York",
+        "description": "New York annual employment and wage aggregates",
+        "homepage_url": "https://dol.ny.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "production_eligible": false,
+        "notes": "Official state data API documented by https://data.ny.gov/developers. Data rows support statewide and substate workforce stories; recent year observed in bounded sample not an upload timestamp. Dataset-specific attribution and downstream commercial AI/audio rights not established from portal access."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://data.ny.gov/resource/shc7-xcbw.json?%24limit=3",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "New York annual employment and wage aggregates",
+          "documentation_url": "https://data.ny.gov/Economic-Development/Quarterly-Census-of-Employment-and-Wages-Annual-Da/shc7-xcbw",
+          "authentication_required": false,
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T02:30:31Z",
+          "last_checked_at": "2026-12-06T02:30:31Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Official state data API documented by https://data.ny.gov/developers. Data rows support statewide and substate workforce stories; recent year observed in bounded sample not an upload timestamp. Dataset-specific attribution and downstream commercial AI/audio rights not established from portal access."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 83,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "financial-markets",
+          "relevance_score": 71,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-NY",
+          "region_name": "New York",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://data.ny.gov/Economic-Development/Quarterly-Census-of-Employment-and-Wages-Annual-Da/shc7-xcbw",
+          "confidence_level": "HIGH",
+          "notes": "New York annual employment and wage aggregates"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://data.ny.gov/resource/shc7-xcbw.json?%24limit=3",
+          "evidence_url": "https://data.ny.gov/dataset/OPEN-NY-Terms-Of-Use/77gx-ii52",
+          "document_title": "OPEN NY Terms Of Use",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:31Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Official state data API documented by https://data.ny.gov/developers. Data rows support statewide and substate workforce stories; recent year observed in bounded sample not an upload timestamp. Dataset-specific attribution and downstream commercial AI/audio rights not established from portal access."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://data.ny.gov/resource/shc7-xcbw.json?%24limit=3",
+          "evidence_url": "https://data.ny.gov/resource/shc7-xcbw.json?%24limit=3",
+          "checked_at": "2026-12-06T02:30:31Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "notes": "One unauthenticated documented endpoint GET with bounded limits where supported."
+        },
+        {
+          "endpoint_url": "https://data.ny.gov/resource/shc7-xcbw.json?%24limit=3",
+          "evidence_url": "https://data.ny.gov/resource/shc7-xcbw.json?%24limit=3",
+          "checked_at": "2026-12-06T02:30:31Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 3,
+          "notes": "Verified 3 machine-readable records; no record payload archived."
+        },
+        {
+          "endpoint_url": "https://data.ny.gov/resource/shc7-xcbw.json?%24limit=3",
+          "evidence_url": "https://data.ny.gov/dataset/OPEN-NY-Terms-Of-Use/77gx-ii52",
+          "checked_at": "2026-12-06T02:30:31Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "notes": "Official state data API documented by https://data.ny.gov/developers. Data rows support statewide and substate workforce stories; recent year observed in bounded sample not an upload timestamp. Dataset-specific attribution and downstream commercial AI/audio rights not established from portal access."
+        }
+      ],
+      "as_of": "2026-12-06T02:31:00Z"
+    },
+    {
+      "source": {
+        "name": "Crossref",
+        "publisher": "Crossref",
+        "parent_organization": "Publishers International Linking Association",
+        "description": "Global DOI metadata using public API field selection; no abstracts",
+        "homepage_url": "https://www.crossref.org/",
+        "source_class": "NONPROFIT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "GLOBAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "production_eligible": false,
+        "notes": "Crossref classifies bibliographic facts as public domain and makes most metadata unrestricted but explicitly excludes publisher/author-copyrighted abstracts. Scope only DOI, bibliographic title, date parts and type; no abstracts or article full text, no third-party assets. Use reputable published-record validation and reject future date anomalies; do not read deposited dates as publication timestamps. Temporary cache/nontraining inference are inferred from unrestricted factual reuse; obey current public rate/concurrency limits and backoff."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.crossref.org/works?rows=3&sort=published&order=desc&select=DOI,title,published,type",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Global DOI metadata using public API field selection; no abstracts",
+          "documentation_url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+          "authentication_required": false,
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "publication_frequency": "CONTINUOUS",
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "last_success_at": "2026-12-06T02:30:30Z",
+          "last_checked_at": "2026-12-06T02:30:30Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Crossref classifies bibliographic facts as public domain and makes most metadata unrestricted but explicitly excludes publisher/author-copyrighted abstracts. Scope only DOI, bibliographic title, date parts and type; no abstracts or article full text, no third-party assets. Use reputable published-record validation and reject future date anomalies; do not read deposited dates as publication timestamps. Temporary cache/nontraining inference are inferred from unrestricted factual reuse; obey current public rate/concurrency limits and backoff."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "science",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "technology",
+          "relevance_score": 83,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "health-medicine",
+          "relevance_score": 71,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+          "confidence_level": "HIGH",
+          "notes": "Global DOI metadata using public API field selection; no abstracts"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.crossref.org/works?rows=3&sort=published&order=desc&select=DOI,title,published,type",
+          "evidence_url": "https://www.crossref.org/documentation/retrieve-metadata/",
+          "document_title": "Crossref Metadata Retrieval and Reuse",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:30Z",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "Crossref classifies bibliographic facts as public domain and makes most metadata unrestricted but explicitly excludes publisher/author-copyrighted abstracts. Scope only DOI, bibliographic title, date parts and type; no abstracts or article full text, no third-party assets. Use reputable published-record validation and reject future date anomalies; do not read deposited dates as publication timestamps. Temporary cache/nontraining inference are inferred from unrestricted factual reuse; obey current public rate/concurrency limits and backoff.",
+          "license_name": "CC0 / bibliographic public-domain facts only",
+          "restrictions": "Crossref classifies bibliographic facts as public domain and makes most metadata unrestricted but explicitly excludes publisher/author-copyrighted abstracts. Scope only DOI, bibliographic title, date parts and type; no abstracts or article full text, no third-party assets. Use reputable published-record validation and reject future date anomalies; do not read deposited dates as publication timestamps. Temporary cache/nontraining inference are inferred from unrestricted factual reuse; obey current public rate/concurrency limits and backoff."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.crossref.org/works?rows=3&sort=published&order=desc&select=DOI,title,published,type",
+          "evidence_url": "https://api.crossref.org/works?rows=3&sort=published&order=desc&select=DOI,title,published,type",
+          "checked_at": "2026-12-06T02:30:30Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "notes": "One unauthenticated documented endpoint GET with bounded limits where supported."
+        },
+        {
+          "endpoint_url": "https://api.crossref.org/works?rows=3&sort=published&order=desc&select=DOI,title,published,type",
+          "evidence_url": "https://api.crossref.org/works?rows=3&sort=published&order=desc&select=DOI,title,published,type",
+          "checked_at": "2026-12-06T02:30:30Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 3,
+          "notes": "Verified 3 machine-readable records; no record payload archived."
+        },
+        {
+          "endpoint_url": "https://api.crossref.org/works?rows=3&sort=published&order=desc&select=DOI,title,published,type",
+          "evidence_url": "https://www.crossref.org/documentation/retrieve-metadata/",
+          "checked_at": "2026-12-06T02:30:30Z",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "notes": "Crossref classifies bibliographic facts as public domain and makes most metadata unrestricted but explicitly excludes publisher/author-copyrighted abstracts. Scope only DOI, bibliographic title, date parts and type; no abstracts or article full text, no third-party assets. Use reputable published-record validation and reject future date anomalies; do not read deposited dates as publication timestamps. Temporary cache/nontraining inference are inferred from unrestricted factual reuse; obey current public rate/concurrency limits and backoff."
+        }
+      ],
+      "as_of": "2026-12-06T02:31:00Z"
+    },
+    {
+      "source": {
+        "name": "Massachusetts Education-to-Career Research and Data Hub",
+        "publisher": "Massachusetts Education-to-Career Research and Data Hub",
+        "parent_organization": "Commonwealth of Massachusetts",
+        "description": "MassCore completion rates aggregated by district and school",
+        "homepage_url": "https://educationtocareer.data.mass.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "production_eligible": false,
+        "notes": "Official aggregate data; endpoint sample device contains counts and cohorts, not individual student records. Confirm any small-cohort/use restrictions and the course of rights for commercial cache, AI use and audio. Statistical periods do not prove recent endpoint updating."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://educationtocareer.data.mass.gov/resource/a9ye-ac8e.json?%24limit=3",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "MassCore completion rates aggregated by district and school",
+          "documentation_url": "https://educationtocareer.data.mass.gov/College-and-Career/MassCore-Completion/a9ye-ac8e/about_data",
+          "authentication_required": false,
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T02:30:32Z",
+          "last_checked_at": "2026-12-06T02:30:32Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Official aggregate data; endpoint sample device contains counts and cohorts, not individual student records. Confirm any small-cohort/use restrictions and the course of rights for commercial cache, AI use and audio. Statistical periods do not prove recent endpoint updating."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "national-news",
+          "relevance_score": 83,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MA",
+          "region_name": "Massachusetts",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://educationtocareer.data.mass.gov/College-and-Career/MassCore-Completion/a9ye-ac8e/about_data",
+          "confidence_level": "HIGH",
+          "notes": "MassCore completion rates aggregated by district and school"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://educationtocareer.data.mass.gov/resource/a9ye-ac8e.json?%24limit=3",
+          "evidence_url": "https://www.mass.gov/info-details/about-the-e2c-hub",
+          "document_title": "About the E2C Hub",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:32Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Official aggregate data; endpoint sample device contains counts and cohorts, not individual student records. Confirm any small-cohort/use restrictions and the course of rights for commercial cache, AI use and audio. Statistical periods do not prove recent endpoint updating."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://educationtocareer.data.mass.gov/resource/a9ye-ac8e.json?%24limit=3",
+          "evidence_url": "https://educationtocareer.data.mass.gov/resource/a9ye-ac8e.json?%24limit=3",
+          "checked_at": "2026-12-06T02:30:32Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "notes": "One unauthenticated documented endpoint GET with bounded limits where supported."
+        },
+        {
+          "endpoint_url": "https://educationtocareer.data.mass.gov/resource/a9ye-ac8e.json?%24limit=3",
+          "evidence_url": "https://educationtocareer.data.mass.gov/resource/a9ye-ac8e.json?%24limit=3",
+          "checked_at": "2026-12-06T02:30:32Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 3,
+          "notes": "Verified 3 machine-readable records; no record payload archived."
+        },
+        {
+          "endpoint_url": "https://educationtocareer.data.mass.gov/resource/a9ye-ac8e.json?%24limit=3",
+          "evidence_url": "https://www.mass.gov/info-details/about-the-e2c-hub",
+          "checked_at": "2026-12-06T02:30:32Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "notes": "Official aggregate data; endpoint sample device contains counts and cohorts, not individual student records. Confirm any small-cohort/use restrictions and the course of rights for commercial cache, AI use and audio. Statistical periods do not prove recent endpoint updating."
+        }
+      ],
+      "as_of": "2026-12-06T02:31:00Z"
+    },
+    {
+      "source": {
+        "name": "Colorado Information Marketplace",
+        "publisher": "Colorado Information Marketplace",
+        "parent_organization": "State of Colorado",
+        "description": "Colorado personal income and population aggregates",
+        "homepage_url": "https://data.colorado.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "production_eligible": false,
+        "notes": "Official portal Terms prescribe an exact downstream disclaimer for applications using state-supplied data. Review dataset-specific commercial, audio and caching permissions in addition before enabling. Personal income here is a statistical aggregate; no personal information is recorded."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://data.colorado.gov/resource/2cpa-vbur.json?%24limit=3",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Colorado personal income and population aggregates",
+          "documentation_url": "https://data.colorado.gov/Labor-and-Employment/Personal-Income-in-Colorado/2cpa-vbur/data",
+          "authentication_required": false,
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T02:30:32Z",
+          "last_checked_at": "2026-12-06T02:30:32Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Official portal Terms prescribe an exact downstream disclaimer for applications using state-supplied data. Review dataset-specific commercial, audio and caching permissions in addition before enabling. Personal income here is a statistical aggregate; no personal information is recorded."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 83,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "financial-markets",
+          "relevance_score": 71,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-CO",
+          "region_name": "Colorado",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://data.colorado.gov/Labor-and-Employment/Personal-Income-in-Colorado/2cpa-vbur/data",
+          "confidence_level": "HIGH",
+          "notes": "Colorado personal income and population aggregates"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://data.colorado.gov/resource/2cpa-vbur.json?%24limit=3",
+          "evidence_url": "https://data.colorado.gov/terms",
+          "document_title": "Colorado Information Marketplace Terms of Service",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:32Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Official portal Terms prescribe an exact downstream disclaimer for applications using state-supplied data. Review dataset-specific commercial, audio and caching permissions in addition before enabling. Personal income here is a statistical aggregate; no personal information is recorded."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://data.colorado.gov/resource/2cpa-vbur.json?%24limit=3",
+          "evidence_url": "https://data.colorado.gov/resource/2cpa-vbur.json?%24limit=3",
+          "checked_at": "2026-12-06T02:30:32Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "notes": "One unauthenticated documented endpoint GET with bounded limits where supported."
+        },
+        {
+          "endpoint_url": "https://data.colorado.gov/resource/2cpa-vbur.json?%24limit=3",
+          "evidence_url": "https://data.colorado.gov/resource/2cpa-vbur.json?%24limit=3",
+          "checked_at": "2026-12-06T02:30:32Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 3,
+          "notes": "Verified 3 machine-readable records; no record payload archived."
+        },
+        {
+          "endpoint_url": "https://data.colorado.gov/resource/2cpa-vbur.json?%24limit=3",
+          "evidence_url": "https://data.colorado.gov/terms",
+          "checked_at": "2026-12-06T02:30:32Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "notes": "Official portal Terms prescribe an exact downstream disclaimer for applications using state-supplied data. Review dataset-specific commercial, audio and caching permissions in addition before enabling. Personal income here is a statistical aggregate; no personal information is recorded."
+        }
+      ],
+      "as_of": "2026-12-06T02:31:00Z"
+    },
+    {
+      "source": {
+        "name": "Washington State Office of Financial Management",
+        "publisher": "Washington State Office of Financial Management",
+        "parent_organization": "State of Washington",
+        "description": "Washington April 1 population estimates by state, county and municipality",
+        "homepage_url": "https://ofm.wa.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "production_eligible": false,
+        "notes": "Official 1990 to present jurisdiction aggregates observed through the open platform; no personal records. Locate dataset-specific commercial/caching/audio and state credit requirements before enabling. Current-year field verifies data coverage, not an actual publication timestamp."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://data.wa.gov/resource/2hia-rqet.json?%24limit=3",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Washington April 1 population estimates by state, county and municipality",
+          "documentation_url": "https://data.wa.gov/demographics/WAOFM-April-1-Population-by-State-County-and-City-/2hia-rqet/data",
+          "authentication_required": false,
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T02:30:33Z",
+          "last_checked_at": "2026-12-06T02:30:33Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Official 1990 to present jurisdiction aggregates observed through the open platform; no personal records. Locate dataset-specific commercial/caching/audio and state credit requirements before enabling. Current-year field verifies data coverage, not an actual publication timestamp."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 83,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "national-news",
+          "relevance_score": 71,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-WA",
+          "region_name": "Washington",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://data.wa.gov/demographics/WAOFM-April-1-Population-by-State-County-and-City-/2hia-rqet/data",
+          "confidence_level": "HIGH",
+          "notes": "Washington April 1 population estimates by state, county and municipality"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://data.wa.gov/resource/2hia-rqet.json?%24limit=3",
+          "evidence_url": "https://data.wa.gov/stories/s/About-Us/deyb-4xxs/",
+          "document_title": "Data.WA About Us",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:33Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Official 1990 to present jurisdiction aggregates observed through the open platform; no personal records. Locate dataset-specific commercial/caching/audio and state credit requirements before enabling. Current-year field verifies data coverage, not an actual publication timestamp."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://data.wa.gov/resource/2hia-rqet.json?%24limit=3",
+          "evidence_url": "https://data.wa.gov/resource/2hia-rqet.json?%24limit=3",
+          "checked_at": "2026-12-06T02:30:33Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "notes": "One unauthenticated documented endpoint GET with bounded limits where supported."
+        },
+        {
+          "endpoint_url": "https://data.wa.gov/resource/2hia-rqet.json?%24limit=3",
+          "evidence_url": "https://data.wa.gov/resource/2hia-rqet.json?%24limit=3",
+          "checked_at": "2026-12-06T02:30:33Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 3,
+          "notes": "Verified 3 machine-readable records; no record payload archived."
+        },
+        {
+          "endpoint_url": "https://data.wa.gov/resource/2hia-rqet.json?%24limit=3",
+          "evidence_url": "https://data.wa.gov/stories/s/About-Us/deyb-4xxs/",
+          "checked_at": "2026-12-06T02:30:33Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "notes": "Official 1990 to present jurisdiction aggregates observed through the open platform; no personal records. Locate dataset-specific commercial/caching/audio and state credit requirements before enabling. Current-year field verifies data coverage, not an actual publication timestamp."
+        }
+      ],
+      "as_of": "2026-12-06T02:31:00Z"
+    },
+    {
+      "source": {
+        "name": "New Jersey Economic Development Authority",
+        "publisher": "New Jersey Economic Development Authority",
+        "parent_organization": "State of New Jersey",
+        "description": "Aggregated Hurricane Sandy economic assistance summary records",
+        "homepage_url": "https://www.njeda.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "production_eligible": false,
+        "notes": "Official historical program summary dataset. Verified bounded structured response; choose aggregate records only and not the separate underlying participant dataset. Confirm commercial treatments for generated narration and caching before production; historical content should never be presented as a current program."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://data.nj.gov/resource/vipq-5gcu.json?%24limit=3",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Aggregated Hurricane Sandy economic assistance summary records",
+          "documentation_url": "https://data.nj.gov/Economic-Development/Sandy-EDA-Summary-Data/vipq-5gcu",
+          "authentication_required": false,
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T02:31:00Z",
+          "last_checked_at": "2026-12-06T02:31:00Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Official historical program summary dataset. Verified bounded structured response; choose aggregate records only and not the separate underlying participant dataset. Confirm commercial treatments for generated narration and caching before production; historical content should never be presented as a current program."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 83,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "history",
+          "relevance_score": 71,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-NJ",
+          "region_name": "New Jersey",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://data.nj.gov/Economic-Development/Sandy-EDA-Summary-Data/vipq-5gcu",
+          "confidence_level": "HIGH",
+          "notes": "Aggregated Hurricane Sandy economic assistance summary records"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://data.nj.gov/resource/vipq-5gcu.json?%24limit=3",
+          "evidence_url": "https://data.nj.gov/",
+          "document_title": "New Jersey Open Data Center",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:31:00Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Official historical program summary dataset. Verified bounded structured response; choose aggregate records only and not the separate underlying participant dataset. Confirm commercial treatments for generated narration and caching before production; historical content should never be presented as a current program."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://data.nj.gov/resource/vipq-5gcu.json?%24limit=3",
+          "evidence_url": "https://data.nj.gov/resource/vipq-5gcu.json?%24limit=3",
+          "checked_at": "2026-12-06T02:31:00Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "notes": "One unauthenticated documented endpoint GET with bounded limits where supported."
+        },
+        {
+          "endpoint_url": "https://data.nj.gov/resource/vipq-5gcu.json?%24limit=3",
+          "evidence_url": "https://data.nj.gov/resource/vipq-5gcu.json?%24limit=3",
+          "checked_at": "2026-12-06T02:31:00Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 3,
+          "notes": "Verified 3 machine-readable records; no record payload archived."
+        },
+        {
+          "endpoint_url": "https://data.nj.gov/resource/vipq-5gcu.json?%24limit=3",
+          "evidence_url": "https://data.nj.gov/",
+          "checked_at": "2026-12-06T02:31:00Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "notes": "Official historical program summary dataset. Verified bounded structured response; choose aggregate records only and not the separate underlying participant dataset. Confirm commercial treatments for generated narration and caching before production; historical content should never be presented as a current program."
+        }
+      ],
+      "as_of": "2026-12-06T02:31:00Z"
+    },
+    {
+      "source": {
+        "name": "National Science Foundation",
+        "publisher": "National Science Foundation",
+        "parent_organization": "U.S. Government",
+        "description": "Official Award Search metadata restricted to ID, title and date",
+        "homepage_url": "https://www.nsf.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "production_eligible": false,
+        "notes": "Official Research.gov programmatic Award Search provides NSF funding records. Sample was constrained to public award metadata and did not request investigator or awardee contact details. NSF-authored structured facts are distinguishable from awardee-supplied proposal abstracts; this batch does not clear either for all intended use. Award date is not a feed publication timestamp."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.nsf.gov/services/v1/awards.json?keyword=manufacturing&printFields=id,title,date&offset=1",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Official Award Search metadata restricted to ID, title and date",
+          "documentation_url": "https://resources.research.gov/common/webapi/awardapisearch-v1.htm",
+          "authentication_required": false,
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "last_success_at": "2026-12-06T02:31:00Z",
+          "last_checked_at": "2026-12-06T02:31:00Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Official Research.gov programmatic Award Search provides NSF funding records. Sample was constrained to public award metadata and did not request investigator or awardee contact details. NSF-authored structured facts are distinguishable from awardee-supplied proposal abstracts; this batch does not clear either for all intended use. Award date is not a feed publication timestamp."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "science",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "technology",
+          "relevance_score": 83,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "positive-news",
+          "relevance_score": 71,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://resources.research.gov/common/webapi/awardapisearch-v1.htm",
+          "confidence_level": "HIGH",
+          "notes": "Official Award Search metadata restricted to ID, title and date"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.nsf.gov/services/v1/awards.json?keyword=manufacturing&printFields=id,title,date&offset=1",
+          "evidence_url": "https://www.nsf.gov/policies",
+          "document_title": "NSF Website Policies",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:31:00Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Official Research.gov programmatic Award Search provides NSF funding records. Sample was constrained to public award metadata and did not request investigator or awardee contact details. NSF-authored structured facts are distinguishable from awardee-supplied proposal abstracts; this batch does not clear either for all intended use. Award date is not a feed publication timestamp."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.nsf.gov/services/v1/awards.json?keyword=manufacturing&printFields=id,title,date&offset=1",
+          "evidence_url": "https://api.nsf.gov/services/v1/awards.json?keyword=manufacturing&printFields=id,title,date&offset=1",
+          "checked_at": "2026-12-06T02:31:00Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "notes": "One unauthenticated documented endpoint GET with bounded limits where supported."
+        },
+        {
+          "endpoint_url": "https://api.nsf.gov/services/v1/awards.json?keyword=manufacturing&printFields=id,title,date&offset=1",
+          "evidence_url": "https://api.nsf.gov/services/v1/awards.json?keyword=manufacturing&printFields=id,title,date&offset=1",
+          "checked_at": "2026-12-06T02:31:00Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 25,
+          "newest_item_date": "2026-12-03T00:00:00Z",
+          "notes": "Verified 25 machine-readable records; no record payload archived. Time normalized to midnight UTC for source calendar date, not publication time."
+        },
+        {
+          "endpoint_url": "https://api.nsf.gov/services/v1/awards.json?keyword=manufacturing&printFields=id,title,date&offset=1",
+          "evidence_url": "https://www.nsf.gov/policies",
+          "checked_at": "2026-12-06T02:31:00Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "notes": "Official Research.gov programmatic Award Search provides NSF funding records. Sample was constrained to public award metadata and did not request investigator or awardee contact details. NSF-authored structured facts are distinguishable from awardee-supplied proposal abstracts; this batch does not clear either for all intended use. Award date is not a feed publication timestamp."
+        }
+      ],
+      "as_of": "2026-12-06T02:31:00Z"
+    },
+    {
+      "source": {
+        "name": "Oregon Newsroom",
+        "publisher": "Oregon Newsroom",
+        "parent_organization": "State of Oregon",
+        "description": "Oregon statewide official newsroom published data",
+        "homepage_url": "https://www.oregon.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "production_eligible": false,
+        "notes": "Official state portal dataset yielded records; exact commercial narration and temporary caching terms were not located. State works are not U.S. federal government works. Restrict any proposed use to agency-authored material only after rights are reviewed."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://data.oregon.gov/resource/j8eb-8um2.json?%24limit=3",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Oregon statewide official newsroom published data",
+          "documentation_url": "https://data.oregon.gov/dataset/Oregon-Newsroom/j8eb-8um2/data_preview",
+          "authentication_required": false,
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T02:31:00Z",
+          "last_checked_at": "2026-12-06T02:31:00Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Official state portal dataset yielded records; exact commercial narration and temporary caching terms were not located. State works are not U.S. federal government works. Restrict any proposed use to agency-authored material only after rights are reviewed."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "politics",
+          "relevance_score": 83,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "national-news",
+          "relevance_score": 71,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-OR",
+          "region_name": "Oregon",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://data.oregon.gov/dataset/Oregon-Newsroom/j8eb-8um2/data_preview",
+          "confidence_level": "HIGH",
+          "notes": "Oregon statewide official newsroom published data"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://data.oregon.gov/resource/j8eb-8um2.json?%24limit=3",
+          "evidence_url": "https://data.oregon.gov/developers",
+          "document_title": "Oregon Open Data Developer Portal",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:31:00Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Official state portal dataset yielded records; exact commercial narration and temporary caching terms were not located. State works are not U.S. federal government works. Restrict any proposed use to agency-authored material only after rights are reviewed."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://data.oregon.gov/resource/j8eb-8um2.json?%24limit=3",
+          "evidence_url": "https://data.oregon.gov/resource/j8eb-8um2.json?%24limit=3",
+          "checked_at": "2026-12-06T02:31:00Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "notes": "One unauthenticated documented endpoint GET with bounded limits where supported."
+        },
+        {
+          "endpoint_url": "https://data.oregon.gov/resource/j8eb-8um2.json?%24limit=3",
+          "evidence_url": "https://data.oregon.gov/resource/j8eb-8um2.json?%24limit=3",
+          "checked_at": "2026-12-06T02:31:00Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 3,
+          "notes": "Verified 3 machine-readable records; no record payload archived."
+        },
+        {
+          "endpoint_url": "https://data.oregon.gov/resource/j8eb-8um2.json?%24limit=3",
+          "evidence_url": "https://data.oregon.gov/developers",
+          "checked_at": "2026-12-06T02:31:00Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "notes": "Official state portal dataset yielded records; exact commercial narration and temporary caching terms were not located. State works are not U.S. federal government works. Restrict any proposed use to agency-authored material only after rights are reviewed."
+        }
+      ],
+      "as_of": "2026-12-06T02:31:00Z"
+    },
+    {
+      "source": {
+        "name": "Pennsylvania Department of Labor & Industry",
+        "publisher": "Pennsylvania Department of Labor & Industry",
+        "parent_organization": "Commonwealth of Pennsylvania",
+        "description": "Pennsylvania employment and wages, QCEW by county",
+        "homepage_url": "https://www.pa.gov/agencies/dli.html",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "production_eligible": false,
+        "notes": "Official state portal provides county aggregate economics. The endpoints do not carry a confirmed reuse license here. Federal program provenance does not automatically clear the state data edition or accompanying content; check item-level license, sampling dates and attribution before any commercial use."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://data.pa.gov/resource/bm6e-y9xf.json?%24limit=3",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Pennsylvania employment and wages, QCEW by county",
+          "documentation_url": "https://data.pa.gov/Workforce-Development/Quarterly-Census-of-Employment-and-Wages-QCEW-2019/bm6e-y9xf",
+          "authentication_required": false,
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T02:31:00Z",
+          "last_checked_at": "2026-12-06T02:31:00Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Official state portal provides county aggregate economics. The endpoints do not carry a confirmed reuse license here. Federal program provenance does not automatically clear the state data edition or accompanying content; check item-level license, sampling dates and attribution before any commercial use."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "business-news",
+          "relevance_score": 83,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "financial-markets",
+          "relevance_score": 71,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-PA",
+          "region_name": "Pennsylvania",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://data.pa.gov/Workforce-Development/Quarterly-Census-of-Employment-and-Wages-QCEW-2019/bm6e-y9xf",
+          "confidence_level": "HIGH",
+          "notes": "Pennsylvania employment and wages, QCEW by county"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://data.pa.gov/resource/bm6e-y9xf.json?%24limit=3",
+          "evidence_url": "https://data.pa.gov/stories/s/Commonwealth-of-Pennsylvania-Open-Data-Portal-info/myf2-zg4e/",
+          "document_title": "Pennsylvania Open Data Portal Information",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:31:00Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Official state portal provides county aggregate economics. The endpoints do not carry a confirmed reuse license here. Federal program provenance does not automatically clear the state data edition or accompanying content; check item-level license, sampling dates and attribution before any commercial use."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://data.pa.gov/resource/bm6e-y9xf.json?%24limit=3",
+          "evidence_url": "https://data.pa.gov/resource/bm6e-y9xf.json?%24limit=3",
+          "checked_at": "2026-12-06T02:31:00Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "notes": "One unauthenticated documented endpoint GET with bounded limits where supported."
+        },
+        {
+          "endpoint_url": "https://data.pa.gov/resource/bm6e-y9xf.json?%24limit=3",
+          "evidence_url": "https://data.pa.gov/resource/bm6e-y9xf.json?%24limit=3",
+          "checked_at": "2026-12-06T02:31:00Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 3,
+          "notes": "Verified 3 machine-readable records; no record payload archived."
+        },
+        {
+          "endpoint_url": "https://data.pa.gov/resource/bm6e-y9xf.json?%24limit=3",
+          "evidence_url": "https://data.pa.gov/stories/s/Commonwealth-of-Pennsylvania-Open-Data-Portal-info/myf2-zg4e/",
+          "checked_at": "2026-12-06T02:31:00Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "notes": "Official state portal provides county aggregate economics. The endpoints do not carry a confirmed reuse license here. Federal program provenance does not automatically clear the state data edition or accompanying content; check item-level license, sampling dates and attribution before any commercial use."
+        }
+      ],
+      "as_of": "2026-12-06T02:31:00Z"
+    },
+    {
+      "source": {
+        "name": "ClinicalTrials.gov",
+        "publisher": "ClinicalTrials.gov",
+        "parent_organization": "National Library of Medicine",
+        "description": "Clinical trial registry IDs, brief titles, study types and first-post metadata",
+        "homepage_url": "https://clinicaltrials.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "production_eligible": false,
+        "notes": "Official registry offers programmatic retrieval, but sponsors can submit protected narrative or other material. The request was restricted to general public trial-level registry fields; no individual participant or sponsor contact info was consumed or retained. Terms were discoverable but full applicable commercial downstream rights not verified; do not equate registration with endorsement or results with clinical advice."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://clinicaltrials.gov/api/v2/studies?pageSize=3&fields=NCTId%2CBriefTitle%2CStudyType%2CStudyFirstPostDate",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Clinical trial registry IDs, brief titles, study types and first-post metadata",
+          "documentation_url": "https://clinicaltrials.gov/data-api/api",
+          "authentication_required": false,
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "publication_frequency": "CONTINUOUS",
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "last_success_at": "2026-12-06T02:31:00Z",
+          "last_checked_at": "2026-12-06T02:31:00Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Official registry offers programmatic retrieval, but sponsors can submit protected narrative or other material. The request was restricted to general public trial-level registry fields; no individual participant or sponsor contact info was consumed or retained. Terms were discoverable but full applicable commercial downstream rights not verified; do not equate registration with endorsement or results with clinical advice."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "health-medicine",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "science",
+          "relevance_score": 83,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://clinicaltrials.gov/data-api/api",
+          "confidence_level": "HIGH",
+          "notes": "Clinical trial registry IDs, brief titles, study types and first-post metadata"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://clinicaltrials.gov/api/v2/studies?pageSize=3&fields=NCTId%2CBriefTitle%2CStudyType%2CStudyFirstPostDate",
+          "evidence_url": "https://clinicaltrials.gov/about-site/terms-conditions",
+          "document_title": "ClinicalTrials.gov Terms and Conditions",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:31:00Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Official registry offers programmatic retrieval, but sponsors can submit protected narrative or other material. The request was restricted to general public trial-level registry fields; no individual participant or sponsor contact info was consumed or retained. Terms were discoverable but full applicable commercial downstream rights not verified; do not equate registration with endorsement or results with clinical advice."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://clinicaltrials.gov/api/v2/studies?pageSize=3&fields=NCTId%2CBriefTitle%2CStudyType%2CStudyFirstPostDate",
+          "evidence_url": "https://clinicaltrials.gov/api/v2/studies?pageSize=3&fields=NCTId%2CBriefTitle%2CStudyType%2CStudyFirstPostDate",
+          "checked_at": "2026-12-06T02:31:00Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "notes": "One unauthenticated documented endpoint GET with bounded limits where supported."
+        },
+        {
+          "endpoint_url": "https://clinicaltrials.gov/api/v2/studies?pageSize=3&fields=NCTId%2CBriefTitle%2CStudyType%2CStudyFirstPostDate",
+          "evidence_url": "https://clinicaltrials.gov/api/v2/studies?pageSize=3&fields=NCTId%2CBriefTitle%2CStudyType%2CStudyFirstPostDate",
+          "checked_at": "2026-12-06T02:31:00Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 3,
+          "notes": "Verified 3 machine-readable records; no record payload archived."
+        },
+        {
+          "endpoint_url": "https://clinicaltrials.gov/api/v2/studies?pageSize=3&fields=NCTId%2CBriefTitle%2CStudyType%2CStudyFirstPostDate",
+          "evidence_url": "https://clinicaltrials.gov/about-site/terms-conditions",
+          "checked_at": "2026-12-06T02:31:00Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "notes": "Official registry offers programmatic retrieval, but sponsors can submit protected narrative or other material. The request was restricted to general public trial-level registry fields; no individual participant or sponsor contact info was consumed or retained. Terms were discoverable but full applicable commercial downstream rights not verified; do not equate registration with endorsement or results with clinical advice."
+        }
+      ],
+      "as_of": "2026-12-06T02:31:00Z"
+    },
+    {
+      "source": {
+        "name": "Maryland State Highway Administration",
+        "publisher": "Maryland State Highway Administration",
+        "parent_organization": "Maryland Department of Transportation",
+        "description": "Official statewide public park-and-ride facilities inventory",
+        "homepage_url": "https://roads.maryland.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "production_eligible": false,
+        "notes": "Public facilities dataset lists public infrastructure; use as reference only. No residential or personal files retained. Data access was verified, not a commercial/audio license; identify date and agency coverage limits for changes."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://opendata.maryland.gov/resource/ts37-7nfd.json?%24limit=3",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Official statewide public park-and-ride facilities inventory",
+          "documentation_url": "https://opendata.maryland.gov/dataset/MDOT-SHA-Park-and-Ride-Facilities/ts37-7nfd",
+          "authentication_required": false,
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "last_success_at": "2026-12-06T02:31:00Z",
+          "last_checked_at": "2026-12-06T02:31:00Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Public facilities dataset lists public infrastructure; use as reference only. No residential or personal files retained. Data access was verified, not a commercial/audio license; identify date and agency coverage limits for changes."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "interesting-facts",
+          "relevance_score": 83,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MD",
+          "region_name": "Maryland",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://opendata.maryland.gov/dataset/MDOT-SHA-Park-and-Ride-Facilities/ts37-7nfd",
+          "confidence_level": "HIGH",
+          "notes": "Official statewide public park-and-ride facilities inventory"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://opendata.maryland.gov/resource/ts37-7nfd.json?%24limit=3",
+          "evidence_url": "https://opendata.maryland.gov/",
+          "document_title": "Maryland Open Data Portal",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:31:00Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Public facilities dataset lists public infrastructure; use as reference only. No residential or personal files retained. Data access was verified, not a commercial/audio license; identify date and agency coverage limits for changes."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://opendata.maryland.gov/resource/ts37-7nfd.json?%24limit=3",
+          "evidence_url": "https://opendata.maryland.gov/resource/ts37-7nfd.json?%24limit=3",
+          "checked_at": "2026-12-06T02:31:00Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "notes": "One unauthenticated documented endpoint GET with bounded limits where supported."
+        },
+        {
+          "endpoint_url": "https://opendata.maryland.gov/resource/ts37-7nfd.json?%24limit=3",
+          "evidence_url": "https://opendata.maryland.gov/resource/ts37-7nfd.json?%24limit=3",
+          "checked_at": "2026-12-06T02:31:00Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 3,
+          "notes": "Verified 3 machine-readable records; no record payload archived."
+        },
+        {
+          "endpoint_url": "https://opendata.maryland.gov/resource/ts37-7nfd.json?%24limit=3",
+          "evidence_url": "https://opendata.maryland.gov/",
+          "checked_at": "2026-12-06T02:31:00Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "notes": "Public facilities dataset lists public infrastructure; use as reference only. No residential or personal files retained. Data access was verified, not a commercial/audio license; identify date and agency coverage limits for changes."
+        }
+      ],
+      "as_of": "2026-12-06T02:31:00Z"
+    }
+  ]
+}

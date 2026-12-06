@@ -1,0 +1,213 @@
+{
+  "research_area": "U.S. open reference data publishers",
+  "priority": 2,
+  "as_of": "2026-12-06T02:29:46Z",
+  "records": [
+    {
+      "as_of": "2026-12-06T02:29:46Z",
+      "source": {
+        "name": "Archives of American Art",
+        "publisher": "Archives of American Art",
+        "parent_organization": "Smithsonian Institution",
+        "description": "Open structured reference data for history and research.",
+        "homepage_url": "https://www.aaa.si.edu/",
+        "source_class": "NONPROFIT",
+        "country_code": "US",
+        "language_code": "en",
+        "coverage_level": "GLOBAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/aaa/00.txt",
+          "endpoint_name": "Official bounded sample of open structured data",
+          "endpoint_type": "DATASET",
+          "documentation_url": "https://github.com/Smithsonian/OpenAccess",
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 2592000,
+          "publication_frequency": "IRREGULAR",
+          "last_checked_at": "2026-12-06T02:29:46Z",
+          "last_success_at": "2026-12-06T02:29:46Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "extraction_notes": "Documented Smithsonian EDAN bulk collection metadata; Archives of American Art unit. Only CC0 metadata; do not use media or restricted fields."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "history",
+          "relevance_score": 85,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "interesting-facts",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://github.com/Smithsonian/OpenAccess",
+          "confidence_level": "MEDIUM",
+          "notes": "Reference records, not local editorial coverage."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/aaa/00.txt",
+          "evidence_url": "https://www.si.edu/openaccess/faq",
+          "document_title": "Official open-data licensing policy",
+          "license_name": "CC0, structured in-scope data only",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "Documented Smithsonian EDAN bulk collection metadata; Archives of American Art unit. Only CC0 metadata; do not use media or restricted fields. Broad CC0 scope supports data reuse; verify field rights and use no external assets.",
+          "restrictions": "Documented Smithsonian EDAN bulk collection metadata; Archives of American Art unit. Only CC0 metadata; do not use media or restricted fields.",
+          "attribution_required": "NO",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/aaa/00.txt",
+          "evidence_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/aaa/00.txt",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/aaa/00.txt",
+          "evidence_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/aaa/00.txt",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 3
+        },
+        {
+          "endpoint_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/aaa/00.txt",
+          "evidence_url": "https://github.com/Smithsonian/OpenAccess",
+          "check_type": "FRESHNESS",
+          "result": "CONDITIONAL",
+          "notes": "Reference archive/data, not live reporting. Check item information and revision at editorial use."
+        },
+        {
+          "endpoint_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/aaa/00.txt",
+          "evidence_url": "https://www.si.edu/openaccess/faq",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "notes": "Documented Smithsonian EDAN bulk collection metadata; Archives of American Art unit. Only CC0 metadata; do not use media or restricted fields."
+        }
+      ]
+    },
+    {
+      "as_of": "2026-12-06T02:29:46Z",
+      "source": {
+        "name": "Wikidata",
+        "publisher": "Wikidata",
+        "parent_organization": "Wikimedia Foundation",
+        "description": "Open structured reference data for history and research.",
+        "homepage_url": "https://www.wikidata.org/",
+        "source_class": "NONPROFIT",
+        "country_code": "US",
+        "language_code": "en",
+        "coverage_level": "GLOBAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.wikidata.org/wiki/Special:EntityData/Q90.json",
+          "endpoint_name": "Official bounded sample of open structured data",
+          "endpoint_type": "JSON",
+          "documentation_url": "https://www.wikidata.org/wiki/Wikidata:Data_access",
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 2592000,
+          "publication_frequency": "IRREGULAR",
+          "last_checked_at": "2026-12-06T02:29:46Z",
+          "last_success_at": "2026-12-06T02:29:46Z",
+          "last_http_status": 200,
+          "verification_status": "VERIFIED",
+          "supports_etag": false,
+          "supports_last_modified": true,
+          "extraction_notes": "CC0 structured statements/entity metadata only, not linked third-party works, Commons media, or prose. Corroborate facts independently before broadcasting."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "history",
+          "relevance_score": 85,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "interesting-facts",
+          "relevance_score": 85,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.wikidata.org/wiki/Wikidata:Data_access",
+          "confidence_level": "MEDIUM",
+          "notes": "Reference records, not local editorial coverage."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.wikidata.org/wiki/Special:EntityData/Q90.json",
+          "evidence_url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+          "document_title": "Official open-data licensing policy",
+          "license_name": "CC0, structured in-scope data only",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "CC0 structured statements/entity metadata only, not linked third-party works, Commons media, or prose. Corroborate facts independently before broadcasting. Broad CC0 scope supports data reuse; verify field rights and use no external assets.",
+          "restrictions": "CC0 structured statements/entity metadata only, not linked third-party works, Commons media, or prose. Corroborate facts independently before broadcasting.",
+          "attribution_required": "NO",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.wikidata.org/wiki/Special:EntityData/Q90.json",
+          "evidence_url": "https://www.wikidata.org/wiki/Special:EntityData/Q90.json",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.wikidata.org/wiki/Special:EntityData/Q90.json",
+          "evidence_url": "https://www.wikidata.org/wiki/Special:EntityData/Q90.json",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 1
+        },
+        {
+          "endpoint_url": "https://www.wikidata.org/wiki/Special:EntityData/Q90.json",
+          "evidence_url": "https://www.wikidata.org/wiki/Wikidata:Data_access",
+          "check_type": "FRESHNESS",
+          "result": "CONDITIONAL",
+          "notes": "Reference archive/data, not live reporting. Check item information and revision at editorial use."
+        },
+        {
+          "endpoint_url": "https://www.wikidata.org/wiki/Special:EntityData/Q90.json",
+          "evidence_url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "notes": "CC0 structured statements/entity metadata only, not linked third-party works, Commons media, or prose. Corroborate facts independently before broadcasting."
+        }
+      ]
+    }
+  ]
+}

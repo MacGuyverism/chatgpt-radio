@@ -1,0 +1,228 @@
+{
+  "research_area": "Additional U.S. cultural open collection publishers",
+  "priority": 2,
+  "as_of": "2026-12-06T02:29:21Z",
+  "next_action": "Verify production credit formatting and check object-level provenance before use. Do not count dataset records as providers.",
+  "records": [
+    {
+      "as_of": "2026-12-06T02:29:21Z",
+      "source": {
+        "name": "Museum of Modern Art",
+        "publisher": "Museum of Modern Art",
+        "parent_organization": null,
+        "description": "Official museum open collection metadata for historical and cultural reporting.",
+        "homepage_url": "https://www.moma.org/",
+        "source_class": "NONPROFIT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "GLOBAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://media.githubusercontent.com/media/MuseumofModernArt/collection/main/Artworks.csv",
+          "endpoint_name": "Published CSV collection metadata sample",
+          "endpoint_type": "DATASET",
+          "documentation_url": "https://github.com/MuseumofModernArt/collection",
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 2592000,
+          "publication_frequency": "IRREGULAR",
+          "last_checked_at": "2026-12-06T02:29:21Z",
+          "last_success_at": "2026-12-06T02:29:21Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Bounded sample, no downloaded records kept. Artworks metadata; do not treat curatorial-unverified records as authoritative, use editorial validation and no linked images."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "history",
+          "relevance_score": 90,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "interesting-facts",
+          "relevance_score": 85,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "daily-detour",
+          "relevance_score": 80,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://github.com/MuseumofModernArt/collection",
+          "confidence_level": "HIGH",
+          "notes": "Global artifact subject matter; not a local news source."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://media.githubusercontent.com/media/MuseumofModernArt/collection/main/Artworks.csv",
+          "evidence_url": "https://github.com/MuseumofModernArt/collection/blob/main/LICENSE.md",
+          "document_title": "Official open collection documentation and CC0 rights",
+          "license_name": "CC0 1.0 (museum collection metadata only)",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "Artworks metadata; do not treat curatorial-unverified records as authoritative, use editorial validation and no linked images. Explicit open dataset grant covers scoped factual redistribution and adaptation; not a blanket publisher licence or an AI-specific provision.",
+          "restrictions": "Artworks metadata; do not treat curatorial-unverified records as authoritative, use editorial validation and no linked images.",
+          "attribution_required": "NO",
+          "attribution_text": null,
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://media.githubusercontent.com/media/MuseumofModernArt/collection/main/Artworks.csv",
+          "evidence_url": "https://media.githubusercontent.com/media/MuseumofModernArt/collection/main/Artworks.csv",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://media.githubusercontent.com/media/MuseumofModernArt/collection/main/Artworks.csv",
+          "evidence_url": "https://media.githubusercontent.com/media/MuseumofModernArt/collection/main/Artworks.csv",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 3,
+          "notes": "Bounded sample parsed with identifying fields. Historical item creation dates are not feed freshness."
+        },
+        {
+          "endpoint_url": "https://media.githubusercontent.com/media/MuseumofModernArt/collection/main/Artworks.csv",
+          "evidence_url": "https://github.com/MuseumofModernArt/collection/blob/main/LICENSE.md",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "notes": "Artworks metadata; do not treat curatorial-unverified records as authoritative, use editorial validation and no linked images. Explicit open dataset grant covers scoped factual redistribution and adaptation; not a blanket publisher licence or an AI-specific provision."
+        },
+        {
+          "endpoint_url": "https://media.githubusercontent.com/media/MuseumofModernArt/collection/main/Artworks.csv",
+          "evidence_url": "https://github.com/MuseumofModernArt/collection",
+          "check_type": "FRESHNESS",
+          "result": "CONDITIONAL",
+          "notes": "Archive/collection source, not live news. Consider dataset publication cadence and validate item currency before describing an exhibit as current."
+        }
+      ]
+    },
+    {
+      "as_of": "2026-12-06T02:29:21Z",
+      "source": {
+        "name": "J. Paul Getty Museum",
+        "publisher": "J. Paul Getty Museum",
+        "parent_organization": "J. Paul Getty Trust",
+        "description": "Official museum open collection metadata for historical and cultural reporting.",
+        "homepage_url": "https://www.getty.edu/museum/",
+        "source_class": "NONPROFIT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "GLOBAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://data.getty.edu/museum/collection/object/c88b3df0-de91-4f5b-a9ef-7b2b9a6d8abb",
+          "endpoint_name": "Published JSON collection metadata sample",
+          "endpoint_type": "JSON",
+          "documentation_url": "https://data.getty.edu/museum/collection/docs/",
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 2592000,
+          "publication_frequency": "IRREGULAR",
+          "last_checked_at": "2026-12-06T02:29:21Z",
+          "last_success_at": "2026-12-06T02:29:21Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Bounded sample, no downloaded records kept. Current official Linked Art object sample. Use only CC0-marked or clearly CC0 factual fields. Exclude CC BY or unclear texts, linked assets, trademarks and any media."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "history",
+          "relevance_score": 90,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "interesting-facts",
+          "relevance_score": 85,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "daily-detour",
+          "relevance_score": 80,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://data.getty.edu/museum/collection/docs/",
+          "confidence_level": "HIGH",
+          "notes": "Global artifact subject matter; not a local news source."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://data.getty.edu/museum/collection/object/c88b3df0-de91-4f5b-a9ef-7b2b9a6d8abb",
+          "evidence_url": "https://data.getty.edu/museum/collection/docs/",
+          "document_title": "Official open collection documentation and CC0 rights",
+          "license_name": "CC0 1.0 (museum collection metadata only)",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "Current official Linked Art object sample. Use only CC0-marked or clearly CC0 factual fields. Exclude CC BY or unclear texts, linked assets, trademarks and any media. Explicit open dataset grant covers scoped factual redistribution and adaptation; not a blanket publisher licence or an AI-specific provision.",
+          "restrictions": "Current official Linked Art object sample. Use only CC0-marked or clearly CC0 factual fields. Exclude CC BY or unclear texts, linked assets, trademarks and any media.",
+          "attribution_required": "NO",
+          "attribution_text": null,
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://data.getty.edu/museum/collection/object/c88b3df0-de91-4f5b-a9ef-7b2b9a6d8abb",
+          "evidence_url": "https://data.getty.edu/museum/collection/object/c88b3df0-de91-4f5b-a9ef-7b2b9a6d8abb",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://data.getty.edu/museum/collection/object/c88b3df0-de91-4f5b-a9ef-7b2b9a6d8abb",
+          "evidence_url": "https://data.getty.edu/museum/collection/object/c88b3df0-de91-4f5b-a9ef-7b2b9a6d8abb",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 1,
+          "notes": "Bounded sample parsed with identifying fields. Historical item creation dates are not feed freshness."
+        },
+        {
+          "endpoint_url": "https://data.getty.edu/museum/collection/object/c88b3df0-de91-4f5b-a9ef-7b2b9a6d8abb",
+          "evidence_url": "https://data.getty.edu/museum/collection/docs/",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "notes": "Current official Linked Art object sample. Use only CC0-marked or clearly CC0 factual fields. Exclude CC BY or unclear texts, linked assets, trademarks and any media. Explicit open dataset grant covers scoped factual redistribution and adaptation; not a blanket publisher licence or an AI-specific provision."
+        },
+        {
+          "endpoint_url": "https://data.getty.edu/museum/collection/object/c88b3df0-de91-4f5b-a9ef-7b2b9a6d8abb",
+          "evidence_url": "https://data.getty.edu/museum/collection/docs/",
+          "check_type": "FRESHNESS",
+          "result": "CONDITIONAL",
+          "notes": "Archive/collection source, not live news. Consider dataset publication cadence and validate item currency before describing an exhibit as current."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1703 @@
+{
+  "research_area": "Southern New England official institutional and nonprofit outlets continuation",
+  "priority": 1,
+  "as_of": "2026-12-06T02:30:05Z",
+  "next_action": "Clear publisher rights for narrow original fact summaries before enabling; follow up on geographic radius, competing independently operated outlets and specialty feeds.",
+  "records": [
+    {
+      "source": {
+        "name": "The Providence Eye",
+        "publisher": "The Providence Eye",
+        "parent_organization": null,
+        "description": "Independent nonprofit reporting on the city of Providence.",
+        "homepage_url": "https://pvdeye.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "notes": "No production access: official terms bar the intended commercial use and server copies. Technical reachability is historical only; do not re-probe absent express permission."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://pvdeye.org/feed/",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Publisher-advertised RSS",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "last_checked_at": "2026-12-06T02:29:55Z",
+          "last_success_at": "2026-12-06T02:29:55Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": null,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Verified metadata parsing before explicit policy was located. Do not poll or ingest for commercial use. Written permission required.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 85,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Providence",
+          "center_postal_code": "02903",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://pvdeye.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://pvdeye.org/privacy-policy/",
+          "document_title": "The Providence Eye Privacy Policy & Terms of Use, §2",
+          "reviewed_at": "2026-12-06T02:29:55Z",
+          "review_conclusion": "PROHIBITED",
+          "review_notes": "Official use license limits downloads to a single temporary personal noncommercial viewing copy and bars commercial use, copying/modifying, and server mirroring. No separate RSS permission or commercial original-facts workflow authorization found. Feed parsing was a bounded technical metadata test, not authorization for subsequent automated use.",
+          "commercial_use_allowed": "NO",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "NO",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://pvdeye.org/feed/",
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://pvdeye.org/feed/",
+          "notes": "Official HTML advertises this RSS feed; XML parsed (10 dated-item records sampled)."
+        },
+        {
+          "endpoint_url": "https://pvdeye.org/feed/",
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://pvdeye.org/feed/",
+          "notes": "Official HTML advertises this RSS feed; XML parsed (10 dated-item records sampled).",
+          "newest_item_date": "2026-12-04T06:01:15Z",
+          "sample_item_count": 10
+        },
+        {
+          "endpoint_url": "https://pvdeye.org/feed/",
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://pvdeye.org/feed/",
+          "notes": "Newest item date as published; academic or irregular publication is not assumed to be daily.",
+          "newest_item_date": "2026-12-04T06:01:15Z",
+          "sample_item_count": 10
+        },
+        {
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://pvdeye.org/privacy-policy/",
+          "notes": "Official use license limits downloads to a single temporary personal noncommercial viewing copy and bars commercial use, copying/modifying, and server mirroring. No separate RSS permission or commercial original-facts workflow authorization found. Feed parsing was a bounded technical metadata test, not authorization for subsequent automated use."
+        }
+      ],
+      "topics": [],
+      "as_of": "2026-12-06T02:30:05Z"
+    },
+    {
+      "source": {
+        "name": "News from Brown",
+        "publisher": "Brown University",
+        "parent_organization": null,
+        "description": "Official university and research news, including Brown’s role in Providence.",
+        "homepage_url": "https://www.brown.edu/news",
+        "source_class": "UNIVERSITY",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "notes": "Technical verification only; production use remains disabled pending rights clearance."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.brown.edu/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "last_checked_at": "2026-12-06T02:29:55Z",
+          "last_success_at": "2026-12-06T02:29:55Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": true,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official dated HTML story links parsed, HTTP 200. Published calendar dates paired with primary story links; time-of-day not inferred. Date-only when publisher presents a calendar date without a reliable time. Production polling is not authorized by this probe.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "science",
+          "relevance_score": 85,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Providence",
+          "center_postal_code": "02912",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.brown.edu/news",
+          "confidence_level": "MEDIUM",
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://ogc.brown.edu/legal-resources/faqs",
+          "document_title": "Brown University General Counsel copyright guidance",
+          "reviewed_at": "2026-12-06T02:29:55Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Copyright guidance is educational and not an external reuse licence. No published commercial retrieval or audio authorization confirmed.",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.brown.edu/news",
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.brown.edu/news",
+          "notes": "Official dated HTML story links parsed, HTTP 200. Published calendar dates paired with primary story links; time-of-day not inferred. Date-only when publisher presents a calendar date without a reliable time."
+        },
+        {
+          "endpoint_url": "https://www.brown.edu/news",
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.brown.edu/news",
+          "notes": "Official dated HTML story links parsed, HTTP 200. Published calendar dates paired with primary story links; time-of-day not inferred. Date-only when publisher presents a calendar date without a reliable time.",
+          "newest_item_date": "2026-12-03",
+          "sample_item_count": 40
+        },
+        {
+          "endpoint_url": "https://www.brown.edu/news",
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.brown.edu/news",
+          "notes": "Reported article-date evidence only; no publication time invented.",
+          "newest_item_date": "2026-12-03",
+          "sample_item_count": 40
+        },
+        {
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://ogc.brown.edu/legal-resources/faqs",
+          "notes": "Copyright guidance is educational and not an external reuse licence. No published commercial retrieval or audio authorization confirmed."
+        }
+      ],
+      "topics": [],
+      "as_of": "2026-12-06T02:30:05Z"
+    },
+    {
+      "source": {
+        "name": "Rhody Today",
+        "publisher": "University of Rhode Island",
+        "parent_organization": null,
+        "description": "Official University of Rhode Island news, public research and media announcements.",
+        "homepage_url": "https://www.uri.edu/news/",
+        "source_class": "UNIVERSITY",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "notes": "Technical verification only; production use remains disabled pending rights clearance."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.uri.edu/news/feed/",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Publisher-advertised RSS",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "last_checked_at": "2026-12-06T02:29:57Z",
+          "last_success_at": "2026-12-06T02:29:57Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 14400,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official HTML advertises this RSS feed; XML parsed (20 dated-item records sampled). Production polling is not authorized by this probe.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 85,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": null,
+          "center_postal_code": "02881",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://www.uri.edu/news/",
+          "confidence_level": "MEDIUM",
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://web.uri.edu/external-relations/media-relations/",
+          "document_title": "URI media relations",
+          "reviewed_at": "2026-12-06T02:29:57Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Media relations invites news coverage and provides limited materials on request; no grant for automated AI audio workflow.",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.uri.edu/news/feed/",
+          "checked_at": "2026-12-06T02:29:57Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.uri.edu/news/feed/",
+          "notes": "Official HTML advertises this RSS feed; XML parsed (20 dated-item records sampled)."
+        },
+        {
+          "endpoint_url": "https://www.uri.edu/news/feed/",
+          "checked_at": "2026-12-06T02:29:57Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.uri.edu/news/feed/",
+          "notes": "Official HTML advertises this RSS feed; XML parsed (20 dated-item records sampled).",
+          "newest_item_date": "2026-12-04T20:24:12Z",
+          "sample_item_count": 20
+        },
+        {
+          "endpoint_url": "https://www.uri.edu/news/feed/",
+          "checked_at": "2026-12-06T02:29:57Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.uri.edu/news/feed/",
+          "notes": "Newest item date as published; academic or irregular publication is not assumed to be daily.",
+          "newest_item_date": "2026-12-04T20:24:12Z",
+          "sample_item_count": 20
+        },
+        {
+          "checked_at": "2026-12-06T02:29:57Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://web.uri.edu/external-relations/media-relations/",
+          "notes": "Media relations invites news coverage and provides limited materials on request; no grant for automated AI audio workflow."
+        }
+      ],
+      "topics": [],
+      "as_of": "2026-12-06T02:30:05Z"
+    },
+    {
+      "source": {
+        "name": "Providence College News",
+        "publisher": "Providence College",
+        "parent_organization": null,
+        "description": "Official Providence College institutional news, research and positive community reporting.",
+        "homepage_url": "https://news.providence.edu/",
+        "source_class": "UNIVERSITY",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "notes": "Technical verification only; production use remains disabled pending rights clearance."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://news.providence.edu/feed/",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Publisher-advertised RSS",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "last_checked_at": "2026-12-06T02:29:55Z",
+          "last_success_at": "2026-12-06T02:29:55Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official HTML advertises this RSS feed; XML parsed (100 dated-item records sampled). Production polling is not authorized by this probe.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "positive-news",
+          "relevance_score": 85,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Providence",
+          "center_postal_code": "02918",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://news.providence.edu/",
+          "confidence_level": "MEDIUM",
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://www.providence.edu/terms-of-use/",
+          "document_title": "Providence College Terms of Use",
+          "reviewed_at": "2026-12-06T02:29:55Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "University reserves rights to editorial materials and requires permission or lawful basis to make copies. Directory restrictions are a separate use case. No commercial audio grant.",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://news.providence.edu/feed/",
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://news.providence.edu/feed/",
+          "notes": "Official HTML advertises this RSS feed; XML parsed (100 dated-item records sampled)."
+        },
+        {
+          "endpoint_url": "https://news.providence.edu/feed/",
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://news.providence.edu/feed/",
+          "notes": "Official HTML advertises this RSS feed; XML parsed (100 dated-item records sampled).",
+          "newest_item_date": "2026-12-04T20:51:17Z",
+          "sample_item_count": 100
+        },
+        {
+          "endpoint_url": "https://news.providence.edu/feed/",
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://news.providence.edu/feed/",
+          "notes": "Newest item date as published; academic or irregular publication is not assumed to be daily.",
+          "newest_item_date": "2026-12-04T20:51:17Z",
+          "sample_item_count": 100
+        },
+        {
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.providence.edu/terms-of-use/",
+          "notes": "University reserves rights to editorial materials and requires permission or lawful basis to make copies. Directory restrictions are a separate use case. No commercial audio grant."
+        }
+      ],
+      "topics": [],
+      "as_of": "2026-12-06T02:30:05Z"
+    },
+    {
+      "source": {
+        "name": "Roger Williams University News",
+        "publisher": "Roger Williams University",
+        "parent_organization": null,
+        "description": "Official Bristol campus news and research, community partnerships, and programs.",
+        "homepage_url": "https://www.rwu.edu/news",
+        "source_class": "UNIVERSITY",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "notes": "Technical verification only; production use remains disabled pending rights clearance."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.rwu.edu/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "last_checked_at": "2026-12-06T02:29:55Z",
+          "last_success_at": "2026-12-06T02:29:55Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official dated HTML story links parsed, HTTP 200. Official archive dates tied to linked story cards; ignores the June pinned item as newest. Date-only when publisher presents a calendar date without a reliable time. Production polling is not authorized by this probe.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "positive-news",
+          "relevance_score": 85,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Bristol",
+          "center_postal_code": "02809",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.rwu.edu/news",
+          "confidence_level": "MEDIUM",
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://www.rwu.edu/site-policies",
+          "document_title": "Roger Williams University Site Policies",
+          "reviewed_at": "2026-12-06T02:29:55Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "No specific authorization for automated commercial ingestion or audio distribution located.",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.rwu.edu/news",
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.rwu.edu/news",
+          "notes": "Official dated HTML story links parsed, HTTP 200. Official archive dates tied to linked story cards; ignores the June pinned item as newest. Date-only when publisher presents a calendar date without a reliable time."
+        },
+        {
+          "endpoint_url": "https://www.rwu.edu/news",
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.rwu.edu/news",
+          "notes": "Official dated HTML story links parsed, HTTP 200. Official archive dates tied to linked story cards; ignores the June pinned item as newest. Date-only when publisher presents a calendar date without a reliable time.",
+          "newest_item_date": "2026-11-30",
+          "sample_item_count": 6
+        },
+        {
+          "endpoint_url": "https://www.rwu.edu/news",
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.rwu.edu/news",
+          "notes": "Reported article-date evidence only; no publication time invented.",
+          "newest_item_date": "2026-11-30",
+          "sample_item_count": 6
+        },
+        {
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.rwu.edu/site-policies",
+          "notes": "No specific authorization for automated commercial ingestion or audio distribution located."
+        }
+      ],
+      "topics": [],
+      "as_of": "2026-12-06T02:30:05Z"
+    },
+    {
+      "source": {
+        "name": "SALVEtoday",
+        "publisher": "Salve Regina University",
+        "parent_organization": null,
+        "description": "Official Newport campus news and university community reporting on the current Salve news site.",
+        "homepage_url": "https://salve.edu/news",
+        "source_class": "UNIVERSITY",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "notes": "Technical verification only; production use remains disabled pending rights clearance."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://salve.edu/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "last_checked_at": "2026-12-06T02:29:55Z",
+          "last_success_at": "2026-12-06T02:29:55Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official dated HTML story links parsed, HTTP 200. Publisher now serves https://salve.edu/news; migrated predecessor is not a separate source. Date-only when publisher presents a calendar date without a reliable time. Production polling is not authorized by this probe.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "positive-news",
+          "relevance_score": 85,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Newport",
+          "center_postal_code": "02840",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://today.salve.edu/",
+          "confidence_level": "MEDIUM",
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://salve.edu/privacy-policy",
+          "document_title": "Salve Regina University privacy policy",
+          "reviewed_at": "2026-12-06T02:29:55Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "The privacy policy does not license editorial content. Source-specific AI and commercial summary rights remain unknown.",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://salve.edu/news",
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://salve.edu/news",
+          "notes": "Official dated HTML story links parsed, HTTP 200. Publisher now serves https://salve.edu/news; migrated predecessor is not a separate source. Date-only when publisher presents a calendar date without a reliable time."
+        },
+        {
+          "endpoint_url": "https://salve.edu/news",
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://salve.edu/news",
+          "notes": "Official dated HTML story links parsed, HTTP 200. Publisher now serves https://salve.edu/news; migrated predecessor is not a separate source. Date-only when publisher presents a calendar date without a reliable time.",
+          "newest_item_date": "2026-12-02",
+          "sample_item_count": 4
+        },
+        {
+          "endpoint_url": "https://salve.edu/news",
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://salve.edu/news",
+          "notes": "Reported article-date evidence only; no publication time invented.",
+          "newest_item_date": "2026-12-02",
+          "sample_item_count": 4
+        },
+        {
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://salve.edu/privacy-policy",
+          "notes": "The privacy policy does not license editorial content. Source-specific AI and commercial summary rights remain unknown."
+        }
+      ],
+      "topics": [],
+      "as_of": "2026-12-06T02:30:05Z"
+    },
+    {
+      "source": {
+        "name": "UMass Dartmouth News",
+        "publisher": "University of Massachusetts Dartmouth",
+        "parent_organization": null,
+        "description": "Official southeastern Massachusetts campus news and research announcements.",
+        "homepage_url": "https://www.umassd.edu/news/",
+        "source_class": "UNIVERSITY",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "notes": "Technical verification only; production use remains disabled pending rights clearance."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.umassd.edu/news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "last_checked_at": "2026-12-06T02:29:54Z",
+          "last_success_at": "2026-12-06T02:29:54Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official dated HTML story links parsed, HTTP 200. Latest date explicitly attached to the Inside UMassD link; count is the dated evidence, not all undated cards. Date-only when publisher presents a calendar date without a reliable time. Production polling is not authorized by this probe.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "science",
+          "relevance_score": 85,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MA",
+          "region_name": "Massachusetts",
+          "municipality_name": "Dartmouth",
+          "center_postal_code": "02747",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.umassd.edu/news/",
+          "confidence_level": "MEDIUM",
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://www.umassd.edu/privacy/",
+          "document_title": "UMass Dartmouth Privacy Statement",
+          "reviewed_at": "2026-12-06T02:29:54Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Privacy and public press availability are not commercial content or broadcast licensing. Verify outlet-supplied reuse rights before enabling.",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.umassd.edu/news/",
+          "checked_at": "2026-12-06T02:29:54Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.umassd.edu/news/",
+          "notes": "Official dated HTML story links parsed, HTTP 200. Latest date explicitly attached to the Inside UMassD link; count is the dated evidence, not all undated cards. Date-only when publisher presents a calendar date without a reliable time."
+        },
+        {
+          "endpoint_url": "https://www.umassd.edu/news/",
+          "checked_at": "2026-12-06T02:29:54Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.umassd.edu/news/",
+          "notes": "Official dated HTML story links parsed, HTTP 200. Latest date explicitly attached to the Inside UMassD link; count is the dated evidence, not all undated cards. Date-only when publisher presents a calendar date without a reliable time.",
+          "newest_item_date": "2026-12-03",
+          "sample_item_count": 1
+        },
+        {
+          "endpoint_url": "https://www.umassd.edu/news/",
+          "checked_at": "2026-12-06T02:29:54Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.umassd.edu/news/",
+          "notes": "Reported article-date evidence only; no publication time invented.",
+          "newest_item_date": "2026-12-03",
+          "sample_item_count": 1
+        },
+        {
+          "checked_at": "2026-12-06T02:29:54Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.umassd.edu/privacy/",
+          "notes": "Privacy and public press availability are not commercial content or broadcast licensing. Verify outlet-supplied reuse rights before enabling."
+        }
+      ],
+      "topics": [],
+      "as_of": "2026-12-06T02:30:05Z"
+    },
+    {
+      "source": {
+        "name": "The Cowl",
+        "publisher": "The Cowl",
+        "parent_organization": null,
+        "description": "Providence College student newspaper; institution-focused reporting, not general metro coverage.",
+        "homepage_url": "https://www.thecowl.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "notes": "Technical verification only; production use remains disabled pending rights clearance."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.thecowl.com/feed/",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Publisher-advertised RSS",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "last_checked_at": "2026-12-06T02:29:55Z",
+          "last_success_at": "2026-12-06T02:29:55Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official HTML advertises this RSS feed; XML parsed (10 dated-item records sampled). Latest sample predates this check by more than one week; validate on the academic calendar before using. Production polling is not authorized by this probe.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 85,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Providence",
+          "center_postal_code": "02918",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.thecowl.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://www.thecowl.com/about-us/privacy-policy/",
+          "document_title": "The Cowl privacy policy",
+          "reviewed_at": "2026-12-06T02:29:55Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "The student publication’s privacy policy does not establish a commercial license. No paid access indicated for the observed feed.",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.thecowl.com/feed/",
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.thecowl.com/feed/",
+          "notes": "Official HTML advertises this RSS feed; XML parsed (10 dated-item records sampled). Latest sample predates this check by more than one week; validate on the academic calendar before using."
+        },
+        {
+          "endpoint_url": "https://www.thecowl.com/feed/",
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.thecowl.com/feed/",
+          "notes": "Official HTML advertises this RSS feed; XML parsed (10 dated-item records sampled). Latest sample predates this check by more than one week; validate on the academic calendar before using.",
+          "newest_item_date": "2026-11-17T20:02:24Z",
+          "sample_item_count": 10
+        },
+        {
+          "endpoint_url": "https://www.thecowl.com/feed/",
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "FRESHNESS",
+          "result": "INCONCLUSIVE",
+          "http_status": 200,
+          "evidence_url": "https://www.thecowl.com/feed/",
+          "notes": "Newest item date as published; academic or irregular publication is not assumed to be daily.",
+          "newest_item_date": "2026-11-17T20:02:24Z",
+          "sample_item_count": 10
+        },
+        {
+          "checked_at": "2026-12-06T02:29:55Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.thecowl.com/about-us/privacy-policy/",
+          "notes": "The student publication’s privacy policy does not establish a commercial license. No paid access indicated for the observed feed."
+        }
+      ],
+      "topics": [],
+      "as_of": "2026-12-06T02:30:05Z"
+    },
+    {
+      "source": {
+        "name": "The Rhode Island College Anchor",
+        "publisher": "The Anchor",
+        "parent_organization": null,
+        "description": "Rhode Island College’s student newspaper; campus-focused reporting.",
+        "homepage_url": "https://www.anchorweb.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "notes": "Technical verification only; production use remains disabled pending rights clearance."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.anchorweb.org/blog-feed.xml",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Publisher-advertised RSS",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "last_checked_at": "2026-12-06T02:29:58Z",
+          "last_success_at": "2026-12-06T02:29:58Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": true,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official HTML advertises this RSS feed; XML parsed (20 dated-item records sampled). Latest sample predates this check by more than one week; validate on the academic calendar before using. Production polling is not authorized by this probe.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 85,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Providence",
+          "center_postal_code": "02908",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.anchorweb.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://www.anchorweb.org/about-us",
+          "document_title": "The Anchor newspaper official about page",
+          "reviewed_at": "2026-12-06T02:29:58Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "About and masthead establish identity, not permission to cache, use AI or redistribute.",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.anchorweb.org/blog-feed.xml",
+          "checked_at": "2026-12-06T02:29:58Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.anchorweb.org/blog-feed.xml",
+          "notes": "Official HTML advertises this RSS feed; XML parsed (20 dated-item records sampled). Latest sample predates this check by more than one week; validate on the academic calendar before using."
+        },
+        {
+          "endpoint_url": "https://www.anchorweb.org/blog-feed.xml",
+          "checked_at": "2026-12-06T02:29:58Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.anchorweb.org/blog-feed.xml",
+          "notes": "Official HTML advertises this RSS feed; XML parsed (20 dated-item records sampled). Latest sample predates this check by more than one week; validate on the academic calendar before using.",
+          "newest_item_date": "2026-11-23T16:27:43Z",
+          "sample_item_count": 20
+        },
+        {
+          "endpoint_url": "https://www.anchorweb.org/blog-feed.xml",
+          "checked_at": "2026-12-06T02:29:58Z",
+          "check_type": "FRESHNESS",
+          "result": "INCONCLUSIVE",
+          "http_status": 200,
+          "evidence_url": "https://www.anchorweb.org/blog-feed.xml",
+          "notes": "Newest item date as published; academic or irregular publication is not assumed to be daily.",
+          "newest_item_date": "2026-11-23T16:27:43Z",
+          "sample_item_count": 20
+        },
+        {
+          "checked_at": "2026-12-06T02:29:58Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.anchorweb.org/about-us",
+          "notes": "About and masthead establish identity, not permission to cache, use AI or redistribute."
+        }
+      ],
+      "topics": [],
+      "as_of": "2026-12-06T02:30:05Z"
+    },
+    {
+      "source": {
+        "name": "Connecticut College News",
+        "publisher": "Connecticut College",
+        "parent_organization": null,
+        "description": "Official New London campus news, culture, academic programs and university developments.",
+        "homepage_url": "https://www.conncoll.edu/news/",
+        "source_class": "UNIVERSITY",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "notes": "Technical verification only; production use remains disabled pending rights clearance."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.conncoll.edu/news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "last_checked_at": "2026-12-06T02:29:59Z",
+          "last_success_at": "2026-12-06T02:29:59Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official dated HTML story links parsed, HTTP 200. Published calendar dates matched to individual news cards. Date-only when publisher presents a calendar date without a reliable time. Production polling is not authorized by this probe.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "positive-news",
+          "relevance_score": 85,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-CT",
+          "region_name": "Connecticut",
+          "municipality_name": "New London",
+          "center_postal_code": "06320",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.conncoll.edu/news/",
+          "confidence_level": "MEDIUM",
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://www.conncoll.edu/web-privacy-policy/",
+          "document_title": "Connecticut College web privacy policy",
+          "reviewed_at": "2026-12-06T02:29:59Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Public access/privacy policy is not a commercial content reuse license.",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.conncoll.edu/news/",
+          "checked_at": "2026-12-06T02:29:59Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.conncoll.edu/news/",
+          "notes": "Official dated HTML story links parsed, HTTP 200. Published calendar dates matched to individual news cards. Date-only when publisher presents a calendar date without a reliable time."
+        },
+        {
+          "endpoint_url": "https://www.conncoll.edu/news/",
+          "checked_at": "2026-12-06T02:29:59Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.conncoll.edu/news/",
+          "notes": "Official dated HTML story links parsed, HTTP 200. Published calendar dates matched to individual news cards. Date-only when publisher presents a calendar date without a reliable time.",
+          "newest_item_date": "2026-12-04",
+          "sample_item_count": 4
+        },
+        {
+          "endpoint_url": "https://www.conncoll.edu/news/",
+          "checked_at": "2026-12-06T02:29:59Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.conncoll.edu/news/",
+          "notes": "Reported article-date evidence only; no publication time invented.",
+          "newest_item_date": "2026-12-04",
+          "sample_item_count": 4
+        },
+        {
+          "checked_at": "2026-12-06T02:29:59Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.conncoll.edu/web-privacy-policy/",
+          "notes": "Public access/privacy policy is not a commercial content reuse license."
+        }
+      ],
+      "topics": [],
+      "as_of": "2026-12-06T02:30:05Z"
+    },
+    {
+      "source": {
+        "name": "New England Aquarium",
+        "publisher": "New England Aquarium",
+        "parent_organization": null,
+        "description": "Official aquarium research, marine conservation, science, and Boston news.",
+        "homepage_url": "https://www.neaq.org/news/",
+        "source_class": "NONPROFIT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "notes": "Technical verification only; production use remains disabled pending rights clearance."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.neaq.org/feed/",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Publisher-advertised RSS",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "last_checked_at": "2026-12-06T02:29:59Z",
+          "last_success_at": "2026-12-06T02:29:59Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official HTML advertises this RSS feed; XML parsed (10 dated-item records sampled). Production polling is not authorized by this probe.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "science",
+          "relevance_score": 85,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MA",
+          "region_name": "Massachusetts",
+          "municipality_name": "Boston",
+          "center_postal_code": "02110",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.neaq.org/news/",
+          "confidence_level": "MEDIUM",
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://www.neaq.org/visit/our-policies/",
+          "document_title": "New England Aquarium visitor policies",
+          "reviewed_at": "2026-12-06T02:29:59Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Visitor policies are not a news-feed license. Separate volunteer portal and whale image catalog have distinct terms and are excluded.",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.neaq.org/feed/",
+          "checked_at": "2026-12-06T02:29:59Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.neaq.org/feed/",
+          "notes": "Official HTML advertises this RSS feed; XML parsed (10 dated-item records sampled)."
+        },
+        {
+          "endpoint_url": "https://www.neaq.org/feed/",
+          "checked_at": "2026-12-06T02:29:59Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.neaq.org/feed/",
+          "notes": "Official HTML advertises this RSS feed; XML parsed (10 dated-item records sampled).",
+          "newest_item_date": "2026-12-04T13:44:13Z",
+          "sample_item_count": 10
+        },
+        {
+          "endpoint_url": "https://www.neaq.org/feed/",
+          "checked_at": "2026-12-06T02:29:59Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.neaq.org/feed/",
+          "notes": "Newest item date as published; academic or irregular publication is not assumed to be daily.",
+          "newest_item_date": "2026-12-04T13:44:13Z",
+          "sample_item_count": 10
+        },
+        {
+          "checked_at": "2026-12-06T02:29:59Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.neaq.org/visit/our-policies/",
+          "notes": "Visitor policies are not a news-feed license. Separate volunteer portal and whale image catalog have distinct terms and are excluded."
+        }
+      ],
+      "topics": [],
+      "as_of": "2026-12-06T02:30:05Z"
+    },
+    {
+      "source": {
+        "name": "SouthCoast Community Foundation",
+        "publisher": "SouthCoast Community Foundation",
+        "parent_organization": null,
+        "description": "Grant awards, community philanthropy and nonprofit announcements in southeastern Massachusetts.",
+        "homepage_url": "https://southcoastcf.org/",
+        "source_class": "NONPROFIT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "notes": "Technical verification only; production use remains disabled pending rights clearance."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://southcoastcf.org/feed/",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Publisher-advertised RSS",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "last_checked_at": "2026-12-06T02:30:01Z",
+          "last_success_at": "2026-12-06T02:30:01Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official HTML advertises this RSS feed; XML parsed (10 dated-item records sampled). Production polling is not authorized by this probe.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "positive-news",
+          "relevance_score": 85,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MA",
+          "region_name": "Massachusetts",
+          "municipality_name": null,
+          "center_postal_code": "02740",
+          "coverage_type": "COUNTY",
+          "geographic_evidence_url": "https://southcoastcf.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Bristol County is an evidenced focal area in the foundation’s South Coast service region; not a statewide general news source.",
+          "county_name": "Bristol"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://southcoastcf.org/learn/community-privacy-policies/",
+          "document_title": "SouthCoast Community Foundation policies",
+          "reviewed_at": "2026-12-06T02:30:01Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "No verified commercial feed reuse grant. Publisher robots differentiate GPTBot from the permitted technical probe; do not treat a feed test as AI permission.",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://southcoastcf.org/feed/",
+          "checked_at": "2026-12-06T02:30:01Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://southcoastcf.org/feed/",
+          "notes": "Official HTML advertises this RSS feed; XML parsed (10 dated-item records sampled)."
+        },
+        {
+          "endpoint_url": "https://southcoastcf.org/feed/",
+          "checked_at": "2026-12-06T02:30:01Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://southcoastcf.org/feed/",
+          "notes": "Official HTML advertises this RSS feed; XML parsed (10 dated-item records sampled).",
+          "newest_item_date": "2026-11-30T13:35:47Z",
+          "sample_item_count": 10
+        },
+        {
+          "endpoint_url": "https://southcoastcf.org/feed/",
+          "checked_at": "2026-12-06T02:30:01Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://southcoastcf.org/feed/",
+          "notes": "Newest item date as published; academic or irregular publication is not assumed to be daily.",
+          "newest_item_date": "2026-11-30T13:35:47Z",
+          "sample_item_count": 10
+        },
+        {
+          "checked_at": "2026-12-06T02:30:01Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://southcoastcf.org/learn/community-privacy-policies/",
+          "notes": "No verified commercial feed reuse grant. Publisher robots differentiate GPTBot from the permitted technical probe; do not treat a feed test as AI permission."
+        }
+      ],
+      "topics": [],
+      "as_of": "2026-12-06T02:30:05Z"
+    },
+    {
+      "source": {
+        "name": "CommonWealth Beacon",
+        "publisher": "CommonWealth Beacon",
+        "parent_organization": "MassINC",
+        "description": "Independent nonprofit coverage of public policy and civic life across Massachusetts.",
+        "homepage_url": "https://commonwealthbeacon.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "notes": "Technical verification only; production use remains disabled pending rights clearance."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://commonwealthbeacon.org/feed/",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Publisher-advertised RSS",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "last_checked_at": "2026-12-06T02:30:01Z",
+          "last_success_at": "2026-12-06T02:30:01Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official HTML advertises this RSS feed; XML parsed (10 dated-item records sampled). Production polling is not authorized by this probe.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "politics",
+          "relevance_score": 85,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MA",
+          "region_name": "Massachusetts",
+          "municipality_name": null,
+          "center_postal_code": null,
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://commonwealthbeacon.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://commonwealthbeacon.org/about/policies/",
+          "document_title": "CommonWealth Beacon republication policies",
+          "reviewed_at": "2026-12-06T02:30:01Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "CC BY-ND 4.0 covers eligible whole-story republication subject to byline/link/canonical/tool rules; excludes partner material and substantive edits. It does not clear automated AI audio or derivative summaries.",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "YES",
+          "license_name": "CC BY-ND 4.0 (limited republication pathway)",
+          "attribution_text": "For compliant whole-story republication: credit the author and CommonWealth Beacon, link the original and use required canonical markup and story links."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://commonwealthbeacon.org/feed/",
+          "checked_at": "2026-12-06T02:30:01Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://commonwealthbeacon.org/feed/",
+          "notes": "Official HTML advertises this RSS feed; XML parsed (10 dated-item records sampled)."
+        },
+        {
+          "endpoint_url": "https://commonwealthbeacon.org/feed/",
+          "checked_at": "2026-12-06T02:30:01Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://commonwealthbeacon.org/feed/",
+          "notes": "Official HTML advertises this RSS feed; XML parsed (10 dated-item records sampled).",
+          "newest_item_date": "2026-12-05T13:26:21Z",
+          "sample_item_count": 10
+        },
+        {
+          "endpoint_url": "https://commonwealthbeacon.org/feed/",
+          "checked_at": "2026-12-06T02:30:01Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://commonwealthbeacon.org/feed/",
+          "notes": "Newest item date as published; academic or irregular publication is not assumed to be daily.",
+          "newest_item_date": "2026-12-05T13:26:21Z",
+          "sample_item_count": 10
+        },
+        {
+          "checked_at": "2026-12-06T02:30:01Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://commonwealthbeacon.org/about/policies/",
+          "notes": "CC BY-ND 4.0 covers eligible whole-story republication subject to byline/link/canonical/tool rules; excludes partner material and substantive edits. It does not clear automated AI audio or derivative summaries."
+        }
+      ],
+      "topics": [],
+      "as_of": "2026-12-06T02:30:05Z"
+    },
+    {
+      "source": {
+        "name": "Newport This Week",
+        "publisher": "Newport This Week",
+        "parent_organization": null,
+        "description": "Local Newport County reporting, with core documented Newport and Middletown coverage.",
+        "homepage_url": "https://www.newportthisweek.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "notes": "Technical verification only; production use remains disabled pending rights clearance."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.newportthisweek.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "last_checked_at": "2026-12-06T02:30:04Z",
+          "last_success_at": "2026-12-06T02:30:04Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 28800,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official dated HTML story links parsed, HTTP 200. Date attached to story listings. Excludes site header date. Other undated cards not included in freshness sample. Mixed listing section; kept exact dated story evidence rather than an estimated count. Production polling is not authorized by this probe.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 85,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Newport",
+          "center_postal_code": "02840",
+          "coverage_type": "COUNTY",
+          "geographic_evidence_url": "https://www.newportthisweek.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Publisher coverage centers on Newport and Middletown; do not infer regular reporting in the entire county or assign arbitrary radius.",
+          "county_name": "Newport"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://www.newportthisweek.com/privacy-policy/",
+          "document_title": "Newport This Week privacy policy",
+          "reviewed_at": "2026-12-06T02:30:04Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Privacy is not a reuse grant; no documented commercial automated access, caching or AI audio rights.",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.newportthisweek.com/",
+          "checked_at": "2026-12-06T02:30:04Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.newportthisweek.com/",
+          "notes": "Official dated HTML story links parsed, HTTP 200. Date attached to story listings. Excludes site header date. Other undated cards not included in freshness sample. Mixed listing section; kept exact dated story evidence rather than an estimated count."
+        },
+        {
+          "endpoint_url": "https://www.newportthisweek.com/",
+          "checked_at": "2026-12-06T02:30:04Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.newportthisweek.com/",
+          "notes": "Official dated HTML story links parsed, HTTP 200. Date attached to story listings. Excludes site header date. Other undated cards not included in freshness sample. Mixed listing section; kept exact dated story evidence rather than an estimated count.",
+          "newest_item_date": "2026-11-30"
+        },
+        {
+          "endpoint_url": "https://www.newportthisweek.com/",
+          "checked_at": "2026-12-06T02:30:04Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.newportthisweek.com/",
+          "notes": "Reported article-date evidence only; no publication time invented.",
+          "newest_item_date": "2026-11-30"
+        },
+        {
+          "checked_at": "2026-12-06T02:30:04Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.newportthisweek.com/privacy-policy/",
+          "notes": "Privacy is not a reuse grant; no documented commercial automated access, caching or AI audio rights."
+        }
+      ],
+      "topics": [],
+      "as_of": "2026-12-06T02:30:05Z"
+    },
+    {
+      "source": {
+        "name": "Jamestown Press",
+        "publisher": "Jamestown Press",
+        "parent_organization": null,
+        "description": "Local news and community reporting for Jamestown, Rhode Island.",
+        "homepage_url": "https://www.jamestownpress.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "notes": "Technical verification only; production use remains disabled pending rights clearance."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.jamestownpress.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "last_checked_at": "2026-12-06T02:30:05Z",
+          "last_success_at": "2026-12-06T02:30:05Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "publication_timezone": "America/New_York",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official dated HTML story links parsed, HTTP 200. Date attached to front-page story listings. Excludes site header and event dates. Mixed listing section; kept exact dated story evidence rather than an estimated count. Production polling is not authorized by this probe.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 85,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "municipality_name": "Jamestown",
+          "center_postal_code": "02835",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.jamestownpress.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Institution or publication coverage only; a campus ZIP is not an editorial radius, and geographic ranking must not treat campus news as general coverage."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://www.jamestownpress.com/privacy-policy/",
+          "document_title": "Jamestown Press privacy policy",
+          "reviewed_at": "2026-12-06T02:30:05Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "No verified licensing for scraping, temporary articles, AI or commercial audio. No publisher-announced modern feed found; public HTML listing test is technical only.",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.jamestownpress.com/",
+          "checked_at": "2026-12-06T02:30:05Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.jamestownpress.com/",
+          "notes": "Official dated HTML story links parsed, HTTP 200. Date attached to front-page story listings. Excludes site header and event dates. Mixed listing section; kept exact dated story evidence rather than an estimated count."
+        },
+        {
+          "endpoint_url": "https://www.jamestownpress.com/",
+          "checked_at": "2026-12-06T02:30:05Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.jamestownpress.com/",
+          "notes": "Official dated HTML story links parsed, HTTP 200. Date attached to front-page story listings. Excludes site header and event dates. Mixed listing section; kept exact dated story evidence rather than an estimated count.",
+          "newest_item_date": "2026-12-03"
+        },
+        {
+          "endpoint_url": "https://www.jamestownpress.com/",
+          "checked_at": "2026-12-06T02:30:05Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "http_status": 200,
+          "evidence_url": "https://www.jamestownpress.com/",
+          "notes": "Reported article-date evidence only; no publication time invented.",
+          "newest_item_date": "2026-12-03"
+        },
+        {
+          "checked_at": "2026-12-06T02:30:05Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.jamestownpress.com/privacy-policy/",
+          "notes": "No verified licensing for scraping, temporary articles, AI or commercial audio. No publisher-announced modern feed found; public HTML listing test is technical only."
+        }
+      ],
+      "topics": [],
+      "as_of": "2026-12-06T02:30:05Z"
+    }
+  ]
+}

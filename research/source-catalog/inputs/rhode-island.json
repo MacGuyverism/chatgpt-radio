@@ -2344,26 +2344,29 @@
         "language_code": "en-US",
         "coverage_level": "LOCAL",
         "licensing_status": "REVIEW_REQUIRED",
-        "verification_status": "PENDING",
-        "notes": "Official publishing authority only; not a second independent news outlet for geographic diversity. Production remains disabled pending rights review."
+        "verification_status": "VERIFIED",
+        "notes": "Official publishing authority only; not a second independent news outlet for geographic diversity. Production remains disabled pending rights review.",
+        "last_verified_at": "2026-12-06T02:30:28Z",
+        "slug": "city-of-newport",
+        "created_at": "2026-12-06T00:59:34Z"
       },
       "endpoints": [
         {
           "endpoint_url": "https://www.newportri.gov/news",
           "endpoint_type": "HTML",
-          "endpoint_name": "City News",
+          "endpoint_name": "Publisher news or public notices listing",
           "authentication_required": false,
           "authentication_type": "NONE",
           "refresh_interval_seconds": 7200,
           "retention_period_seconds": 604800,
           "publication_frequency": "IRREGULAR",
           "publication_timezone": "America/New_York",
-          "last_success_at": "2026-12-06T00:59:34Z",
-          "last_checked_at": "2026-12-06T00:59:34Z",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
           "last_http_status": 200,
           "full_content_available": null,
-          "extraction_notes": "2 distinct usable item links found. Refresh/retention are provisional only; do not use until rights review.",
-          "verification_status": "PENDING"
+          "extraction_notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time. The municipal listing formats newer article links as Read more; date is the visible post-date. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
         }
       ],
       "categories": [
@@ -2392,7 +2395,21 @@
           "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
         }
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "evidence_url": "https://www.newportri.gov/privacy-statement",
+          "document_title": "City of Newport Privacy Statement",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:28Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "This notice asserts copyright in related web pages including content and imagery. No public grant for temporary copying or AI radio use documented."
+        }
+      ],
       "checks": [
         {
           "checked_at": "2026-12-06T00:59:34Z",
@@ -2465,6 +2482,119 @@
           "result": "INCONCLUSIVE",
           "evidence_url": "https://www.ri.gov/towns/view/newport/",
           "notes": "Municipal directory identifies operator but grants no commercial or AI license."
+        },
+        {
+          "checked_at": "2026-12-06T00:59:34Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.newportri.gov/news",
+          "endpoint_url": "https://www.newportri.gov/news",
+          "http_status": 200,
+          "error_description": null
+        },
+        {
+          "checked_at": "2026-12-06T00:59:34Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.newportri.gov/news",
+          "endpoint_url": "https://www.newportri.gov/news",
+          "http_status": 200,
+          "sample_item_count": 2,
+          "error_description": null
+        },
+        {
+          "checked_at": "2026-12-06T00:59:34Z",
+          "check_type": "FRESHNESS",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.newportri.gov/news",
+          "endpoint_url": "https://www.newportri.gov/news",
+          "sample_item_count": 2,
+          "newest_item_date": null,
+          "notes": "Publication freshness cannot be certified."
+        },
+        {
+          "checked_at": "2026-12-06T00:59:34Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.newportri.gov/news",
+          "endpoint_url": "https://www.newportri.gov/news",
+          "http_status": 200,
+          "error_description": null
+        },
+        {
+          "checked_at": "2026-12-06T00:59:34Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.newportri.gov/news",
+          "endpoint_url": "https://www.newportri.gov/news",
+          "http_status": 200,
+          "sample_item_count": 2,
+          "error_description": null
+        },
+        {
+          "checked_at": "2026-12-06T00:59:34Z",
+          "check_type": "FRESHNESS",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.newportri.gov/news",
+          "endpoint_url": "https://www.newportri.gov/news",
+          "sample_item_count": 2,
+          "newest_item_date": null,
+          "notes": "Publication freshness cannot be certified."
+        },
+        {
+          "checked_at": "2026-12-06T00:59:34Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.ri.gov/towns/view/newport/",
+          "notes": "State municipal directory establishes jurisdiction. ZIP, where present, is the municipal seat used as a mapping hint only."
+        },
+        {
+          "checked_at": "2026-12-06T00:59:34Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.ri.gov/towns/view/newport/",
+          "notes": "Municipal directory identifies operator but grants no commercial or AI license."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.newportri.gov/news",
+          "endpoint_url": "https://www.newportri.gov/news",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.newportri.gov/news",
+          "endpoint_url": "https://www.newportri.gov/news",
+          "http_status": 200,
+          "sample_item_count": 12,
+          "notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time. The municipal listing formats newer article links as Read more; date is the visible post-date."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.newportri.gov/news",
+          "endpoint_url": "https://www.newportri.gov/news",
+          "newest_item_date": "2026-11-27T05:00:00Z",
+          "sample_item_count": 12
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.ri.gov/towns/view/newport/"
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.newportri.gov/privacy-statement",
+          "notes": "This notice asserts copyright in related web pages including content and imagery. No public grant for temporary copying or AI radio use documented."
         }
       ],
       "topics": [
@@ -2472,7 +2602,8 @@
           "topic": "municipal government",
           "relevance_score": 100
         }
-      ]
+      ],
+      "as_of": "2026-12-06T02:30:28Z"
     },
     {
       "source": {
@@ -3490,14 +3621,17 @@
         "publisher": "Town of South Kingstown",
         "parent_organization": null,
         "description": "Official town notices, municipal information, and publicly posted news for South Kingstown, Rhode Island.",
-        "homepage_url": "https://www.southkingstownri.com/",
+        "homepage_url": "https://www.southkingstownri.gov/",
         "source_class": "GOVERNMENT",
         "country_code": "US",
         "language_code": "en-US",
         "coverage_level": "LOCAL",
         "licensing_status": "REVIEW_REQUIRED",
-        "verification_status": "PENDING",
-        "notes": "Official publishing authority only; not a second independent news outlet for geographic diversity. Production remains disabled pending rights review."
+        "verification_status": "VERIFIED",
+        "notes": "Official publishing authority only; not a second independent news outlet for geographic diversity. Production remains disabled pending rights review.",
+        "last_verified_at": "2026-12-06T02:30:28Z",
+        "slug": "town-of-south-kingstown",
+        "created_at": "2026-12-06T00:59:34Z"
       },
       "endpoints": [
         {
@@ -3514,6 +3648,22 @@
           "full_content_available": null,
           "extraction_notes": "No verified publication items from this response. robots.txt not verifiable (HTTP 301); endpoint not tested Refresh/retention are provisional only; do not use until rights review.",
           "verification_status": "PENDING"
+        },
+        {
+          "endpoint_url": "https://www.southkingstownri.gov/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news or public notices listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "extraction_notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
         }
       ],
       "categories": [
@@ -3542,7 +3692,21 @@
           "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
         }
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "evidence_url": "https://www.southkingstownri.gov/site/copyright",
+          "document_title": "Town of South Kingstown Copyright Notices",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:28Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Copyright notice reserves site content rights; no public license for the automated commercial workflow documented."
+        }
+      ],
       "checks": [
         {
           "checked_at": "2026-12-06T00:59:34Z",
@@ -3566,6 +3730,70 @@
           "result": "INCONCLUSIVE",
           "evidence_url": "https://www.ri.gov/towns/view/south_kingstown/",
           "notes": "Municipal directory identifies operator but grants no commercial or AI license."
+        },
+        {
+          "checked_at": "2026-12-06T00:59:34Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.southkingstownri.com/",
+          "endpoint_url": "https://www.southkingstownri.com/",
+          "http_status": null,
+          "error_description": "robots.txt not verifiable (HTTP 301); endpoint not tested"
+        },
+        {
+          "checked_at": "2026-12-06T00:59:34Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.ri.gov/towns/view/south_kingstown/",
+          "notes": "State municipal directory establishes jurisdiction. ZIP, where present, is the municipal seat used as a mapping hint only."
+        },
+        {
+          "checked_at": "2026-12-06T00:59:34Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.ri.gov/towns/view/south_kingstown/",
+          "notes": "Municipal directory identifies operator but grants no commercial or AI license."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.southkingstownri.gov/",
+          "endpoint_url": "https://www.southkingstownri.gov/",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.southkingstownri.gov/",
+          "endpoint_url": "https://www.southkingstownri.gov/",
+          "http_status": 200,
+          "sample_item_count": 9,
+          "notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.southkingstownri.gov/",
+          "endpoint_url": "https://www.southkingstownri.gov/",
+          "newest_item_date": "2026-12-05T05:00:00Z",
+          "sample_item_count": 9
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.ri.gov/towns/view/south_kingstown/"
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.southkingstownri.gov/site/copyright",
+          "notes": "Copyright notice reserves site content rights; no public license for the automated commercial workflow documented."
         }
       ],
       "topics": [
@@ -3573,7 +3801,8 @@
           "topic": "municipal government",
           "relevance_score": 100
         }
-      ]
+      ],
+      "as_of": "2026-12-06T02:30:28Z"
     },
     {
       "source": {
@@ -4331,14 +4560,17 @@
         "publisher": "City of Woonsocket",
         "parent_organization": null,
         "description": "Official city notices, municipal information, and publicly posted news for Woonsocket, Rhode Island.",
-        "homepage_url": "https://www.woonsocketri.org/",
+        "homepage_url": "https://www.woonsocketri.gov/",
         "source_class": "GOVERNMENT",
         "country_code": "US",
         "language_code": "en-US",
         "coverage_level": "LOCAL",
         "licensing_status": "REVIEW_REQUIRED",
-        "verification_status": "PENDING",
-        "notes": "Official publishing authority only; not a second independent news outlet for geographic diversity. Production remains disabled pending rights review."
+        "verification_status": "VERIFIED",
+        "notes": "Official publishing authority only; not a second independent news outlet for geographic diversity. Production remains disabled pending rights review.",
+        "last_verified_at": "2026-12-06T02:30:28Z",
+        "slug": "city-of-woonsocket",
+        "created_at": "2026-12-06T00:59:34Z"
       },
       "endpoints": [
         {
@@ -4357,6 +4589,22 @@
           "full_content_available": null,
           "extraction_notes": "No verified publication items from this response. automated access challenge; stop Refresh/retention are provisional only; do not use until rights review.",
           "verification_status": "PENDING"
+        },
+        {
+          "endpoint_url": "https://www.woonsocketri.gov/m/newsflash?cat=6,1",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news or public notices listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "extraction_notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
         }
       ],
       "categories": [
@@ -4385,7 +4633,21 @@
           "notes": "Jurisdiction boundary is coverage. No radial editorial coverage claimed for this official municipal source."
         }
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "evidence_url": "https://www.woonsocketri.gov/copyright",
+          "document_title": "City of Woonsocket Copyright Notices",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:28Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Copyright notice reserves site content rights; no public license for the automated commercial workflow documented."
+        }
+      ],
       "checks": [
         {
           "checked_at": "2026-12-06T00:59:34Z",
@@ -4409,6 +4671,70 @@
           "result": "INCONCLUSIVE",
           "evidence_url": "https://www.ri.gov/towns/view/woonsocket/",
           "notes": "Municipal directory identifies operator but grants no commercial or AI license."
+        },
+        {
+          "checked_at": "2026-12-06T00:59:34Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "FAILED",
+          "evidence_url": "https://www.woonsocketri.org/",
+          "endpoint_url": "https://www.woonsocketri.org/",
+          "http_status": 403,
+          "error_description": "automated access challenge; stop"
+        },
+        {
+          "checked_at": "2026-12-06T00:59:34Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.ri.gov/towns/view/woonsocket/",
+          "notes": "State municipal directory establishes jurisdiction. ZIP, where present, is the municipal seat used as a mapping hint only."
+        },
+        {
+          "checked_at": "2026-12-06T00:59:34Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.ri.gov/towns/view/woonsocket/",
+          "notes": "Municipal directory identifies operator but grants no commercial or AI license."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.woonsocketri.gov/m/newsflash?cat=6,1",
+          "endpoint_url": "https://www.woonsocketri.gov/m/newsflash?cat=6,1",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.woonsocketri.gov/m/newsflash?cat=6,1",
+          "endpoint_url": "https://www.woonsocketri.gov/m/newsflash?cat=6,1",
+          "http_status": 200,
+          "sample_item_count": 7,
+          "notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.woonsocketri.gov/m/newsflash?cat=6,1",
+          "endpoint_url": "https://www.woonsocketri.gov/m/newsflash?cat=6,1",
+          "newest_item_date": "2026-10-22T04:00:00Z",
+          "sample_item_count": 7
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.ri.gov/towns/view/woonsocket/"
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.woonsocketri.gov/copyright",
+          "notes": "Copyright notice reserves site content rights; no public license for the automated commercial workflow documented."
         }
       ],
       "topics": [
@@ -4416,7 +4742,8 @@
           "topic": "municipal government",
           "relevance_score": 100
         }
-      ]
+      ],
+      "as_of": "2026-12-06T02:30:28Z"
     },
     {
       "source": {

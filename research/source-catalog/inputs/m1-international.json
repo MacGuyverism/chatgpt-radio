@@ -1,0 +1,1545 @@
+{
+  "as_of": "2026-12-06T02:29:19Z",
+  "research_area": "Canada, United Kingdom and Australia official primary feeds",
+  "priority": 3,
+  "next_action": "Verify Department-specific and endpoint conditions, add field-specific license exclusions and audit sparse regional and non-English coverage.",
+  "records": [
+    {
+      "source": {
+        "name": "Canadian Food Inspection Agency",
+        "publisher": "Canadian Food Inspection Agency",
+        "homepage_url": "https://inspection.canada.ca/en",
+        "description": "Food, animal and plant safety news releases. This is not CFIA’s former food-recall feed.",
+        "source_class": "GOVERNMENT",
+        "country_code": "CA",
+        "language_code": "en-CA",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Food+Inspection+Agency&dept=foodinspectionagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "endpoint_name": "Food, animal and plant safety news releases. This is not CFIA’s former food-recall feed",
+          "endpoint_type": "ATOM",
+          "documentation_url": "https://inspection.canada.ca/en/about-cfia/media-relations/web-feeds?wbdisable=false",
+          "last_checked_at": "2026-12-06T02:28:56Z",
+          "last_success_at": "2026-12-06T02:28:56Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "verification_status": "VERIFIED",
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/Toronto",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official syndication is documented, but common Crown terms require permission for commercial reproduction and no endpoint-specific open licence was found. Do not assume blanket Crown clearance."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "health-medicine",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "international-news",
+          "relevance_score": 75
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "CA",
+          "region_code": null,
+          "region_name": null,
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://inspection.canada.ca/en/about-cfia/media-relations/web-feeds?wbdisable=false",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Food+Inspection+Agency&dept=foodinspectionagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "evidence_url": "https://www.canada.ca/en/transparency/terms.html?lang=en",
+          "document_title": "Government of Canada Terms and Conditions",
+          "license_name": null,
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T02:28:56Z",
+          "review_notes": "Official syndication is documented, but common Crown terms require permission for commercial reproduction and no endpoint-specific open licence was found. Do not assume blanket Crown clearance.",
+          "attribution_text": null,
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Food+Inspection+Agency&dept=foodinspectionagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "http_status": 200,
+          "evidence_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Food+Inspection+Agency&dept=foodinspectionagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate"
+        },
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Food+Inspection+Agency&dept=foodinspectionagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "http_status": 200,
+          "sample_item_count": 50,
+          "newest_item_date": "2026-10-23T15:25:19Z",
+          "evidence_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Food+Inspection+Agency&dept=foodinspectionagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "notes": "Parsed metadata for a bounded official feed/API response; no personal data or article bodies retained."
+        },
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Food+Inspection+Agency&dept=foodinspectionagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "evidence_url": "https://www.canada.ca/en/transparency/terms.html?lang=en",
+          "notes": "Official syndication is documented, but common Crown terms require permission for commercial reproduction and no endpoint-specific open licence was found. Do not assume blanket Crown clearance."
+        },
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Food+Inspection+Agency&dept=foodinspectionagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "check_type": "FRESHNESS",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "newest_item_date": "2026-10-23T15:25:19Z",
+          "evidence_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Food+Inspection+Agency&dept=foodinspectionagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "notes": "Observed date in the bounded sample only; this is not a claim of future cadence."
+        }
+      ],
+      "as_of": "2026-12-06T02:29:19Z"
+    },
+    {
+      "source": {
+        "name": "Health Canada",
+        "publisher": "Health Canada",
+        "homepage_url": "https://www.canada.ca/en/health-canada.html",
+        "description": "Canadian consumer product recall publisher and hazard details.",
+        "source_class": "GOVERNMENT",
+        "country_code": "CA",
+        "language_code": "en-CA",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://recalls-rappels.canada.ca/en/feed/consumer-products-alerts-recalls",
+          "endpoint_name": "Canadian consumer product recall publisher and hazard details",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://recalls-rappels.canada.ca/en/rss-feeds",
+          "last_checked_at": "2026-12-06T02:28:56Z",
+          "last_success_at": "2026-12-06T02:28:56Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "verification_status": "VERIFIED",
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/Toronto",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Public RSS is documented; general Crown reproduction terms and possible supplier rights mean commercial AI/cache/audio is unconfirmed. Unzoned RSS dates recorded at date granularity."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "health-medicine",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "international-news",
+          "relevance_score": 75
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "CA",
+          "region_code": null,
+          "region_name": null,
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://recalls-rappels.canada.ca/en/rss-feeds",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://recalls-rappels.canada.ca/en/feed/consumer-products-alerts-recalls",
+          "evidence_url": "https://www.canada.ca/en/transparency/terms.html?lang=en",
+          "document_title": "Government of Canada Terms and Conditions",
+          "license_name": null,
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T02:28:56Z",
+          "review_notes": "Public RSS is documented; general Crown reproduction terms and possible supplier rights mean commercial AI/cache/audio is unconfirmed. Unzoned RSS dates recorded at date granularity.",
+          "attribution_text": null,
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://recalls-rappels.canada.ca/en/feed/consumer-products-alerts-recalls",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "http_status": 200,
+          "evidence_url": "https://recalls-rappels.canada.ca/en/feed/consumer-products-alerts-recalls"
+        },
+        {
+          "endpoint_url": "https://recalls-rappels.canada.ca/en/feed/consumer-products-alerts-recalls",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "http_status": 200,
+          "sample_item_count": 3,
+          "newest_item_date": "2026-12-04",
+          "evidence_url": "https://recalls-rappels.canada.ca/en/feed/consumer-products-alerts-recalls",
+          "notes": "Parsed metadata for a bounded official feed/API response; no personal data or article bodies retained."
+        },
+        {
+          "endpoint_url": "https://recalls-rappels.canada.ca/en/feed/consumer-products-alerts-recalls",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "evidence_url": "https://www.canada.ca/en/transparency/terms.html?lang=en",
+          "notes": "Public RSS is documented; general Crown reproduction terms and possible supplier rights mean commercial AI/cache/audio is unconfirmed. Unzoned RSS dates recorded at date granularity."
+        },
+        {
+          "endpoint_url": "https://recalls-rappels.canada.ca/en/feed/consumer-products-alerts-recalls",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "newest_item_date": "2026-12-04",
+          "evidence_url": "https://recalls-rappels.canada.ca/en/feed/consumer-products-alerts-recalls",
+          "notes": "Observed date in the bounded sample only; this is not a claim of future cadence."
+        }
+      ],
+      "as_of": "2026-12-06T02:29:19Z"
+    },
+    {
+      "source": {
+        "name": "Statistics Canada",
+        "publisher": "Statistics Canada",
+        "homepage_url": "https://www.statcan.gc.ca/en/start",
+        "description": "The Daily, Statistics Canada’s official all-subjects release bulletin.",
+        "source_class": "GOVERNMENT",
+        "country_code": "CA",
+        "language_code": "en-CA",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom",
+          "endpoint_name": "The Daily, Statistics Canada’s official all-subjects release bulletin",
+          "endpoint_type": "ATOM",
+          "documentation_url": "https://www.statcan.gc.ca/en/sc/rss",
+          "last_checked_at": "2026-12-06T02:28:56Z",
+          "last_success_at": "2026-12-06T02:28:56Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "verification_status": "VERIFIED",
+          "publication_frequency": "DAILY",
+          "publication_timezone": "America/Toronto",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 172800,
+          "extraction_notes": "Scope to Statistics Canada-owned/licensed non-confidential releases with appropriate source credit and indication of adaptation; exclude third-party content and verify item exceptions. Publisher documents automated Atom and business-day 08:30 Eastern release at https://www.statcan.gc.ca/o1/en/about.",
+          "publication_schedule": {
+            "local_time": "08:30",
+            "weekdays": "working days",
+            "timezone": "America/Toronto",
+            "evidence_url": "https://www.statcan.gc.ca/o1/en/about"
+          }
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "financial-markets",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "international-news",
+          "relevance_score": 75
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "CA",
+          "region_code": null,
+          "region_name": null,
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.statcan.gc.ca/en/sc/rss",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom",
+          "evidence_url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+          "document_title": "Statistics Canada Open Licence",
+          "license_name": "Statistics Canada Open Licence",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T02:28:56Z",
+          "review_notes": "Scope to Statistics Canada-owned/licensed non-confidential releases with appropriate source credit and indication of adaptation; exclude third-party content and verify item exceptions. Publisher documents automated Atom and business-day 08:30 Eastern release at https://www.statcan.gc.ca/o1/en/about.",
+          "attribution_text": "Source: Statistics Canada, [product name, reference date]. Indicate adaptation where applicable.",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "http_status": 200,
+          "evidence_url": "https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom"
+        },
+        {
+          "endpoint_url": "https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "http_status": 200,
+          "sample_item_count": 323,
+          "newest_item_date": "2026-12-04T13:30:00Z",
+          "evidence_url": "https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom",
+          "notes": "Parsed metadata for a bounded official feed/API response; no personal data or article bodies retained."
+        },
+        {
+          "endpoint_url": "https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "evidence_url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+          "notes": "Scope to Statistics Canada-owned/licensed non-confidential releases with appropriate source credit and indication of adaptation; exclude third-party content and verify item exceptions. Publisher documents automated Atom and business-day 08:30 Eastern release at https://www.statcan.gc.ca/o1/en/about."
+        },
+        {
+          "endpoint_url": "https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "newest_item_date": "2026-12-04T13:30:00Z",
+          "evidence_url": "https://www150.statcan.gc.ca/n1/rss/dai-quo/0-eng.atom",
+          "notes": "Observed date in the bounded sample only; this is not a claim of future cadence."
+        }
+      ],
+      "as_of": "2026-12-06T02:29:19Z"
+    },
+    {
+      "source": {
+        "name": "Bank of Canada",
+        "publisher": "Bank of Canada",
+        "homepage_url": "https://www.bankofcanada.ca/",
+        "description": "Bank-published daily indicative USD/CAD exchange rate averages through Valet.",
+        "source_class": "GOVERNMENT",
+        "country_code": "CA",
+        "language_code": "en-CA",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=3",
+          "endpoint_name": "Bank-published daily indicative USD/CAD exchange rate averages through Valet",
+          "endpoint_type": "REST_API",
+          "documentation_url": "https://www.bankofcanada.ca/valet/docs",
+          "last_checked_at": "2026-12-06T02:28:56Z",
+          "last_success_at": "2026-12-06T02:28:56Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "verification_status": "VERIFIED",
+          "publication_frequency": "DAILY",
+          "publication_timezone": "America/Toronto",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 172800,
+          "extraction_notes": "Credit Bank, flag modifications, exercise accuracy due diligence, avoid endorsement, do not bypass request limits, exclude marked third-party material and branding. If offered through a paid service, inform prospective buyers before sale or distribution that these data are available free from the Bank. Scope to Bank-published aggregate FX observations."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "financial-markets",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "international-news",
+          "relevance_score": 75
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "CA",
+          "region_code": null,
+          "region_name": null,
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.bankofcanada.ca/valet/docs",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=3",
+          "evidence_url": "https://www.bankofcanada.ca/terms/",
+          "document_title": "Bank of Canada Terms of Use, Disclosures and Disclaimers",
+          "license_name": "Bank of Canada conditional use, copy, distribute and transmit permission",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T02:28:56Z",
+          "review_notes": "Credit Bank, flag modifications, exercise accuracy due diligence, avoid endorsement, do not bypass request limits, exclude marked third-party material and branding. If offered through a paid service, inform prospective buyers before sale or distribution that these data are available free from the Bank. Scope to Bank-published aggregate FX observations. Dataset-specific permissions do not expressly resolve the AI analysis workflow; retain review until implementation and legal scope are settled.",
+          "attribution_text": "Bank of Canada; indicate changes and free Bank availability for paid service before sale/distribution.",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=3",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "http_status": 200,
+          "evidence_url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=3"
+        },
+        {
+          "endpoint_url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=3",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "http_status": 200,
+          "sample_item_count": 3,
+          "newest_item_date": "2026-12-04",
+          "evidence_url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=3",
+          "notes": "Parsed metadata for a bounded official feed/API response; no personal data or article bodies retained."
+        },
+        {
+          "endpoint_url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=3",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "evidence_url": "https://www.bankofcanada.ca/terms/",
+          "notes": "Credit Bank, flag modifications, exercise accuracy due diligence, avoid endorsement, do not bypass request limits, exclude marked third-party material and branding. If offered through a paid service, inform prospective buyers before sale or distribution that these data are available free from the Bank. Scope to Bank-published aggregate FX observations. Dataset-specific permissions do not expressly resolve the AI analysis workflow; retain review until implementation and legal scope are settled."
+        },
+        {
+          "endpoint_url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=3",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "newest_item_date": "2026-12-04",
+          "evidence_url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=3",
+          "notes": "Observed date in the bounded sample only; this is not a claim of future cadence."
+        }
+      ],
+      "as_of": "2026-12-06T02:29:19Z"
+    },
+    {
+      "source": {
+        "name": "UK Government Digital Service",
+        "publisher": "UK Government Digital Service",
+        "homepage_url": "https://www.gov.uk/",
+        "description": "Official UK bank holiday publication and structured dates by nation.",
+        "source_class": "GOVERNMENT",
+        "country_code": "GB",
+        "language_code": "en-GB",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.gov.uk/api/content/bank-holidays",
+          "endpoint_name": "Official UK bank holiday publication and structured dates by nation",
+          "endpoint_type": "REST_API",
+          "documentation_url": "https://content-api.publishing.service.gov.uk/get-started.html",
+          "last_checked_at": "2026-12-06T02:28:56Z",
+          "last_success_at": "2026-12-06T02:28:56Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "verification_status": "VERIFIED",
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "Europe/London",
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 604800,
+          "extraction_notes": "Use published factual holiday calendar in scope, acknowledge source and OGL, exclude third-party materials, logos and marks, and avoid implying official status. Dual documented examples checked; data are statutory scheduled dates, not a live news ticker."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "national-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "international-news",
+          "relevance_score": 75
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "GB",
+          "region_code": null,
+          "region_name": null,
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://content-api.publishing.service.gov.uk/get-started.html",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.gov.uk/api/content/bank-holidays",
+          "evidence_url": "https://www.gov.uk/help/reuse-govuk-content",
+          "document_title": "Reuse GOV.UK content",
+          "license_name": "Open Government Licence v3.0",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T02:28:56Z",
+          "review_notes": "Use published factual holiday calendar in scope, acknowledge source and OGL, exclude third-party materials, logos and marks, and avoid implying official status. Dual documented examples checked; data are statutory scheduled dates, not a live news ticker.",
+          "attribution_text": "Contains public sector information licensed under the Open Government Licence v3.0.",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.gov.uk/api/content/bank-holidays",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "http_status": 200,
+          "evidence_url": "https://www.gov.uk/api/content/bank-holidays"
+        },
+        {
+          "endpoint_url": "https://www.gov.uk/api/content/bank-holidays",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "http_status": 200,
+          "sample_item_count": 1,
+          "newest_item_date": "2025-08-11T08:26:37Z",
+          "evidence_url": "https://www.gov.uk/api/content/bank-holidays",
+          "notes": "Parsed metadata for a bounded official feed/API response; no personal data or article bodies retained."
+        },
+        {
+          "endpoint_url": "https://www.gov.uk/api/content/bank-holidays",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "evidence_url": "https://www.gov.uk/help/reuse-govuk-content",
+          "notes": "Use published factual holiday calendar in scope, acknowledge source and OGL, exclude third-party materials, logos and marks, and avoid implying official status. Dual documented examples checked; data are statutory scheduled dates, not a live news ticker."
+        },
+        {
+          "endpoint_url": "https://www.gov.uk/api/content/bank-holidays",
+          "check_type": "FRESHNESS",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "newest_item_date": "2025-08-11T08:26:37Z",
+          "evidence_url": "https://www.gov.uk/api/content/bank-holidays",
+          "notes": "Observed date in the bounded sample only; this is not a claim of future cadence."
+        }
+      ],
+      "as_of": "2026-12-06T02:29:19Z"
+    },
+    {
+      "source": {
+        "name": "Environment Agency (England)",
+        "publisher": "Environment Agency (England)",
+        "homepage_url": "https://www.gov.uk/government/organisations/environment-agency",
+        "description": "England Environment Agency real-time flood alerts and warnings.",
+        "source_class": "GOVERNMENT",
+        "country_code": "GB",
+        "language_code": "en-GB",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://environment.data.gov.uk/flood-monitoring/id/floods?_limit=5",
+          "endpoint_name": "England Environment Agency real-time flood alerts and warnings",
+          "endpoint_type": "REST_API",
+          "documentation_url": "https://environment.data.gov.uk/flood-monitoring/doc/reference",
+          "last_checked_at": "2026-12-06T02:28:56Z",
+          "last_success_at": "2026-12-06T02:28:56Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": true,
+          "verification_status": "VERIFIED",
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "Europe/London",
+          "refresh_interval_seconds": 900,
+          "retention_period_seconds": 3600,
+          "extraction_notes": "Explicit publisher OGL grant and no registration. Preserve warning meaning, original timestamp and official link, exclude third-party content, no implication of official forecast or endorsement; alerts are not sole emergency guidance. Feed is updated every 15 minutes."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "weather",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "international-news",
+          "relevance_score": 75
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "GB",
+          "region_code": "GB-ENG",
+          "region_name": "England",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://environment.data.gov.uk/flood-monitoring/doc/reference",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://environment.data.gov.uk/flood-monitoring/id/floods?_limit=5",
+          "evidence_url": "https://environment.data.gov.uk/flood-monitoring/doc/reference",
+          "document_title": "Environment Agency flood-monitoring API reference and licence",
+          "license_name": "Open Government Licence v3.0",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T02:28:56Z",
+          "review_notes": "Explicit publisher OGL grant and no registration. Preserve warning meaning, original timestamp and official link, exclude third-party content, no implication of official forecast or endorsement; alerts are not sole emergency guidance. Feed is updated every 15 minutes.",
+          "attribution_text": "This uses Environment Agency flood and river level data from the real-time data API (Beta).",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://environment.data.gov.uk/flood-monitoring/id/floods?_limit=5",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "http_status": 200,
+          "evidence_url": "https://environment.data.gov.uk/flood-monitoring/id/floods?_limit=5"
+        },
+        {
+          "endpoint_url": "https://environment.data.gov.uk/flood-monitoring/id/floods?_limit=5",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "http_status": 200,
+          "sample_item_count": 5,
+          "newest_item_date": "2026-12-05",
+          "evidence_url": "https://environment.data.gov.uk/flood-monitoring/id/floods?_limit=5",
+          "notes": "Parsed metadata for a bounded official feed/API response; no personal data or article bodies retained."
+        },
+        {
+          "endpoint_url": "https://environment.data.gov.uk/flood-monitoring/id/floods?_limit=5",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "evidence_url": "https://environment.data.gov.uk/flood-monitoring/doc/reference",
+          "notes": "Explicit publisher OGL grant and no registration. Preserve warning meaning, original timestamp and official link, exclude third-party content, no implication of official forecast or endorsement; alerts are not sole emergency guidance. Feed is updated every 15 minutes."
+        },
+        {
+          "endpoint_url": "https://environment.data.gov.uk/flood-monitoring/id/floods?_limit=5",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "newest_item_date": "2026-12-05",
+          "evidence_url": "https://environment.data.gov.uk/flood-monitoring/id/floods?_limit=5",
+          "notes": "Observed date in the bounded sample only; this is not a claim of future cadence."
+        }
+      ],
+      "as_of": "2026-12-06T02:29:19Z"
+    },
+    {
+      "source": {
+        "name": "UK Parliament",
+        "publisher": "UK Parliament",
+        "homepage_url": "https://www.parliament.uk/",
+        "description": "UK Parliament public member records from the Members API.",
+        "source_class": "GOVERNMENT",
+        "country_code": "GB",
+        "language_code": "en-GB",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://members-api.parliament.uk/api/Members/Search?House=1&IsCurrentMember=true&take=2",
+          "endpoint_name": "UK Parliament public member records from the Members API",
+          "endpoint_type": "REST_API",
+          "documentation_url": "https://members-api.parliament.uk/index.html",
+          "last_checked_at": "2026-12-06T02:28:56Z",
+          "last_success_at": "2026-12-06T02:28:56Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": true,
+          "verification_status": "VERIFIED",
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "Europe/London",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 86400,
+          "extraction_notes": "Only information in licence scope, verify dataset-specific terms, omit personal data, third-party content and imagery, credit source and avoid endorsement. Never infer point-in-time political changes from this query."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "politics",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "international-news",
+          "relevance_score": 75
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "GB",
+          "region_code": null,
+          "region_name": null,
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://members-api.parliament.uk/index.html",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://members-api.parliament.uk/api/Members/Search?House=1&IsCurrentMember=true&take=2",
+          "evidence_url": "https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/",
+          "document_title": "Open Parliament Licence",
+          "license_name": "Open Parliament Licence v3.0",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T02:28:56Z",
+          "review_notes": "Only information in licence scope, verify dataset-specific terms, omit personal data, third-party content and imagery, credit source and avoid endorsement. Never infer point-in-time political changes from this query. Dataset-specific permissions do not expressly resolve the AI analysis workflow; retain review until implementation and legal scope are settled.",
+          "attribution_text": "Contains Parliamentary information licensed under the Open Parliament Licence v3.0.",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://members-api.parliament.uk/api/Members/Search?House=1&IsCurrentMember=true&take=2",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "http_status": 200,
+          "evidence_url": "https://members-api.parliament.uk/api/Members/Search?House=1&IsCurrentMember=true&take=2"
+        },
+        {
+          "endpoint_url": "https://members-api.parliament.uk/api/Members/Search?House=1&IsCurrentMember=true&take=2",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "http_status": 200,
+          "sample_item_count": 2,
+          "newest_item_date": null,
+          "evidence_url": "https://members-api.parliament.uk/api/Members/Search?House=1&IsCurrentMember=true&take=2",
+          "notes": "Parsed metadata for a bounded official feed/API response; no personal data or article bodies retained."
+        },
+        {
+          "endpoint_url": "https://members-api.parliament.uk/api/Members/Search?House=1&IsCurrentMember=true&take=2",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T02:28:56Z",
+          "evidence_url": "https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/",
+          "notes": "Only information in licence scope, verify dataset-specific terms, omit personal data, third-party content and imagery, credit source and avoid endorsement. Never infer point-in-time political changes from this query. Dataset-specific permissions do not expressly resolve the AI analysis workflow; retain review until implementation and legal scope are settled."
+        }
+      ],
+      "as_of": "2026-12-06T02:29:19Z"
+    },
+    {
+      "source": {
+        "name": "NSW Rural Fire Service",
+        "publisher": "NSW Rural Fire Service",
+        "homepage_url": "https://www.rfs.nsw.gov.au/",
+        "description": "New South Wales public fire incidents and major update summaries, GeoJSON.",
+        "source_class": "GOVERNMENT",
+        "country_code": "AU",
+        "language_code": "en-AU",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.rfs.nsw.gov.au/feeds/majorIncidents.json",
+          "endpoint_name": "New South Wales public fire incidents and major update summaries, GeoJSON",
+          "endpoint_type": "JSON",
+          "documentation_url": "https://www.rfs.nsw.gov.au/news-and-media/stay-up-to-date/feeds",
+          "last_checked_at": "2026-12-06T02:28:59Z",
+          "last_success_at": "2026-12-06T02:28:59Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "verification_status": "VERIFIED",
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "Australia/Sydney",
+          "refresh_interval_seconds": 1800,
+          "retention_period_seconds": 3600,
+          "extraction_notes": "Official feed page supports redistribution and identifies CC BY with exceptions. Preserve dates and severity, link official current information, review warning republication guidance, retain notices, avoid third-party material or sole-source safety messaging. Documents 30-minute incident updates."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "weather",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "international-news",
+          "relevance_score": 75
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "AU",
+          "region_code": "AU-NSW",
+          "region_name": "New South Wales",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://www.rfs.nsw.gov.au/news-and-media/stay-up-to-date/feeds",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.rfs.nsw.gov.au/feeds/majorIncidents.json",
+          "evidence_url": "https://www.rfs.nsw.gov.au/news-and-media/stay-up-to-date/feeds",
+          "document_title": "NSW Rural Fire Service feed licence and developer guidance",
+          "license_name": "Creative Commons Attribution 4.0 International",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T02:28:59Z",
+          "review_notes": "Official feed page supports redistribution and identifies CC BY with exceptions. Preserve dates and severity, link official current information, review warning republication guidance, retain notices, avoid third-party material or sole-source safety messaging. Documents 30-minute incident updates.",
+          "attribution_text": "© State of New South Wales (NSW Rural Fire Service). For current information go to www.rfs.nsw.gov.au.",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.rfs.nsw.gov.au/feeds/majorIncidents.json",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:59Z",
+          "http_status": 200,
+          "evidence_url": "https://www.rfs.nsw.gov.au/feeds/majorIncidents.json"
+        },
+        {
+          "endpoint_url": "https://www.rfs.nsw.gov.au/feeds/majorIncidents.json",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:28:59Z",
+          "http_status": 200,
+          "sample_item_count": 34,
+          "newest_item_date": null,
+          "evidence_url": "https://www.rfs.nsw.gov.au/feeds/majorIncidents.json",
+          "notes": "Parsed metadata for a bounded official feed/API response; no personal data or article bodies retained."
+        },
+        {
+          "endpoint_url": "https://www.rfs.nsw.gov.au/feeds/majorIncidents.json",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "checked_at": "2026-12-06T02:28:59Z",
+          "evidence_url": "https://www.rfs.nsw.gov.au/news-and-media/stay-up-to-date/feeds",
+          "notes": "Official feed page supports redistribution and identifies CC BY with exceptions. Preserve dates and severity, link official current information, review warning republication guidance, retain notices, avoid third-party material or sole-source safety messaging. Documents 30-minute incident updates."
+        }
+      ],
+      "as_of": "2026-12-06T02:29:19Z"
+    },
+    {
+      "source": {
+        "name": "Reserve Bank of Australia",
+        "publisher": "Reserve Bank of Australia",
+        "homepage_url": "https://www.rba.gov.au/",
+        "description": "Official daily foreign exchange rates in RBA RSS.",
+        "source_class": "GOVERNMENT",
+        "country_code": "AU",
+        "language_code": "en-AU",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.rba.gov.au/rss/rss-cb-exchange-rates.xml",
+          "endpoint_name": "Official daily foreign exchange rates in RBA RSS",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.rba.gov.au/rss/",
+          "last_checked_at": "2026-12-06T02:29:19Z",
+          "last_success_at": "2026-12-06T02:29:19Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": true,
+          "verification_status": "VERIFIED",
+          "publication_frequency": "DAILY",
+          "publication_timezone": "Australia/Sydney",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 172800,
+          "extraction_notes": "Section 5 permits commercial public communication subject to proper credit, no endorsement, preservation of data accuracy, excluded third-party content, and telling customers the data are available free if charging for access. Scope to unaltered numerical rates and original context only, not images/press text.",
+          "publication_schedule": {
+            "weekdays": "business days; exclude public and bank holidays",
+            "timezone": "Australia/Sydney"
+          }
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "financial-markets",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "international-news",
+          "relevance_score": 75
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "AU",
+          "region_code": null,
+          "region_name": null,
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.rba.gov.au/rss/",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.rba.gov.au/rss/rss-cb-exchange-rates.xml",
+          "evidence_url": "https://www.rba.gov.au/copyright/",
+          "document_title": "Reserve Bank of Australia Copyright and Disclaimer Notice §5",
+          "license_name": "RBA Financial Data terms and conditions",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T02:29:19Z",
+          "review_notes": "Section 5 permits commercial public communication subject to proper credit, no endorsement, preservation of data accuracy, excluded third-party content, and telling customers the data are available free if charging for access. Scope to unaltered numerical rates and original context only, not images/press text. Dataset-specific permissions do not expressly resolve the AI analysis workflow; retain review until implementation and legal scope are settled.",
+          "attribution_text": "Reserve Bank of Australia; rates also available free on the RBA website.",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.rba.gov.au/rss/rss-cb-exchange-rates.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:29:19Z",
+          "http_status": 200,
+          "evidence_url": "https://www.rba.gov.au/rss/rss-cb-exchange-rates.xml"
+        },
+        {
+          "endpoint_url": "https://www.rba.gov.au/rss/rss-cb-exchange-rates.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:29:19Z",
+          "http_status": 200,
+          "sample_item_count": 21,
+          "newest_item_date": "2026-12-04T05:50:00Z",
+          "evidence_url": "https://www.rba.gov.au/rss/rss-cb-exchange-rates.xml",
+          "notes": "Parsed metadata for a bounded official feed/API response; no personal data or article bodies retained."
+        },
+        {
+          "endpoint_url": "https://www.rba.gov.au/rss/rss-cb-exchange-rates.xml",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T02:29:19Z",
+          "evidence_url": "https://www.rba.gov.au/copyright/",
+          "notes": "Section 5 permits commercial public communication subject to proper credit, no endorsement, preservation of data accuracy, excluded third-party content, and telling customers the data are available free if charging for access. Scope to unaltered numerical rates and original context only, not images/press text. Dataset-specific permissions do not expressly resolve the AI analysis workflow; retain review until implementation and legal scope are settled."
+        },
+        {
+          "endpoint_url": "https://www.rba.gov.au/rss/rss-cb-exchange-rates.xml",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:29:19Z",
+          "newest_item_date": "2026-12-04T05:50:00Z",
+          "evidence_url": "https://www.rba.gov.au/rss/rss-cb-exchange-rates.xml",
+          "notes": "Observed date in the bounded sample only; this is not a claim of future cadence."
+        }
+      ],
+      "as_of": "2026-12-06T02:29:19Z"
+    },
+    {
+      "source": {
+        "name": "Canadian Space Agency",
+        "publisher": "Canadian Space Agency",
+        "homepage_url": "https://www.asc-csa.gc.ca/eng/",
+        "description": "Official Canadian Space Agency news releases and event notices.",
+        "source_class": "GOVERNMENT",
+        "country_code": "CA",
+        "language_code": "en-CA",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Space+Agency&dept=spaceagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "endpoint_name": "Official Canadian Space Agency news releases and event notices",
+          "endpoint_type": "ATOM",
+          "documentation_url": "https://www.canada.ca/en/news/subscribe-emails.html",
+          "last_checked_at": "2026-12-06T02:29:17Z",
+          "last_success_at": "2026-12-06T02:29:17Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "verification_status": "VERIFIED",
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/Toronto",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official syndication does not establish commercial AI/cache/audio reuse of the Crown news text. Verify applicable notice per release and do not assume permission for images or third-party material."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "astronomy-space",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "international-news",
+          "relevance_score": 75
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "CA",
+          "region_code": null,
+          "region_name": null,
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.canada.ca/en/news/subscribe-emails.html",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Space+Agency&dept=spaceagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "evidence_url": "https://www.canada.ca/en/transparency/terms.html?lang=en",
+          "document_title": "Government of Canada Terms and Conditions",
+          "license_name": null,
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T02:29:17Z",
+          "review_notes": "Official syndication does not establish commercial AI/cache/audio reuse of the Crown news text. Verify applicable notice per release and do not assume permission for images or third-party material.",
+          "attribution_text": null,
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Space+Agency&dept=spaceagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:29:17Z",
+          "http_status": 200,
+          "evidence_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Space+Agency&dept=spaceagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate"
+        },
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Space+Agency&dept=spaceagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:29:17Z",
+          "http_status": 200,
+          "sample_item_count": 50,
+          "newest_item_date": "2026-12-02T18:36:27Z",
+          "evidence_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Space+Agency&dept=spaceagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "notes": "Parsed metadata for a bounded official feed/API response; no personal data or article bodies retained."
+        },
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Space+Agency&dept=spaceagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T02:29:17Z",
+          "evidence_url": "https://www.canada.ca/en/transparency/terms.html?lang=en",
+          "notes": "Official syndication does not establish commercial AI/cache/audio reuse of the Crown news text. Verify applicable notice per release and do not assume permission for images or third-party material."
+        },
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Space+Agency&dept=spaceagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:29:17Z",
+          "newest_item_date": "2026-12-02T18:36:27Z",
+          "evidence_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Space+Agency&dept=spaceagency&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "notes": "Observed date in the bounded sample only; this is not a claim of future cadence."
+        }
+      ],
+      "as_of": "2026-12-06T02:29:19Z"
+    },
+    {
+      "source": {
+        "name": "Competition Bureau Canada",
+        "publisher": "Competition Bureau Canada",
+        "homepage_url": "https://competition-bureau.canada.ca/en",
+        "description": "Official competition policy, enforcement and consumer protection announcements.",
+        "source_class": "GOVERNMENT",
+        "country_code": "CA",
+        "language_code": "en-CA",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Competition+Bureau+Canada&dept=competitionbureau&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "endpoint_name": "Official competition policy, enforcement and consumer protection announcements",
+          "endpoint_type": "ATOM",
+          "documentation_url": "https://www.canada.ca/en/news/subscribe-emails.html",
+          "last_checked_at": "2026-12-06T02:29:17Z",
+          "last_success_at": "2026-12-06T02:29:17Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "verification_status": "VERIFIED",
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/Toronto",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official syndication does not establish commercial AI/cache/audio reuse. Separate factual reporting from reproduction; no department-specific open release grant verified."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "business-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "international-news",
+          "relevance_score": 75
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "CA",
+          "region_code": null,
+          "region_name": null,
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.canada.ca/en/news/subscribe-emails.html",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Competition+Bureau+Canada&dept=competitionbureau&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "evidence_url": "https://www.canada.ca/en/transparency/terms.html?lang=en",
+          "document_title": "Government of Canada Terms and Conditions",
+          "license_name": null,
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T02:29:17Z",
+          "review_notes": "Official syndication does not establish commercial AI/cache/audio reuse. Separate factual reporting from reproduction; no department-specific open release grant verified.",
+          "attribution_text": null,
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Competition+Bureau+Canada&dept=competitionbureau&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:29:17Z",
+          "http_status": 200,
+          "evidence_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Competition+Bureau+Canada&dept=competitionbureau&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate"
+        },
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Competition+Bureau+Canada&dept=competitionbureau&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:29:17Z",
+          "http_status": 200,
+          "sample_item_count": 50,
+          "newest_item_date": "2026-12-04T16:32:16Z",
+          "evidence_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Competition+Bureau+Canada&dept=competitionbureau&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "notes": "Parsed metadata for a bounded official feed/API response; no personal data or article bodies retained."
+        },
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Competition+Bureau+Canada&dept=competitionbureau&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T02:29:17Z",
+          "evidence_url": "https://www.canada.ca/en/transparency/terms.html?lang=en",
+          "notes": "Official syndication does not establish commercial AI/cache/audio reuse. Separate factual reporting from reproduction; no department-specific open release grant verified."
+        },
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Competition+Bureau+Canada&dept=competitionbureau&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:29:17Z",
+          "newest_item_date": "2026-12-04T16:32:16Z",
+          "evidence_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Competition+Bureau+Canada&dept=competitionbureau&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "notes": "Observed date in the bounded sample only; this is not a claim of future cadence."
+        }
+      ],
+      "as_of": "2026-12-06T02:29:19Z"
+    },
+    {
+      "source": {
+        "name": "Department of Finance Canada",
+        "publisher": "Department of Finance Canada",
+        "homepage_url": "https://www.canada.ca/en/department-finance.html",
+        "description": "Official finance policy, speeches, and economic announcements.",
+        "source_class": "GOVERNMENT",
+        "country_code": "CA",
+        "language_code": "en-CA",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Department+of+Finance+Canada&dept=departmentfinance&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "endpoint_name": "Official finance policy, speeches, and economic announcements",
+          "endpoint_type": "ATOM",
+          "documentation_url": "https://www.canada.ca/en/news/subscribe-emails.html",
+          "last_checked_at": "2026-12-06T02:29:17Z",
+          "last_success_at": "2026-12-06T02:29:17Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "verification_status": "VERIFIED",
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/Toronto",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Department terms require clearance for commercial Crown reproduction; RSS is not a commercial reuse grant. Exclude verbatim broadcast or audio from this workflow pending a route for permitted source use."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "financial-markets",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "international-news",
+          "relevance_score": 75
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "CA",
+          "region_code": null,
+          "region_name": null,
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.canada.ca/en/news/subscribe-emails.html",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Department+of+Finance+Canada&dept=departmentfinance&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "evidence_url": "https://www.canada.ca/en/department-finance/corporate/terms-conditions.html",
+          "document_title": "Department of Finance Canada Terms and Conditions",
+          "license_name": null,
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T02:29:17Z",
+          "review_notes": "Department terms require clearance for commercial Crown reproduction; RSS is not a commercial reuse grant. Exclude verbatim broadcast or audio from this workflow pending a route for permitted source use.",
+          "attribution_text": null,
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Department+of+Finance+Canada&dept=departmentfinance&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:29:17Z",
+          "http_status": 200,
+          "evidence_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Department+of+Finance+Canada&dept=departmentfinance&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate"
+        },
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Department+of+Finance+Canada&dept=departmentfinance&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:29:17Z",
+          "http_status": 200,
+          "sample_item_count": 50,
+          "newest_item_date": "2026-12-01T20:30:11Z",
+          "evidence_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Department+of+Finance+Canada&dept=departmentfinance&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "notes": "Parsed metadata for a bounded official feed/API response; no personal data or article bodies retained."
+        },
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Department+of+Finance+Canada&dept=departmentfinance&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T02:29:17Z",
+          "evidence_url": "https://www.canada.ca/en/department-finance/corporate/terms-conditions.html",
+          "notes": "Department terms require clearance for commercial Crown reproduction; RSS is not a commercial reuse grant. Exclude verbatim broadcast or audio from this workflow pending a route for permitted source use."
+        },
+        {
+          "endpoint_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Department+of+Finance+Canada&dept=departmentfinance&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:29:17Z",
+          "newest_item_date": "2026-12-01T20:30:11Z",
+          "evidence_url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Department+of+Finance+Canada&dept=departmentfinance&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+          "notes": "Observed date in the bounded sample only; this is not a claim of future cadence."
+        }
+      ],
+      "as_of": "2026-12-06T02:29:19Z"
+    },
+    {
+      "source": {
+        "name": "Transport Canada",
+        "publisher": "Transport Canada",
+        "homepage_url": "https://tc.canada.ca/en",
+        "description": "Official vehicle and equipment recall bulletin.",
+        "source_class": "GOVERNMENT",
+        "country_code": "CA",
+        "language_code": "en-CA",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://wwwapps.tc.gc.ca/saf-sec-sur/7/vrdb-bdrv/search-recherche/rss.aspx?lang=eng",
+          "endpoint_name": "Official vehicle and equipment recall bulletin",
+          "endpoint_type": "ATOM",
+          "documentation_url": "https://recalls-rappels.canada.ca/en/rss-feeds",
+          "last_checked_at": "2026-12-06T02:29:17Z",
+          "last_success_at": "2026-12-06T02:29:17Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": true,
+          "verification_status": "VERIFIED",
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/Toronto",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Recall bulletin is machine-accessible; commercial Crown reproduction and third-party material are not cleared. Approximate timing is the feed’s update, not the underlying recall event."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "national-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "international-news",
+          "relevance_score": 75
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "CA",
+          "region_code": null,
+          "region_name": null,
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://recalls-rappels.canada.ca/en/rss-feeds",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://wwwapps.tc.gc.ca/saf-sec-sur/7/vrdb-bdrv/search-recherche/rss.aspx?lang=eng",
+          "evidence_url": "https://www.canada.ca/en/transparency/terms.html?lang=en",
+          "document_title": "Government of Canada Terms and Conditions",
+          "license_name": null,
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T02:29:17Z",
+          "review_notes": "Recall bulletin is machine-accessible; commercial Crown reproduction and third-party material are not cleared. Approximate timing is the feed’s update, not the underlying recall event.",
+          "attribution_text": null,
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://wwwapps.tc.gc.ca/saf-sec-sur/7/vrdb-bdrv/search-recherche/rss.aspx?lang=eng",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:29:17Z",
+          "http_status": 200,
+          "evidence_url": "https://wwwapps.tc.gc.ca/saf-sec-sur/7/vrdb-bdrv/search-recherche/rss.aspx?lang=eng"
+        },
+        {
+          "endpoint_url": "https://wwwapps.tc.gc.ca/saf-sec-sur/7/vrdb-bdrv/search-recherche/rss.aspx?lang=eng",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:29:17Z",
+          "http_status": 200,
+          "sample_item_count": 30,
+          "newest_item_date": "2026-11-24T05:00:00Z",
+          "evidence_url": "https://wwwapps.tc.gc.ca/saf-sec-sur/7/vrdb-bdrv/search-recherche/rss.aspx?lang=eng",
+          "notes": "Parsed metadata for a bounded official feed/API response; no personal data or article bodies retained."
+        },
+        {
+          "endpoint_url": "https://wwwapps.tc.gc.ca/saf-sec-sur/7/vrdb-bdrv/search-recherche/rss.aspx?lang=eng",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T02:29:17Z",
+          "evidence_url": "https://www.canada.ca/en/transparency/terms.html?lang=en",
+          "notes": "Recall bulletin is machine-accessible; commercial Crown reproduction and third-party material are not cleared. Approximate timing is the feed’s update, not the underlying recall event."
+        },
+        {
+          "endpoint_url": "https://wwwapps.tc.gc.ca/saf-sec-sur/7/vrdb-bdrv/search-recherche/rss.aspx?lang=eng",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:29:17Z",
+          "newest_item_date": "2026-11-24T05:00:00Z",
+          "evidence_url": "https://wwwapps.tc.gc.ca/saf-sec-sur/7/vrdb-bdrv/search-recherche/rss.aspx?lang=eng",
+          "notes": "Observed date in the bounded sample only; this is not a claim of future cadence."
+        }
+      ],
+      "as_of": "2026-12-06T02:29:19Z"
+    },
+    {
+      "source": {
+        "name": "Transport for London",
+        "publisher": "Transport for London",
+        "homepage_url": "https://tfl.gov.uk/",
+        "description": "Current London Underground line status from the Unified API.",
+        "source_class": "GOVERNMENT",
+        "country_code": "GB",
+        "language_code": "en-GB",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.tfl.gov.uk/Line/Mode/tube/Status",
+          "endpoint_name": "Current London Underground line status from the Unified API",
+          "endpoint_type": "REST_API",
+          "documentation_url": "https://push-api.tfl.gov.uk/",
+          "last_checked_at": "2026-12-06T02:29:17Z",
+          "last_success_at": "2026-12-06T02:29:17Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "verification_status": "VERIFIED",
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "Europe/London",
+          "refresh_interval_seconds": 900,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Anonymous test returned current tube line records; TfL separately requires transport data terms and offers API registration. Verify exact endpoint terms, attribution and production access requirements before enabling."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "international-news",
+          "relevance_score": 75
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "GB",
+          "region_code": "GB-LND",
+          "region_name": "London",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://push-api.tfl.gov.uk/",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.tfl.gov.uk/Line/Mode/tube/Status",
+          "evidence_url": "https://tfl.gov.uk/info-for/open-data-users",
+          "document_title": "Transport for London Open Data guide",
+          "license_name": null,
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T02:29:17Z",
+          "review_notes": "Anonymous test returned current tube line records; TfL separately requires transport data terms and offers API registration. Verify exact endpoint terms, attribution and production access requirements before enabling.",
+          "attribution_text": null,
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.tfl.gov.uk/Line/Mode/tube/Status",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:29:17Z",
+          "http_status": 200,
+          "evidence_url": "https://api.tfl.gov.uk/Line/Mode/tube/Status"
+        },
+        {
+          "endpoint_url": "https://api.tfl.gov.uk/Line/Mode/tube/Status",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T02:29:17Z",
+          "http_status": 200,
+          "sample_item_count": 11,
+          "newest_item_date": null,
+          "evidence_url": "https://api.tfl.gov.uk/Line/Mode/tube/Status",
+          "notes": "Parsed metadata for a bounded official feed/API response; no personal data or article bodies retained."
+        },
+        {
+          "endpoint_url": "https://api.tfl.gov.uk/Line/Mode/tube/Status",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-06T02:29:17Z",
+          "evidence_url": "https://tfl.gov.uk/info-for/open-data-users",
+          "notes": "Anonymous test returned current tube line records; TfL separately requires transport data terms and offers API registration. Verify exact endpoint terms, attribution and production access requirements before enabling."
+        }
+      ],
+      "as_of": "2026-12-06T02:29:19Z"
+    }
+  ]
+}

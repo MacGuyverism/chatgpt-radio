@@ -1,0 +1,338 @@
+{
+  "research_area": "U.S. cultural institutions with published open collection data",
+  "priority": 2,
+  "as_of": "2026-12-06T02:29:04Z",
+  "next_action": "Verify production credit formatting and check object-level provenance before use. Do not count dataset records as providers.",
+  "records": [
+    {
+      "as_of": "2026-12-06T02:29:01Z",
+      "source": {
+        "name": "National Gallery of Art",
+        "publisher": "National Gallery of Art",
+        "parent_organization": null,
+        "description": "Official museum open collection metadata for historical and cultural reporting.",
+        "homepage_url": "https://www.nga.gov/",
+        "source_class": "NONPROFIT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "GLOBAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/data/objects.csv",
+          "endpoint_name": "Published CSV collection metadata sample",
+          "endpoint_type": "DATASET",
+          "documentation_url": "https://github.com/NationalGalleryOfArt/opendata",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 2592000,
+          "publication_frequency": "DAILY",
+          "last_checked_at": "2026-12-06T02:29:01Z",
+          "last_success_at": "2026-12-06T02:29:01Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Bounded sample, no downloaded records kept. Collection object metadata; provider publishes usually daily. Do not use the linked images."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "history",
+          "relevance_score": 90,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "interesting-facts",
+          "relevance_score": 85,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "daily-detour",
+          "relevance_score": 80,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://github.com/NationalGalleryOfArt/opendata",
+          "confidence_level": "HIGH",
+          "notes": "Global artifact subject matter; not a local news source."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/data/objects.csv",
+          "evidence_url": "https://www.nga.gov/artworks/free-images-and-open-access",
+          "document_title": "Official open collection documentation and CC0 rights",
+          "license_name": "CC0 1.0 (museum collection metadata only)",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "Collection object metadata; provider publishes usually daily. Do not use the linked images. Explicit open dataset grant covers scoped factual redistribution and adaptation; not a blanket publisher licence or an AI-specific provision.",
+          "restrictions": "Collection object metadata; provider publishes usually daily. Do not use the linked images.",
+          "attribution_required": "NO",
+          "attribution_text": "Suggested: National Gallery of Art",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/data/objects.csv",
+          "evidence_url": "https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/data/objects.csv",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/data/objects.csv",
+          "evidence_url": "https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/data/objects.csv",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 3,
+          "notes": "Bounded sample parsed with identifying fields. Historical item creation dates are not feed freshness."
+        },
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/data/objects.csv",
+          "evidence_url": "https://www.nga.gov/artworks/free-images-and-open-access",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "notes": "Collection object metadata; provider publishes usually daily. Do not use the linked images. Explicit open dataset grant covers scoped factual redistribution and adaptation; not a blanket publisher licence or an AI-specific provision."
+        },
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/data/objects.csv",
+          "evidence_url": "https://github.com/NationalGalleryOfArt/opendata",
+          "check_type": "FRESHNESS",
+          "result": "CONDITIONAL",
+          "notes": "Archive/collection source, not live news. Consider dataset publication cadence and validate item currency before describing an exhibit as current."
+        }
+      ]
+    },
+    {
+      "as_of": "2026-12-06T02:29:01Z",
+      "source": {
+        "name": "Whitney Museum of American Art",
+        "publisher": "Whitney Museum of American Art",
+        "parent_organization": null,
+        "description": "Official museum open collection metadata for historical and cultural reporting.",
+        "homepage_url": "https://whitney.org/",
+        "source_class": "NONPROFIT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "GLOBAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/whitneymuseum/open-access/main/artworks.csv",
+          "endpoint_name": "Published CSV collection metadata sample",
+          "endpoint_type": "DATASET",
+          "documentation_url": "https://github.com/whitneymuseum/open-access",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 2592000,
+          "publication_frequency": "DAILY",
+          "last_checked_at": "2026-12-06T02:29:01Z",
+          "last_success_at": "2026-12-06T02:29:01Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Bounded sample, no downloaded records kept. Use only official CC0 metadata, not artwork images or marks; publishes data nightly."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "history",
+          "relevance_score": 90,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "interesting-facts",
+          "relevance_score": 85,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "daily-detour",
+          "relevance_score": 80,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://github.com/whitneymuseum/open-access",
+          "confidence_level": "HIGH",
+          "notes": "Global artifact subject matter; not a local news source."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/whitneymuseum/open-access/main/artworks.csv",
+          "evidence_url": "https://whitney.org/open-access",
+          "document_title": "Official open collection documentation and CC0 rights",
+          "license_name": "CC0 1.0 (museum collection metadata only)",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "Use only official CC0 metadata, not artwork images or marks; publishes data nightly. Explicit open dataset grant covers scoped factual redistribution and adaptation; not a blanket publisher licence or an AI-specific provision.",
+          "restrictions": "Use only official CC0 metadata, not artwork images or marks; publishes data nightly.",
+          "attribution_required": "NO",
+          "attribution_text": null,
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/whitneymuseum/open-access/main/artworks.csv",
+          "evidence_url": "https://raw.githubusercontent.com/whitneymuseum/open-access/main/artworks.csv",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/whitneymuseum/open-access/main/artworks.csv",
+          "evidence_url": "https://raw.githubusercontent.com/whitneymuseum/open-access/main/artworks.csv",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 3,
+          "notes": "Bounded sample parsed with identifying fields. Historical item creation dates are not feed freshness."
+        },
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/whitneymuseum/open-access/main/artworks.csv",
+          "evidence_url": "https://whitney.org/open-access",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "notes": "Use only official CC0 metadata, not artwork images or marks; publishes data nightly. Explicit open dataset grant covers scoped factual redistribution and adaptation; not a blanket publisher licence or an AI-specific provision."
+        },
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/whitneymuseum/open-access/main/artworks.csv",
+          "evidence_url": "https://github.com/whitneymuseum/open-access",
+          "check_type": "FRESHNESS",
+          "result": "CONDITIONAL",
+          "notes": "Archive/collection source, not live news. Consider dataset publication cadence and validate item currency before describing an exhibit as current."
+        }
+      ]
+    },
+    {
+      "as_of": "2026-12-06T02:29:04Z",
+      "source": {
+        "name": "Cooper Hewitt, Smithsonian Design Museum",
+        "publisher": "Cooper Hewitt, Smithsonian Design Museum",
+        "parent_organization": "Smithsonian Institution",
+        "description": "Official museum open collection metadata for historical and cultural reporting.",
+        "homepage_url": "https://www.cooperhewitt.org/",
+        "source_class": "NONPROFIT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "GLOBAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/cooperhewitt/collection/master/objects/187/042/35/18704235.json",
+          "endpoint_name": "Published JSON collection metadata sample",
+          "endpoint_type": "JSON",
+          "documentation_url": "https://github.com/cooperhewitt/collection",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": 2592000,
+          "publication_frequency": "IRREGULAR",
+          "last_checked_at": "2026-12-06T02:29:04Z",
+          "last_success_at": "2026-12-06T02:29:04Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Bounded sample, no downloaded records kept. Open dataset object example only; not separately licensed images, visitor studies, or tracking data. Older collection snapshot suited to history, not current reporting."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "history",
+          "relevance_score": 90,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "interesting-facts",
+          "relevance_score": 85,
+          "is_primary_category": false
+        },
+        {
+          "category_id": "daily-detour",
+          "relevance_score": 80,
+          "is_primary_category": false
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://github.com/cooperhewitt/collection",
+          "confidence_level": "HIGH",
+          "notes": "Global artifact subject matter; not a local news source."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/cooperhewitt/collection/master/objects/187/042/35/18704235.json",
+          "evidence_url": "https://www.cooperhewitt.org/open-source-at-cooper-hewitt/",
+          "document_title": "Official open collection documentation and CC0 rights",
+          "license_name": "CC0 1.0 (museum collection metadata only)",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "Open dataset object example only; not separately licensed images, visitor studies, or tracking data. Older collection snapshot suited to history, not current reporting. Explicit open dataset grant covers scoped factual redistribution and adaptation; not a blanket publisher licence or an AI-specific provision.",
+          "restrictions": "Open dataset object example only; not separately licensed images, visitor studies, or tracking data. Older collection snapshot suited to history, not current reporting.",
+          "attribution_required": "NO",
+          "attribution_text": "Suggested: Cooper Hewitt, Smithsonian Design Museum",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/cooperhewitt/collection/master/objects/187/042/35/18704235.json",
+          "evidence_url": "https://raw.githubusercontent.com/cooperhewitt/collection/master/objects/187/042/35/18704235.json",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/cooperhewitt/collection/master/objects/187/042/35/18704235.json",
+          "evidence_url": "https://raw.githubusercontent.com/cooperhewitt/collection/master/objects/187/042/35/18704235.json",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 1,
+          "notes": "Bounded sample parsed with identifying fields. Historical item creation dates are not feed freshness."
+        },
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/cooperhewitt/collection/master/objects/187/042/35/18704235.json",
+          "evidence_url": "https://www.cooperhewitt.org/open-source-at-cooper-hewitt/",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "notes": "Open dataset object example only; not separately licensed images, visitor studies, or tracking data. Older collection snapshot suited to history, not current reporting. Explicit open dataset grant covers scoped factual redistribution and adaptation; not a blanket publisher licence or an AI-specific provision."
+        },
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/cooperhewitt/collection/master/objects/187/042/35/18704235.json",
+          "evidence_url": "https://github.com/cooperhewitt/collection",
+          "check_type": "FRESHNESS",
+          "result": "CONDITIONAL",
+          "notes": "Archive/collection source, not live news. Consider dataset publication cadence and validate item currency before describing an exhibit as current."
+        }
+      ]
+    }
+  ]
+}

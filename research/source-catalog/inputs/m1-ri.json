@@ -1,0 +1,1766 @@
+{
+  "research_area": "Rhode Island and adjacent Connecticut civic and official publisher verification",
+  "priority": 1,
+  "as_of": "2026-12-06T02:30:28Z",
+  "records": [
+    {
+      "source": {
+        "name": "Community College of Rhode Island News",
+        "publisher": "Community College of Rhode Island",
+        "homepage_url": "https://www.ccri.edu/",
+        "source_class": "UNIVERSITY",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official publisher releases and announcements about higher education in Rhode Island.",
+        "notes": "Publisher-origin reporting; licensing clearance is separate from technically verified access.",
+        "verification_status": "VERIFIED",
+        "last_verified_at": "2026-12-06T02:30:28Z"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.ccri.edu/news/2026/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news or public notices listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 302400,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "full_content_available": null,
+          "extraction_notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://www.ccri.edu/",
+          "confidence_level": "HIGH",
+          "notes": "Publishing agency or institution is based in and covers this state; institutional news is not an independent statewide local-news service."
+        }
+      ],
+      "checks": [
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.ccri.edu/news/2026/",
+          "endpoint_url": "https://www.ccri.edu/news/2026/",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.ccri.edu/news/2026/",
+          "endpoint_url": "https://www.ccri.edu/news/2026/",
+          "http_status": 200,
+          "sample_item_count": 2,
+          "notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.ccri.edu/news/2026/",
+          "endpoint_url": "https://www.ccri.edu/news/2026/",
+          "newest_item_date": "2026-12-04T05:00:00Z",
+          "sample_item_count": 2
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.ccri.edu/"
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.ccri.edu/copyright/",
+          "notes": "The official site describes copyright and institutional intellectual-property policy; there is no verified grant for the cataloged news workflow."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://www.ccri.edu/copyright/",
+          "document_title": "CCRI Copyright Guidelines",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:28Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "The official site describes copyright and institutional intellectual-property policy; there is no verified grant for the cataloged news workflow."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 98,
+          "is_primary_category": true
+        }
+      ],
+      "topics": [
+        {
+          "topic": "higher education",
+          "relevance_score": 100
+        }
+      ],
+      "as_of": "2026-12-06T02:30:28Z"
+    },
+    {
+      "source": {
+        "name": "Connecticut Department of Energy and Environmental Protection",
+        "publisher": "Connecticut Department of Energy and Environmental Protection",
+        "homepage_url": "https://portal.ct.gov/deep",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official publisher releases and announcements about environmental protection in Connecticut.",
+        "notes": "Publisher-origin reporting; licensing clearance is separate from technically verified access.",
+        "verification_status": "VERIFIED",
+        "last_verified_at": "2026-12-06T02:30:28Z"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://portal.ct.gov/deep/news-releases/news-releases---2026?page=1",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news or public notices listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 172800,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "full_content_available": null,
+          "extraction_notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-CT",
+          "region_name": "Connecticut",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://portal.ct.gov/deep",
+          "confidence_level": "HIGH",
+          "notes": "Publishing agency or institution is based in and covers this state; institutional news is not an independent statewide local-news service."
+        }
+      ],
+      "checks": [
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://portal.ct.gov/deep/news-releases/news-releases---2026?page=1",
+          "endpoint_url": "https://portal.ct.gov/deep/news-releases/news-releases---2026?page=1",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://portal.ct.gov/deep/news-releases/news-releases---2026?page=1",
+          "endpoint_url": "https://portal.ct.gov/deep/news-releases/news-releases---2026?page=1",
+          "http_status": 200,
+          "sample_item_count": 15,
+          "notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://portal.ct.gov/deep/news-releases/news-releases---2026?page=1",
+          "endpoint_url": "https://portal.ct.gov/deep/news-releases/news-releases---2026?page=1",
+          "newest_item_date": "2026-12-04T05:00:00Z",
+          "sample_item_count": 15
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://portal.ct.gov/deep"
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://portal.ct.gov/portal/policies/disclaimer/",
+          "notes": "State portal policy discusses public information and third-party material; the specific tourist-content prohibition is not transferred to these news pages. No commercial AI/caching/source-specific grant documented."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://portal.ct.gov/portal/policies/disclaimer/",
+          "document_title": "CT.gov Disclaimer",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:28Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "State portal policy discusses public information and third-party material; the specific tourist-content prohibition is not transferred to these news pages. No commercial AI/caching/source-specific grant documented."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 98,
+          "is_primary_category": true
+        }
+      ],
+      "topics": [
+        {
+          "topic": "environmental protection",
+          "relevance_score": 100
+        }
+      ],
+      "as_of": "2026-12-06T02:30:28Z"
+    },
+    {
+      "source": {
+        "name": "Connecticut Office of the Attorney General",
+        "publisher": "Connecticut Office of the Attorney General",
+        "homepage_url": "https://portal.ct.gov/ag",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official publisher releases and announcements about state justice in Connecticut.",
+        "notes": "Publisher-origin reporting; licensing clearance is separate from technically verified access.",
+        "verification_status": "VERIFIED",
+        "last_verified_at": "2026-12-06T02:30:28Z"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://portal.ct.gov/ag/press-releases/2026-press-releases",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news or public notices listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "full_content_available": null,
+          "extraction_notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-CT",
+          "region_name": "Connecticut",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://portal.ct.gov/ag",
+          "confidence_level": "HIGH",
+          "notes": "Publishing agency or institution is based in and covers this state; institutional news is not an independent statewide local-news service."
+        }
+      ],
+      "checks": [
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://portal.ct.gov/ag/press-releases/2026-press-releases",
+          "endpoint_url": "https://portal.ct.gov/ag/press-releases/2026-press-releases",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://portal.ct.gov/ag/press-releases/2026-press-releases",
+          "endpoint_url": "https://portal.ct.gov/ag/press-releases/2026-press-releases",
+          "http_status": 200,
+          "sample_item_count": 15,
+          "notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://portal.ct.gov/ag/press-releases/2026-press-releases",
+          "endpoint_url": "https://portal.ct.gov/ag/press-releases/2026-press-releases",
+          "newest_item_date": "2026-12-05T05:00:00Z",
+          "sample_item_count": 15
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://portal.ct.gov/ag"
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://portal.ct.gov/portal/policies/disclaimer/",
+          "notes": "State portal policy discusses public information and third-party material; the specific tourist-content prohibition is not transferred to these news pages. No commercial AI/caching/source-specific grant documented."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://portal.ct.gov/portal/policies/disclaimer/",
+          "document_title": "CT.gov Disclaimer",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:28Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "State portal policy discusses public information and third-party material; the specific tourist-content prohibition is not transferred to these news pages. No commercial AI/caching/source-specific grant documented."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "politics",
+          "relevance_score": 98,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "regional-news",
+          "relevance_score": 80,
+          "is_primary_category": false
+        }
+      ],
+      "topics": [
+        {
+          "topic": "state justice",
+          "relevance_score": 100
+        }
+      ],
+      "as_of": "2026-12-06T02:30:28Z"
+    },
+    {
+      "source": {
+        "name": "Connecticut State Department of Education",
+        "publisher": "Connecticut State Department of Education",
+        "homepage_url": "https://portal.ct.gov/sde/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official publisher releases and announcements about public education in Connecticut.",
+        "notes": "Publisher-origin reporting; licensing clearance is separate from technically verified access.",
+        "verification_status": "VERIFIED",
+        "last_verified_at": "2026-12-06T02:30:28Z"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://portal.ct.gov/sde/press-room/press-releases",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news or public notices listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 259200,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "full_content_available": null,
+          "extraction_notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-CT",
+          "region_name": "Connecticut",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://portal.ct.gov/sde/",
+          "confidence_level": "HIGH",
+          "notes": "Publishing agency or institution is based in and covers this state; institutional news is not an independent statewide local-news service."
+        }
+      ],
+      "checks": [
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://portal.ct.gov/sde/press-room/press-releases",
+          "endpoint_url": "https://portal.ct.gov/sde/press-room/press-releases",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://portal.ct.gov/sde/press-room/press-releases",
+          "endpoint_url": "https://portal.ct.gov/sde/press-room/press-releases",
+          "http_status": 200,
+          "sample_item_count": 13,
+          "notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://portal.ct.gov/sde/press-room/press-releases",
+          "endpoint_url": "https://portal.ct.gov/sde/press-room/press-releases",
+          "newest_item_date": "2026-12-02T05:00:00Z",
+          "sample_item_count": 13
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://portal.ct.gov/sde/"
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://portal.ct.gov/portal/policies/disclaimer/",
+          "notes": "State portal policy discusses public information and third-party material; the specific tourist-content prohibition is not transferred to these news pages. No commercial AI/caching/source-specific grant documented."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://portal.ct.gov/portal/policies/disclaimer/",
+          "document_title": "CT.gov Disclaimer",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:28Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "State portal policy discusses public information and third-party material; the specific tourist-content prohibition is not transferred to these news pages. No commercial AI/caching/source-specific grant documented."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 98,
+          "is_primary_category": true
+        }
+      ],
+      "topics": [
+        {
+          "topic": "public education",
+          "relevance_score": 100
+        }
+      ],
+      "as_of": "2026-12-06T02:30:28Z"
+    },
+    {
+      "source": {
+        "name": "Office of the Governor of Connecticut",
+        "publisher": "Office of the Governor of Connecticut",
+        "homepage_url": "https://portal.ct.gov/governor",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official publisher releases and announcements about executive office in Connecticut.",
+        "notes": "Publisher-origin reporting; licensing clearance is separate from technically verified access.",
+        "verification_status": "VERIFIED",
+        "last_verified_at": "2026-12-06T02:30:28Z"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://portal.ct.gov/governor/news/press-releases",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news or public notices listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "full_content_available": null,
+          "extraction_notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-CT",
+          "region_name": "Connecticut",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://portal.ct.gov/governor",
+          "confidence_level": "HIGH",
+          "notes": "Publishing agency or institution is based in and covers this state; institutional news is not an independent statewide local-news service."
+        }
+      ],
+      "checks": [
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://portal.ct.gov/governor/news/press-releases",
+          "endpoint_url": "https://portal.ct.gov/governor/news/press-releases",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://portal.ct.gov/governor/news/press-releases",
+          "endpoint_url": "https://portal.ct.gov/governor/news/press-releases",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://portal.ct.gov/governor/news/press-releases",
+          "endpoint_url": "https://portal.ct.gov/governor/news/press-releases",
+          "newest_item_date": "2026-12-04T05:00:00Z",
+          "sample_item_count": 10
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://portal.ct.gov/governor"
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://portal.ct.gov/portal/policies/disclaimer/",
+          "notes": "State portal policy discusses public information and third-party material; the specific tourist-content prohibition is not transferred to these news pages. No commercial AI/caching/source-specific grant documented."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://portal.ct.gov/portal/policies/disclaimer/",
+          "document_title": "CT.gov Disclaimer",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:28Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "State portal policy discusses public information and third-party material; the specific tourist-content prohibition is not transferred to these news pages. No commercial AI/caching/source-specific grant documented."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "politics",
+          "relevance_score": 98,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "regional-news",
+          "relevance_score": 80,
+          "is_primary_category": false
+        }
+      ],
+      "topics": [
+        {
+          "topic": "executive office",
+          "relevance_score": 100
+        }
+      ],
+      "as_of": "2026-12-06T02:30:28Z"
+    },
+    {
+      "source": {
+        "name": "Rhode Island College News",
+        "publisher": "Rhode Island College",
+        "homepage_url": "https://www.ric.edu/",
+        "source_class": "UNIVERSITY",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official publisher releases and announcements about higher education in Rhode Island.",
+        "notes": "Publisher-origin reporting; licensing clearance is separate from technically verified access.",
+        "verification_status": "VERIFIED",
+        "last_verified_at": "2026-12-06T02:30:28Z"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.ric.edu/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news or public notices listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 25200,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "full_content_available": null,
+          "extraction_notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://www.ric.edu/",
+          "confidence_level": "HIGH",
+          "notes": "Publishing agency or institution is based in and covers this state; institutional news is not an independent statewide local-news service."
+        }
+      ],
+      "checks": [
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.ric.edu/news",
+          "endpoint_url": "https://www.ric.edu/news",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.ric.edu/news",
+          "endpoint_url": "https://www.ric.edu/news",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.ric.edu/news",
+          "endpoint_url": "https://www.ric.edu/news",
+          "newest_item_date": "2026-11-20T12:00:00Z",
+          "sample_item_count": 10
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.ric.edu/"
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.ric.edu/",
+          "notes": "Public news availability and permitted one-off testing do not establish a grant for automated commercial retrieval, caching, AI analysis or original broadcast distribution."
+        }
+      ],
+      "evidence": [],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 98,
+          "is_primary_category": true
+        }
+      ],
+      "topics": [
+        {
+          "topic": "higher education",
+          "relevance_score": 100
+        }
+      ],
+      "as_of": "2026-12-06T02:30:28Z"
+    },
+    {
+      "source": {
+        "name": "Rhode Island Commerce Corporation",
+        "publisher": "Rhode Island Commerce Corporation",
+        "homepage_url": "https://commerceri.com/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official publisher releases and announcements about economic development in Rhode Island.",
+        "notes": "Publisher-origin reporting; licensing clearance is separate from technically verified access.",
+        "verification_status": "VERIFIED",
+        "last_verified_at": "2026-12-06T02:30:28Z"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://commerceri.com/articles/?page=1",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news or public notices listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "full_content_available": null,
+          "extraction_notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://commerceri.com/",
+          "confidence_level": "HIGH",
+          "notes": "Publishing agency or institution is based in and covers this state; institutional news is not an independent statewide local-news service."
+        }
+      ],
+      "checks": [
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://commerceri.com/articles/?page=1",
+          "endpoint_url": "https://commerceri.com/articles/?page=1",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://commerceri.com/articles/?page=1",
+          "endpoint_url": "https://commerceri.com/articles/?page=1",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://commerceri.com/articles/?page=1",
+          "endpoint_url": "https://commerceri.com/articles/?page=1",
+          "newest_item_date": "2026-11-06T05:00:00Z",
+          "sample_item_count": 10
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://commerceri.com/"
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://commerceri.com/",
+          "notes": "Public news availability and permitted one-off testing do not establish a grant for automated commercial retrieval, caching, AI analysis or original broadcast distribution."
+        }
+      ],
+      "evidence": [],
+      "categories": [
+        {
+          "category_id": "business-news",
+          "relevance_score": 98,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "regional-news",
+          "relevance_score": 80,
+          "is_primary_category": false
+        }
+      ],
+      "topics": [
+        {
+          "topic": "economic development",
+          "relevance_score": 100
+        }
+      ],
+      "as_of": "2026-12-06T02:30:28Z"
+    },
+    {
+      "source": {
+        "name": "Rhode Island Department of Education",
+        "publisher": "Rhode Island Department of Education",
+        "homepage_url": "https://ride.ri.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official publisher releases and announcements about public education in Rhode Island.",
+        "notes": "Publisher-origin reporting; licensing clearance is separate from technically verified access.",
+        "verification_status": "VERIFIED",
+        "last_verified_at": "2026-12-06T02:30:28Z"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://ride.ri.gov/press-releases.xml",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Publisher news feed",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "full_content_available": null,
+          "extraction_notes": "RSS parsed; count is distinct title-and-link items. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
+        },
+        {
+          "endpoint_url": "https://ride.ri.gov/press-releases",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news or public notices listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "full_content_available": null,
+          "extraction_notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://ride.ri.gov/",
+          "confidence_level": "HIGH",
+          "notes": "Publishing agency or institution is based in and covers this state; institutional news is not an independent statewide local-news service."
+        }
+      ],
+      "checks": [
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://ride.ri.gov/press-releases.xml",
+          "endpoint_url": "https://ride.ri.gov/press-releases.xml",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://ride.ri.gov/press-releases.xml",
+          "endpoint_url": "https://ride.ri.gov/press-releases.xml",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "notes": "RSS parsed; count is distinct title-and-link items."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://ride.ri.gov/press-releases.xml",
+          "endpoint_url": "https://ride.ri.gov/press-releases.xml",
+          "newest_item_date": "2026-11-24T20:47:27Z",
+          "sample_item_count": 10
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://ride.ri.gov/press-releases",
+          "endpoint_url": "https://ride.ri.gov/press-releases",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://ride.ri.gov/press-releases",
+          "endpoint_url": "https://ride.ri.gov/press-releases",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://ride.ri.gov/press-releases",
+          "endpoint_url": "https://ride.ri.gov/press-releases",
+          "newest_item_date": "2026-12-04T05:00:00Z",
+          "sample_item_count": 10
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://ride.ri.gov/"
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://ride.ri.gov/",
+          "notes": "Public news availability and permitted one-off testing do not establish a grant for automated commercial retrieval, caching, AI analysis or original broadcast distribution."
+        }
+      ],
+      "evidence": [],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 98,
+          "is_primary_category": true
+        }
+      ],
+      "topics": [
+        {
+          "topic": "public education",
+          "relevance_score": 100
+        }
+      ],
+      "as_of": "2026-12-06T02:30:28Z"
+    },
+    {
+      "source": {
+        "name": "Rhode Island Department of Environmental Management",
+        "publisher": "Rhode Island Department of Environmental Management",
+        "homepage_url": "https://dem.ri.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official publisher releases and announcements about environmental management in Rhode Island.",
+        "notes": "Publisher-origin reporting; licensing clearance is separate from technically verified access.",
+        "verification_status": "VERIFIED",
+        "last_verified_at": "2026-12-06T02:30:28Z"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://dem.ri.gov/press-releases.xml",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Publisher news feed",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 518943,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "full_content_available": null,
+          "extraction_notes": "RSS parsed; count is distinct title-and-link items. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
+        },
+        {
+          "endpoint_url": "https://dem.ri.gov/press-releases",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news or public notices listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 518400,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "full_content_available": null,
+          "extraction_notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://dem.ri.gov/",
+          "confidence_level": "HIGH",
+          "notes": "Publishing agency or institution is based in and covers this state; institutional news is not an independent statewide local-news service."
+        }
+      ],
+      "checks": [
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://dem.ri.gov/press-releases.xml",
+          "endpoint_url": "https://dem.ri.gov/press-releases.xml",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://dem.ri.gov/press-releases.xml",
+          "endpoint_url": "https://dem.ri.gov/press-releases.xml",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "notes": "RSS parsed; count is distinct title-and-link items."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://dem.ri.gov/press-releases.xml",
+          "endpoint_url": "https://dem.ri.gov/press-releases.xml",
+          "newest_item_date": "2026-12-02T15:03:25Z",
+          "sample_item_count": 10
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://dem.ri.gov/press-releases",
+          "endpoint_url": "https://dem.ri.gov/press-releases",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://dem.ri.gov/press-releases",
+          "endpoint_url": "https://dem.ri.gov/press-releases",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://dem.ri.gov/press-releases",
+          "endpoint_url": "https://dem.ri.gov/press-releases",
+          "newest_item_date": "2026-12-02T05:00:00Z",
+          "sample_item_count": 10
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://dem.ri.gov/"
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://dem.ri.gov/disclaimer",
+          "notes": "The agency offers public viewing and does not warrant that hosted material is free of copyright or reuse restrictions. No blanket commercial AI audio license documented."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://dem.ri.gov/disclaimer",
+          "document_title": "DEM Disclaimer, Links, Copyright, Privacy, Cookies, Security and Civil Rights Notices",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:28Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "The agency offers public viewing and does not warrant that hosted material is free of copyright or reuse restrictions. No blanket commercial AI audio license documented."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 98,
+          "is_primary_category": true
+        }
+      ],
+      "topics": [
+        {
+          "topic": "environmental management",
+          "relevance_score": 100
+        }
+      ],
+      "as_of": "2026-12-06T02:30:28Z"
+    },
+    {
+      "source": {
+        "name": "Rhode Island Department of Transportation",
+        "publisher": "Rhode Island Department of Transportation",
+        "homepage_url": "https://www.dot.ri.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official publisher releases and announcements about transportation in Rhode Island.",
+        "notes": "Publisher-origin reporting; licensing clearance is separate from technically verified access.",
+        "verification_status": "VERIFIED",
+        "last_verified_at": "2026-12-06T02:30:28Z"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.ri.gov/press/?agency_id=25&start=1",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news or public notices listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 172800,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "full_content_available": null,
+          "extraction_notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://www.dot.ri.gov/",
+          "confidence_level": "HIGH",
+          "notes": "Publishing agency or institution is based in and covers this state; institutional news is not an independent statewide local-news service."
+        }
+      ],
+      "checks": [
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.ri.gov/press/?agency_id=25&start=1",
+          "endpoint_url": "https://www.ri.gov/press/?agency_id=25&start=1",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.ri.gov/press/?agency_id=25&start=1",
+          "endpoint_url": "https://www.ri.gov/press/?agency_id=25&start=1",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.ri.gov/press/?agency_id=25&start=1",
+          "endpoint_url": "https://www.ri.gov/press/?agency_id=25&start=1",
+          "newest_item_date": "2026-12-04T05:00:00Z",
+          "sample_item_count": 10
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.dot.ri.gov/"
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.ri.gov/policies/copyright/",
+          "notes": "RI.gov grants public viewing subject to individual restrictions and disclaims warranties about rights in materials. This does not grant rights to the automated commercial workflow."
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_url": "https://www.ri.gov/policies/copyright/",
+          "document_title": "RI.gov Copyright Policy",
+          "commercial_use_allowed": "UNKNOWN",
+          "automated_access_allowed": "UNKNOWN",
+          "caching_allowed": "UNKNOWN",
+          "ai_processing_allowed": "UNKNOWN",
+          "summary_distribution_allowed": "UNKNOWN",
+          "attribution_required": "UNKNOWN",
+          "reviewed_at": "2026-12-06T02:30:28Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "RI.gov grants public viewing subject to individual restrictions and disclaims warranties about rights in materials. This does not grant rights to the automated commercial workflow."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 98,
+          "is_primary_category": true
+        }
+      ],
+      "topics": [
+        {
+          "topic": "transportation",
+          "relevance_score": 100
+        }
+      ],
+      "as_of": "2026-12-06T02:30:28Z"
+    },
+    {
+      "source": {
+        "name": "Rhode Island Executive Office of Housing",
+        "publisher": "Rhode Island Executive Office of Housing",
+        "homepage_url": "https://housing.ri.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official publisher releases and announcements about housing in Rhode Island.",
+        "notes": "Publisher-origin reporting; licensing clearance is separate from technically verified access.",
+        "verification_status": "VERIFIED",
+        "last_verified_at": "2026-12-06T02:30:28Z"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://housing.ri.gov/press-releases.xml",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Publisher news feed",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "full_content_available": null,
+          "extraction_notes": "RSS parsed; count is distinct title-and-link items. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
+        },
+        {
+          "endpoint_url": "https://housing.ri.gov/press-releases",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news or public notices listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "full_content_available": null,
+          "extraction_notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://housing.ri.gov/",
+          "confidence_level": "HIGH",
+          "notes": "Publishing agency or institution is based in and covers this state; institutional news is not an independent statewide local-news service."
+        }
+      ],
+      "checks": [
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://housing.ri.gov/press-releases.xml",
+          "endpoint_url": "https://housing.ri.gov/press-releases.xml",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://housing.ri.gov/press-releases.xml",
+          "endpoint_url": "https://housing.ri.gov/press-releases.xml",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "notes": "RSS parsed; count is distinct title-and-link items."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://housing.ri.gov/press-releases.xml",
+          "endpoint_url": "https://housing.ri.gov/press-releases.xml",
+          "newest_item_date": "2026-11-10T13:59:14Z",
+          "sample_item_count": 10
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://housing.ri.gov/press-releases",
+          "endpoint_url": "https://housing.ri.gov/press-releases",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://housing.ri.gov/press-releases",
+          "endpoint_url": "https://housing.ri.gov/press-releases",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://housing.ri.gov/press-releases",
+          "endpoint_url": "https://housing.ri.gov/press-releases",
+          "newest_item_date": "2026-10-30T04:00:00Z",
+          "sample_item_count": 10
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://housing.ri.gov/"
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://housing.ri.gov/",
+          "notes": "Public news availability and permitted one-off testing do not establish a grant for automated commercial retrieval, caching, AI analysis or original broadcast distribution."
+        }
+      ],
+      "evidence": [],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 98,
+          "is_primary_category": true
+        }
+      ],
+      "topics": [
+        {
+          "topic": "housing",
+          "relevance_score": 100
+        }
+      ],
+      "as_of": "2026-12-06T02:30:28Z"
+    },
+    {
+      "source": {
+        "name": "Rhode Island General Assembly",
+        "publisher": "Rhode Island General Assembly",
+        "homepage_url": "https://rilegislature.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official publisher releases and announcements about legislature in Rhode Island.",
+        "notes": "Publisher-origin reporting; licensing clearance is separate from technically verified access.",
+        "verification_status": "VERIFIED",
+        "last_verified_at": "2026-12-06T02:30:28Z"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://rilegislature.gov/pressrelease/Pages/recentpr.aspx",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news or public notices listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 259200,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "full_content_available": null,
+          "extraction_notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://rilegislature.gov/",
+          "confidence_level": "HIGH",
+          "notes": "Publishing agency or institution is based in and covers this state; institutional news is not an independent statewide local-news service."
+        }
+      ],
+      "checks": [
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://rilegislature.gov/pressrelease/Pages/recentpr.aspx",
+          "endpoint_url": "https://rilegislature.gov/pressrelease/Pages/recentpr.aspx",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://rilegislature.gov/pressrelease/Pages/recentpr.aspx",
+          "endpoint_url": "https://rilegislature.gov/pressrelease/Pages/recentpr.aspx",
+          "http_status": 200,
+          "sample_item_count": 6,
+          "notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://rilegislature.gov/pressrelease/Pages/recentpr.aspx",
+          "endpoint_url": "https://rilegislature.gov/pressrelease/Pages/recentpr.aspx",
+          "newest_item_date": "2026-12-01T05:00:00Z",
+          "sample_item_count": 6
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://rilegislature.gov/"
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://rilegislature.gov/",
+          "notes": "Public news availability and permitted one-off testing do not establish a grant for automated commercial retrieval, caching, AI analysis or original broadcast distribution."
+        }
+      ],
+      "evidence": [],
+      "categories": [
+        {
+          "category_id": "politics",
+          "relevance_score": 98,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "regional-news",
+          "relevance_score": 80,
+          "is_primary_category": false
+        }
+      ],
+      "topics": [
+        {
+          "topic": "legislature",
+          "relevance_score": 100
+        }
+      ],
+      "as_of": "2026-12-06T02:30:28Z"
+    },
+    {
+      "source": {
+        "name": "Rhode Island Judiciary",
+        "publisher": "Rhode Island Judiciary",
+        "homepage_url": "https://www.courts.ri.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official publisher releases and announcements about courts in Rhode Island.",
+        "notes": "Publisher-origin reporting; licensing clearance is separate from technically verified access.",
+        "verification_status": "VERIFIED",
+        "last_verified_at": "2026-12-06T02:30:28Z"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.courts.ri.gov/News/Pages/News.aspx",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news or public notices listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "full_content_available": null,
+          "extraction_notes": "Cataloged endpoint is the public link listing only. Extracted dates are parenthesized official notice dates; individual linked PDF contents not retained or licensed by this check. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://www.courts.ri.gov/",
+          "confidence_level": "HIGH",
+          "notes": "Publishing agency or institution is based in and covers this state; institutional news is not an independent statewide local-news service."
+        }
+      ],
+      "checks": [
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.courts.ri.gov/News/Pages/News.aspx",
+          "endpoint_url": "https://www.courts.ri.gov/News/Pages/News.aspx",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.courts.ri.gov/News/Pages/News.aspx",
+          "endpoint_url": "https://www.courts.ri.gov/News/Pages/News.aspx",
+          "http_status": 200,
+          "sample_item_count": 30,
+          "notes": "Cataloged endpoint is the public link listing only. Extracted dates are parenthesized official notice dates; individual linked PDF contents not retained or licensed by this check."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.courts.ri.gov/News/Pages/News.aspx",
+          "endpoint_url": "https://www.courts.ri.gov/News/Pages/News.aspx",
+          "newest_item_date": "2026-12-03T05:00:00Z",
+          "sample_item_count": 30
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.courts.ri.gov/"
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.courts.ri.gov/",
+          "notes": "Public news availability and permitted one-off testing do not establish a grant for automated commercial retrieval, caching, AI analysis or original broadcast distribution."
+        }
+      ],
+      "evidence": [],
+      "categories": [
+        {
+          "category_id": "politics",
+          "relevance_score": 98,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "regional-news",
+          "relevance_score": 80,
+          "is_primary_category": false
+        }
+      ],
+      "topics": [
+        {
+          "topic": "courts",
+          "relevance_score": 100
+        }
+      ],
+      "as_of": "2026-12-06T02:30:28Z"
+    },
+    {
+      "source": {
+        "name": "RIHousing",
+        "publisher": "RIHousing",
+        "homepage_url": "https://www.rihousing.com/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official publisher releases and announcements about housing in Rhode Island.",
+        "notes": "Publisher-origin reporting; licensing clearance is separate from technically verified access.",
+        "verification_status": "VERIFIED",
+        "last_verified_at": "2026-12-06T02:30:28Z"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.rihousing.com/feed/",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Publisher news feed",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "full_content_available": null,
+          "extraction_notes": "RSS parsed; count is distinct title-and-link items. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
+        },
+        {
+          "endpoint_url": "https://www.rihousing.com/newsroom/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Publisher news or public notices listing",
+          "authentication_required": false,
+          "authentication_type": "NONE",
+          "refresh_interval_seconds": 7200,
+          "retention_period_seconds": 604800,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_success_at": "2026-12-06T02:30:28Z",
+          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_http_status": 200,
+          "full_content_available": null,
+          "extraction_notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time. Retention is a research recommendation only, not rights clearance.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://www.rihousing.com/",
+          "confidence_level": "HIGH",
+          "notes": "Publishing agency or institution is based in and covers this state; institutional news is not an independent statewide local-news service."
+        }
+      ],
+      "checks": [
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.rihousing.com/feed/",
+          "endpoint_url": "https://www.rihousing.com/feed/",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.rihousing.com/feed/",
+          "endpoint_url": "https://www.rihousing.com/feed/",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "notes": "RSS parsed; count is distinct title-and-link items."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.rihousing.com/feed/",
+          "endpoint_url": "https://www.rihousing.com/feed/",
+          "newest_item_date": "2026-10-21T18:02:01Z",
+          "sample_item_count": 10
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.rihousing.com/newsroom/",
+          "endpoint_url": "https://www.rihousing.com/newsroom/",
+          "http_status": 200,
+          "notes": "One-off bounded public HTTP test after site robots lookup; no bypass."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.rihousing.com/newsroom/",
+          "endpoint_url": "https://www.rihousing.com/newsroom/",
+          "http_status": 200,
+          "sample_item_count": 7,
+          "notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time."
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.rihousing.com/newsroom/",
+          "endpoint_url": "https://www.rihousing.com/newsroom/",
+          "newest_item_date": "2026-10-21T04:00:00Z",
+          "sample_item_count": 7
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "GEOGRAPHIC COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.rihousing.com/"
+        },
+        {
+          "checked_at": "2026-12-06T02:30:28Z",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.rihousing.com/",
+          "notes": "Public news availability and permitted one-off testing do not establish a grant for automated commercial retrieval, caching, AI analysis or original broadcast distribution."
+        }
+      ],
+      "evidence": [],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 98,
+          "is_primary_category": true
+        }
+      ],
+      "topics": [
+        {
+          "topic": "housing",
+          "relevance_score": 100
+        }
+      ],
+      "as_of": "2026-12-06T02:30:28Z"
+    }
+  ]
+}
