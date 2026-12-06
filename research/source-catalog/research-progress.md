@@ -6,13 +6,13 @@ Counts are from the SQLite snapshot. Verified means usable data was checked, not
 |---|---:|
 | Unique sources cataloged | 111 |
 | Endpoint-verified sources | 75 |
-| Commercially approved | 0 |
-| Conditionally approved | 12 |
-| Licensing review required | 92 |
-| Prohibited | 7 |
+| Commercially approved | 1 |
+| Conditionally approved | 20 |
+| Licensing review required | 77 |
+| Prohibited | 13 |
 | Paid only | 0 |
 | Unavailable | 0 |
-| Endpoint verified, excluding known prohibited/paid/unavailable | 69 |
+| Endpoint verified, excluding known prohibited/paid/unavailable | 65 |
 | Production eligible | 0 |
 
 ## Verified source coverage

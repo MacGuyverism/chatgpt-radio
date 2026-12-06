@@ -172,7 +172,9 @@ def exports(db):
     write_csv(HERE/"licensing-review.csv",db.execute("""
         SELECT s.slug,s.name,s.licensing_status,le.evidence_url,le.review_notes
         FROM sources s LEFT JOIN licensing_evidence le USING(source_id)
-        WHERE s.licensing_status='REVIEW_REQUIRED' ORDER BY s.slug, le.evidence_url"""))
+        WHERE s.licensing_status='REVIEW_REQUIRED'
+          AND (le.evidence_id IS NULL OR le.reviewed_at=(SELECT max(l2.reviewed_at) FROM licensing_evidence l2 WHERE l2.source_id=s.source_id))
+          ORDER BY s.slug, le.evidence_url"""))
     write_csv(HERE/"coverage-gaps.csv",db.execute("""
         SELECT country_code,region_code,area,gap,verified_count AS verified_candidate_ownership_groups,next_action
         FROM (
@@ -225,6 +227,99 @@ def exports(db):
 
 STATES=[tuple(x.split(":",1)) for x in """AK:Alaska|AL:Alabama|AR:Arkansas|AZ:Arizona|CA:California|CO:Colorado|CT:Connecticut|DC:District of Columbia|DE:Delaware|FL:Florida|GA:Georgia|HI:Hawaii|IA:Iowa|ID:Idaho|IL:Illinois|IN:Indiana|KS:Kansas|KY:Kentucky|LA:Louisiana|MA:Massachusetts|MD:Maryland|ME:Maine|MI:Michigan|MN:Minnesota|MO:Missouri|MS:Mississippi|MT:Montana|NC:North Carolina|ND:North Dakota|NE:Nebraska|NH:New Hampshire|NJ:New Jersey|NM:New Mexico|NV:Nevada|NY:New York|OH:Ohio|OK:Oklahoma|OR:Oregon|PA:Pennsylvania|RI:Rhode Island|SC:South Carolina|SD:South Dakota|TN:Tennessee|TX:Texas|UT:Utah|VA:Virginia|VT:Vermont|WA:Washington|WI:Wisconsin|WV:West Virginia|WY:Wyoming""".split("|")]
 
+def apply_licensing_audits(db):
+    directory=HERE/"licensing-audits"
+    if not directory.exists():
+        return
+    for file in sorted(directory.glob("*.json")):
+        batch=json.loads(file.read_text(encoding="utf-8"))
+        seen=set()
+        rows=[]
+        for a in batch["reviews"]:
+            at=a.get("reviewed_at",batch["reviewed_at"])
+            name=a["name"]
+            if name in seen:
+                raise ValueError(f"Duplicate licence review in {file}: {name}")
+            seen.add(name)
+            match=db.execute("SELECT source_id,slug,licensing_status,verification_status,updated_at FROM sources WHERE name=?",(name,)).fetchall()
+            if len(match)!=1:
+                raise ValueError(f"Expected exactly one source for {name}, found {len(match)}")
+            sid,slug,before,verified,updated=match[0]
+            status=adapt("licensing_evidence",{"review_conclusion":a["status"]})["review_conclusion"]
+            policy=norm_url(a["evidence_url"],full=False)
+            notes=a["notes"].strip()
+            if not notes or not a["document_title"].strip():
+                raise ValueError(f"Evidence and reasoning are required: {name}")
+            fields=("license_name","commercial_use_allowed","automated_access_allowed","caching_allowed",
+                "ai_processing_allowed","summary_distribution_allowed","attribution_required","attribution_text","maximum_retention_seconds")
+            rights=adapt("licensing_evidence",{k:a[k] for k in fields if k in a})
+            scoped=a.get("endpoint_urls",[])
+            if not scoped and status in {"APPROVED","APPROVED_WITH_CONDITIONS"}:
+                candidates=db.execute("SELECT endpoint_url FROM source_endpoints WHERE source_id=? AND verification_status='VERIFIED'",(sid,)).fetchall()
+                if len(candidates)==1:
+                    scoped=[candidates[0][0]]
+                else:
+                    raise ValueError(f"Approved scope must name the applicable verified endpoint(s): {name}")
+            endpoint_ids=[]
+            for url0 in scoped:
+                url=norm_url(url0)
+                row=db.execute("SELECT endpoint_id FROM source_endpoints WHERE source_id=? AND endpoint_url=? AND verification_status='VERIFIED'",(sid,url)).fetchone()
+                if not row:
+                    raise ValueError(f"Licensing scope names an unverified or absent endpoint: {name} {url}")
+                endpoint_ids.append(row[0])
+            if status in {"APPROVED","APPROVED_WITH_CONDITIONS"} and any(rights.get(k,"UNKNOWN") not in {"YES","CONDITIONAL"} for k in ("commercial_use_allowed","automated_access_allowed","ai_processing_allowed","summary_distribution_allowed")):
+                raise ValueError(f"Permissions incomplete for conditional approval: {name}")
+            for eid in endpoint_ids or [None]:
+                secondary=[norm_url(u,full=False) for u in a.get("supporting_urls",[])]
+                appendix=(" Supporting evidence: "+ " ; ".join(secondary)) if secondary else ""
+                insert(db,"licensing_evidence",{"evidence_id":uid(sid,"licensing-audit",file.stem,policy,eid),
+                     "source_id":sid,"endpoint_id":eid,"evidence_url":policy,"document_title":a["document_title"],
+                     "reviewed_at":at,"review_conclusion":status,"review_notes":notes + appendix,"restrictions":notes,**rights},("evidence_id",),update=False)
+                check_result={"APPROVED":"PASSED","APPROVED_WITH_CONDITIONS":"CONDITIONAL","PROHIBITED":"FAILED","PAID_ONLY":"FAILED","UNAVAILABLE":"INCONCLUSIVE"}.get(status,"INCONCLUSIVE")
+                insert(db,"verification_history",{"verification_id":uid(sid,"licensing-audit-check",file.stem,policy,eid),
+                   "source_id":sid,"endpoint_id":eid,"checked_at":at,"check_type":"LICENSING",
+                   "result":check_result,"evidence_url":policy,"notes":notes},update=False)
+            revisit=(datetime.fromisoformat(at)+timedelta(days=30 if status=="REVIEW_REQUIRED" else 90)).isoformat(timespec="seconds").replace("+00:00","Z")
+            db.execute("""UPDATE sources SET licensing_status=?,updated_at=?,
+                          next_review_at=max(?,coalesce(last_verified_at,?)),production_eligible=0
+                          WHERE source_id=?""",(status,max(updated,at),revisit,at,sid))
+            rows.append((slug,name,before,status,verified,at,policy,a["document_title"], "; ".join(a.get("supporting_urls",[])),
+                 rights.get("license_name",""),rights.get("commercial_use_allowed","UNKNOWN"),rights.get("automated_access_allowed","UNKNOWN"),
+                 rights.get("caching_allowed","UNKNOWN"),rights.get("ai_processing_allowed","UNKNOWN"),
+                 rights.get("summary_distribution_allowed","UNKNOWN"),rights.get("attribution_required","UNKNOWN"),
+                 rights.get("attribution_text",""),notes))
+        if "expected_sources" in batch and len(rows)!=batch["expected_sources"]:
+            raise ValueError(f"Incomplete audit {file}: {len(rows)} / {batch['expected_sources']}")
+        out=HERE/"exports"/(file.stem+"-licensing-audit.csv")
+        with out.open("w",encoding="utf-8",newline="") as f:
+            w=csv.writer(f,lineterminator="\n")
+            w.writerow(("slug","name","prior_licensing_status","licensing_status","verification_status","reviewed_at",
+                        "evidence_url","document_title","supporting_urls","license_name","commercial_use_allowed","automated_access_allowed",
+                        "caching_allowed","ai_processing_allowed","summary_distribution_allowed","attribution_required","attribution_text","finding"))
+            w.writerows(sorted(rows))
+        if batch.get("write_readme"):
+            import collections
+            totals=collections.Counter(r[3] for r in rows)
+            changes=[r for r in rows if r[2]!=r[3]]
+            lines=["# Source licensing audit","",
+                f"Reviewed **{len(rows)}** source records in the catalog snapshot published at `{batch['baseline_commit']}`. All production flags are off.","",
+                "The audit addresses the combined workflow of free access, permitted retrieval, temporary storage, AI analysis, original summaries and commercial audio, with attribution and rate controls. Licensed or technically accessible does not mean all content from that publisher is cleared. No new feed probes or production enables were performed in this pass. Policy links and the scoped rationale are preserved per source.","",
+                "| Status | Sources |","|---|---:|"]
+            for item in ("APPROVED","APPROVED_WITH_CONDITIONS","REVIEW_REQUIRED","PROHIBITED","PAID_ONLY","UNAVAILABLE"):
+                lines.append(f"| {item} | {totals[item]} |")
+            lines += ["",f"[Full source-by-source review and rights matrix](exports/{out.name})","","## Changed classifications","","| Source | Prior | Audit | Policy |","|---|---|---|---|"]
+            for r in sorted(changes):
+                lines.append(f"| {r[1]} | {r[2]} | {r[3]} | [Official evidence]({r[6]}) |")
+            if not changes:
+                lines.append("| No classification changes | | | |")
+            lines += ["","## Reading the results","",
+                "- REVIEW_REQUIRED includes apparently useful sources for which no official terms were found, terms could not be inspected, or the exact endpoint/content conditions remain unclear. It is not an accusation of infringement or a ban.",
+                "- PROHIBITED means the intended workflow is excluded by terms as offered, absent separate permission. It is not a claim that independently gathered facts cannot be reported.",
+                "- CONDITIONAL scope is not blanket publisher permission, and a broad open license may support adaptation without mentioning AI explicitly. Use only the documented content and access route; verify technical protections and restrictions before any production enable.",
+                "- Municipal public-records access and a published RSS URL are not commercial licences. Copyright, automated-access rules and reuse permissions were treated separately.",
+                "- For the next batch, close the most useful rights gaps and continue looking for substitutes with explicit open-data access and terms. Do not fetch restricted content, contact publishers, or enable any source as part of this audit.",""]
+            (HERE/"licensing-audit.md").write_text("\n".join(lines),encoding="utf-8")
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--validate-only",action="store_true")
@@ -240,6 +335,7 @@ def main():
     db.executescript((HERE/"schema.sql").read_text(encoding="utf-8"))
     db.execute("PRAGMA foreign_keys=ON")
     seen=set()
+    area_members={}
     for f in sorted((HERE/"inputs").glob("*.json")):
         document=json.loads(f.read_text(encoding="utf-8"))
         records = document if isinstance(document,list) else document["records"]
@@ -252,6 +348,7 @@ def main():
             ingest(db,record,stamp)
         if records and isinstance(document,dict):
             research_area=document.get("research_area",f.stem)
+            area_members[research_area]=[uid("source",r["source"].get("slug") or slugify(r["source"]["name"])) for r in records]
             decisions=[r["source"].get("licensing_status","REVIEW_REQUIRED").upper() for r in records]
             insert(db,"research_progress",{"task_id":uid("research",research_area),
                     "research_area":research_area,"priority":document.get("priority",1),
@@ -263,6 +360,13 @@ def main():
                     "last_updated_at":document["as_of"],
                     "next_action":document.get("next_action","Verify the next identified coverage gaps."),
                     "blocker":document.get("blocker")}, ("task_id",))
+    apply_licensing_audits(db)
+    for area, ids in area_members.items():
+        if not ids: continue
+        statuses=[db.execute("SELECT licensing_status,updated_at FROM sources WHERE source_id=?",(sid,)).fetchone() for sid in ids]
+        db.execute("""UPDATE research_progress SET sources_approved=?,sources_requiring_review=?,last_updated_at=max(last_updated_at,?) WHERE research_area=?""",
+                   (sum(s[0] in {"APPROVED","APPROVED_WITH_CONDITIONS"} for s in statuses),
+                    sum(s[0]=="REVIEW_REQUIRED" for s in statuses),max(s[1] for s in statuses),area))
     validate(db)
     db.commit()
     exports(db)
