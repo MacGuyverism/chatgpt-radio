@@ -103,8 +103,17 @@ private fun Briefsona() {
     val morning = remember(stations.value) {
         stations.value.firstOrNull { it.id == StationProfile.morningCommute.id }?.decode() ?: StationProfile.morningCommute
     }
-    val visible = items.filter { (it.remote || it.local != null) && it.date >= today.minusDays(6).toString() }
-    val active = items.firstOrNull { it.id == liveId }
+    val profiles = listOf(morning) + stations.value.filter { it.id != morning.id }.map { it.decode() }
+    val loaded = profiles.firstOrNull { it.id == prefs[Prefs.loadedStation] } ?: morning
+    fun loadProfile(profile: StationProfile) {
+        if (profile.id != loaded.id) controller?.pause()
+        save { it[Prefs.loadedStation] = profile.id }
+        screen = "Radio"
+    }
+    // The legacy archive belongs exclusively to the built-in station.
+    val archive = if (loaded.id == morning.id) items else emptyList()
+    val visible = archive.filter { (it.remote || it.local != null) && it.date >= today.minusDays(6).toString() }
+    val active = archive.firstOrNull { it.id == liveId }
     val selected = visible.firstOrNull { it.id == prefs[Prefs.selected] }
     val chosen = if (playing) active ?: selected ?: visible.firstOrNull() else selected ?: active ?: visible.firstOrNull()
     val segmentList = remember(chosen?.chapters) { runCatching { chapters(chosen?.chapters.orEmpty()) }.getOrDefault(emptyList()) }
@@ -187,14 +196,18 @@ private fun Briefsona() {
             BoxWithConstraints(Modifier.padding(insets).fillMaxSize()) {
                 val viewportHeight = maxHeight
                 val scroll = rememberScrollState()
-                Column(Modifier.fillMaxSize().verticalScroll(scroll).padding(horizontal = 16.dp),
+                val pageModifier = if (screen == "Radio" && viewportHeight >= 570.dp &&
+                    LocalDensity.current.fontScale <= 1.15f) Modifier.fillMaxSize()
+                    else Modifier.fillMaxSize().verticalScroll(scroll)
+                Column(pageModifier.padding(horizontal = 16.dp),
                     verticalArrangement = Arrangement.spacedBy(12.dp)) {
                     if (screen != "Stations") Text(screen.uppercase(), modifier = Modifier.align(Alignment.CenterHorizontally), color = accent, fontWeight = FontWeight.Bold,
                         letterSpacing = 3.sp, fontSize = 24.sp)
                     when (screen) {
                         "Radio" -> Radio(
-                            morning, today, visible, chosen, segmentList, displayedPosition, playing,
+                            loaded, profiles, ::loadProfile, today, visible, chosen, segmentList, displayedPosition, playing,
                             controller != null, prefs[Prefs.speed] ?: 1f,
+                            showCaptions = prefs[Prefs.captions] ?: false,
                             onSelect = ::select,
                             onPlay = {
                                 chosen?.let {
@@ -219,17 +232,14 @@ private fun Briefsona() {
                             }
                         )
                         "Stations" -> screenState.SaveableStateProvider("station-pages") {
-                            StationPages(scroll, viewportHeight, stations.value, morning, visible.isNotEmpty(),
+                            StationPages(scroll, viewportHeight, stations.value, morning, loaded.id,
                                 status = status,
                                 retrievePublished = if (endpoint != null && visible.any { it.remote }) {
                                     { Retrieval.request(context, "") }
                                 } else null,
-                                loadStation = {
-                                val episode = active ?: chosen ?: visible.firstOrNull()
-                                if (episode != null) select(episode)
-                                screen = "Radio"
-                            }) {
-                                Stations(status, visible, prefs, endpoint != null, {
+                                loadStation = ::loadProfile) {
+                                if (loaded.id != morning.id) Text("No broadcasts for ${loaded.name} yet")
+                                else Stations(status, visible, prefs, endpoint != null, {
                                     Retrieval.request(context, "")
                                 })
                             }
@@ -254,18 +264,18 @@ internal fun Panel(content: @Composable ColumnScope.() -> Unit) {
 }
 
 @Composable
-private fun StationSelector(station: StationProfile) {
+private fun StationSelector(station: StationProfile, profiles: List<StationProfile>, select: (StationProfile) -> Unit) {
     var expanded by remember { mutableStateOf(false) }
     Panel {
         Box {
             Row(Modifier.fillMaxWidth().clickable { expanded = true }, verticalAlignment = Alignment.CenterVertically) {
-                Text(station.icon, color = MaterialTheme.colorScheme.primary, fontSize = 20.sp)
+                StationIcon(station.icon, station.iconColor)
                 Text(station.name, Modifier.weight(1f).padding(horizontal = 12.dp),
                     style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
                 Text("⌄")
             }
             DropdownMenu(expanded, { expanded = false }) {
-                DropdownMenuItem(text = { Text(station.name) }, onClick = { expanded = false })
+                profiles.forEach { item -> DropdownMenuItem(text = { Text(item.name) }, onClick = { expanded = false; select(item) }) }
             }
         }
     }
@@ -273,26 +283,21 @@ private fun StationSelector(station: StationProfile) {
 
 @Composable
 private fun Radio(
-    station: StationProfile, today: LocalDate, items: List<Episode>, episode: Episode?, segments: List<Chapter>, position: Long,
-    playing: Boolean, connected: Boolean, speed: Float, onSelect: (Episode) -> Unit,
+    station: StationProfile, profiles: List<StationProfile>, selectStation: (StationProfile) -> Unit, today: LocalDate, items: List<Episode>, episode: Episode?, segments: List<Chapter>, position: Long,
+    playing: Boolean, connected: Boolean, speed: Float, showCaptions: Boolean, onSelect: (Episode) -> Unit,
     onPlay: () -> Unit, onSeek: (Long) -> Unit, onSpeed: () -> Unit
 ) {
     val accent = MaterialTheme.colorScheme.primary
     val duration = episode?.duration ?: 0
     val index = chapterIndex(segments.map { it.start }, position)
-    val chapter = segments.getOrNull(index)
-    val waveform = remember(episode?.chapters) {
-        runCatching {
-            val array = JSONObject(episode?.chapters.orEmpty()).getJSONArray("waveform")
-            List(array.length().coerceAtMost(256)) { array.getDouble(it).toFloat().coerceIn(0f, 1f) }
-        }.getOrDefault(emptyList())
+    val captions = remember(episode?.chapters, showCaptions) {
+        val array = if (showCaptions) runCatching { JSONObject(episode?.chapters.orEmpty()).optJSONArray("captions") }.getOrNull() else null
+        if (array == null) emptyList() else List(array.length()) { array.optJSONObject(it) }.filterNotNull()
     }
+    val chapter = segments.getOrNull(index)
     var dayMenu by remember { mutableStateOf<List<Episode>>(emptyList()) }
     var all by rememberSaveable { mutableStateOf(false) }
-    StationSelector(station)
-    if (station.name != StationProfile.morningCommute.name) {
-        Text("Morning Commute broadcast feed", color = muted, style = MaterialTheme.typography.bodySmall)
-    }
+    StationSelector(station, profiles, selectStation)
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
         for (days in 6 downTo 0) {
             val date = today.minusDays(days.toLong())
@@ -329,27 +334,26 @@ private fun Radio(
         }, confirmButton = { TextButton(onClick = { dayMenu = emptyList() }) { Text("Close") } })
 
     val display: @Composable () -> Unit = {
-        Column(Modifier.fillMaxWidth().background(Color(0xff090a0b), shape)
+        Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surface, shape)
             .border(1.dp, muted.copy(alpha = .18f), shape).padding(15.dp),
             verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                 Text(episode?.date?.let { LocalDate.parse(it).format(DateTimeFormatter.ofPattern("MMM d")).uppercase() + " · MORNING EDITION" }
-                    ?: "MORNING COMMUTE", color = accent, fontSize = 13.sp)
+                    ?: station.name.uppercase(), color = accent, fontSize = 13.sp)
                 if (bluetoothConnected()) Text("Bluetooth", color = blue, fontSize = 13.sp)
             }
-            Text(chapter?.title ?: if (episode != null) "Morning Edition" else "No broadcast available",
-                color = accent, fontWeight = FontWeight.Bold, fontSize = 26.sp, maxLines = 2)
-            chapter?.let { Text(it.reporter, color = muted) }
-            val fraction = if (duration > 0) (position.toFloat() / duration).coerceIn(0f, 1f) else 0f
-            Canvas(Modifier.fillMaxWidth().height(56.dp).semantics { contentDescription = "Playback waveform" }) {
-                waveform.forEachIndexed { i, peak ->
-                    val factor = .06f + .94f * peak
-                    val x = (i + .5f) * size.width / waveform.size
-                    val mid = size.height / 2f
-                    drawLine(accent.copy(alpha = if (i.toFloat() / waveform.size < fraction) 1f else .23f),
-                        Offset(x, mid * (1 - factor)), Offset(x, mid * (1 + factor)),
-                        strokeWidth = 2.5.dp.toPx(), cap = StrokeCap.Round)
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text(chapter?.title ?: if (episode != null) "Morning Edition" else "No broadcast available",
+                        color = accent, fontWeight = FontWeight.Bold, fontSize = 26.sp, maxLines = 2)
+                    chapter?.let { Text(it.reporter, color = muted) }
                 }
+                chapter?.let { OnAirPortrait(it.reporter) }
+            }
+            val fraction = if (duration > 0) (position.toFloat() / duration).coerceIn(0f, 1f) else 0f
+            captions.lastOrNull { position >= it.optLong("start_ms") && position < it.optLong("end_ms") }?.let { cue ->
+                key(cue) { Text(cue.optString("text"), Modifier.heightIn(max = 72.dp).verticalScroll(rememberScrollState()),
+                    color = MaterialTheme.colorScheme.onSurface) }
             }
             var seek by remember { mutableStateOf<Float?>(null) }
             Slider(value = seek ?: fraction, onValueChange = { seek = it },
@@ -368,7 +372,7 @@ private fun Radio(
                 verticalAlignment = Alignment.CenterVertically) {
                 Control("│◀", "Previous segment", index > 0) { onSeek(segments[index - 1].start) }
                 Control("↶ 15", "Rewind 15 seconds", episode?.local != null) { onSeek(position - 15_000) }
-                FilledTonalButton(onClick = onPlay, enabled = connected && episode != null,
+                FilledTonalButton(colors = ButtonDefaults.filledTonalButtonColors(containerColor = accent.copy(alpha = .18f)), onClick = onPlay, enabled = connected && episode != null,
                     modifier = Modifier.size(76.dp).semantics {
                         contentDescription = if (playing) "Pause" else if (episode?.local == null) "Download" else "Play"
                     }, shape = CircleShape, contentPadding = PaddingValues(0.dp)) {
@@ -418,15 +422,14 @@ private fun Radio(
                         }
                     }
                 }
-                chapter?.let { current ->
-                    Text(current.title, fontWeight = FontWeight.Bold)
-                    Text("${clock(current.start)} · ${current.reporter}", color = muted)
-                }
-                if (all) segments.forEach { segment ->
-                    TextButton(onClick = { onSeek(segment.start) }) {
-                        Text("${clock(segment.start)}  ${segment.title} · ${segment.reporter}")
-                    }
-                }
+                if (all) AlertDialog(onDismissRequest = { all = false }, title = { Text("Segments") },
+                    text = { Column(Modifier.verticalScroll(rememberScrollState())) {
+                        segments.forEach { segment ->
+                            TextButton(onClick = { onSeek(segment.start); all = false }) {
+                                Text("${clock(segment.start)}  ${segment.title} · ${segment.reporter}")
+                            }
+                        }
+                    } }, confirmButton = { TextButton(onClick = { all = false }) { Text("Close") } })
             }
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically) {
@@ -503,15 +506,25 @@ private fun Stations(status: String, episodes: List<Episode>, prefs: Preferences
         OutlinedButton(onClick = retrieve, enabled = configured, modifier = Modifier.fillMaxWidth()) {
             Text("Retrieve broadcast")
         }
+        var transcript by remember { mutableStateOf<String?>(null) }
+        episodes.forEach { edition ->
+            val body = remember(edition.chapters) { runCatching { JSONObject(edition.chapters).optString("transcript") }.getOrDefault("") }
+            if (body.isNotBlank()) TextButton(onClick = { transcript = body }) { Text("Transcript · ${edition.date}") }
+        }
+        transcript?.let { body ->
+            AlertDialog(onDismissRequest = { transcript = null }, title = { Text("Broadcast transcript") },
+                text = { Text(body, Modifier.verticalScroll(rememberScrollState())) },
+                confirmButton = { TextButton(onClick = { transcript = null }) { Text("Close") } })
+        }
         prefs[Prefs.retrieval]?.takeUnless { it == "Connected" }?.let { Text(it, color = muted) }
         if (!configured) Text("Set the Supabase project URL in Settings.", color = muted)
     }
     Text("PRODUCTION STATUS", color = muted)
     Panel {
-        Text("Next scheduled broadcast", style = MaterialTheme.typography.titleMedium)
+        Text("Next backend broadcast", style = MaterialTheme.typography.titleMedium)
         Text(if (next.isBlank()) "Daily at 7:00 AM Eastern" else localTime(next))
         if (production.isNotBlank()) Text("Production begins ${localTime(production)}", color = muted)
-        SettingValue("Automatic retrieval", if (prefs[Prefs.auto] ?: true) "Enabled" else "Disabled", green)
+        SettingValue("Automatic download (all stations)", if (prefs[Prefs.auto] ?: true) "Enabled" else "Disabled", green)
     }
 }
 
@@ -553,6 +566,7 @@ private fun Settings(prefs: Preferences, episodes: List<Episode>,
     Panel {
         Text("Playback", fontWeight = FontWeight.Bold)
         SettingValue("Default speed", "${prefs[Prefs.speed] ?: 1f}×", action = { details = "Default speed" })
+        Toggle("Closed captions", prefs[Prefs.captions] ?: false) { value -> save { it[Prefs.captions] = value } }
         Toggle("Resume playback", prefs[Prefs.resume] ?: true) { value -> save { it[Prefs.resume] = value } }
         SettingValue("Rewind / forward", "15s / 30s")
     }

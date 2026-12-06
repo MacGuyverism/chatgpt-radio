@@ -158,6 +158,12 @@ class AudioTest(unittest.TestCase):
                  }]), patch.dict(os.environ, {"RADIO_BUILD_DIR": tmp}):
                 audio, duration = radio_production.produce(dt.date(2025, 3, 9))
             metadata = validate_chapters(audio)
+            self.assertEqual(len(metadata["captions"]), len(metadata["chapters"]))
+            for cue, chapter in zip(metadata["captions"], metadata["chapters"]):
+                self.assertLessEqual(chapter["start_ms"], cue["start_ms"])
+                self.assertLess(cue["start_ms"], cue["end_ms"])
+                self.assertLessEqual(cue["end_ms"], chapter["end_ms"])
+                self.assertIn(cue["text"], metadata["transcript"])
             self.assertLess(duration, 60)
             self.assertEqual([c["title"] for c in metadata["chapters"]],
                              ["Opening headlines", "Daily Detour", "United States", "Closing"])

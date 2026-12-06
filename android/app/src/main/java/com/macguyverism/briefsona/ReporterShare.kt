@@ -47,17 +47,34 @@ internal fun openReporter(bytes: ByteArray, password: String): JSONObject {
     return profile
 }
 
+private val portableMagic = byteArrayOf(66, 83, 82, 2)
+
+internal fun portableReporter(profile: JSONObject): ByteArray {
+    val body = profile.toString().toByteArray(Charsets.UTF_8)
+    require(body.size in 1..65536)
+    return portableMagic + body
+}
+
+internal fun readPortableReporter(bytes: ByteArray): JSONObject {
+    require(bytes.size in 5..65540 && bytes.take(4) == portableMagic.toList())
+    val data = JSONObject(bytes.copyOfRange(4, bytes.size).toString(Charsets.UTF_8))
+    require(data.getString("name").isNotBlank() && data.getJSONObject("appearance").length() > 0)
+    require(data.getString("voice").lowercase() in setOf("nova", "coral", "shimmer", "onyx", "echo", "ash"))
+    require(data.optDouble("speaking_speed", 1.0) in 0.75..1.5)
+    return data
+}
+
 @Composable
 internal fun ReporterShare(profile: JSONObject?, imported: (JSONObject) -> Unit) {
     val resolver = LocalContext.current.contentResolver
     var password by remember { mutableStateOf("") }
-    var dialog by remember { mutableStateOf(false) }
+    var legacy by remember { mutableStateOf<ByteArray?>(null) }
     var message by remember { mutableStateOf("") }
     val scope = rememberCoroutineScope()
     val save = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/octet-stream")) { uri ->
         if (uri != null && profile != null) scope.launch {
             try {
-                withContext(Dispatchers.IO) { requireNotNull(resolver.openOutputStream(uri, "wt")).use { it.write(sealReporter(profile,password)) } }
+                withContext(Dispatchers.IO) { requireNotNull(resolver.openOutputStream(uri, "wt")).use { it.write(portableReporter(profile)) } }
                 message = "Reporter exported"
             } catch (_: Exception) { message = "Export failed" }
             finally { password = "" }
@@ -66,8 +83,8 @@ internal fun ReporterShare(profile: JSONObject?, imported: (JSONObject) -> Unit)
     val load = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
         if (uri != null) scope.launch {
             try {
-                val profileData = withContext(Dispatchers.IO) {
-                    val bytes = requireNotNull(resolver.openInputStream(uri)).use { input ->
+                val bytes = withContext(Dispatchers.IO) {
+                    requireNotNull(resolver.openInputStream(uri)).use { input ->
                         val output = java.io.ByteArrayOutputStream()
                         val buffer = ByteArray(4096)
                         while (true) {
@@ -78,21 +95,31 @@ internal fun ReporterShare(profile: JSONObject?, imported: (JSONObject) -> Unit)
                         }
                         output.toByteArray()
                     }
-                    openReporter(bytes, password)
                 }
-                imported(profileData)
-            } catch (_: Exception) { message = "Check the reporter file and passphrase." }
+                if (bytes.take(4) == magic.toList()) legacy = bytes else imported(readPortableReporter(bytes))
+            } catch (_: Exception) { message = "Check the reporter file." }
             finally { password = "" }
         } else password = ""
     }
     val action = if (profile == null) "Import reporter" else "Export reporter"
-    TextButton(onClick = { dialog = true }) { Text(action) }
+    TextButton(onClick = {
+        message = ""
+        if (profile == null) load.launch(arrayOf("*/*")) else save.launch("Reporter.bsr")
+    }) { Text(action) }
     if (message.isNotBlank()) Text(message)
-    if (dialog) AlertDialog(onDismissRequest = { dialog = false; password = "" }, title = { Text(action) },
-        text = { OutlinedTextField(password, { password = it }, label = { Text("Shared passphrase") },
+    val encrypted = legacy
+    if (encrypted != null) AlertDialog(onDismissRequest = { legacy = null; password = "" },
+        title = { Text("Import older reporter file") },
+        text = { OutlinedTextField(password, { password = it }, label = { Text("Original passphrase") },
             singleLine = true, visualTransformation = PasswordVisualTransformation()) },
         confirmButton = { TextButton(enabled = password.isNotBlank(), onClick = {
-            dialog = false
-            if (profile == null) load.launch(arrayOf("*/*")) else save.launch("Reporter.bsr")
-        }) { Text(action) } })
+            val phrase = password
+            legacy = null
+            password = ""
+            scope.launch {
+                try {
+                    imported(withContext(Dispatchers.Default) { openReporter(encrypted, phrase) })
+                } catch (_: Exception) { message = "Check the reporter file and original passphrase." }
+            }
+        }) { Text("Import") } })
 }

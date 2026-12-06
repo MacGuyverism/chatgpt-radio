@@ -70,6 +70,7 @@ internal fun ReporterLibrary(scroll: ScrollState, close: () -> Unit) {
     }
     BackHandler(onBack = ::back)
     val reporter = entries.find { it.id == selected }
+    var copyName by rememberSaveable { mutableStateOf<String?>(null) }
     val title = when {
         avatarPage -> "Reporter avatar"
         reporter != null -> "Reporter profile"
@@ -79,6 +80,10 @@ internal fun ReporterLibrary(scroll: ScrollState, close: () -> Unit) {
         Text(title, style = MaterialTheme.typography.headlineSmall, color = MaterialTheme.colorScheme.primary)
         IconButton(onClick = ::back, modifier = Modifier.align(Alignment.CenterStart)
             .semantics { contentDescription = "Back" }) { Text("<", color = MaterialTheme.colorScheme.primary) }
+        if (reporter != null && !avatarPage) IconButton(onClick = { copyName = "" },
+            modifier = Modifier.align(Alignment.CenterEnd).semantics { contentDescription = "Duplicate reporter" }) {
+            Text("⧉", color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.headlineSmall)
+        }
     }
     if (reporter == null) {
         OutlinedButton(onClick = {
@@ -118,7 +123,8 @@ internal fun ReporterLibrary(scroll: ScrollState, close: () -> Unit) {
         return
     }
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        Portrait(art, appearance, 256, Modifier.size(88.dp))
+        Portrait(art, appearance, 256, Modifier.size(88.dp).clickable(role = Role.Button) { avatarPage = true }
+            .semantics { contentDescription = "Customize reporter avatar" })
         val name = profile.optString("name", reporter.name)
         OutlinedTextField(name.replaceFirst(' ', '\n').let { first ->
             val next = first.indexOf(' ')
@@ -126,17 +132,21 @@ internal fun ReporterLibrary(scroll: ScrollState, close: () -> Unit) {
         }, { set("name", it.replace('\n', ' ')) }, maxLines = 3, label = { Text("Reporter name") })
     }
     Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-    OutlinedButton(onClick = { avatarPage = true }) { Text("Choose and customize avatar") }
-    OutlinedButton(onClick = {
-        val id = "custom-" + java.util.UUID.randomUUID()
-        val copy = JSONObject(document).put("name", profile.optString("name", reporter.name) + " (copy)")
-            .put("voice", profile.optString("voice", reporter.voice)).put("appearance", appearance.json())
-        traits.forEachIndexed { i, trait -> copy.put(trait, profile.optInt(trait, reporter.traits[i])) }
-        document = copy.toString()
-        commit(prefs.edit().putString(id, document))
-        refresh++
-        selected = id
-    }) { Text("Duplicate reporter") }
+    if (copyName != null) AlertDialog(onDismissRequest = { copyName = null }, title = { Text("Duplicate reporter") },
+        text = { OutlinedTextField(copyName.orEmpty(), { copyName = it }, label = { Text("New reporter name") }) },
+        confirmButton = { TextButton(enabled = copyName.orEmpty().isNotBlank() && entries.none {
+            JSONObject(prefs.getString(it.id, "{}") ?: "{}").optString("name", it.name).trim().equals(copyName?.trim(), true)
+        }, onClick = {
+            val id = "custom-" + java.util.UUID.randomUUID()
+            val copy = JSONObject(document).put("name", copyName.orEmpty().trim())
+                .put("voice", profile.optString("voice", reporter.voice)).put("appearance", appearance.json())
+            traits.forEachIndexed { i, trait -> copy.put(trait, profile.optInt(trait, reporter.traits[i])) }
+            document = copy.toString()
+            commit(prefs.edit().putString(id, document))
+            copyName = null
+            refresh++
+            selected = id
+        }) { Text("Create copy") } }, dismissButton = { TextButton(onClick = { copyName = null }) { Text("Cancel") } })
     OutlinedButton(enabled = reporter.id != defaultId, onClick = {
         commit(prefs.edit().putString("default", reporter.id))
         refresh++
@@ -217,6 +227,24 @@ internal fun ReporterLibrary(scroll: ScrollState, close: () -> Unit) {
         enabled = profile.optString("name", reporter.name).isNotBlank()) { Text("Save reporter") }
     }
     }
+}
+
+@Composable
+internal fun OnAirPortrait(name: String) {
+    val context = LocalContext.current
+    val art = remember(context) { ReporterArtwork(context) }
+    val appearance = remember(context, name, art) {
+        val prefs = context.getSharedPreferences("reporter_profiles", Context.MODE_PRIVATE)
+        val candidates = roster + prefs.all.keys.filter { it.startsWith("custom-") }.map {
+            roster.first().copy(id = it, name = "New reporter")
+        }
+        candidates.firstNotNullOfOrNull { reporter ->
+            val saved = JSONObject(prefs.getString(reporter.id, "{}") ?: "{}")
+            if (!name.equals(saved.optString("name", reporter.name), ignoreCase = true)) null
+            else art.restore(saved.optJSONObject("appearance") ?: JSONObject(), art.bases.first { it.id == reporter.base })
+        }
+    }
+    if (appearance != null) Portrait(art, appearance, 128, Modifier.size(64.dp))
 }
 
 @Composable

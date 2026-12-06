@@ -32,6 +32,7 @@ object Prefs {
     val background = intPreferencesKey("background")
     val accent = intPreferencesKey("accent")
     val speed = floatPreferencesKey("speed")
+    val captions = booleanPreferencesKey("captions")
     val resume = booleanPreferencesKey("resume")
     val auto = booleanPreferencesKey("automatic")
     val wifi = booleanPreferencesKey("wifi")
@@ -40,6 +41,7 @@ object Prefs {
     val status = stringPreferencesKey("status")
     val retrieval = stringPreferencesKey("retrieval_result")
     val lastSync = longPreferencesKey("last_sync")
+    val loadedStation = stringPreferencesKey("loaded_station")
     val selected = stringPreferencesKey("selected")
 }
 

@@ -94,10 +94,12 @@ class PlaybackService : MediaSessionService() {
         val starts = metadata.extras?.getLongArray("chapter_starts") ?: return
         val titles = metadata.extras?.getStringArray("chapter_titles") ?: return
         if (starts.isEmpty()) return
-        val title = titles.getOrNull(chapterIndex(starts.toList(), player.currentPosition)) ?: return
-        if (metadata.title == title) return
+        val index = chapterIndex(starts.toList(), player.currentPosition)
+        val title = titles.getOrNull(index) ?: return
+        val reporter = metadata.extras?.getStringArray("chapter_reporters")?.getOrNull(index)?.takeIf { it.isNotBlank() } ?: "Briefsona"
+        if (metadata.title == title && metadata.artist == reporter) return
         player.replaceMediaItem(player.currentMediaItemIndex, item.buildUpon()
-            .setMediaMetadata(metadata.buildUpon().setTitle(title).setDisplayTitle(title).build()).build())
+            .setMediaMetadata(metadata.buildUpon().setTitle(title).setDisplayTitle(title).setArtist(reporter).build()).build())
     }
 
     private fun jump(direction: Int) {
@@ -138,14 +140,16 @@ class PlaybackService : MediaSessionService() {
             private set
 
         fun metadata(segments: List<Chapter>, position: Long = 0): androidx.media3.common.MediaMetadata {
-            val title = segments.getOrNull(chapterIndex(segments.map { it.start }, position))?.title ?: "Morning Edition"
+            val chapter = segments.getOrNull(chapterIndex(segments.map { it.start }, position))
+            val title = chapter?.title ?: "Morning Edition"
             return androidx.media3.common.MediaMetadata.Builder()
                 .setTitle(title)
                 .setDisplayTitle(title)
                 .setAlbumTitle("Morning Edition")
-                .setArtist("Briefsona")
+                .setArtist(chapter?.reporter?.takeIf { it.isNotBlank() } ?: "Briefsona")
                 .setExtras(Bundle().apply {
                     putLongArray("chapter_starts", segments.map { it.start }.toLongArray())
+                    putStringArray("chapter_reporters", segments.map { it.reporter }.toTypedArray())
                     putStringArray("chapter_titles", segments.map { it.title }.toTypedArray())
                 })
                 .build()

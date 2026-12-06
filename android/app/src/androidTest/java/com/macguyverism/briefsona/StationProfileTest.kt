@@ -33,6 +33,7 @@ class StationProfileTest {
         val name = "Station ${UUID.randomUUID()}"
         compose.onNodeWithText("Stations").performClick()
         compose.onNodeWithContentDescription("Add station").performClick()
+        compose.onNodeWithText("Blank station").performClick()
         compose.onNodeWithText("Station instructions").performScrollTo().performClick()
         compose.onNodeWithText("Edit Markdown").performScrollTo().performClick()
         compose.onNodeWithText(StationProfile.DEFAULT_STATION_INSTRUCTIONS).assertExists()

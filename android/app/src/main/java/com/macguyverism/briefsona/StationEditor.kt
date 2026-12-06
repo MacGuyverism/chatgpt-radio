@@ -29,7 +29,7 @@ import kotlin.math.roundToInt
 
 @Composable
 internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.ui.unit.Dp, records: List<StationRecord>, morning: StationProfile,
-    playable: Boolean, status: String, retrievePublished: (() -> Unit)?, loadStation: () -> Unit, content: @Composable () -> Unit) {
+    loadedId: String, status: String, retrievePublished: (() -> Unit)?, loadStation: (StationProfile) -> Unit, content: @Composable () -> Unit) {
     val context = LocalContext.current
     val templates = remember(context) { BroadcastTemplates(context.assets) }
     val dao = remember(context) { StationDatabase.get(context) }
@@ -116,7 +116,7 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
         }
         Text("YOUR STATIONS", color = MaterialTheme.colorScheme.onSurfaceVariant)
         profiles.forEach { profile ->
-            val loaded = profile.id == morning.id
+            val loaded = profile.id == loadedId
             val colors = MaterialTheme.colorScheme
             OutlinedCard(onClick = { edit(profile) }, modifier = Modifier.fillMaxWidth(),
                 colors = CardDefaults.outlinedCardColors(containerColor = colors.surface),
@@ -133,21 +133,13 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
                     }
                     HorizontalDivider()
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        val schedule = if (loaded && profile.mode == StationMode.SCHEDULED) " · Daily · $releaseTime" else ""
+                        val schedule = if (profile.id == morning.id && profile.mode == StationMode.SCHEDULED) " · Daily · $releaseTime" else ""
                         Text("Production mode · ${profile.mode.label}$schedule", Modifier.weight(1f))
-                        if (loaded) Text(summary, color = if (summary == "Ready") green else colors.primary)
+                        if (profile.id == morning.id) Text(summary, color = if (summary == "Ready") green else colors.primary)
                     }
-                    if (loaded) {
-                        if (profile.name != StationProfile.morningCommute.name) {
-                            Text("Morning Commute broadcast feed", color = colors.onSurfaceVariant)
-                        }
-                        Row(verticalAlignment = Alignment.CenterVertically) {
-                            Text("✓  Currently loaded", Modifier.weight(1f))
-                            TextButton(onClick = loadStation, enabled = playable) { Text("Open Radio") }
-                        }
-                    }
-                    if (!loaded) {
-                        Text("No broadcasts for this station yet", color = colors.onSurfaceVariant)
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(if (loaded) "✓  Currently loaded" else "", Modifier.weight(1f))
+                        TextButton(onClick = { loadStation(profile) }) { Text(if (loaded) "Open Radio" else "Load station") }
                     }
                     records.firstOrNull { it.id == profile.id }?.let { Text(it.backup, style = MaterialTheme.typography.bodySmall) }
                 }

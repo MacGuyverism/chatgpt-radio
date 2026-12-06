@@ -69,6 +69,7 @@ def chunks(text):
 def render_episode(generated,out,final,ai,templates=None,deliveries=None,*,ads_before=None):
     parts=[]
     boundaries=[]
+    caption_parts=[]
     for i,(title,text) in enumerate(generated):
         # Server-selected audio only. Production defaults to an ad-free edition.
         if ads_before and i in ads_before:
@@ -82,6 +83,8 @@ def render_episode(generated,out,final,ai,templates=None,deliveries=None,*,ads_b
         name,voice,style,speed = deliveries[i] if deliveries is not None else (*presenters[template or "Opening headlines"], 1.0)
         boundaries.append((title, len(parts), name))
         speech=[]
+        spoken=[]
+        delay=0
         for j,chunk in enumerate(chunks(text)):
             raw=out / f"voice-{i:02d}-{j:02d}.mp3"
             raw.write_bytes(ai("audio/speech",{"model":"gpt-4o-mini-tts","voice":voice,
@@ -90,6 +93,7 @@ def render_episode(generated,out,final,ai,templates=None,deliveries=None,*,ads_b
             wav=raw.with_suffix(".wav")
             normalize(raw,wav,-16)
             speech.append(wav)
+            spoken.append((chunk, duration(wav)))
             print("Narrated",name,title,j+1,flush=True)
         section=out / f"section-{i:02d}.wav"
         concat(speech,section,out)
@@ -107,6 +111,10 @@ def render_episode(generated,out,final,ai,templates=None,deliveries=None,*,ads_b
                     f"[1:a]adelay={delay}:all=1[v];[m][v]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.8",
                     "-ar",24000,"-ac",1,mixed)
                 section=mixed
+        cursor = delay / 1000
+        for caption, seconds in spoken:
+            caption_parts.append((len(parts), cursor, cursor + seconds, caption))
+            cursor += seconds
         parts.append(section)
     parts.append(out / "cue-outro.wav")
     master=out / "master.wav"
@@ -137,7 +145,11 @@ def render_episode(generated,out,final,ai,templates=None,deliveries=None,*,ads_b
     tags.save(final, v2_version=3)
     final.with_suffix(".json").write_text(json.dumps({
         "schema_version": 1, "duration_ms": round(actual * 1000),
-        "chapters": chapters, "waveform": waveform(final)
+        "chapters": chapters, "waveform": waveform(final),
+        "captions": [{"start_ms": round((offsets[index]+start)*1000/tempo),
+                      "end_ms": min(round(actual*1000), round((offsets[index]+end)*1000/tempo)),
+                      "text": text} for index, start, end, text in caption_parts],
+        "transcript": "\n\n".join(title+"\n"+text for title,text in generated)
     }, indent=2))
     return actual
 
