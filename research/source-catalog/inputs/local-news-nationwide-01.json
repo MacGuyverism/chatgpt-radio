@@ -1,0 +1,3890 @@
+{
+  "research_area": "Nationwide Local News: first civic and newsroom providers by state",
+  "priority": 1,
+  "as_of": "2026-12-06T04:59:38Z",
+  "next_action": "Recheck pending states, add independent editorial outlets and rural jurisdictions, and resolve automation and commercial-use permissions before use.",
+  "records": [
+    {
+      "source": {
+        "name": "City of Fairbanks",
+        "slug": "city-of-fairbanks",
+        "publisher": "City of Fairbanks",
+        "homepage_url": "https://www.fairbanks.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Fairbanks, Alaska."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.fairbanks.gov/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.fairbanks.gov/news",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z",
+          "last_http_status": 200
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-AK",
+          "region_name": "Alaska",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.fairbanks.gov/news",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Fairbanks"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.fairbanks.gov/news",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.fairbanks.gov/news",
+          "notes": "One bounded direct review returned HTTP 200 after published robots check; this was not a continuing access authorization.",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.fairbanks.gov/news",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.fairbanks.gov/news",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.fairbanks.gov/news",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.fairbanks.gov/news",
+          "notes": "An official news listing returned multiple linked items and date indicators. Observed listing dates are not a live delivery guarantee. An item date observed was 2026-11-16."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Huntsville",
+        "slug": "city-of-huntsville",
+        "publisher": "City of Huntsville",
+        "homepage_url": "https://www.huntsvilleal.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Huntsville, Alabama."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.huntsvilleal.gov/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.huntsvilleal.gov/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-AL",
+          "region_name": "Alabama",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.huntsvilleal.gov/",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Huntsville"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.huntsvilleal.gov/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.huntsvilleal.gov/",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.huntsvilleal.gov/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.huntsvilleal.gov/",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.huntsvilleal.gov/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.huntsvilleal.gov/",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Fayetteville",
+        "slug": "city-of-fayetteville",
+        "publisher": "City of Fayetteville",
+        "homepage_url": "https://fayetteville-ar.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Fayetteville, Arkansas."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://fayetteville-ar.gov/m/NewsFlash",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://fayetteville-ar.gov/m/NewsFlash",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-AR",
+          "region_name": "Arkansas",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://fayetteville-ar.gov/m/NewsFlash",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Fayetteville"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://fayetteville-ar.gov/m/NewsFlash",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://fayetteville-ar.gov/m/NewsFlash",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://fayetteville-ar.gov/m/NewsFlash",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://fayetteville-ar.gov/m/NewsFlash",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://fayetteville-ar.gov/m/NewsFlash",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://fayetteville-ar.gov/m/NewsFlash",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://fayetteville-ar.gov/m/NewsFlash",
+          "evidence_url": "https://www.civicplus.help/legal-center/docs/civicplus-terms-of-use",
+          "document_title": "CivicPlus host terms to reconcile with municipal policy",
+          "reviewed_at": "2026-12-06T04:59:38Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "CivicPlus-hosted solution may restrict automated and AI uses; do not infer a commercial right from public news listing. Confirm site-wide municipal policy and exact purpose/license."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "City of Tucson",
+        "slug": "city-of-tucson",
+        "publisher": "City of Tucson",
+        "homepage_url": "https://www.tucsonaz.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Tucson, Arizona."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.tucsonaz.gov/Government/City-Information/City-News",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.tucsonaz.gov/Government/City-Information/City-News",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z",
+          "last_http_status": 200
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-AZ",
+          "region_name": "Arizona",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.tucsonaz.gov/Government/City-Information/City-News",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Tucson"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.tucsonaz.gov/Government/City-Information/City-News",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.tucsonaz.gov/Government/City-Information/City-News",
+          "notes": "One bounded direct review returned HTTP 200 after published robots check; this was not a continuing access authorization.",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.tucsonaz.gov/Government/City-Information/City-News",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.tucsonaz.gov/Government/City-Information/City-News",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.tucsonaz.gov/Government/City-Information/City-News",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.tucsonaz.gov/Government/City-Information/City-News",
+          "notes": "An official news listing returned multiple linked items and date indicators. Observed listing dates are not a live delivery guarantee. An item date observed was 2026-12-04."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of San Diego",
+        "slug": "city-of-san-diego",
+        "publisher": "City of San Diego",
+        "homepage_url": "https://www.sandiego.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving San Diego, California."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.sandiego.gov/mayor/news-room/press-releases",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.sandiego.gov/mayor/news-room/press-releases",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-CA",
+          "region_name": "California",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.sandiego.gov/mayor/news-room/press-releases",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "San Diego"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.sandiego.gov/mayor/news-room/press-releases",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.sandiego.gov/mayor/news-room/press-releases",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.sandiego.gov/mayor/news-room/press-releases",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.sandiego.gov/mayor/news-room/press-releases",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.sandiego.gov/mayor/news-room/press-releases",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.sandiego.gov/mayor/news-room/press-releases",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-12-01."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Colorado Springs",
+        "slug": "city-of-colorado-springs",
+        "publisher": "City of Colorado Springs",
+        "homepage_url": "https://coloradosprings.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Colorado Springs, Colorado."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://coloradosprings.gov/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://coloradosprings.gov/news",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z",
+          "last_http_status": 200
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-CO",
+          "region_name": "Colorado",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://coloradosprings.gov/news",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Colorado Springs"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://coloradosprings.gov/news",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://coloradosprings.gov/news",
+          "notes": "One bounded direct review returned HTTP 200 after published robots check; this was not a continuing access authorization.",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://coloradosprings.gov/news",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://coloradosprings.gov/news",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://coloradosprings.gov/news",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://coloradosprings.gov/news",
+          "notes": "An official news listing returned multiple linked items and date indicators. Observed listing dates are not a live delivery guarantee. An item date observed was 2026-12-03."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of New Haven",
+        "slug": "city-of-new-haven",
+        "publisher": "City of New Haven",
+        "homepage_url": "https://www.newhavenct.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving New Haven, Connecticut."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.newhavenct.gov/government/office-of-the-mayor/press-releases",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.newhavenct.gov/government/office-of-the-mayor/press-releases",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-CT",
+          "region_name": "Connecticut",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.newhavenct.gov/government/office-of-the-mayor/press-releases",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "New Haven"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.newhavenct.gov/government/office-of-the-mayor/press-releases",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.newhavenct.gov/government/office-of-the-mayor/press-releases",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.newhavenct.gov/government/office-of-the-mayor/press-releases",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.newhavenct.gov/government/office-of-the-mayor/press-releases",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.newhavenct.gov/government/office-of-the-mayor/press-releases",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.newhavenct.gov/government/office-of-the-mayor/press-releases",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "District of Columbia Department of Human Services",
+        "slug": "district-of-columbia-department-of-human-services",
+        "publisher": "District of Columbia Department of Human Services",
+        "homepage_url": "https://dhs.dc.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Washington, District of Columbia."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://dhs.dc.gov/newsroom/press-releases",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://dhs.dc.gov/newsroom/press-releases",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-DC",
+          "region_name": "District of Columbia",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://dhs.dc.gov/newsroom/press-releases",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Washington"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://dhs.dc.gov/newsroom/press-releases",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://dhs.dc.gov/newsroom/press-releases",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://dhs.dc.gov/newsroom/press-releases",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://dhs.dc.gov/newsroom/press-releases",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://dhs.dc.gov/newsroom/press-releases",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://dhs.dc.gov/newsroom/press-releases",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-11-19."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Newark",
+        "slug": "city-of-newark",
+        "publisher": "City of Newark",
+        "homepage_url": "https://newarkde.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Newark, Delaware."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://newarkde.gov/m/newsflash/archive",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://newarkde.gov/m/newsflash/archive",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-DE",
+          "region_name": "Delaware",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://newarkde.gov/m/newsflash/archive",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Newark"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://newarkde.gov/m/newsflash/archive",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://newarkde.gov/m/newsflash/archive",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://newarkde.gov/m/newsflash/archive",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://newarkde.gov/m/newsflash/archive",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://newarkde.gov/m/newsflash/archive",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://newarkde.gov/m/newsflash/archive",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-10-20."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://newarkde.gov/m/newsflash/archive",
+          "evidence_url": "https://www.civicplus.help/legal-center/docs/civicplus-terms-of-use",
+          "document_title": "CivicPlus host terms to reconcile with municipal policy",
+          "reviewed_at": "2026-12-06T04:59:38Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "CivicPlus-hosted solution may restrict automated and AI uses; do not infer a commercial right from public news listing. Confirm site-wide municipal policy and exact purpose/license."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "City of Gainesville",
+        "slug": "city-of-gainesville",
+        "publisher": "City of Gainesville",
+        "homepage_url": "https://www.gainesvillefl.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Gainesville, Florida."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.gainesvillefl.gov/News-articles",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.gainesvillefl.gov/News-articles",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z",
+          "last_http_status": 200
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-FL",
+          "region_name": "Florida",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.gainesvillefl.gov/News-articles",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Gainesville"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.gainesvillefl.gov/News-articles",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.gainesvillefl.gov/News-articles",
+          "notes": "One bounded direct review returned HTTP 200 after published robots check; this was not a continuing access authorization.",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.gainesvillefl.gov/News-articles",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.gainesvillefl.gov/News-articles",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.gainesvillefl.gov/News-articles",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.gainesvillefl.gov/News-articles",
+          "notes": "An official news listing returned multiple linked items and date indicators. Observed listing dates are not a live delivery guarantee. An item date observed was 2026-12-02."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Savannah",
+        "slug": "city-of-savannah",
+        "publisher": "City of Savannah",
+        "homepage_url": "https://www.savannahga.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Savannah, Georgia."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.savannahga.gov/m/newsflash",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.savannahga.gov/m/newsflash",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-GA",
+          "region_name": "Georgia",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.savannahga.gov/m/newsflash",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Savannah"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.savannahga.gov/m/newsflash",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.savannahga.gov/m/newsflash",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.savannahga.gov/m/newsflash",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.savannahga.gov/m/newsflash",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.savannahga.gov/m/newsflash",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.savannahga.gov/m/newsflash",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.savannahga.gov/m/newsflash",
+          "evidence_url": "https://www.civicplus.help/legal-center/docs/civicplus-terms-of-use",
+          "document_title": "CivicPlus host terms to reconcile with municipal policy",
+          "reviewed_at": "2026-12-06T04:59:38Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "CivicPlus-hosted solution may restrict automated and AI uses; do not infer a commercial right from public news listing. Confirm site-wide municipal policy and exact purpose/license."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "County of Hawaii",
+        "slug": "county-of-hawaii",
+        "publisher": "County of Hawaii",
+        "homepage_url": "https://www.hawaiicounty.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Hawaii, Hawaii."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.hawaiicounty.gov/our-county/county-news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.hawaiicounty.gov/our-county/county-news",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-HI",
+          "region_name": "Hawaii",
+          "coverage_type": "COUNTY",
+          "geographic_evidence_url": "https://www.hawaiicounty.gov/our-county/county-news",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "county_name": "Hawaii"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.hawaiicounty.gov/our-county/county-news",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.hawaiicounty.gov/our-county/county-news",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.hawaiicounty.gov/our-county/county-news",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.hawaiicounty.gov/our-county/county-news",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.hawaiicounty.gov/our-county/county-news",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.hawaiicounty.gov/our-county/county-news",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-08-31."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Iowa City",
+        "slug": "city-of-iowa-city",
+        "publisher": "City of Iowa City",
+        "homepage_url": "https://www.icgov.org/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Iowa City, Iowa."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.icgov.org/residents/news-media/latest-news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.icgov.org/residents/news-media/latest-news",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-IA",
+          "region_name": "Iowa",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.icgov.org/residents/news-media/latest-news",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Iowa City"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.icgov.org/residents/news-media/latest-news",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.icgov.org/residents/news-media/latest-news",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.icgov.org/residents/news-media/latest-news",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.icgov.org/residents/news-media/latest-news",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.icgov.org/residents/news-media/latest-news",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.icgov.org/residents/news-media/latest-news",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-09-11."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Idaho Falls",
+        "slug": "city-of-idaho-falls",
+        "publisher": "City of Idaho Falls",
+        "homepage_url": "https://idahofallsidaho.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Idaho Falls, Idaho."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://idahofallsidaho.gov/m/newsflash",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://idahofallsidaho.gov/m/newsflash",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-ID",
+          "region_name": "Idaho",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://idahofallsidaho.gov/m/newsflash",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Idaho Falls"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://idahofallsidaho.gov/m/newsflash",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://idahofallsidaho.gov/m/newsflash",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://idahofallsidaho.gov/m/newsflash",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://idahofallsidaho.gov/m/newsflash",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://idahofallsidaho.gov/m/newsflash",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://idahofallsidaho.gov/m/newsflash",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-11-30."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://idahofallsidaho.gov/m/newsflash",
+          "evidence_url": "https://www.civicplus.help/legal-center/docs/civicplus-terms-of-use",
+          "document_title": "CivicPlus host terms to reconcile with municipal policy",
+          "reviewed_at": "2026-12-06T04:59:38Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "CivicPlus-hosted solution may restrict automated and AI uses; do not infer a commercial right from public news listing. Confirm site-wide municipal policy and exact purpose/license."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "City of Chicago",
+        "slug": "city-of-chicago",
+        "publisher": "City of Chicago",
+        "homepage_url": "https://chicago.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Chicago, Illinois."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://chicago.gov/mayorsoffice",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://chicago.gov/mayorsoffice",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-IL",
+          "region_name": "Illinois",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://chicago.gov/mayorsoffice",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Chicago"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://chicago.gov/mayorsoffice",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://chicago.gov/mayorsoffice",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://chicago.gov/mayorsoffice",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://chicago.gov/mayorsoffice",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://chicago.gov/mayorsoffice",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://chicago.gov/mayorsoffice",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Gary",
+        "slug": "city-of-gary",
+        "publisher": "City of Gary",
+        "homepage_url": "https://www.gary.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Gary, Indiana."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.gary.gov/news-and-updates",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.gary.gov/news-and-updates",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z",
+          "last_http_status": 200
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-IN",
+          "region_name": "Indiana",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.gary.gov/news-and-updates",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Gary"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.gary.gov/news-and-updates",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.gary.gov/news-and-updates",
+          "notes": "One bounded direct review returned HTTP 200 after published robots check; this was not a continuing access authorization.",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.gary.gov/news-and-updates",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.gary.gov/news-and-updates",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.gary.gov/news-and-updates",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.gary.gov/news-and-updates",
+          "notes": "An official news listing returned multiple linked items and date indicators. Observed listing dates are not a live delivery guarantee. An item date observed was 2026-12-02."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Lawrence",
+        "slug": "city-of-lawrence",
+        "publisher": "City of Lawrence",
+        "homepage_url": "https://www.lawrenceks.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Lawrence, Kansas."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.lawrenceks.gov/News",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.lawrenceks.gov/News",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z",
+          "last_http_status": 200
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-KS",
+          "region_name": "Kansas",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.lawrenceks.gov/News",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Lawrence"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.lawrenceks.gov/News",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.lawrenceks.gov/News",
+          "notes": "One bounded direct review returned HTTP 200 after published robots check; this was not a continuing access authorization.",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.lawrenceks.gov/News",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.lawrenceks.gov/News",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.lawrenceks.gov/News",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.lawrenceks.gov/News",
+          "notes": "An official news listing returned multiple linked items and date indicators. Observed listing dates are not a live delivery guarantee. An item date observed was 2026-12-02."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Lexington",
+        "slug": "city-of-lexington",
+        "publisher": "City of Lexington",
+        "homepage_url": "https://www.lexingtonky.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Lexington, Kentucky."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.lexingtonky.gov/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.lexingtonky.gov/news",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-KY",
+          "region_name": "Kentucky",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.lexingtonky.gov/news",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Lexington"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.lexingtonky.gov/news",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.lexingtonky.gov/news",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.lexingtonky.gov/news",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.lexingtonky.gov/news",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.lexingtonky.gov/news",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.lexingtonky.gov/news",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-11-19."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of New Orleans",
+        "slug": "city-of-new-orleans",
+        "publisher": "City of New Orleans",
+        "homepage_url": "https://nola.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving New Orleans, Louisiana."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://nola.gov/next/news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://nola.gov/next/news/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-LA",
+          "region_name": "Louisiana",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://nola.gov/next/news/",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "New Orleans"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://nola.gov/next/news/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://nola.gov/next/news/",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://nola.gov/next/news/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://nola.gov/next/news/",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://nola.gov/next/news/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://nola.gov/next/news/",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-12-03."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Annapolis",
+        "slug": "city-of-annapolis",
+        "publisher": "City of Annapolis",
+        "homepage_url": "https://annapolis.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Annapolis, Maryland."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://annapolis.gov/m/newsflash",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://annapolis.gov/m/newsflash",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MD",
+          "region_name": "Maryland",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://annapolis.gov/m/newsflash",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Annapolis"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://annapolis.gov/m/newsflash",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://annapolis.gov/m/newsflash",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://annapolis.gov/m/newsflash",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://annapolis.gov/m/newsflash",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://annapolis.gov/m/newsflash",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://annapolis.gov/m/newsflash",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://annapolis.gov/m/newsflash",
+          "evidence_url": "https://www.civicplus.help/legal-center/docs/civicplus-terms-of-use",
+          "document_title": "CivicPlus host terms to reconcile with municipal policy",
+          "reviewed_at": "2026-12-06T04:59:38Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "CivicPlus-hosted solution may restrict automated and AI uses; do not infer a commercial right from public news listing. Confirm site-wide municipal policy and exact purpose/license."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "City of Bangor",
+        "slug": "city-of-bangor",
+        "publisher": "City of Bangor",
+        "homepage_url": "https://bangormaine.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Bangor, Maine."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://bangormaine.gov/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://bangormaine.gov/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-ME",
+          "region_name": "Maine",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://bangormaine.gov/",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Bangor"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://bangormaine.gov/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://bangormaine.gov/",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://bangormaine.gov/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://bangormaine.gov/",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://bangormaine.gov/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://bangormaine.gov/",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Ann Arbor",
+        "slug": "city-of-ann-arbor",
+        "publisher": "City of Ann Arbor",
+        "homepage_url": "https://www.a2gov.org/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Ann Arbor, Michigan."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.a2gov.org/news/news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.a2gov.org/news/news/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MI",
+          "region_name": "Michigan",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.a2gov.org/news/news/",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Ann Arbor"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.a2gov.org/news/news/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.a2gov.org/news/news/",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.a2gov.org/news/news/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.a2gov.org/news/news/",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.a2gov.org/news/news/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.a2gov.org/news/news/",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-11-24."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Saint Paul",
+        "slug": "city-of-saint-paul",
+        "publisher": "City of Saint Paul",
+        "homepage_url": "https://www.stpaul.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Saint Paul, Minnesota."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.stpaul.gov/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.stpaul.gov/news",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MN",
+          "region_name": "Minnesota",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.stpaul.gov/news",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Saint Paul"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.stpaul.gov/news",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.stpaul.gov/news",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.stpaul.gov/news",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.stpaul.gov/news",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.stpaul.gov/news",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.stpaul.gov/news",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-12-03."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Columbia",
+        "slug": "city-of-columbia",
+        "publisher": "City of Columbia",
+        "homepage_url": "https://www.como.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Columbia, Missouri."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.como.gov/CMS/pressreleases/directory.php",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.como.gov/CMS/pressreleases/directory.php",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MO",
+          "region_name": "Missouri",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.como.gov/CMS/pressreleases/directory.php",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Columbia"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.como.gov/CMS/pressreleases/directory.php",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.como.gov/CMS/pressreleases/directory.php",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.como.gov/CMS/pressreleases/directory.php",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.como.gov/CMS/pressreleases/directory.php",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.como.gov/CMS/pressreleases/directory.php",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.como.gov/CMS/pressreleases/directory.php",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-08-06."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Hattiesburg",
+        "slug": "city-of-hattiesburg",
+        "publisher": "City of Hattiesburg",
+        "homepage_url": "https://www.hattiesburgms.com/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Hattiesburg, Mississippi."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.hattiesburgms.com/news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.hattiesburgms.com/news/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MS",
+          "region_name": "Mississippi",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.hattiesburgms.com/news/",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Hattiesburg"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.hattiesburgms.com/news/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.hattiesburgms.com/news/",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.hattiesburgms.com/news/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.hattiesburgms.com/news/",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.hattiesburgms.com/news/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.hattiesburgms.com/news/",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Missoula",
+        "slug": "city-of-missoula",
+        "publisher": "City of Missoula",
+        "homepage_url": "https://ci.missoula.mt.us/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Missoula, Montana."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://ci.missoula.mt.us/m/NewsFlash",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://ci.missoula.mt.us/m/NewsFlash",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MT",
+          "region_name": "Montana",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://ci.missoula.mt.us/m/NewsFlash",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Missoula"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://ci.missoula.mt.us/m/NewsFlash",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://ci.missoula.mt.us/m/NewsFlash",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://ci.missoula.mt.us/m/NewsFlash",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://ci.missoula.mt.us/m/NewsFlash",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://ci.missoula.mt.us/m/NewsFlash",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://ci.missoula.mt.us/m/NewsFlash",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://ci.missoula.mt.us/m/NewsFlash",
+          "evidence_url": "https://www.civicplus.help/legal-center/docs/civicplus-terms-of-use",
+          "document_title": "CivicPlus host terms to reconcile with municipal policy",
+          "reviewed_at": "2026-12-06T04:59:38Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "CivicPlus-hosted solution may restrict automated and AI uses; do not infer a commercial right from public news listing. Confirm site-wide municipal policy and exact purpose/license."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "City of Asheville",
+        "slug": "city-of-asheville",
+        "publisher": "City of Asheville",
+        "homepage_url": "https://www.ashevillenc.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Asheville, North Carolina."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.ashevillenc.gov/department/housing-economic-development/community-development/public-notices/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.ashevillenc.gov/department/housing-economic-development/community-development/public-notices/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-NC",
+          "region_name": "North Carolina",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.ashevillenc.gov/department/housing-economic-development/community-development/public-notices/",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Asheville"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.ashevillenc.gov/department/housing-economic-development/community-development/public-notices/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.ashevillenc.gov/department/housing-economic-development/community-development/public-notices/",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.ashevillenc.gov/department/housing-economic-development/community-development/public-notices/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.ashevillenc.gov/department/housing-economic-development/community-development/public-notices/",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.ashevillenc.gov/department/housing-economic-development/community-development/public-notices/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.ashevillenc.gov/department/housing-economic-development/community-development/public-notices/",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-12-02."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Bismarck",
+        "slug": "city-of-bismarck",
+        "publisher": "City of Bismarck",
+        "homepage_url": "https://www.bismarcknd.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Bismarck, North Dakota."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.bismarcknd.gov/m/NewsFlash",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.bismarcknd.gov/m/NewsFlash",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-ND",
+          "region_name": "North Dakota",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.bismarcknd.gov/m/NewsFlash",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Bismarck"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.bismarcknd.gov/m/NewsFlash",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.bismarcknd.gov/m/NewsFlash",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.bismarcknd.gov/m/NewsFlash",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.bismarcknd.gov/m/NewsFlash",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.bismarcknd.gov/m/NewsFlash",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.bismarcknd.gov/m/NewsFlash",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.bismarcknd.gov/m/NewsFlash",
+          "evidence_url": "https://www.civicplus.help/legal-center/docs/civicplus-terms-of-use",
+          "document_title": "CivicPlus host terms to reconcile with municipal policy",
+          "reviewed_at": "2026-12-06T04:59:38Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "CivicPlus-hosted solution may restrict automated and AI uses; do not infer a commercial right from public news listing. Confirm site-wide municipal policy and exact purpose/license."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "City of Lincoln",
+        "slug": "city-of-lincoln",
+        "publisher": "City of Lincoln",
+        "homepage_url": "https://www.lincoln.ne.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Lincoln, Nebraska."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.lincoln.ne.gov/News",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.lincoln.ne.gov/News",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-NE",
+          "region_name": "Nebraska",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.lincoln.ne.gov/News",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Lincoln"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.lincoln.ne.gov/News",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.lincoln.ne.gov/News",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.lincoln.ne.gov/News",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.lincoln.ne.gov/News",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.lincoln.ne.gov/News",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.lincoln.ne.gov/News",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-12-04."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Concord",
+        "slug": "city-of-concord",
+        "publisher": "City of Concord",
+        "homepage_url": "https://concordnh.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Concord, New Hampshire."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://concordnh.gov/m/newsflash",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://concordnh.gov/m/newsflash",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-NH",
+          "region_name": "New Hampshire",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://concordnh.gov/m/newsflash",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Concord"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://concordnh.gov/m/newsflash",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://concordnh.gov/m/newsflash",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://concordnh.gov/m/newsflash",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://concordnh.gov/m/newsflash",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://concordnh.gov/m/newsflash",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://concordnh.gov/m/newsflash",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://concordnh.gov/m/newsflash",
+          "evidence_url": "https://www.civicplus.help/legal-center/docs/civicplus-terms-of-use",
+          "document_title": "CivicPlus host terms to reconcile with municipal policy",
+          "reviewed_at": "2026-12-06T04:59:38Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "CivicPlus-hosted solution may restrict automated and AI uses; do not infer a commercial right from public news listing. Confirm site-wide municipal policy and exact purpose/license."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "City of Jersey City",
+        "slug": "city-of-jersey-city",
+        "publisher": "City of Jersey City",
+        "homepage_url": "https://www.jerseycitynj.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Jersey City, New Jersey."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.jerseycitynj.gov/cityhall/MayorSolomon/press/press_releases_2026",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.jerseycitynj.gov/cityhall/MayorSolomon/press/press_releases_2026",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-NJ",
+          "region_name": "New Jersey",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.jerseycitynj.gov/cityhall/MayorSolomon/press/press_releases_2026",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Jersey City"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.jerseycitynj.gov/cityhall/MayorSolomon/press/press_releases_2026",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.jerseycitynj.gov/cityhall/MayorSolomon/press/press_releases_2026",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.jerseycitynj.gov/cityhall/MayorSolomon/press/press_releases_2026",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.jerseycitynj.gov/cityhall/MayorSolomon/press/press_releases_2026",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.jerseycitynj.gov/cityhall/MayorSolomon/press/press_releases_2026",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.jerseycitynj.gov/cityhall/MayorSolomon/press/press_releases_2026",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Las Cruces",
+        "slug": "city-of-las-cruces",
+        "publisher": "City of Las Cruces",
+        "homepage_url": "https://lascruces.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Las Cruces, New Mexico."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://lascruces.gov/news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://lascruces.gov/news/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-NM",
+          "region_name": "New Mexico",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://lascruces.gov/news/",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Las Cruces"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://lascruces.gov/news/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://lascruces.gov/news/",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://lascruces.gov/news/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://lascruces.gov/news/",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://lascruces.gov/news/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://lascruces.gov/news/",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-12-03."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Reno",
+        "slug": "city-of-reno",
+        "publisher": "City of Reno",
+        "homepage_url": "https://www.reno.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Reno, Nevada."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.reno.gov/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.reno.gov/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-NV",
+          "region_name": "Nevada",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.reno.gov/",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Reno"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.reno.gov/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.reno.gov/",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.reno.gov/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.reno.gov/",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.reno.gov/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.reno.gov/",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-12-03."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Albany",
+        "slug": "city-of-albany",
+        "publisher": "City of Albany",
+        "homepage_url": "https://www.albanyny.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Albany, New York."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.albanyny.gov/m/NewsFlash",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.albanyny.gov/m/NewsFlash",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-NY",
+          "region_name": "New York",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.albanyny.gov/m/NewsFlash",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Albany"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.albanyny.gov/m/NewsFlash",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.albanyny.gov/m/NewsFlash",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.albanyny.gov/m/NewsFlash",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.albanyny.gov/m/NewsFlash",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.albanyny.gov/m/NewsFlash",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.albanyny.gov/m/NewsFlash",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.albanyny.gov/m/NewsFlash",
+          "evidence_url": "https://www.civicplus.help/legal-center/docs/civicplus-terms-of-use",
+          "document_title": "CivicPlus host terms to reconcile with municipal policy",
+          "reviewed_at": "2026-12-06T04:59:38Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "CivicPlus-hosted solution may restrict automated and AI uses; do not infer a commercial right from public news listing. Confirm site-wide municipal policy and exact purpose/license."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "City of Dayton",
+        "slug": "city-of-dayton",
+        "publisher": "City of Dayton",
+        "homepage_url": "https://daytonohio.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Dayton, Ohio."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://daytonohio.gov/m/newsflash",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://daytonohio.gov/m/newsflash",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-OH",
+          "region_name": "Ohio",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://daytonohio.gov/m/newsflash",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Dayton"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://daytonohio.gov/m/newsflash",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://daytonohio.gov/m/newsflash",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://daytonohio.gov/m/newsflash",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://daytonohio.gov/m/newsflash",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://daytonohio.gov/m/newsflash",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://daytonohio.gov/m/newsflash",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://daytonohio.gov/m/newsflash",
+          "evidence_url": "https://www.civicplus.help/legal-center/docs/civicplus-terms-of-use",
+          "document_title": "CivicPlus host terms to reconcile with municipal policy",
+          "reviewed_at": "2026-12-06T04:59:38Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "CivicPlus-hosted solution may restrict automated and AI uses; do not infer a commercial right from public news listing. Confirm site-wide municipal policy and exact purpose/license."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "City of Norman",
+        "slug": "city-of-norman",
+        "publisher": "City of Norman",
+        "homepage_url": "https://www.normanok.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Norman, Oklahoma."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.normanok.gov/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.normanok.gov/news",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z",
+          "last_http_status": 200
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-OK",
+          "region_name": "Oklahoma",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.normanok.gov/news",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Norman"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.normanok.gov/news",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.normanok.gov/news",
+          "notes": "One bounded direct review returned HTTP 200 after published robots check; this was not a continuing access authorization.",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.normanok.gov/news",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.normanok.gov/news",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.normanok.gov/news",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.normanok.gov/news",
+          "notes": "An official news listing returned multiple linked items and date indicators. Observed listing dates are not a live delivery guarantee. An item date observed was 2026-12-02."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Eugene",
+        "slug": "city-of-eugene",
+        "publisher": "City of Eugene",
+        "homepage_url": "https://www.eugene-or.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Eugene, Oregon."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.eugene-or.gov/m/newsflash/archive",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.eugene-or.gov/m/newsflash/archive",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-OR",
+          "region_name": "Oregon",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.eugene-or.gov/m/newsflash/archive",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Eugene"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.eugene-or.gov/m/newsflash/archive",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.eugene-or.gov/m/newsflash/archive",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.eugene-or.gov/m/newsflash/archive",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.eugene-or.gov/m/newsflash/archive",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.eugene-or.gov/m/newsflash/archive",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.eugene-or.gov/m/newsflash/archive",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-10-09."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.eugene-or.gov/m/newsflash/archive",
+          "evidence_url": "https://www.civicplus.help/legal-center/docs/civicplus-terms-of-use",
+          "document_title": "CivicPlus host terms to reconcile with municipal policy",
+          "reviewed_at": "2026-12-06T04:59:38Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "CivicPlus-hosted solution may restrict automated and AI uses; do not infer a commercial right from public news listing. Confirm site-wide municipal policy and exact purpose/license."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "City of Pittsburgh",
+        "slug": "city-of-pittsburgh",
+        "publisher": "City of Pittsburgh",
+        "homepage_url": "https://www.pittsburghpa.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Pittsburgh, Pennsylvania."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.pittsburghpa.gov/News-articles",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.pittsburghpa.gov/News-articles",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z",
+          "last_http_status": 200
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-PA",
+          "region_name": "Pennsylvania",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.pittsburghpa.gov/News-articles",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Pittsburgh"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.pittsburghpa.gov/News-articles",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.pittsburghpa.gov/News-articles",
+          "notes": "One bounded direct review returned HTTP 200 after published robots check; this was not a continuing access authorization.",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.pittsburghpa.gov/News-articles",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.pittsburghpa.gov/News-articles",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.pittsburghpa.gov/News-articles",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.pittsburghpa.gov/News-articles",
+          "notes": "An official news listing returned multiple linked items and date indicators. Observed listing dates are not a live delivery guarantee. An item date observed was 2026-12-04."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Columbia",
+        "slug": "city-of-columbia-sc",
+        "publisher": "City of Columbia",
+        "homepage_url": "https://columbiasc.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Columbia, South Carolina."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://columbiasc.gov/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://columbiasc.gov/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-SC",
+          "region_name": "South Carolina",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://columbiasc.gov/",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Columbia"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://columbiasc.gov/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://columbiasc.gov/",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://columbiasc.gov/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://columbiasc.gov/",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://columbiasc.gov/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://columbiasc.gov/",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-12-04."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Sioux Falls",
+        "slug": "city-of-sioux-falls",
+        "publisher": "City of Sioux Falls",
+        "homepage_url": "https://www.siouxfalls.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Sioux Falls, South Dakota."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.siouxfalls.gov/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.siouxfalls.gov/news",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z",
+          "last_http_status": 200
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-SD",
+          "region_name": "South Dakota",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.siouxfalls.gov/news",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Sioux Falls"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.siouxfalls.gov/news",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.siouxfalls.gov/news",
+          "notes": "One bounded direct review returned HTTP 200 after published robots check; this was not a continuing access authorization.",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.siouxfalls.gov/news",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.siouxfalls.gov/news",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.siouxfalls.gov/news",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.siouxfalls.gov/news",
+          "notes": "An official news listing returned multiple linked items and date indicators. Observed listing dates are not a live delivery guarantee. An item date observed was 2026-12-04."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Chattanooga",
+        "slug": "city-of-chattanooga",
+        "publisher": "City of Chattanooga",
+        "homepage_url": "https://chattanooga.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Chattanooga, Tennessee."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://chattanooga.gov/stay-informed/latest-news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://chattanooga.gov/stay-informed/latest-news",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z",
+          "last_http_status": 200
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-TN",
+          "region_name": "Tennessee",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://chattanooga.gov/stay-informed/latest-news",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Chattanooga"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://chattanooga.gov/stay-informed/latest-news",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://chattanooga.gov/stay-informed/latest-news",
+          "notes": "One bounded direct review returned HTTP 200 after published robots check; this was not a continuing access authorization.",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://chattanooga.gov/stay-informed/latest-news",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://chattanooga.gov/stay-informed/latest-news",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://chattanooga.gov/stay-informed/latest-news",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://chattanooga.gov/stay-informed/latest-news",
+          "notes": "An official news listing returned multiple linked items and date indicators. Observed listing dates are not a live delivery guarantee. An item date observed was 2026-11-30."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Austin",
+        "slug": "city-of-austin",
+        "publisher": "City of Austin",
+        "homepage_url": "https://www.austintexas.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Austin, Texas."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.austintexas.gov/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.austintexas.gov/news",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-TX",
+          "region_name": "Texas",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.austintexas.gov/news",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Austin"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.austintexas.gov/news",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.austintexas.gov/news",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.austintexas.gov/news",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.austintexas.gov/news",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.austintexas.gov/news",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.austintexas.gov/news",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-12-03."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Salt Lake City",
+        "slug": "city-of-salt-lake-city",
+        "publisher": "City of Salt Lake City",
+        "homepage_url": "https://www.slc.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Salt Lake City, Utah."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.slc.gov/mayor/newsroom/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.slc.gov/mayor/newsroom/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-UT",
+          "region_name": "Utah",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.slc.gov/mayor/newsroom/",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Salt Lake City"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.slc.gov/mayor/newsroom/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.slc.gov/mayor/newsroom/",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.slc.gov/mayor/newsroom/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.slc.gov/mayor/newsroom/",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.slc.gov/mayor/newsroom/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.slc.gov/mayor/newsroom/",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-12-02."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Richmond",
+        "slug": "city-of-richmond",
+        "publisher": "City of Richmond",
+        "homepage_url": "https://rva.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Richmond, Virginia."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://rva.gov/mayors-office/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://rva.gov/mayors-office/news",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z",
+          "last_http_status": 200
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-VA",
+          "region_name": "Virginia",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://rva.gov/mayors-office/news",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Richmond"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://rva.gov/mayors-office/news",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://rva.gov/mayors-office/news",
+          "notes": "One bounded direct review returned HTTP 200 after published robots check; this was not a continuing access authorization.",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://rva.gov/mayors-office/news",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://rva.gov/mayors-office/news",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://rva.gov/mayors-office/news",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://rva.gov/mayors-office/news",
+          "notes": "An official news listing returned multiple linked items and date indicators. Observed listing dates are not a live delivery guarantee. An item date observed was 2026-11-24."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Burlington",
+        "slug": "city-of-burlington",
+        "publisher": "City of Burlington",
+        "homepage_url": "https://burlingtonvt.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Burlington, Vermont."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://burlingtonvt.gov/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://burlingtonvt.gov/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-VT",
+          "region_name": "Vermont",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://burlingtonvt.gov/",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Burlington"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://burlingtonvt.gov/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://burlingtonvt.gov/",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://burlingtonvt.gov/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://burlingtonvt.gov/",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://burlingtonvt.gov/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://burlingtonvt.gov/",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Tacoma",
+        "slug": "city-of-tacoma",
+        "publisher": "City of Tacoma",
+        "homepage_url": "https://tacoma.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Tacoma, Washington."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://tacoma.gov/tacoma-newsroom/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://tacoma.gov/tacoma-newsroom/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z",
+          "last_http_status": 200
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-WA",
+          "region_name": "Washington",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://tacoma.gov/tacoma-newsroom/",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Tacoma"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://tacoma.gov/tacoma-newsroom/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://tacoma.gov/tacoma-newsroom/",
+          "notes": "One bounded direct review returned HTTP 200 after published robots check; this was not a continuing access authorization.",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://tacoma.gov/tacoma-newsroom/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://tacoma.gov/tacoma-newsroom/",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://tacoma.gov/tacoma-newsroom/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://tacoma.gov/tacoma-newsroom/",
+          "notes": "An official news listing returned multiple linked items and date indicators. Observed listing dates are not a live delivery guarantee. An item date observed was 2026-12-04."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Madison",
+        "slug": "city-of-madison",
+        "publisher": "City of Madison",
+        "homepage_url": "https://www.cityofmadison.com/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Madison, Wisconsin."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.cityofmadison.com/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.cityofmadison.com/news",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-WI",
+          "region_name": "Wisconsin",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.cityofmadison.com/news",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Madison"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.cityofmadison.com/news",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.cityofmadison.com/news",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.cityofmadison.com/news",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.cityofmadison.com/news",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.cityofmadison.com/news",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.cityofmadison.com/news",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-12-02."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "City of Morgantown",
+        "slug": "city-of-morgantown",
+        "publisher": "City of Morgantown",
+        "homepage_url": "https://www.morgantownwv.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Morgantown, West Virginia."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.morgantownwv.gov/m/newsflash",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.morgantownwv.gov/m/newsflash",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-WV",
+          "region_name": "West Virginia",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.morgantownwv.gov/m/newsflash",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Morgantown"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.morgantownwv.gov/m/newsflash",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.morgantownwv.gov/m/newsflash",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.morgantownwv.gov/m/newsflash",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.morgantownwv.gov/m/newsflash",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.morgantownwv.gov/m/newsflash",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.morgantownwv.gov/m/newsflash",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-09-14."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.morgantownwv.gov/m/newsflash",
+          "evidence_url": "https://www.civicplus.help/legal-center/docs/civicplus-terms-of-use",
+          "document_title": "CivicPlus host terms to reconcile with municipal policy",
+          "reviewed_at": "2026-12-06T04:59:38Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "CivicPlus-hosted solution may restrict automated and AI uses; do not infer a commercial right from public news listing. Confirm site-wide municipal policy and exact purpose/license."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "City of Cheyenne",
+        "slug": "city-of-cheyenne",
+        "publisher": "City of Cheyenne",
+        "homepage_url": "https://www.cheyennecity.org/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Official civic news and announcements serving Cheyenne, Wyoming."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.cheyennecity.org/News-articles",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Official local news and public notices listing",
+          "documentation_url": "https://www.cheyennecity.org/News-articles",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-WY",
+          "region_name": "Wyoming",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.cheyennecity.org/News-articles",
+          "confidence_level": "HIGH",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius.",
+          "municipality_name": "Cheyenne"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.cheyennecity.org/News-articles",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.cheyennecity.org/News-articles",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.cheyennecity.org/News-articles",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.cheyennecity.org/News-articles",
+          "notes": "Government source is evidence for notices about its own named municipality or county. No equal claim of independent reporting, statewide scope, or coverage radius."
+        },
+        {
+          "endpoint_url": "https://www.cheyennecity.org/News-articles",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.cheyennecity.org/News-articles",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-12-03."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "source": {
+        "name": "KTOO Juneau News",
+        "slug": "ktoo-juneau-news",
+        "publisher": "KTOO Juneau News",
+        "homepage_url": "https://www.ktoo.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "verification_status": "VERIFIED",
+        "licensing_status": "REVIEW_REQUIRED",
+        "description": "Independent local reporting serving Juneau, Alaska."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.ktoo.org/category/news/alaska/juneau/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Local reporting listing",
+          "documentation_url": "https://www.ktoo.org/category/news/alaska/juneau/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T04:59:38Z",
+          "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
+          "publication_frequency": "IRREGULAR",
+          "last_success_at": "2026-12-06T04:59:38Z"
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-AK",
+          "region_name": "Alaska",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.ktoo.org/category/news/alaska/juneau/",
+          "confidence_level": "HIGH",
+          "notes": "Editorial service area named by the publisher; does not cover the entire state.",
+          "municipality_name": "Juneau"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true,
+          "notes": "Documented local geography, not a statewide claim."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.ktoo.org/category/news/alaska/juneau/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.ktoo.org/category/news/alaska/juneau/",
+          "notes": "Exact public listing was inspected in web research; no direct Briefsona polling test or HTTP status is asserted."
+        },
+        {
+          "endpoint_url": "https://www.ktoo.org/category/news/alaska/juneau/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.ktoo.org/category/news/alaska/juneau/",
+          "notes": "Editorial service area named by the publisher; does not cover the entire state."
+        },
+        {
+          "endpoint_url": "https://www.ktoo.org/category/news/alaska/juneau/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-06T04:59:38Z",
+          "evidence_url": "https://www.ktoo.org/category/news/alaska/juneau/",
+          "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-12-04."
+        }
+      ],
+      "evidence": []
+    }
+  ]
+}

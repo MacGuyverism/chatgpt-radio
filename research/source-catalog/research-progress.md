@@ -4,15 +4,15 @@ Counts are from the SQLite snapshot. Verified means usable data was checked, not
 
 | Metric | Count |
 |---|---:|
-| Unique sources cataloged | 245 |
-| Endpoint-verified sources | 211 |
+| Unique sources cataloged | 295 |
+| Endpoint-verified sources | 261 |
 | Commercially approved | 2 |
 | Conditionally approved | 52 |
-| Licensing review required | 161 |
+| Licensing review required | 211 |
 | Prohibited | 30 |
 | Paid only | 0 |
 | Unavailable | 0 |
-| Endpoint verified, excluding known prohibited/paid/unavailable | 185 |
+| Endpoint verified, excluding known prohibited/paid/unavailable | 235 |
 | Production eligible | 0 |
 | Endpoint verified and documented scoped rights | 54 |
 
@@ -32,7 +32,7 @@ Verified candidates exclude known prohibited, paid-only or unavailable workflows
 | History | 15 | 11 | 0 |
 | Interesting Facts | 13 | 9 | 0 |
 | International News | 17 | 6 | 0 |
-| Local News | 24 | 0 | — |
+| Local News | 74 | 0 | — |
 | National News | 18 | 8 | 0 |
 | Personal Finance | 9 | 4 | 0 |
 | Politics | 35 | 6 | 0 |
@@ -63,20 +63,57 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | MC / (no subdivision) | 1 |
 | SA / (no subdivision) | 1 |
 | US / (no subdivision) | 88 |
-| US / US-AZ | 1 |
-| US / US-CA | 1 |
-| US / US-CO | 1 |
-| US / US-CT | 8 |
+| US / US-AK | 2 |
+| US / US-AL | 1 |
+| US / US-AR | 1 |
+| US / US-AZ | 2 |
+| US / US-CA | 2 |
+| US / US-CO | 2 |
+| US / US-CT | 9 |
+| US / US-DC | 1 |
+| US / US-DE | 1 |
+| US / US-FL | 1 |
+| US / US-GA | 1 |
+| US / US-HI | 1 |
+| US / US-IA | 1 |
+| US / US-ID | 1 |
+| US / US-IL | 1 |
+| US / US-IN | 1 |
+| US / US-KS | 1 |
+| US / US-KY | 1 |
+| US / US-LA | 1 |
 | US / US-MA | 10 |
-| US / US-MD | 1 |
-| US / US-MN | 1 |
-| US / US-NJ | 1 |
-| US / US-NY | 1 |
-| US / US-OR | 1 |
-| US / US-PA | 1 |
+| US / US-MD | 2 |
+| US / US-ME | 1 |
+| US / US-MI | 1 |
+| US / US-MN | 2 |
+| US / US-MO | 1 |
+| US / US-MS | 1 |
+| US / US-MT | 1 |
+| US / US-NC | 1 |
+| US / US-ND | 1 |
+| US / US-NE | 1 |
+| US / US-NH | 1 |
+| US / US-NJ | 2 |
+| US / US-NM | 1 |
+| US / US-NV | 1 |
+| US / US-NY | 2 |
+| US / US-OH | 1 |
+| US / US-OK | 1 |
+| US / US-OR | 2 |
+| US / US-PA | 2 |
 | US / US-RI | 53 |
-| US / US-TX | 1 |
-| US / US-WA | 1 |
+| US / US-SC | 1 |
+| US / US-SD | 1 |
+| US / US-TN | 1 |
+| US / US-TX | 2 |
+| US / US-UT | 1 |
+| US / US-VA | 1 |
+| US / US-VT | 1 |
+| US / US-WA | 2 |
+| US / US-WI | 1 |
+| US / US-WV | 1 |
+| US / US-WY | 1 |
 | ZZ / (no subdivision) | 9 |
 
 ## Structured endpoints
@@ -117,7 +154,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 ## Milestone 1 verification
 
 The initial verified discovery target is 100 distinct usable endpoint sources, excluding known prohibited, paid-only or unavailable workflows. This bar is separate from commercial-use clearance and production readiness.
-- Endpoint verification: **185/100** excluding known disqualifiers.
+- Endpoint verification: **235/100** excluding known disqualifiers.
 - Technically verified and supported by scoped commercial-use evidence: **54**.
 - [Editorial citation vs. automated use](integration/editorial-use.md) · [Source-level status matrix](exports/source-workflow-status.csv).
 

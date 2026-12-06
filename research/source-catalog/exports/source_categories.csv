@@ -1,4 +1,5 @@
 source_id,category_id,relevance_score,is_primary_category,notes
+00c2f6c8-8623-5424-a6d8-0565e05d3fb7,local-news,90,1,"Documented local geography, not a statewide claim."
 013e7fe1-c4e4-5b5a-b909-6ddd1f44ce5d,history,90,0,
 013e7fe1-c4e4-5b5a-b909-6ddd1f44ce5d,national-news,85,0,
 013e7fe1-c4e4-5b5a-b909-6ddd1f44ce5d,politics,95,1,
@@ -11,29 +12,35 @@ source_id,category_id,relevance_score,is_primary_category,notes
 03335c66-8889-5256-8a30-0a208f33ee7d,politics,95,1,
 035e72db-5247-5fc8-b999-d3a56341b6b7,local-news,96,1,
 035e72db-5247-5fc8-b999-d3a56341b6b7,politics,85,0,
+03c0059b-c82c-5b84-acc4-b466568a747a,local-news,90,1,"Documented local geography, not a statewide claim."
 03c3bb39-4ba3-549f-9be9-79d95fe1eed1,health-medicine,95,1,
 03c3bb39-4ba3-549f-9be9-79d95fe1eed1,science,90,0,
 03d4883e-958d-581a-b15e-b13c045fe21a,local-news,95,1,
 04b5907c-16fd-5249-9073-46061b1d8643,business-news,83,0,
 04b5907c-16fd-5249-9073-46061b1d8643,national-news,71,0,
 04b5907c-16fd-5249-9073-46061b1d8643,politics,95,1,
+055db6e8-cd02-58b2-ac62-75c1513a5adf,local-news,90,1,"Documented local geography, not a statewide claim."
 05cd525c-b51e-5e7c-a3f1-fbf7426858ba,health-medicine,95,1,
 05cd525c-b51e-5e7c-a3f1-fbf7426858ba,international-news,90,0,
 075d64ce-19b9-577e-ab75-e21e5b2d4e55,politics,98,1,
 075d64ce-19b9-577e-ab75-e21e5b2d4e55,regional-news,80,0,
 0793b9b7-5f5a-5a76-a7e0-f1b03280427b,regional-news,95,1,
 08bcf12f-f434-5e4f-a4b0-5cc7db61228c,local-news,95,1,
+0903e6d9-54f8-5bf3-8455-7b72119b58c9,local-news,90,1,"Documented local geography, not a statewide claim."
 0a98772d-aad5-5547-a578-4d9b773a9dc3,local-news,96,1,
 0a98772d-aad5-5547-a578-4d9b773a9dc3,politics,85,0,
+10b40d9d-2f7a-5754-a6f4-fd5e6d67e213,local-news,90,1,"Documented local geography, not a statewide claim."
 10de5262-270e-5497-a738-18ac9dafd5a8,entertainment,90,1,
 119d0f02-aa01-5076-85d8-1bfafcd83710,religion-faith,90,1,
 12acdbb4-b19f-564a-9284-3ec7a62ff3da,business-news,83,0,
 12acdbb4-b19f-564a-9284-3ec7a62ff3da,financial-markets,71,0,
 12acdbb4-b19f-564a-9284-3ec7a62ff3da,regional-news,95,1,
 12b5660f-1199-5ed2-9490-2cae36b52fab,business-news,90,1,
+130f59df-d73d-5873-afdd-6336ba9a324b,local-news,90,1,"Documented local geography, not a statewide claim."
 13e5c85c-7269-51cf-9c8f-bb57596a6e27,local-news,96,1,
 13e5c85c-7269-51cf-9c8f-bb57596a6e27,politics,85,0,
 1500e82d-3d96-5b6c-ba87-ffea151ba14a,cybersecurity,90,1,
+16388948-5f6f-5e29-b1dd-34c73958b71d,local-news,90,1,"Documented local geography, not a statewide claim."
 16c21617-d669-5312-8ee5-28cb3c69cbef,sports,90,1,
 17798e9c-2dbb-5453-8652-d2d96fe05c0a,local-news,96,1,
 17798e9c-2dbb-5453-8652-d2d96fe05c0a,politics,85,0,
@@ -49,6 +56,7 @@ source_id,category_id,relevance_score,is_primary_category,notes
 1cd4b4a7-9893-55ce-afbd-45387fd248f7,astronomy-space,95,1,
 1cd4b4a7-9893-55ce-afbd-45387fd248f7,international-news,75,0,
 21226445-5b1f-5306-9120-b7c438bd2479,regional-news,95,1,
+233545f4-2702-572f-a82e-9de0512cfba4,local-news,90,1,"Documented local geography, not a statewide claim."
 23977248-9f74-5bab-9c9d-fba65097cb46,local-news,96,1,
 23977248-9f74-5bab-9c9d-fba65097cb46,politics,85,0,
 2595ec2b-d88d-5337-84ff-a1c1cc4c8ed3,religion-faith,90,1,
@@ -56,6 +64,8 @@ source_id,category_id,relevance_score,is_primary_category,notes
 26078358-2c3a-5429-8ab0-2d2ef1fbe2e2,politics,85,0,
 27f40ba0-1a9d-5a88-b82c-688130198079,financial-markets,95,1,
 27f40ba0-1a9d-5a88-b82c-688130198079,international-news,75,0,
+285f16d5-f057-5407-958e-a2c2b335a7bd,local-news,90,1,"Documented local geography, not a statewide claim."
+29b8ceb2-24cf-521f-ae54-eac9d6059f7d,local-news,90,1,"Documented local geography, not a statewide claim."
 2c350421-e59c-5407-a88d-1f85a366e557,entertainment,85,0,
 2c350421-e59c-5407-a88d-1f85a366e557,regional-news,95,1,
 2cc17573-ad9a-5a26-a89c-dfbe1c259df2,sports,90,1,
@@ -74,6 +84,7 @@ source_id,category_id,relevance_score,is_primary_category,notes
 33229a7f-da91-511f-95ce-e066a4cad8a2,politics,85,0,
 3587c3fd-3c71-528d-b3b0-44630d8cb96d,religion-faith,90,1,
 358f160f-6892-534c-bb33-0ffa1717c119,science,85,1,
+36e42fa6-c874-5130-ac90-2907084f1143,local-news,90,1,"Documented local geography, not a statewide claim."
 373170c7-3bf5-5aae-aaad-c1d7e8c2caaf,regional-news,98,1,
 37357ae0-31e5-5f94-8a72-d5a47704e8c5,politics,98,1,
 37357ae0-31e5-5f94-8a72-d5a47704e8c5,regional-news,80,0,
@@ -85,11 +96,14 @@ source_id,category_id,relevance_score,is_primary_category,notes
 4041ec8b-6786-5aed-952f-5802e7e7721c,local-news,96,1,
 4041ec8b-6786-5aed-952f-5802e7e7721c,politics,85,0,
 4092a6b6-3733-5db5-959d-06265ef5901c,religion-faith,90,1,
+42af229c-01cd-51a1-aeb4-0845f642cfdb,local-news,90,1,"Documented local geography, not a statewide claim."
 431cf64d-77d4-5f86-9c2e-742cb27c1752,business-news,83,0,
 431cf64d-77d4-5f86-9c2e-742cb27c1752,financial-markets,71,0,
 431cf64d-77d4-5f86-9c2e-742cb27c1752,regional-news,95,1,
 4330eff0-a597-5560-aac1-e93ecd5742cd,international-news,75,0,
 4330eff0-a597-5560-aac1-e93ecd5742cd,local-news,95,1,
+439ba853-bfb3-5ee5-8d82-5f4c951b0638,local-news,90,1,"Documented local geography, not a statewide claim."
+43a1831a-8389-51c1-84c9-d6bcd39d502e,local-news,90,1,"Documented local geography, not a statewide claim."
 44445f51-34e2-547d-8ac9-c1ab6a0d475e,sports,90,1,
 44da1752-f3df-5fe5-a5c3-8586e8741923,business-news,83,0,
 44da1752-f3df-5fe5-a5c3-8586e8741923,national-news,95,1,
@@ -105,6 +119,7 @@ source_id,category_id,relevance_score,is_primary_category,notes
 4b14683a-71a4-52b3-8a1b-ca053501b3fb,technology,85,0,
 4bae3ba6-b6d7-5f77-98d2-9cbed13178c7,cybersecurity,90,1,
 4cc92b4e-0eeb-58f8-8593-2665aa6dfa53,personal-finance,90,1,
+4cfc813c-3ae7-51bc-a970-4aea923fb0c3,local-news,90,1,"Documented local geography, not a statewide claim."
 4eade13d-038f-586c-beae-927ce619f3e8,business-news,96,1,
 4eade13d-038f-586c-beae-927ce619f3e8,regional-news,86,0,
 4f34fce8-a722-5b6d-a74f-a7bb132547b5,business-news,95,1,
@@ -118,6 +133,7 @@ source_id,category_id,relevance_score,is_primary_category,notes
 52a98cde-a7cc-5697-af5a-8aa355e3819c,politics,85,0,
 547677b6-90e6-5f0d-a0a4-393328928599,local-news,85,1,
 549bca60-d2a3-597b-8f10-75a50c0e3a66,local-news,95,1,
+54d21a2e-e6d8-5918-b7d6-fe39679fc439,local-news,90,1,"Documented local geography, not a statewide claim."
 54ff187a-1ba6-5727-9c64-0385731bf748,positive-news,85,1,
 56824a86-ce00-50a2-8f7e-08c5de7d4746,local-news,96,1,
 56824a86-ce00-50a2-8f7e-08c5de7d4746,politics,85,0,
@@ -146,10 +162,14 @@ source_id,category_id,relevance_score,is_primary_category,notes
 5d4228dd-f9d3-5036-b951-2ed0333b52bf,regional-news,98,1,
 5e588112-32f0-5ace-86cc-56cce12baf9e,cybersecurity,95,1,
 5e588112-32f0-5ace-86cc-56cce12baf9e,technology,90,0,
+5f287e3b-7fcd-50ef-ba68-e8c1d361b262,local-news,90,1,"Documented local geography, not a statewide claim."
 5f8ba411-0ce3-590a-9067-b6dac1ef5732,politics,90,0,
 5f8ba411-0ce3-590a-9067-b6dac1ef5732,regional-news,95,1,
+60ec9af9-06dc-5c4e-8457-aad6f08d3427,local-news,90,1,"Documented local geography, not a statewide claim."
+6135731f-dfcb-5738-9b1e-02e3fdca1772,local-news,90,1,"Documented local geography, not a statewide claim."
 613e8a3f-7247-5b8b-8f33-bc9a6ee32e28,astronomy-space,90,1,
 61e799b0-4c3c-59eb-b156-121d00d8d55d,regional-news,96,1,
+62a09ab4-77ea-59e3-b1a1-f82c7ec76858,local-news,90,1,"Documented local geography, not a statewide claim."
 62f4912b-40d9-5585-a39a-dbeb5ed4f7e9,local-news,96,1,
 62f4912b-40d9-5585-a39a-dbeb5ed4f7e9,politics,85,0,
 63d53807-6243-5cad-a23f-f95e0a043086,positive-news,85,1,
@@ -157,6 +177,7 @@ source_id,category_id,relevance_score,is_primary_category,notes
 64692bcc-0602-52d4-a2ed-4d266a1acd2b,regional-news,95,1,
 64972af4-6d69-5edb-8fa1-a2f695aff9f1,financial-markets,95,1,
 64972af4-6d69-5edb-8fa1-a2f695aff9f1,international-news,75,0,
+64ea45ff-723d-50a3-970d-56d90c944256,local-news,90,1,"Documented local geography, not a statewide claim."
 654aa201-d5f5-54ca-afeb-45cecfd979dd,local-news,96,1,
 654aa201-d5f5-54ca-afeb-45cecfd979dd,politics,85,0,
 65715378-2480-528c-874d-7b74b527a14f,national-news,71,0,
@@ -172,6 +193,7 @@ source_id,category_id,relevance_score,is_primary_category,notes
 6c758b4d-1dbe-5d38-b94f-b08d8c0c0353,politics,96,1,
 6c758b4d-1dbe-5d38-b94f-b08d8c0c0353,regional-news,86,0,
 6d80ef69-a556-5c5a-8949-05bc1098ea41,regional-news,98,1,
+6d9d8be7-27db-5772-9f06-bf273d3db7f2,local-news,90,1,"Documented local geography, not a statewide claim."
 6e6b2016-3fa8-5068-9958-df42d6612670,international-news,75,0,
 6e6b2016-3fa8-5068-9958-df42d6612670,weather,95,1,
 6ee9f486-3ed8-581b-9666-c6927a731157,positive-news,71,0,
@@ -191,6 +213,7 @@ source_id,category_id,relevance_score,is_primary_category,notes
 7cb5a316-2571-53b4-9f72-d5a4be84d15a,technology,85,0,
 7cb960b9-2d38-5f61-ae65-d1ae7b023cfc,politics,98,1,
 7cb960b9-2d38-5f61-ae65-d1ae7b023cfc,regional-news,80,0,
+7cca0abb-4d12-58d8-9153-f4f0455ad929,local-news,90,1,"Documented local geography, not a statewide claim."
 7dd3286e-c0bd-525a-be69-d7a4849fca80,daily-detour,80,0,
 7dd3286e-c0bd-525a-be69-d7a4849fca80,history,90,1,
 7dd3286e-c0bd-525a-be69-d7a4849fca80,interesting-facts,85,0,
@@ -212,8 +235,11 @@ source_id,category_id,relevance_score,is_primary_category,notes
 86edac4e-47fe-5ead-98b7-b2eb39fb6372,science,95,1,
 86edac4e-47fe-5ead-98b7-b2eb39fb6372,technology,83,0,
 86ee182c-ec0c-5ff5-99aa-c4c2cf33cbe1,local-news,85,1,
+8778de92-6a4a-5f07-bdd5-15b6a1ba70b3,local-news,90,1,"Documented local geography, not a statewide claim."
+87e0744d-d192-55f3-8d41-5cde07d3a9bd,local-news,90,1,"Documented local geography, not a statewide claim."
 89935f67-13c3-595c-b74c-5e192953eb8b,local-news,85,1,
 89c0c6a3-69cc-540f-8f1c-c6789772f7d4,local-news,95,1,
+89e4d98b-73e5-50fd-9a5e-e0bc32fd844c,local-news,90,1,"Documented local geography, not a statewide claim."
 8abb4dd8-0c74-5fe8-99f3-73fb82937a61,business-news,90,1,
 8ba679e4-acc0-5af5-8b91-c1c4a5c78e79,business-news,90,1,
 8be52557-b3bd-52d4-81db-1324731687df,business-news,90,0,
@@ -233,6 +259,7 @@ source_id,category_id,relevance_score,is_primary_category,notes
 922f4d6f-a4ab-5925-9d9f-187fb53a11c7,sports,90,1,
 9340ffd1-50f9-5672-b88d-8248f727f5bc,local-news,96,1,
 9340ffd1-50f9-5672-b88d-8248f727f5bc,politics,85,0,
+947c6d13-5d2a-534e-8312-9651963d4b37,local-news,90,1,"Documented local geography, not a statewide claim."
 94c6817a-b69d-5891-a6b0-9245cbc35b3d,entertainment,85,0,
 94c6817a-b69d-5891-a6b0-9245cbc35b3d,regional-news,95,1,
 96268069-47a0-57da-b7e0-83365b924c99,national-news,83,0,
@@ -240,6 +267,7 @@ source_id,category_id,relevance_score,is_primary_category,notes
 96ae629b-1cad-597d-8b7d-51cad670a8d4,sports,90,1,
 96d41cc6-88a6-54c1-ab71-65df82fc14fe,national-news,90,0,
 96d41cc6-88a6-54c1-ab71-65df82fc14fe,religion-faith,95,1,
+9776a656-e85c-5ca5-a9c0-65f75cab452e,local-news,90,1,"Documented local geography, not a statewide claim."
 9c384b15-34ac-51fe-a1bc-287c85112385,business-news,83,0,
 9c384b15-34ac-51fe-a1bc-287c85112385,national-news,71,0,
 9c384b15-34ac-51fe-a1bc-287c85112385,regional-news,95,1,
@@ -254,6 +282,7 @@ a218a958-6dea-5670-8be9-e2cda9b866d2,astronomy-space,85,0,
 a218a958-6dea-5670-8be9-e2cda9b866d2,health-medicine,80,0,
 a218a958-6dea-5670-8be9-e2cda9b866d2,science,95,1,
 a218a958-6dea-5670-8be9-e2cda9b866d2,technology,90,0,
+a2621b49-a110-5d68-b63e-2f31c7158315,local-news,90,1,"Documented local geography, not a statewide claim."
 a2bae6b2-241d-5a5e-bc4c-9ec0fd7d6d77,business-news,83,0,
 a2bae6b2-241d-5a5e-bc4c-9ec0fd7d6d77,financial-markets,95,1,
 a4cd794d-c2ca-50ff-a14b-5536ed14c8d3,religion-faith,90,1,
@@ -285,7 +314,9 @@ ac776e3a-79b5-5f23-ac73-f2a6e20df2c3,business-news,95,1,
 ac776e3a-79b5-5f23-ac73-f2a6e20df2c3,national-news,85,0,
 ac776e3a-79b5-5f23-ac73-f2a6e20df2c3,politics,90,0,
 acd60e97-629f-50ab-86af-65e7bcc62c86,business-news,95,1,
+acdaa519-bedc-5e89-89eb-34ea31368af1,local-news,90,1,"Documented local geography, not a statewide claim."
 adac92f1-f442-5762-bc4d-d2ce5518d055,sports,90,1,
+ae2a4854-1e35-51e2-8eb7-90a374524e87,local-news,90,1,"Documented local geography, not a statewide claim."
 af09b048-777a-50fb-84a6-5d78b1e316b4,sports,90,1,
 af562793-b5e6-54e4-b55e-7f612529378e,positive-news,85,1,
 af80283b-f836-5cd7-a6e6-d46d3d2cc422,local-news,96,1,
@@ -296,9 +327,11 @@ b258ef17-b847-5e78-8736-225343f9bb53,politics,85,0,
 b2663021-4c47-57e6-aae5-0c8f7eebf7fd,business-news,90,1,
 b36e4b30-04a3-5f82-84c2-924a11db665e,local-news,96,1,
 b36e4b30-04a3-5f82-84c2-924a11db665e,politics,85,0,
+b3714807-3a14-52c1-ad39-57ec93365631,local-news,90,1,"Documented local geography, not a statewide claim."
 b6ac5663-922d-5f31-8270-df87159d2a35,local-news,96,1,
 b6ac5663-922d-5f31-8270-df87159d2a35,politics,85,0,
 b6d1303f-3fc4-55f1-a606-956a7e822fed,business-news,90,1,
+b77f1ea0-da7b-5d19-bffd-fb2eca9762db,local-news,90,1,"Documented local geography, not a statewide claim."
 b78c579b-e950-58f8-b172-5f69acf82b97,entertainment,90,1,
 b9216116-7889-5448-aa06-1a80aa197e53,business-news,85,0,
 b9216116-7889-5448-aa06-1a80aa197e53,health-medicine,90,0,
@@ -320,9 +353,12 @@ c09c1272-5d28-5f4a-acc8-06779146b070,business-news,95,1,
 c12ac6ef-db5b-5ca0-a3d5-61e0b5a0cacd,regional-news,98,1,
 c1bc7680-ca91-5215-a072-cd299ec18916,local-news,96,1,
 c1bc7680-ca91-5215-a072-cd299ec18916,politics,85,0,
+c1edf3c9-463d-5226-8025-87b70d8e3372,local-news,90,1,"Documented local geography, not a statewide claim."
 c2ac9478-4dbc-5d82-8726-1aaa574c8c37,business-news,71,0,
 c2ac9478-4dbc-5d82-8726-1aaa574c8c37,health-medicine,95,1,
 c2ac9478-4dbc-5d82-8726-1aaa574c8c37,science,83,0,
+c444ae12-1506-5c56-acf0-ea554e7fb50d,local-news,90,1,"Documented local geography, not a statewide claim."
+c4af0a71-6277-58d0-9fff-4d24b2dd8c49,local-news,90,1,"Documented local geography, not a statewide claim."
 c5371182-b854-5d77-8422-56aaafe91122,positive-news,85,1,
 c6fbbafd-46f9-5da3-b617-8a9580e9ca41,national-news,95,1,
 c6fbbafd-46f9-5da3-b617-8a9580e9ca41,personal-finance,83,0,
@@ -333,13 +369,19 @@ cc0b9561-ba4b-5883-a3ae-01059e519166,business-news,83,0,
 cc0b9561-ba4b-5883-a3ae-01059e519166,financial-markets,71,0,
 cc0b9561-ba4b-5883-a3ae-01059e519166,regional-news,95,1,
 cc444ad2-bcba-5881-b5e8-a1949c876003,business-news,90,1,
+cd152894-34eb-518e-9f55-6f5603c411df,local-news,90,1,"Documented local geography, not a statewide claim."
+cd68c53a-73a1-5b9e-a8e2-84603de5de1f,local-news,90,1,"Documented local geography, not a statewide claim."
 cdc8adca-e333-55a5-b6fd-b7d13aca3081,financial-markets,90,1,
+cdfe249e-101c-5ad7-8007-2d6e2a5829f0,local-news,90,1,"Documented local geography, not a statewide claim."
 cec86997-4b21-5a9e-a25c-05dc893e0559,business-news,95,0,
 cec86997-4b21-5a9e-a25c-05dc893e0559,regional-news,95,1,
 ced5acec-eaa9-548b-b394-1eea49afa190,business-news,90,0,
 ced5acec-eaa9-548b-b394-1eea49afa190,financial-markets,95,1,
+cfac7f0a-9689-54cf-9bea-c424c3b35125,local-news,90,1,"Documented local geography, not a statewide claim."
 d0273958-3598-58cd-9a4d-be41cf221fdc,entertainment,90,1,
+d042e374-92a0-55ea-837f-65f29785d587,local-news,90,1,"Documented local geography, not a statewide claim."
 d13d62c1-a93a-5753-a41e-d472e50c4ceb,science,85,1,
+d2bbc42b-40f3-577a-87b8-cfe0441dbab8,local-news,90,1,"Documented local geography, not a statewide claim."
 d313dce8-03d8-5fae-b1c0-6af28a761cba,cybersecurity,90,1,
 d36213bd-547c-57a6-8047-c7ee4f649af1,local-news,96,1,
 d36213bd-547c-57a6-8047-c7ee4f649af1,politics,85,0,
@@ -358,6 +400,7 @@ d6ca4e82-eaa4-55ab-9640-2fd7a01e8641,religion-faith,90,1,
 d737f3cd-37ee-55f3-a377-e28eec74e01f,business-news,90,0,
 d737f3cd-37ee-55f3-a377-e28eec74e01f,personal-finance,95,1,
 d737f3cd-37ee-55f3-a377-e28eec74e01f,politics,85,0,
+d7a54642-524b-581f-98f0-aba03403cfde,local-news,90,1,"Documented local geography, not a statewide claim."
 d9e1e2a5-530d-5207-bd28-cdf75d9de379,national-news,90,0,
 d9e1e2a5-530d-5207-bd28-cdf75d9de379,science,95,1,
 de7de241-8700-59bd-b9ef-3b6631a7668e,daily-detour,85,0,
@@ -368,6 +411,7 @@ df2ec2c8-b693-5dd0-be91-97a83d47526e,politics,85,0,
 e000575f-5797-5143-9775-1a1569a770da,health-medicine,96,1,
 e000575f-5797-5143-9775-1a1569a770da,regional-news,86,0,
 e2e16bfc-9152-502b-98b6-134b5242873e,politics,90,1,
+e51a03d6-9bbb-5af2-b1ed-a1fad5be13c8,local-news,90,1,"Documented local geography, not a statewide claim."
 e565e1ad-af56-5786-a909-bcbb88989495,religion-faith,90,1,
 e59a7134-6236-5880-be82-68bb9f00a94b,religion-faith,90,1,
 e7898e3b-32f5-557c-bd70-0685cb4cad0e,politics,96,1,
@@ -385,6 +429,8 @@ e81644a7-81e0-5d5f-8b25-b5af2690550c,regional-news,95,1,
 e86b5d81-0c7c-5868-9b06-87bce8dc539c,religion-faith,90,1,
 e8c298cb-3e42-5eab-992e-2e92bd0c99f9,sports,90,1,
 eb8c72bd-ce91-58b9-bce1-c8adf720b938,regional-news,96,1,
+eb9c0f67-6d3d-58e3-860d-9fbcfcd10970,local-news,90,1,"Documented local geography, not a statewide claim."
+ec4be3b0-75f1-5c01-b9d0-8f07ab40fb3f,local-news,90,1,"Documented local geography, not a statewide claim."
 ecca1fda-d61e-5e41-92b1-8f2af2c792b5,religion-faith,90,1,
 edb85558-dca8-5ff4-bf51-96b486991026,religion-faith,90,1,
 edbac1fb-a619-519e-a563-5c0ac0382295,regional-news,95,1,
@@ -394,12 +440,16 @@ f1615f75-f6c3-5fca-8453-7fc522771289,daily-detour,80,0,
 f1615f75-f6c3-5fca-8453-7fc522771289,history,90,1,
 f1615f75-f6c3-5fca-8453-7fc522771289,interesting-facts,85,0,
 f24946bf-0d03-579b-9b35-edaad9ae2cc9,international-news,95,1,
+f3052bdf-5727-5a1d-a8b5-011cea5be984,local-news,90,1,"Documented local geography, not a statewide claim."
 f3ad8e69-0dcb-5410-b528-f0ee98796152,regional-news,95,1,
+f4b62375-dcdf-5f22-a956-f85ca01d8261,local-news,90,1,"Documented local geography, not a statewide claim."
 f5ab79ef-f31d-50b9-93b2-edc523db959d,local-news,96,1,
 f5ab79ef-f31d-50b9-93b2-edc523db959d,politics,85,0,
 f67138dd-1e60-58c2-9883-2647924d706f,regional-news,98,1,
 f82184ed-da01-5a36-ba77-80e8401b44f7,sports,90,1,
+f8995469-6b3b-564f-97ff-a648680181cd,local-news,90,1,"Documented local geography, not a statewide claim."
 f8be7ab8-ecf3-541a-b329-e85f6e8f5b77,religion-faith,90,1,
+f8e30ece-4769-556e-873d-8d57eed91792,local-news,90,1,"Documented local geography, not a statewide claim."
 fbc21bc0-5022-583e-943a-123203fc2084,local-news,96,1,
 fbc21bc0-5022-583e-943a-123203fc2084,politics,85,0,
 fbd15d40-ecbd-544d-b933-8cba3c0404e1,local-news,96,1,

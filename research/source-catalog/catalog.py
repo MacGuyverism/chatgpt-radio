@@ -8,6 +8,7 @@ import sqlite3
 import uuid
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from local_news_coverage import write_local_news_by_state
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 HERE = Path(__file__).resolve().parent
@@ -210,6 +211,7 @@ def validate(db):
         if bad: raise ValueError(f"Catalog QA failed: {sql}; {bad}")
 
 def exports(db):
+    write_local_news_by_state(db, HERE/"exports"/"local-news-by-state.csv")
     write_csv(HERE/"exports"/"endpoint-reporting-decisions.csv",db.execute("""
       SELECT * FROM endpoint_reporting_decisions ORDER BY slug,endpoint_url
     """))
