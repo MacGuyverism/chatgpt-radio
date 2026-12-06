@@ -1,0 +1,62 @@
+{
+  "reviewed_at": "2026-12-06T01:28:23Z",
+  "baseline_commit": "33c8b9e8f591c82228823083faef0d9698c63835",
+  "expected_sources": 3,
+  "write_readme": false,
+  "reviews": [
+    {
+      "name": "U.S. Consumer Product Safety Commission",
+      "status": "APPROVED_WITH_CONDITIONS",
+      "evidence_url": "https://www.cpsc.gov/About-CPSC/Policies-Statements-and-Directives/Privacy-Policy",
+      "document_title": "CPSC Privacy and Security Notice: Copyright",
+      "license_name": "CPSC public-information and recall-notice reuse policy",
+      "notes": "The CPSC copyright section expressly permits copying and distributing recall notices, asks that CPSC be credited, and bars implying endorsement. The exact recall RSS is listed in its official RSS directory. Limit Briefsona to original factual reporting of CPSC-authored recall text; exclude assets, third-party links and material, or use beyond this specific scope. Preserve notice date and recall details and link to the current official notice. Temporary copying and AI-assisted factual summaries are inferred within stated rights, not named AI permissions.",
+      "supporting_urls": [
+        "https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed"
+      ],
+      "commercial_use_allowed": "CONDITIONAL",
+      "automated_access_allowed": "CONDITIONAL",
+      "caching_allowed": "CONDITIONAL",
+      "ai_processing_allowed": "CONDITIONAL",
+      "summary_distribution_allowed": "CONDITIONAL",
+      "attribution_required": "YES",
+      "attribution_text": "Source: U.S. Consumer Product Safety Commission (CPSC).",
+      "endpoint_urls": [
+        "https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed/Recalls-RSS"
+      ]
+    },
+    {
+      "name": "U.S. Government Publishing Office",
+      "status": "APPROVED_WITH_CONDITIONS",
+      "evidence_url": "https://www.govinfo.gov/about/policies",
+      "document_title": "GovInfo Public Domain & Copyright Notice",
+      "license_name": "U.S. government work, scoped to federal-authored Congressional Record materials",
+      "notes": "GovInfo explains federal public-domain status and exclusion of copyrighted inserts. Its feed directory specifically supports Congressional Record RSS. Use only federal-authored procedural facts and issue metadata, not third-party insertions, submitted letters, speeches by outside contributors, images, logos, or linked materials. Identify originating congressional body and GovInfo as publisher, link official item, and give edition date. Ordinary AI inference and temporary fact caching are supported by broad federal reuse within this scope; do not treat this as an AI-specific grant.",
+      "supporting_urls": [
+        "https://www.govinfo.gov/feeds",
+        "https://www.govinfo.gov/help/crec"
+      ],
+      "commercial_use_allowed": "CONDITIONAL",
+      "automated_access_allowed": "CONDITIONAL",
+      "caching_allowed": "CONDITIONAL",
+      "ai_processing_allowed": "CONDITIONAL",
+      "summary_distribution_allowed": "CONDITIONAL",
+      "attribution_required": "YES",
+      "attribution_text": "Source: Congressional Record; U.S. Government Publishing Office, GovInfo.",
+      "endpoint_urls": [
+        "https://www.govinfo.gov/rss/crec.xml"
+      ]
+    },
+    {
+      "name": "National Aeronautics and Space Administration",
+      "status": "REVIEW_REQUIRED",
+      "evidence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "document_title": "NASA Media Guidelines: AI/SI attribution",
+      "license_name": "NASA source disclosure and AI/SI guidance",
+      "notes": "NASA guidelines for AI/SI products distinguish factual source disclosure from attributing AI output to NASA and explicitly reject wording such as “according to NASA” in that context. The guidance sits within the media guidelines; do not assume a press-release excerpt or alternative spoken wording clears the proposed workflow. Keep NASA out of the mention-ready registry until the text-only retrieval and attribution scope can be documented.",
+      "supporting_urls": [
+        "https://www.nasa.gov/rss-feeds"
+      ]
+    }
+  ]
+}

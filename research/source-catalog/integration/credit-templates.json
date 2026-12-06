@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "credits": {
+    "bureau-of-economic-analysis": {
+      "spoken_attribution": "The U.S. Bureau of Economic Analysis reports",
+      "display_credit": "Source: U.S. Bureau of Economic Analysis",
+      "source_url": "https://www.bea.gov/",
+      "publisher_attribution": "REQUESTED",
+      "item_fields": [
+        "publication_date",
+        "reference_period",
+        "revision_status"
+      ],
+      "usage_notes": "Use latest release or identify it as a prior estimate; retain the reference period and distinguish preliminary and revised statistics.",
+      "license_url": null
+    },
+    "bureau-of-labor-statistics": {
+      "spoken_attribution": "The U.S. Bureau of Labor Statistics reports",
+      "display_credit": "Source: U.S. Bureau of Labor Statistics",
+      "source_url": "https://www.bls.gov/",
+      "publisher_attribution": "REQUESTED",
+      "item_fields": [
+        "publication_date",
+        "reference_period",
+        "revision_status"
+      ],
+      "usage_notes": "Use the published release and reference period. Do not report embargoed or future figures.",
+      "license_url": null
+    },
+    "cleveland-museum-of-art": {
+      "spoken_attribution": "The Cleveland Museum of Art’s collection records show",
+      "display_credit": "Source: Cleveland Museum of Art, Open Access; CC0 1.0",
+      "source_url": "https://www.clevelandart.org/open-access",
+      "publisher_attribution": "NOT_REQUIRED",
+      "item_fields": [
+        "object_title",
+        "accession_number"
+      ],
+      "usage_notes": "CC0 metadata only. No implied endorsement and no embedded or linked restricted materials.",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "environment-and-climate-change-canada": {
+      "spoken_attribution": "Environment and Climate Change Canada’s air quality forecast shows",
+      "display_credit": "Source: Environment and Climate Change Canada, Meteorological Service of Canada. Contains information licensed under the Open Government Licence – Canada.",
+      "source_url": "https://open.canada.ca/data/dataset/a563e47d-6eb9-4f7f-933c-222ae49fe57f",
+      "publisher_attribution": "REQUIRED",
+      "item_fields": [
+        "forecast_issued_at",
+        "forecast_valid_at",
+        "location"
+      ],
+      "usage_notes": "Link the dataset and licence. Verify freshness and location before describing current conditions; the catalog sample was stale.",
+      "license_url": "https://open.canada.ca/en/open-government-licence-canada/"
+    },
+    "federal-register": {
+      "spoken_attribution": "A notice published in the Federal Register says",
+      "display_credit": "Source: Federal Register, Office of the Federal Register, National Archives and Records Administration",
+      "source_url": "https://www.federalregister.gov/",
+      "publisher_attribution": "NO_SPECIFIC_REQUIREMENT_FOUND",
+      "item_fields": [
+        "issuing_agency",
+        "publication_date",
+        "document_number"
+      ],
+      "usage_notes": "Identify issuing agency and proposal/final/notice status. Do not describe scheduled or public-inspection-only records as published rules.",
+      "license_url": null
+    },
+    "federal-reserve-board": {
+      "spoken_attribution": "The Federal Reserve Board says",
+      "display_credit": "Source: Board of Governors of the Federal Reserve System",
+      "source_url": "https://www.federalreserve.gov/",
+      "publisher_attribution": "REQUESTED",
+      "item_fields": [
+        "publication_date"
+      ],
+      "usage_notes": "Use only Board-authored releases. Do not imply a Fed endorsement or conflate the Board with regional FRED data.",
+      "license_url": null
+    },
+    "federal-trade-commission": {
+      "spoken_attribution": "The Federal Trade Commission said in a press release",
+      "display_credit": "Source: United States Federal Trade Commission, www.ftc.gov",
+      "source_url": "https://www.ftc.gov/",
+      "publisher_attribution": "REQUESTED_WHERE_FEASIBLE",
+      "item_fields": [
+        "publication_date",
+        "procedural_status"
+      ],
+      "usage_notes": "Use FTC-authored public-domain text only. Attribute case allegations and distinguish complaints from findings, orders and settlements.",
+      "license_url": null
+    },
+    "national-institutes-of-health": {
+      "spoken_attribution": "The National Institutes of Health says in a grant notice",
+      "display_credit": "Source: National Institutes of Health, NIH Guide for Grants and Contracts",
+      "source_url": "https://grants.nih.gov/funding/searchguide/index.html",
+      "publisher_attribution": "REQUESTED",
+      "item_fields": [
+        "credited_institute",
+        "publication_date",
+        "notice_id"
+      ],
+      "usage_notes": "Credit the relevant institute when named; no grantee text, third-party studies or clinical advice from a funding notice.",
+      "license_url": null
+    },
+    "national-oceanic-and-atmospheric-administration": {
+      "spoken_attribution": "NOAA reported",
+      "display_credit": "Source: National Oceanic and Atmospheric Administration (NOAA). Briefsona prepared this AI-assisted summary; it is not official NOAA material.",
+      "source_url": "https://www.noaa.gov/",
+      "publisher_attribution": "REQUIRED",
+      "item_fields": [
+        "credited_program",
+        "credited_person",
+        "publication_date"
+      ],
+      "usage_notes": "Name credited program and person when provided; label edits/AI summaries. Do not ingest non-NOAA-source content.",
+      "license_url": null
+    },
+    "national-weather-service": {
+      "spoken_attribution": "The National Weather Service forecast calls for",
+      "display_credit": "Source: National Weather Service (NOAA). Briefsona summary, not an official warning.",
+      "source_url": "https://www.weather.gov/",
+      "publisher_attribution": "NO_SPECIFIC_REQUIREMENT_FOUND",
+      "item_fields": [
+        "issuing_office",
+        "issued_at",
+        "valid_until",
+        "location"
+      ],
+      "usage_notes": "For alerts use the appropriate distinct spoken phrasing, e.g. the National Weather Service issued a warning. Preserve issuance/expiry and link the official product; never imply that generated audio is an official warning.",
+      "license_url": null
+    },
+    "office-for-national-statistics": {
+      "spoken_attribution": "The UK’s Office for National Statistics reports",
+      "display_credit": "Source: Office for National Statistics, licensed under the Open Government Licence v3.0.",
+      "source_url": "https://www.ons.gov.uk/",
+      "publisher_attribution": "REQUIRED",
+      "item_fields": [
+        "publication_date",
+        "dataset_version",
+        "reference_period"
+      ],
+      "usage_notes": "Link the licence, preserve any dataset-specific acknowledgement, and identify the release and relevant period.",
+      "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    },
+    "the-metropolitan-museum-of-art": {
+      "spoken_attribution": "The Metropolitan Museum of Art’s collection records show",
+      "display_credit": "Source: The Metropolitan Museum of Art, Open Access; CC0 1.0",
+      "source_url": "https://www.metmuseum.org/hubs/open-access",
+      "publisher_attribution": "NOT_REQUIRED",
+      "item_fields": [
+        "object_title",
+        "accession_number"
+      ],
+      "usage_notes": "Only Open Access-designated data. Exclude non-open additions and images.",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "u-s-consumer-product-safety-commission": {
+      "spoken_attribution": "The U.S. Consumer Product Safety Commission says in a recall notice",
+      "display_credit": "Source: U.S. Consumer Product Safety Commission (CPSC)",
+      "source_url": "https://www.cpsc.gov/Recalls",
+      "publisher_attribution": "REQUESTED",
+      "item_fields": [
+        "publication_date",
+        "recall_number",
+        "last_updated_at"
+      ],
+      "usage_notes": "Use CPSC-authored factual text only. Verify the current recall, affected models and remedy and link directly to the official recall.",
+      "license_url": null
+    },
+    "u-s-department-of-justice": {
+      "spoken_attribution": "The Justice Department’s Antitrust Division said in a press release",
+      "display_credit": "Source: U.S. Department of Justice, Antitrust Division",
+      "source_url": "https://www.justice.gov/atr",
+      "publisher_attribution": "REQUESTED",
+      "item_fields": [
+        "publication_date",
+        "procedural_status"
+      ],
+      "usage_notes": "Only agency-written press releases. Do not turn unproven allegations into findings or ingest exhibits.",
+      "license_url": null
+    },
+    "u-s-department-of-labor": {
+      "spoken_attribution": "The U.S. Department of Labor reports",
+      "display_credit": "Source: U.S. Department of Labor",
+      "source_url": "https://www.dol.gov/",
+      "publisher_attribution": "REQUESTED",
+      "item_fields": [
+        "credited_component",
+        "publication_date"
+      ],
+      "usage_notes": "Include the department component if credited; exclude third-party attachments and protected logos.",
+      "license_url": null
+    },
+    "u-s-energy-information-administration": {
+      "spoken_attribution": "The U.S. Energy Information Administration reports",
+      "display_credit": "Source: U.S. Energy Information Administration ({publication_date})",
+      "source_url": "https://www.eia.gov/todayinenergy/",
+      "publisher_attribution": "REQUESTED",
+      "item_fields": [
+        "publication_date",
+        "reference_period"
+      ],
+      "usage_notes": "Publication date must be present in displayed attribution. Do not label Today in Energy as live market pricing.",
+      "license_url": null
+    },
+    "u-s-food-and-drug-administration": {
+      "spoken_attribution": "The U.S. Food and Drug Administration says",
+      "display_credit": "Source: U.S. Food and Drug Administration (FDA)",
+      "source_url": "https://www.fda.gov/",
+      "publisher_attribution": "REQUESTED_NOT_REQUIRED",
+      "item_fields": [
+        "publication_date",
+        "last_updated_at"
+      ],
+      "usage_notes": "Prefer latest agency release. No third-party announcements, openFDA extrapolation or endorsement.",
+      "license_url": null
+    },
+    "u-s-geological-survey": {
+      "spoken_attribution": "The U.S. Geological Survey reports",
+      "display_credit": "Source: U.S. Geological Survey (USGS)",
+      "source_url": "https://earthquake.usgs.gov/",
+      "publisher_attribution": "REQUESTED",
+      "item_fields": [
+        "event_id",
+        "event_time",
+        "last_updated_at",
+        "credited_network"
+      ],
+      "usage_notes": "Add credited network where relevant. Use only scoped factual feed fields and the event’s as-of time.",
+      "license_url": null
+    },
+    "u-s-government-publishing-office": {
+      "spoken_attribution": "The Congressional Record shows",
+      "display_credit": "Source: Congressional Record; U.S. Government Publishing Office, GovInfo",
+      "source_url": "https://www.govinfo.gov/app/collection/crec",
+      "publisher_attribution": "REQUESTED",
+      "item_fields": [
+        "originating_body",
+        "edition_date",
+        "issue_or_page"
+      ],
+      "usage_notes": "Identify the originating chamber. Summarize only federal procedural facts and edition metadata, not embedded private remarks or other third-party works.",
+      "license_url": null
+    },
+    "u-s-securities-and-exchange-commission": {
+      "spoken_attribution": "A filing with the U.S. Securities and Exchange Commission shows",
+      "display_credit": "Source: U.S. Securities and Exchange Commission, EDGAR public filings",
+      "source_url": "https://www.sec.gov/edgar/search/",
+      "publisher_attribution": "NO_SPECIFIC_REQUIREMENT_FOUND",
+      "item_fields": [
+        "issuer_name",
+        "filing_date",
+        "accession_number",
+        "form_type"
+      ],
+      "usage_notes": "Attribute company statements to the filer, never the SEC. This verified route is an issuer-specific metadata example; do not assume broader endpoint coverage.",
+      "license_url": null
+    },
+    "u-s-treasury-fiscal-data": {
+      "spoken_attribution": "The U.S. Treasury’s Fiscal Data service reports",
+      "display_credit": "Source: U.S. Department of the Treasury, Bureau of the Fiscal Service, Debt to the Penny",
+      "source_url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/",
+      "publisher_attribution": "NOT_REQUIRED",
+      "item_fields": [
+        "record_date",
+        "dataset_name"
+      ],
+      "usage_notes": "Keep value and record date paired. No general Treasury content or marks covered.",
+      "license_url": null
+    },
+    "usda-national-agricultural-statistics-service": {
+      "spoken_attribution": "The U.S. Department of Agriculture’s National Agricultural Statistics Service reports",
+      "display_credit": "Source: USDA National Agricultural Statistics Service (USDA-NASS)",
+      "source_url": "https://www.nass.usda.gov/",
+      "publisher_attribution": "REQUESTED",
+      "item_fields": [
+        "publication_date",
+        "reference_period"
+      ],
+      "usage_notes": "Use scoped public-domain NASS facts and retain publication date and covered period.",
+      "license_url": null
+    },
+    "usda-rural-development": {
+      "spoken_attribution": "USDA Rural Development says",
+      "display_credit": "Source: USDA Rural Development",
+      "source_url": "https://www.rd.usda.gov/",
+      "publisher_attribution": "REQUESTED",
+      "item_fields": [
+        "publication_date",
+        "credited_byline"
+      ],
+      "usage_notes": "Include credited byline where applicable. Agency-authored text only; no third-party images or externally linked material.",
+      "license_url": null
+    }
+  }
+}

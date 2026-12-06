@@ -9,6 +9,7 @@ Research-only staging, not a production allowlist. The database contains provide
 - `exports/*.csv`: normalized UTF-8 exchange files. Empty cells are SQL NULL unless the schema declares a text default; consult the SQLite snapshot when the distinction matters.
 - `research-progress.md`, `coverage-gaps.csv`, `licensing-review.csv`: generated status and triage views.
 - `licensing-audits/*.json` records timestamped policy reassessments in chronological order. A rebuild applies these after discovery and adds evidence and licensing checks without erasing earlier findings. See [licensing-audit.md](licensing-audit.md) and the linked rights matrix.
+- `exports/source-credits.json` and `exports/source-credits.csv`: spoken and full credits, scoped to documented feeds. See [integration guidance](integration/README.md).
 
 Run `python3 catalog.py` to rebuild the database and exports. Run `python3 catalog.py --validate-only` to verify the stored snapshot. Use SQLite with JSON functions and enable `PRAGMA foreign_keys = ON` on **every** connection. UUIDs derive from stable slugs and record identities; do not rename existing slugs to change display labels. Updates to checks are append-only; keep older check objects in the input record.
 

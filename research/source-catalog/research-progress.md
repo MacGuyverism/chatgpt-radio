@@ -7,8 +7,8 @@ Counts are from the SQLite snapshot. Verified means usable data was checked, not
 | Unique sources cataloged | 111 |
 | Endpoint-verified sources | 75 |
 | Commercially approved | 1 |
-| Conditionally approved | 20 |
-| Licensing review required | 77 |
+| Conditionally approved | 22 |
+| Licensing review required | 75 |
 | Prohibited | 13 |
 | Paid only | 0 |
 | Unavailable | 0 |

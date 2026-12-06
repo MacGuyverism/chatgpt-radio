@@ -320,6 +320,62 @@ def apply_licensing_audits(db):
                 "- For the next batch, close the most useful rights gaps and continue looking for substitutes with explicit open-data access and terms. Do not fetch restricted content, contact publishers, or enable any source as part of this audit.",""]
             (HERE/"licensing-audit.md").write_text("\n".join(lines),encoding="utf-8")
 
+def export_source_credits(db):
+    template=HERE/"integration"/"credit-templates.json"
+    if not template.exists():
+        return
+    data=json.loads(template.read_text(encoding="utf-8"))
+    if data["schema_version"]!=1:
+        raise ValueError("Unsupported source credit template version")
+    records=[]
+    for slug,t in sorted(data["credits"].items()):
+        row=db.execute("SELECT source_id,name,licensing_status,verification_status,production_eligible,notes FROM sources WHERE slug=?",(slug,)).fetchone()
+        if not row:
+            raise ValueError(f"Unknown credit source: {slug}")
+        sid,name,status,verification,eligible,notes=row
+        if status not in {"APPROVED","APPROVED_WITH_CONDITIONS"} or verification!="VERIFIED" or eligible:
+            continue
+        evidence=db.execute('''SELECT e.endpoint_url,l.evidence_url,l.license_name,l.reviewed_at,l.review_notes
+            FROM licensing_evidence l JOIN source_endpoints e ON e.endpoint_id=l.endpoint_id
+            WHERE l.source_id=? AND e.verification_status='VERIFIED' AND l.review_conclusion=?
+              AND l.reviewed_at=(SELECT max(reviewed_at) FROM licensing_evidence WHERE source_id=?)
+            ORDER BY e.endpoint_url''',(sid,status,sid)).fetchall()
+        if not evidence:
+            continue
+        if not all(t.get(k) for k in ("spoken_attribution","display_credit","source_url","publisher_attribution","usage_notes")):
+            raise ValueError(f"Incomplete credit template: {slug}")
+        item={
+            "source_id":sid,"slug":slug,"name":name,"licensing_status":status,
+            "catalog_label":"USABLE_WITH_MENTION" if status=="APPROVED_WITH_CONDITIONS" else "APPROVED_WITH_EDITORIAL_MENTION",
+            "production_eligible":False,"briefsona_spoken_mention_required":True,"briefsona_visible_credit_required":True,
+            "require_story_or_dataset_url":True,**t,
+            "licensed_endpoints":[dict(endpoint_url=url,policy_url=policy,license_name=lic,reviewed_at=at,scope=scope)
+                for url,policy,lic,at,scope in evidence]
+        }
+        records.append(item)
+        if not notes or "Usable with mention" not in notes:
+            extra=("Briefsona catalog label: Usable with mention (spoken source and visible full credit; research only)."
+                   if status=="APPROVED_WITH_CONDITIONS" else
+                   "Briefsona catalog label: Approved; spoken mention and visible credit are editorial requirements, not licence conditions.")
+            db.execute("UPDATE sources SET notes=? WHERE source_id=?",((notes+" " if notes else "")+extra,sid))
+    out=HERE/"exports"
+    metadata={"schema_version":1,"purpose":"Research catalog handoff only, not a production allowlist.",
+              "publication_rules":{"mention":"On first substantive use in the episode, attribute the claim to the recorded source without implying endorsement.",
+                "credit":"Render visible per-episode source credits. Keep registry in code but do not substitute source-code-only credits for user-facing attribution.",
+                "item_url":"Fill with the canonical underlying item URL or the documented dataset and record identifier.",
+                "when_required_data_missing":"Do not use the item in an edition if required attribution or factual context cannot be supplied.",
+                "training":"No model training, raw content archiving, or vendor reuse permissions inferred.",
+                "enablement":"Implement and verify scope, credits, cache/AI safeguards and endpoint readiness separately; production remains off."},
+              "sources":records}
+    (out/"source-credits.json").write_text(json.dumps(metadata,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    fields=("source_id","slug","name","licensing_status","catalog_label","spoken_attribution","display_credit","source_url",
+            "publisher_attribution","license_url","item_fields","usage_notes","require_story_or_dataset_url","production_eligible","licensed_endpoints")
+    with (out/"source-credits.csv").open("w",encoding="utf-8",newline="") as f:
+        w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore",lineterminator="\n"); w.writeheader()
+        for item in records:
+            w.writerow({**item,"item_fields":"; ".join(item["item_fields"]),
+               "licensed_endpoints":"; ".join(e["endpoint_url"] for e in item["licensed_endpoints"])})
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--validate-only",action="store_true")
@@ -361,6 +417,7 @@ def main():
                     "next_action":document.get("next_action","Verify the next identified coverage gaps."),
                     "blocker":document.get("blocker")}, ("task_id",))
     apply_licensing_audits(db)
+    export_source_credits(db)
     for area, ids in area_members.items():
         if not ids: continue
         statuses=[db.execute("SELECT licensing_status,updated_at FROM sources WHERE source_id=?",(sid,)).fetchone() for sid in ids]
