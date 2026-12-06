@@ -592,7 +592,8 @@
         "language_code": "en-US",
         "coverage_level": "NATIONAL",
         "licensing_status": "REVIEW_REQUIRED",
-        "verification_status": "VERIFIED"
+        "verification_status": "VERIFIED",
+        "notes": "Briefsona catalog label: Usable with mention. Applies only to FTC-authored public-domain press releases from the verified official press-release feed. Production is not enabled."
       },
       "endpoints": [
         {
