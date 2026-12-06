@@ -1,0 +1,3040 @@
+{
+  "as_of": "2026-12-06T03:18:37Z",
+  "research_area": "Six faith traditions: daily scripture and faith news",
+  "priority": 2,
+  "next_action": "Find documented commercial daily feeds and faith news alternatives. Complete translation-specific credits and track missing permissions.",
+  "records": [
+    {
+      "source": {
+        "name": "Christianity Today",
+        "homepage_url": "https://www.christianitytoday.com/",
+        "publisher": "Christianity Today",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "Verified current Christian journalism. Terms limit rights to specified sharing and excerpt cases, not Briefsona full commercial automation."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.christianitytoday.com/news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "News: christianity",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": null,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Verified current Christian journalism. Terms limit rights to specified sharing and excerpt cases, not Briefsona full commercial automation."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.christianitytoday.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:christianity",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:news",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.christianitytoday.com/news/",
+          "evidence_url": "https://www.christianitytoday.com/terms-of-use/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "PROHIBITED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Verified current Christian journalism. Terms limit rights to specified sharing and excerpt cases, not Briefsona full commercial automation.",
+          "restrictions": "Verified current Christian journalism. Terms limit rights to specified sharing and excerpt cases, not Briefsona full commercial automation."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.christianitytoday.com/news/",
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://www.christianitytoday.com/terms-of-use/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Verified current Christian journalism. Terms limit rights to specified sharing and excerpt cases, not Briefsona full commercial automation."
+        },
+        {
+          "endpoint_url": "https://www.christianitytoday.com/news/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.christianitytoday.com/news/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.christianitytoday.com/news/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.christianitytoday.com/news/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Bible Gateway",
+        "homepage_url": "https://www.biblegateway.com/",
+        "publisher": "Bible Gateway",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "Valid documented daily verse Atom feed. Terms generally personal/noncommercial; limited quotation exception is not automated pipeline permission."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.biblegateway.com/votd/get/?format=atom",
+          "endpoint_type": "ATOM",
+          "endpoint_name": "Daily scripture: christianity",
+          "publication_frequency": "DAILY",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": 200,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Valid documented daily verse Atom feed. Terms generally personal/noncommercial; limited quotation exception is not automated pipeline permission."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.biblegateway.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:christianity",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:daily-scripture",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.biblegateway.com/votd/get/?format=atom",
+          "evidence_url": "https://www.biblegateway.com/legal/terms/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "PROHIBITED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Valid documented daily verse Atom feed. Terms generally personal/noncommercial; limited quotation exception is not automated pipeline permission.",
+          "restrictions": "Valid documented daily verse Atom feed. Terms generally personal/noncommercial; limited quotation exception is not automated pipeline permission."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.biblegateway.com/votd/get/?format=atom",
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://www.biblegateway.com/legal/terms/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Valid documented daily verse Atom feed. Terms generally personal/noncommercial; limited quotation exception is not automated pipeline permission."
+        },
+        {
+          "endpoint_url": "https://www.biblegateway.com/votd/get/?format=atom",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.biblegateway.com/votd/get/?format=atom",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200,
+          "sample_item_count": 1,
+          "newest_item_date": "2026-12-05",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.biblegateway.com/votd/get/?format=atom",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.biblegateway.com/votd/get/?format=atom",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.biblegateway.com/votd/get/?format=atom",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.biblegateway.com/votd/get/?format=atom",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "newest_item_date": "2026-12-05",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "eBible.org",
+        "homepage_url": "https://ebible.org/",
+        "publisher": "eBible.org",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "description": "World English Bible Protestant edition (WEBP) text only, exact wording. Download once using archive, rotate readings offline. Do not call modified text World English Bible or reuse pre-existing audio."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://ebible.org/Scriptures/engwebp_usfm.zip",
+          "endpoint_type": "DATASET",
+          "endpoint_name": "Scripture corpus: christianity",
+          "publication_frequency": "OTHER",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": 200,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "World English Bible Protestant edition (WEBP) text only, exact wording. Download once using archive, rotate readings offline. Do not call modified text World English Bible or reuse pre-existing audio."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://ebible.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:christianity",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:scripture-corpus",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://ebible.org/Scriptures/engwebp_usfm.zip",
+          "evidence_url": "https://ebible.org/find/details.php?id=engwebp",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "World English Bible Protestant edition (WEBP) text only, exact wording. Download once using archive, rotate readings offline. Do not call modified text World English Bible or reuse pre-existing audio.",
+          "license_name": "Public domain; edition name is a trademark",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "NO",
+          "attribution_text": "World English Bible, Protestant Edition (WEBP). Public-domain text from eBible.org.",
+          "restrictions": "World English Bible Protestant edition (WEBP) text only, exact wording. Download once using archive, rotate readings offline. Do not call modified text World English Bible or reuse pre-existing audio."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://ebible.org/Scriptures/engwebp_usfm.zip",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://ebible.org/find/details.php?id=engwebp",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "World English Bible Protestant edition (WEBP) text only, exact wording. Download once using archive, rotate readings offline. Do not call modified text World English Bible or reuse pre-existing audio."
+        },
+        {
+          "endpoint_url": "https://ebible.org/Scriptures/engwebp_usfm.zip",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://ebible.org/Scriptures/engwebp_usfm.zip",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200,
+          "sample_item_count": 72,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://ebible.org/Scriptures/engwebp_usfm.zip",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://ebible.org/Scriptures/engwebp_usfm.zip",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Organisation of Islamic Cooperation",
+        "homepage_url": "https://www.oic-oci.org/",
+        "publisher": "Organisation of Islamic Cooperation",
+        "country_code": "SA",
+        "source_class": "OTHER",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Official statements with dated items, not independent journalism. No grant for automated commercial audio found."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.oic-oci.org/en/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "News: islam",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": null,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Official statements with dated items, not independent journalism. No grant for automated commercial audio found."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "SA",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.oic-oci.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:islam",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:news",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.oic-oci.org/en/news",
+          "evidence_url": "https://www.oic-oci.org/en",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Official statements with dated items, not independent journalism. No grant for automated commercial audio found."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.oic-oci.org/en/news",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.oic-oci.org/en",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Official statements with dated items, not independent journalism. No grant for automated commercial audio found."
+        },
+        {
+          "endpoint_url": "https://www.oic-oci.org/en/news",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.oic-oci.org/en/news",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null,
+          "sample_item_count": null,
+          "newest_item_date": "2026-12-05",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.oic-oci.org/en/news",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.oic-oci.org/en/news",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null
+        },
+        {
+          "endpoint_url": "https://www.oic-oci.org/en/news",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.oic-oci.org/en/news",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "newest_item_date": "2026-12-05",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Quran.com",
+        "homepage_url": "https://quran.com/",
+        "publisher": "Quran.com",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "PENDING",
+        "description": "Official daily reading page. Verse payload did not parse during review. Website bars scraping and lacks commercial pipeline permission. Separate OAuth API has distinct terms and is out of scope."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://quran.com/daily",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Daily scripture: islam",
+          "publication_frequency": "DAILY",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": null,
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": null,
+          "last_http_status": null,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Official daily reading page. Verse payload did not parse during review. Website bars scraping and lacks commercial pipeline permission. Separate OAuth API has distinct terms and is out of scope."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://quran.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:islam",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:daily-scripture",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://quran.com/daily",
+          "evidence_url": "https://quran.com/terms-and-conditions",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "PROHIBITED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Official daily reading page. Verse payload did not parse during review. Website bars scraping and lacks commercial pipeline permission. Separate OAuth API has distinct terms and is out of scope.",
+          "restrictions": "Official daily reading page. Verse payload did not parse during review. Website bars scraping and lacks commercial pipeline permission. Separate OAuth API has distinct terms and is out of scope."
+        },
+        {
+          "endpoint_url": "https://quran.com/daily",
+          "evidence_url": "https://api-docs.quran.com/legal/developer-terms/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "PROHIBITED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Companion policy supporting the bounded retrieval and textual use described in the associated endpoint note.",
+          "restrictions": "Official daily reading page. Verse payload did not parse during review. Website bars scraping and lacks commercial pipeline permission. Separate OAuth API has distinct terms and is out of scope."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://quran.com/daily",
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://quran.com/terms-and-conditions",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Official daily reading page. Verse payload did not parse during review. Website bars scraping and lacks commercial pipeline permission. Separate OAuth API has distinct terms and is out of scope."
+        },
+        {
+          "endpoint_url": "https://quran.com/daily",
+          "check_type": "PARSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://quran.com/daily",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null,
+          "notes": "Could not verify accessible usable payload in this review."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Quran Widget",
+        "homepage_url": "https://www.quranwidget.com/",
+        "publisher": "Quran Widget",
+        "country_code": "ZZ",
+        "source_class": "OTHER",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Publisher renders a daily verse, rotating through seven selections at midnight UTC. Translation provenance and reuse permission for the service are unconfirmed; not cleared for extraction."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.quranwidget.com/en/daily-quran-verse",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Daily scripture: islam",
+          "publication_frequency": "DAILY",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": null,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Publisher renders a daily verse, rotating through seven selections at midnight UTC. Translation provenance and reuse permission for the service are unconfirmed; not cleared for extraction.",
+          "publication_schedule": {
+            "time": "00:00",
+            "timezone": "UTC",
+            "frequency": "daily"
+          }
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "ZZ",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.quranwidget.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:islam",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:daily-scripture",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.quranwidget.com/en/daily-quran-verse",
+          "evidence_url": "https://www.quranwidget.com/en/daily-quran-verse",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Publisher renders a daily verse, rotating through seven selections at midnight UTC. Translation provenance and reuse permission for the service are unconfirmed; not cleared for extraction."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.quranwidget.com/en/daily-quran-verse",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.quranwidget.com/en/daily-quran-verse",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Publisher renders a daily verse, rotating through seven selections at midnight UTC. Translation provenance and reuse permission for the service are unconfirmed; not cleared for extraction."
+        },
+        {
+          "endpoint_url": "https://www.quranwidget.com/en/daily-quran-verse",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.quranwidget.com/en/daily-quran-verse",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.quranwidget.com/en/daily-quran-verse",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.quranwidget.com/en/daily-quran-verse",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Hinduism Today",
+        "homepage_url": "https://www.hinduismtoday.com/",
+        "publisher": "Hinduism Today",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Hindu Press International news and links. Mixed third-party and first-party content; digital edition terms do not clear the HPI workflow."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.hinduismtoday.com/hpi/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "News: hinduism",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": null,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Hindu Press International news and links. Mixed third-party and first-party content; digital edition terms do not clear the HPI workflow."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.hinduismtoday.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:hinduism",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:news",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.hinduismtoday.com/hpi/",
+          "evidence_url": "https://www.hinduismtoday.com/terms-and-conditions/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Hindu Press International news and links. Mixed third-party and first-party content; digital edition terms do not clear the HPI workflow."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.hinduismtoday.com/hpi/",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.hinduismtoday.com/terms-and-conditions/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Hindu Press International news and links. Mixed third-party and first-party content; digital edition terms do not clear the HPI workflow."
+        },
+        {
+          "endpoint_url": "https://www.hinduismtoday.com/hpi/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.hinduismtoday.com/hpi/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.hinduismtoday.com/hpi/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.hinduismtoday.com/hpi/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Hinduism One",
+        "homepage_url": "https://the-hinduism.com/",
+        "publisher": "Hinduism One",
+        "country_code": "ZZ",
+        "source_class": "OTHER",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "Publisher daily verse and archive, including its own English translation. Terms restrict commercial and automated use."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://the-hinduism.com/daily/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Daily scripture: hinduism",
+          "publication_frequency": "DAILY",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": null,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Publisher daily verse and archive, including its own English translation. Terms restrict commercial and automated use."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "ZZ",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://the-hinduism.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:hinduism",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:daily-scripture",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://the-hinduism.com/daily/",
+          "evidence_url": "https://the-hinduism.com/terms/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "PROHIBITED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Publisher daily verse and archive, including its own English translation. Terms restrict commercial and automated use.",
+          "restrictions": "Publisher daily verse and archive, including its own English translation. Terms restrict commercial and automated use."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://the-hinduism.com/daily/",
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://the-hinduism.com/terms/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Publisher daily verse and archive, including its own English translation. Terms restrict commercial and automated use."
+        },
+        {
+          "endpoint_url": "https://the-hinduism.com/daily/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://the-hinduism.com/daily/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://the-hinduism.com/daily/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://the-hinduism.com/daily/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Geetanjali",
+        "homepage_url": "https://geetanjaliapp.com/",
+        "publisher": "Geetanjali",
+        "country_code": "ZZ",
+        "source_class": "OTHER",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Verified verse-of-the-day structured response. API data bundles multiple editions, modern translations and commentaries; the payload licence label alone does not clear all text or automated rebroadcast. Use only an exact separately cleared edition."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://geetanjaliapp.com/api/v1/verses/daily",
+          "endpoint_type": "JSON",
+          "endpoint_name": "Daily scripture: hinduism",
+          "publication_frequency": "DAILY",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": 200,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Verified verse-of-the-day structured response. API data bundles multiple editions, modern translations and commentaries; the payload licence label alone does not clear all text or automated rebroadcast. Use only an exact separately cleared edition."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "ZZ",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://geetanjaliapp.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:hinduism",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:daily-scripture",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://geetanjaliapp.com/api/v1/verses/daily",
+          "evidence_url": "https://docs.geetanjaliapp.com/data.html",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Verified verse-of-the-day structured response. API data bundles multiple editions, modern translations and commentaries; the payload licence label alone does not clear all text or automated rebroadcast. Use only an exact separately cleared edition."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://geetanjaliapp.com/api/v1/verses/daily",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://docs.geetanjaliapp.com/data.html",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Verified verse-of-the-day structured response. API data bundles multiple editions, modern translations and commentaries; the payload licence label alone does not clear all text or automated rebroadcast. Use only an exact separately cleared edition."
+        },
+        {
+          "endpoint_url": "https://geetanjaliapp.com/api/v1/verses/daily",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://geetanjaliapp.com/api/v1/verses/daily",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200,
+          "sample_item_count": 1,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://geetanjaliapp.com/api/v1/verses/daily",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://geetanjaliapp.com/api/v1/verses/daily",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Project Gutenberg",
+        "homepage_url": "https://www.gutenberg.org/",
+        "publisher": "Project Gutenberg",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "description": "The Koran corpus contains multiple translations. United States-only use; isolate exact Pickthall 1930 public-domain translation, strip Project Gutenberg trademark/header/license from public text copies, acquire once by permitted route and rotate offline. No automated access to ordinary site pages."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.gutenberg.org/cache/epub/16955/pg16955.txt",
+          "endpoint_type": "DATASET",
+          "endpoint_name": "Scripture corpus: islam",
+          "publication_frequency": "OTHER",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": null,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "The Koran corpus contains multiple translations. United States-only use; isolate exact Pickthall 1930 public-domain translation, strip Project Gutenberg trademark/header/license from public text copies, acquire once by permitted route and rotate offline. No automated access to ordinary site pages."
+        },
+        {
+          "endpoint_url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt",
+          "endpoint_type": "DATASET",
+          "endpoint_name": "Scripture corpus: hinduism",
+          "publication_frequency": "OTHER",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": null,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "The Song Celestial (Bhagavad Gita), Sir Edwin Arnold, 1885. United States-only workflow. Acquire once through permitted route, strip Project Gutenberg trademark/header/license from public text copies and rotate offline. No automated access to ordinary site pages."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.gutenberg.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:islam",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:scripture-corpus",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith:hinduism",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.gutenberg.org/cache/epub/16955/pg16955.txt",
+          "evidence_url": "https://www.gutenberg.org/ebooks/16955",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "The Koran corpus contains multiple translations. United States-only use; isolate exact Pickthall 1930 public-domain translation, strip Project Gutenberg trademark/header/license from public text copies, acquire once by permitted route and rotate offline. No automated access to ordinary site pages.",
+          "license_name": "U.S. public domain; Project Gutenberg trademark and robots policy separate",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "NO",
+          "attribution_text": "Qur’an, translated by Marmaduke Pickthall (1930); source copy from Project Gutenberg.",
+          "restrictions": "The Koran corpus contains multiple translations. United States-only use; isolate exact Pickthall 1930 public-domain translation, strip Project Gutenberg trademark/header/license from public text copies, acquire once by permitted route and rotate offline. No automated access to ordinary site pages."
+        },
+        {
+          "endpoint_url": "https://www.gutenberg.org/cache/epub/16955/pg16955.txt",
+          "evidence_url": "https://www.gutenberg.org/policy/robot_access.html",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Companion policy supporting the bounded retrieval and textual use described in the associated endpoint note.",
+          "license_name": "U.S. public domain; Project Gutenberg trademark and robots policy separate",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "NO",
+          "attribution_text": "Qur’an, translated by Marmaduke Pickthall (1930); source copy from Project Gutenberg.",
+          "restrictions": "The Koran corpus contains multiple translations. United States-only use; isolate exact Pickthall 1930 public-domain translation, strip Project Gutenberg trademark/header/license from public text copies, acquire once by permitted route and rotate offline. No automated access to ordinary site pages."
+        },
+        {
+          "endpoint_url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt",
+          "evidence_url": "https://www.gutenberg.org/ebooks/2388",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "The Song Celestial (Bhagavad Gita), Sir Edwin Arnold, 1885. United States-only workflow. Acquire once through permitted route, strip Project Gutenberg trademark/header/license from public text copies and rotate offline. No automated access to ordinary site pages.",
+          "license_name": "U.S. public domain; Project Gutenberg trademark and robots policy separate",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "NO",
+          "attribution_text": "Bhagavad Gita, translated by Sir Edwin Arnold (1885); source copy from Project Gutenberg.",
+          "restrictions": "The Song Celestial (Bhagavad Gita), Sir Edwin Arnold, 1885. United States-only workflow. Acquire once through permitted route, strip Project Gutenberg trademark/header/license from public text copies and rotate offline. No automated access to ordinary site pages."
+        },
+        {
+          "endpoint_url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt",
+          "evidence_url": "https://www.gutenberg.org/policy/permission.html",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Companion policy supporting the bounded retrieval and textual use described in the associated endpoint note.",
+          "license_name": "U.S. public domain; Project Gutenberg trademark and robots policy separate",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "NO",
+          "attribution_text": "Bhagavad Gita, translated by Sir Edwin Arnold (1885); source copy from Project Gutenberg.",
+          "restrictions": "The Song Celestial (Bhagavad Gita), Sir Edwin Arnold, 1885. United States-only workflow. Acquire once through permitted route, strip Project Gutenberg trademark/header/license from public text copies and rotate offline. No automated access to ordinary site pages."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.gutenberg.org/cache/epub/16955/pg16955.txt",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://www.gutenberg.org/ebooks/16955",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "The Koran corpus contains multiple translations. United States-only use; isolate exact Pickthall 1930 public-domain translation, strip Project Gutenberg trademark/header/license from public text copies, acquire once by permitted route and rotate offline. No automated access to ordinary site pages."
+        },
+        {
+          "endpoint_url": "https://www.gutenberg.org/cache/epub/16955/pg16955.txt",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.gutenberg.org/cache/epub/16955/pg16955.txt",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.gutenberg.org/cache/epub/16955/pg16955.txt",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.gutenberg.org/cache/epub/16955/pg16955.txt",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null
+        },
+        {
+          "endpoint_url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://www.gutenberg.org/ebooks/2388",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "The Song Celestial (Bhagavad Gita), Sir Edwin Arnold, 1885. United States-only workflow. Acquire once through permitted route, strip Project Gutenberg trademark/header/license from public text copies and rotate offline. No automated access to ordinary site pages."
+        },
+        {
+          "endpoint_url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Buddhistdoor Global",
+        "homepage_url": "https://www.buddhistdoor.net/",
+        "publisher": "Buddhistdoor Global",
+        "country_code": "HK",
+        "source_class": "OTHER",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Verified latest dated Buddhist news. Terms section 7(f) asks for use requests; no commercial AI workflow permission documented."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.buddhistdoor.net/news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "News: buddhism",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": null,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Verified latest dated Buddhist news. Terms section 7(f) asks for use requests; no commercial AI workflow permission documented."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "HK",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.buddhistdoor.net/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:buddhism",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:news",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.buddhistdoor.net/news/",
+          "evidence_url": "https://www.buddhistdoor.net/terms-of-use/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Verified latest dated Buddhist news. Terms section 7(f) asks for use requests; no commercial AI workflow permission documented."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.buddhistdoor.net/news/",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.buddhistdoor.net/terms-of-use/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Verified latest dated Buddhist news. Terms section 7(f) asks for use requests; no commercial AI workflow permission documented."
+        },
+        {
+          "endpoint_url": "https://www.buddhistdoor.net/news/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.buddhistdoor.net/news/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null,
+          "sample_item_count": null,
+          "newest_item_date": "2026-12-05",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.buddhistdoor.net/news/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.buddhistdoor.net/news/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null
+        },
+        {
+          "endpoint_url": "https://www.buddhistdoor.net/news/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.buddhistdoor.net/news/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "newest_item_date": "2026-12-05",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Dhammatools",
+        "homepage_url": "https://dhammatools.com/",
+        "publisher": "Dhammatools",
+        "country_code": "ZZ",
+        "source_class": "OTHER",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Verified real daily Dhammapada verse, changes midnight UTC. The direct December 6 check still displayed a December 1 verse, so freshness failed. Use the SuttaCentral corpus for an independent rotation; do not promote this feed for current editions."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://dhammatools.com/verse-of-the-day/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Daily scripture: buddhism",
+          "publication_frequency": "DAILY",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": 200,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Verified real daily Dhammapada verse, changes midnight UTC. The direct December 6 check still displayed a December 1 verse, so freshness failed. Use the SuttaCentral corpus for an independent rotation; do not promote this feed for current editions.",
+          "publication_schedule": {
+            "time": "00:00",
+            "timezone": "UTC",
+            "frequency": "daily"
+          }
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "ZZ",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://dhammatools.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:buddhism",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:daily-scripture",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://dhammatools.com/verse-of-the-day/",
+          "evidence_url": "https://dhammatools.com/terms-of-service/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Verified real daily Dhammapada verse, changes midnight UTC. The direct December 6 check still displayed a December 1 verse, so freshness failed. Use the SuttaCentral corpus for an independent rotation; do not promote this feed for current editions."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://dhammatools.com/verse-of-the-day/",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://dhammatools.com/terms-of-service/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Verified real daily Dhammapada verse, changes midnight UTC. The direct December 6 check still displayed a December 1 verse, so freshness failed. Use the SuttaCentral corpus for an independent rotation; do not promote this feed for current editions."
+        },
+        {
+          "endpoint_url": "https://dhammatools.com/verse-of-the-day/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://dhammatools.com/verse-of-the-day/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://dhammatools.com/verse-of-the-day/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://dhammatools.com/verse-of-the-day/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://dhammatools.com/verse-of-the-day/",
+          "check_type": "FRESHNESS",
+          "result": "FAILED",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "newest_item_date": "2026-12-01",
+          "notes": "December 6 fetch still displayed December 1."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "SuttaCentral",
+        "homepage_url": "https://suttacentral.net/",
+        "publisher": "SuttaCentral",
+        "country_code": "AU",
+        "source_class": "OTHER",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "APPROVED",
+        "verification_status": "VERIFIED",
+        "description": "Exact Bhikkhu Sujato Dhammapada English translation, CC0. Download published corpus through source repository. Pick readings offline and keep translation wording unchanged."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/kn/dhp/dhp1-20_translation-en-sujato.json",
+          "endpoint_type": "JSON",
+          "endpoint_name": "Scripture corpus: buddhism",
+          "publication_frequency": "OTHER",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": null,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Exact Bhikkhu Sujato Dhammapada English translation, CC0. Download published corpus through source repository. Pick readings offline and keep translation wording unchanged."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "AU",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://suttacentral.net/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:buddhism",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:scripture-corpus",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/kn/dhp/dhp1-20_translation-en-sujato.json",
+          "evidence_url": "https://suttacentral.net/licensing?lang=en",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Exact Bhikkhu Sujato Dhammapada English translation, CC0. Download published corpus through source repository. Pick readings offline and keep translation wording unchanged.",
+          "attribution_required": "NO",
+          "license_name": "CC0 1.0",
+          "commercial_use_allowed": "YES",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "YES",
+          "ai_processing_allowed": "YES",
+          "summary_distribution_allowed": "YES",
+          "attribution_text": "Dhammapada, translated by Bhikkhu Sujato. SuttaCentral (CC0 1.0)."
+        },
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/kn/dhp/dhp1-20_translation-en-sujato.json",
+          "evidence_url": "https://suttacentral.net/edition/dhp/en/sujato",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Companion policy supporting the bounded retrieval and textual use described in the associated endpoint note.",
+          "attribution_required": "NO",
+          "license_name": "CC0 1.0",
+          "commercial_use_allowed": "YES",
+          "automated_access_allowed": "YES",
+          "caching_allowed": "YES",
+          "ai_processing_allowed": "YES",
+          "summary_distribution_allowed": "YES",
+          "attribution_text": "Dhammapada, translated by Bhikkhu Sujato. SuttaCentral (CC0 1.0)."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/kn/dhp/dhp1-20_translation-en-sujato.json",
+          "check_type": "LICENSING",
+          "result": "PASSED",
+          "evidence_url": "https://suttacentral.net/licensing?lang=en",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Exact Bhikkhu Sujato Dhammapada English translation, CC0. Download published corpus through source repository. Pick readings offline and keep translation wording unchanged."
+        },
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/kn/dhp/dhp1-20_translation-en-sujato.json",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/kn/dhp/dhp1-20_translation-en-sujato.json",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null,
+          "sample_item_count": 110,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/kn/dhp/dhp1-20_translation-en-sujato.json",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/kn/dhp/dhp1-20_translation-en-sujato.json",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "SikhNet",
+        "homepage_url": "https://sikhnet.com/",
+        "publisher": "SikhNet",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Daily Golden Temple Hukamnama verified. Rights to English translations and audio remain distinct; SikhNet fair use of third-party works does not transfer."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://sikhnet.com/hukam/api",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Daily scripture: sikhism",
+          "publication_frequency": "DAILY",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": null,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Daily Golden Temple Hukamnama verified. Rights to English translations and audio remain distinct; SikhNet fair use of third-party works does not transfer."
+        },
+        {
+          "endpoint_url": "https://sikhnet.com/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "News: sikhism",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": null,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Verified faith newsroom; third-party attribution and SikhNet content terms do not clear automated commercial reuse."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://sikhnet.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:sikhism",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:daily-scripture",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:news",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://sikhnet.com/hukam/api",
+          "evidence_url": "https://sikhnet.com/pages/copyright-policy",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Daily Golden Temple Hukamnama verified. Rights to English translations and audio remain distinct; SikhNet fair use of third-party works does not transfer."
+        },
+        {
+          "endpoint_url": "https://sikhnet.com/news",
+          "evidence_url": "https://sikhnet.com/pages/copyright-policy",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Verified faith newsroom; third-party attribution and SikhNet content terms do not clear automated commercial reuse."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://sikhnet.com/hukam/api",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://sikhnet.com/pages/copyright-policy",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Daily Golden Temple Hukamnama verified. Rights to English translations and audio remain distinct; SikhNet fair use of third-party works does not transfer."
+        },
+        {
+          "endpoint_url": "https://sikhnet.com/hukam/api",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://sikhnet.com/hukam/api",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://sikhnet.com/hukam/api",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://sikhnet.com/hukam/api",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null
+        },
+        {
+          "endpoint_url": "https://sikhnet.com/news",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://sikhnet.com/pages/copyright-policy",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Verified faith newsroom; third-party attribution and SikhNet content terms do not clear automated commercial reuse."
+        },
+        {
+          "endpoint_url": "https://sikhnet.com/news",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://sikhnet.com/news",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://sikhnet.com/news",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://sikhnet.com/news",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "The Sikh Coalition",
+        "homepage_url": "https://www.sikhcoalition.org/",
+        "publisher": "The Sikh Coalition",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Verified Sikh civil rights press release archive; organization perspective, not independent reporting. No rights grant found."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.sikhcoalition.org/press-release/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "News: sikhism",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": null,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Verified Sikh civil rights press release archive; organization perspective, not independent reporting. No rights grant found."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.sikhcoalition.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:sikhism",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:news",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.sikhcoalition.org/press-release/",
+          "evidence_url": "https://www.sikhcoalition.org/privacy-policy/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Verified Sikh civil rights press release archive; organization perspective, not independent reporting. No rights grant found."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.sikhcoalition.org/press-release/",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.sikhcoalition.org/privacy-policy/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Verified Sikh civil rights press release archive; organization perspective, not independent reporting. No rights grant found."
+        },
+        {
+          "endpoint_url": "https://www.sikhcoalition.org/press-release/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.sikhcoalition.org/press-release/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.sikhcoalition.org/press-release/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.sikhcoalition.org/press-release/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "BaniDB",
+        "homepage_url": "https://www.banidb.com/",
+        "publisher": "BaniDB",
+        "country_code": "ZZ",
+        "source_class": "OTHER",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "Structured daily Hukamnama, exact tested endpoint. Noncommercial restrictions and no broadcast without permission."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.banidb.com/v2/hukamnamas/today",
+          "endpoint_type": "JSON",
+          "endpoint_name": "Daily scripture: sikhism",
+          "publication_frequency": "DAILY",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": 200,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Structured daily Hukamnama, exact tested endpoint. Noncommercial restrictions and no broadcast without permission."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "ZZ",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.banidb.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:sikhism",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:daily-scripture",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.banidb.com/v2/hukamnamas/today",
+          "evidence_url": "https://www.banidb.com/tos/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "PROHIBITED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Structured daily Hukamnama, exact tested endpoint. Noncommercial restrictions and no broadcast without permission.",
+          "restrictions": "Structured daily Hukamnama, exact tested endpoint. Noncommercial restrictions and no broadcast without permission."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.banidb.com/v2/hukamnamas/today",
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://www.banidb.com/tos/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Structured daily Hukamnama, exact tested endpoint. Noncommercial restrictions and no broadcast without permission."
+        },
+        {
+          "endpoint_url": "https://api.banidb.com/v2/hukamnamas/today",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://api.banidb.com/v2/hukamnamas/today",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200,
+          "sample_item_count": 1,
+          "newest_item_date": "2026-12-06",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://api.banidb.com/v2/hukamnamas/today",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://api.banidb.com/v2/hukamnamas/today",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://api.banidb.com/v2/hukamnamas/today",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://api.banidb.com/v2/hukamnamas/today",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "newest_item_date": "2026-12-06",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Wikisource",
+        "homepage_url": "https://en.wikisource.org/",
+        "publisher": "Wikisource",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "description": "M. A. Macauliffe, The Sikh Religion, volume 1, Oxford Clarendon 1909, exact Japji translation only. U.S. public-domain scope; exclude modern editorial text. Rotate passages offline; this is not the official daily Hukamnama."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://en.wikisource.org/wiki/The_Sikh_Religion/Volume_1/Japji",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Scripture corpus: sikhism",
+          "publication_frequency": "OTHER",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": null,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "M. A. Macauliffe, The Sikh Religion, volume 1, Oxford Clarendon 1909, exact Japji translation only. U.S. public-domain scope; exclude modern editorial text. Rotate passages offline; this is not the official daily Hukamnama."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://en.wikisource.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:sikhism",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:scripture-corpus",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://en.wikisource.org/wiki/The_Sikh_Religion/Volume_1/Japji",
+          "evidence_url": "https://www.cambridge.org/core/books/sikh-religion/0FD1C70A81FD54F87F5EFF25E6238A93",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "M. A. Macauliffe, The Sikh Religion, volume 1, Oxford Clarendon 1909, exact Japji translation only. U.S. public-domain scope; exclude modern editorial text. Rotate passages offline; this is not the official daily Hukamnama.",
+          "license_name": "U.S. public domain for 1909 text",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "NO",
+          "attribution_text": "Japji, translated by M. A. Macauliffe, The Sikh Religion, volume 1 (1909).",
+          "restrictions": "M. A. Macauliffe, The Sikh Religion, volume 1, Oxford Clarendon 1909, exact Japji translation only. U.S. public-domain scope; exclude modern editorial text. Rotate passages offline; this is not the official daily Hukamnama."
+        },
+        {
+          "endpoint_url": "https://en.wikisource.org/wiki/The_Sikh_Religion/Volume_1/Japji",
+          "evidence_url": "https://www.copyright.gov/help/faq/faq-duration.html",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Companion policy supporting the bounded retrieval and textual use described in the associated endpoint note.",
+          "license_name": "U.S. public domain for 1909 text",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "NO",
+          "attribution_text": "Japji, translated by M. A. Macauliffe, The Sikh Religion, volume 1 (1909).",
+          "restrictions": "M. A. Macauliffe, The Sikh Religion, volume 1, Oxford Clarendon 1909, exact Japji translation only. U.S. public-domain scope; exclude modern editorial text. Rotate passages offline; this is not the official daily Hukamnama."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://en.wikisource.org/wiki/The_Sikh_Religion/Volume_1/Japji",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://www.cambridge.org/core/books/sikh-religion/0FD1C70A81FD54F87F5EFF25E6238A93",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "M. A. Macauliffe, The Sikh Religion, volume 1, Oxford Clarendon 1909, exact Japji translation only. U.S. public-domain scope; exclude modern editorial text. Rotate passages offline; this is not the official daily Hukamnama."
+        },
+        {
+          "endpoint_url": "https://en.wikisource.org/wiki/The_Sikh_Religion/Volume_1/Japji",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://en.wikisource.org/wiki/The_Sikh_Religion/Volume_1/Japji",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://en.wikisource.org/wiki/The_Sikh_Religion/Volume_1/Japji",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://en.wikisource.org/wiki/The_Sikh_Religion/Volume_1/Japji",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Sefaria",
+        "homepage_url": "https://www.sefaria.org/",
+        "publisher": "Sefaria",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "description": "Use daily 929 Tanakh reading factual references only; no calendar descriptions, programme copy, other versions or assets. Link to exact dated reference and retrieve only pinned public-domain text."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.sefaria.org/api/calendars",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Daily scripture: judaism",
+          "publication_frequency": "DAILY",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 86400,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": 200,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Use daily 929 Tanakh reading factual references only; no calendar descriptions, programme copy, other versions or assets. Link to exact dated reference and retrieve only pinned public-domain text.",
+          "publication_schedule": {
+            "frequency": "daily",
+            "timezone_parameter": "timezone",
+            "date_parameters": [
+              "year",
+              "month",
+              "day"
+            ],
+            "calendar": "929 Tanakh"
+          }
+        },
+        {
+          "endpoint_url": "https://www.sefaria.org/api/v3/texts/II_Kings.19.1?version=english%7CThe_Holy_Scriptures%3A_A_New_Translation_%28JPS_1917%29&return_format=text_only",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Scripture corpus: judaism",
+          "publication_frequency": "OTHER",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": 200,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Only exact public-domain JPS 1917 text, pinned by version query and validated in response; reject unexpected or fallback versions. The checked passage is an example, not a fixed daily reading."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.sefaria.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:judaism",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:daily-scripture",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:scripture-corpus",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.sefaria.org/api/calendars",
+          "evidence_url": "https://developers.sefaria.org/docs/usage-of-our-name-and-logo",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Use daily 929 Tanakh reading factual references only; no calendar descriptions, programme copy, other versions or assets. Link to exact dated reference and retrieve only pinned public-domain text.",
+          "license_name": "Factual reading reference only",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "NO",
+          "attribution_text": "Reading reference: Sefaria calendar (929 Tanakh). Text: JPS 1917.",
+          "restrictions": "Use daily 929 Tanakh reading factual references only; no calendar descriptions, programme copy, other versions or assets. Link to exact dated reference and retrieve only pinned public-domain text."
+        },
+        {
+          "endpoint_url": "https://www.sefaria.org/api/v3/texts/II_Kings.19.1?version=english%7CThe_Holy_Scriptures%3A_A_New_Translation_%28JPS_1917%29&return_format=text_only",
+          "evidence_url": "https://jps.org/resources/tanakh-customer-guide/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Only exact public-domain JPS 1917 text, pinned by version query and validated in response; reject unexpected or fallback versions. The checked passage is an example, not a fixed daily reading.",
+          "license_name": "Public domain for JPS 1917 edition",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "NO",
+          "attribution_text": "The Holy Scriptures: A New Translation (JPS 1917), via Sefaria.",
+          "restrictions": "Only exact public-domain JPS 1917 text, pinned by version query and validated in response; reject unexpected or fallback versions. The checked passage is an example, not a fixed daily reading."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.sefaria.org/api/calendars",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://developers.sefaria.org/docs/usage-of-our-name-and-logo",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Use daily 929 Tanakh reading factual references only; no calendar descriptions, programme copy, other versions or assets. Link to exact dated reference and retrieve only pinned public-domain text."
+        },
+        {
+          "endpoint_url": "https://www.sefaria.org/api/calendars",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.sefaria.org/api/calendars",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200,
+          "sample_item_count": 2,
+          "newest_item_date": "2026-12-06",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.sefaria.org/api/calendars",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.sefaria.org/api/calendars",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.sefaria.org/api/calendars",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.sefaria.org/api/calendars",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "newest_item_date": "2026-12-06",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        },
+        {
+          "endpoint_url": "https://www.sefaria.org/api/v3/texts/II_Kings.19.1?version=english%7CThe_Holy_Scriptures%3A_A_New_Translation_%28JPS_1917%29&return_format=text_only",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://jps.org/resources/tanakh-customer-guide/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Only exact public-domain JPS 1917 text, pinned by version query and validated in response; reject unexpected or fallback versions. The checked passage is an example, not a fixed daily reading."
+        },
+        {
+          "endpoint_url": "https://www.sefaria.org/api/v3/texts/II_Kings.19.1?version=english%7CThe_Holy_Scriptures%3A_A_New_Translation_%28JPS_1917%29&return_format=text_only",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.sefaria.org/api/v3/texts/II_Kings.19.1?version=english%7CThe_Holy_Scriptures%3A_A_New_Translation_%28JPS_1917%29&return_format=text_only",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200,
+          "sample_item_count": 1,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.sefaria.org/api/v3/texts/II_Kings.19.1?version=english%7CThe_Holy_Scriptures%3A_A_New_Translation_%28JPS_1917%29&return_format=text_only",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.sefaria.org/api/v3/texts/II_Kings.19.1?version=english%7CThe_Holy_Scriptures%3A_A_New_Translation_%28JPS_1917%29&return_format=text_only",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "The Forward",
+        "homepage_url": "https://forward.com/",
+        "publisher": "The Forward",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Verified Jewish news. Forward permits certain original text republication online/in print subject to credit, pixel and canonical link requirements; commercial automated AI audio not cleared."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://forward.com/news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "News: judaism",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": null,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Verified Jewish news. Forward permits certain original text republication online/in print subject to credit, pixel and canonical link requirements; commercial automated AI audio not cleared."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://forward.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:judaism",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:news",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://forward.com/news/",
+          "evidence_url": "https://forward.com/about-us/republish-forward-content/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Verified Jewish news. Forward permits certain original text republication online/in print subject to credit, pixel and canonical link requirements; commercial automated AI audio not cleared."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://forward.com/news/",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://forward.com/about-us/republish-forward-content/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Verified Jewish news. Forward permits certain original text republication online/in print subject to credit, pixel and canonical link requirements; commercial automated AI audio not cleared."
+        },
+        {
+          "endpoint_url": "https://forward.com/news/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://forward.com/news/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null,
+          "sample_item_count": null,
+          "newest_item_date": "2026-12-02",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://forward.com/news/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://forward.com/news/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null
+        },
+        {
+          "endpoint_url": "https://forward.com/news/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://forward.com/news/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "newest_item_date": "2026-12-02",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Global Voices",
+        "homepage_url": "https://globalvoices.org/",
+        "publisher": "Global Voices",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "description": "Verified religion topics RSS. CC BY 3.0 only for original cleared Global Voices text; show author and original link, license and changes, exclude third-party media and any item with non-default rights. Multi-faith news, not counted as a dedicated outlet for any of six faiths."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://globalvoices.org/-/topics/religion/feed/",
+          "endpoint_type": "RSS",
+          "endpoint_name": "News: interfaith",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": 604800,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": 200,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Verified religion topics RSS. CC BY 3.0 only for original cleared Global Voices text; show author and original link, license and changes, exclude third-party media and any item with non-default rights. Multi-faith news, not counted as a dedicated outlet for any of six faiths."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://globalvoices.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:interfaith",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:news",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://globalvoices.org/-/topics/religion/feed/",
+          "evidence_url": "https://globalvoices.org/about/global-voices-attribution-policy/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Verified religion topics RSS. CC BY 3.0 only for original cleared Global Voices text; show author and original link, license and changes, exclude third-party media and any item with non-default rights. Multi-faith news, not counted as a dedicated outlet for any of six faiths.",
+          "license_name": "CC BY 3.0",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES",
+          "attribution_text": "Source: {author}, Global Voices. CC BY 3.0. Summarized by Briefsona.",
+          "restrictions": "Verified religion topics RSS. CC BY 3.0 only for original cleared Global Voices text; show author and original link, license and changes, exclude third-party media and any item with non-default rights. Multi-faith news, not counted as a dedicated outlet for any of six faiths."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://globalvoices.org/-/topics/religion/feed/",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://globalvoices.org/about/global-voices-attribution-policy/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Verified religion topics RSS. CC BY 3.0 only for original cleared Global Voices text; show author and original link, license and changes, exclude third-party media and any item with non-default rights. Multi-faith news, not counted as a dedicated outlet for any of six faiths."
+        },
+        {
+          "endpoint_url": "https://globalvoices.org/-/topics/religion/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://globalvoices.org/-/topics/religion/feed/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200,
+          "sample_item_count": 15,
+          "newest_item_date": "2026-11-12",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://globalvoices.org/-/topics/religion/feed/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://globalvoices.org/-/topics/religion/feed/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://globalvoices.org/-/topics/religion/feed/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://globalvoices.org/-/topics/religion/feed/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "newest_item_date": "2026-11-12",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "DailyVerses.net",
+        "homepage_url": "https://dailyverses.net/",
+        "publisher": "DailyVerses.net",
+        "country_code": "ZZ",
+        "source_class": "OTHER",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "World English Bible daily verse with a documented website embed. Use scoped offline eBible text option until non-widget voice redistribution and automation rights are clear."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://dailyverses.net/web",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Daily scripture: christianity",
+          "publication_frequency": "DAILY",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": null,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "World English Bible daily verse with a documented website embed. Use scoped offline eBible text option until non-widget voice redistribution and automation rights are clear."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "ZZ",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://dailyverses.net/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:christianity",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:daily-scripture",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://dailyverses.net/web",
+          "evidence_url": "https://dailyverses.net/website/web",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "World English Bible daily verse with a documented website embed. Use scoped offline eBible text option until non-widget voice redistribution and automation rights are clear."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://dailyverses.net/web",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://dailyverses.net/website/web",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "World English Bible daily verse with a documented website embed. Use scoped offline eBible text option until non-widget voice redistribution and automation rights are clear."
+        },
+        {
+          "endpoint_url": "https://dailyverses.net/web",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://dailyverses.net/web",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://dailyverses.net/web",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://dailyverses.net/web",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Worthy News",
+        "homepage_url": "https://www.worthynews.com/",
+        "publisher": "Worthy News",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Christian faith and world news syndication is explicitly encouraged; verify AI processing and paid-audio distribution and exclude third-party wire material before considering automation."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.worthynews.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "News: christianity",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": null,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Christian faith and world news syndication is explicitly encouraged; verify AI processing and paid-audio distribution and exclude third-party wire material before considering automation."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.worthynews.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:christianity",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:news",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.worthynews.com/",
+          "evidence_url": "https://www.worthynews.com/republishing-policy",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Christian faith and world news syndication is explicitly encouraged; verify AI processing and paid-audio distribution and exclude third-party wire material before considering automation."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.worthynews.com/",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.worthynews.com/republishing-policy",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Christian faith and world news syndication is explicitly encouraged; verify AI processing and paid-audio distribution and exclude third-party wire material before considering automation."
+        },
+        {
+          "endpoint_url": "https://www.worthynews.com/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.worthynews.com/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.worthynews.com/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.worthynews.com/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": null
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Midvash Bible API",
+        "homepage_url": "https://github.com/midvash/bible-api",
+        "publisher": "Midvash Bible API",
+        "country_code": "ZZ",
+        "source_class": "OTHER",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "description": "Free public verse-of-the-day API. Pin and verify WEB, reject fallback, keep exact translation wording, credit provider and scripture reference. Once per day or slower per response Cache-Control, conditional ETag."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.midvash.com/v1/votd?language=en&version=web",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Daily scripture: christianity",
+          "publication_frequency": "DAILY",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 86400,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": null,
+          "extraction_notes": "Free public verse-of-the-day API. Pin and verify WEB, reject fallback, keep exact translation wording, credit provider and scripture reference. Once per day or slower per response Cache-Control, conditional ETag."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "ZZ",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://github.com/midvash/bible-api",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:christianity",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:daily-scripture",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.midvash.com/v1/votd?language=en&version=web",
+          "evidence_url": "https://github.com/midvash/bible-api#bible-versions-and-attribution",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Free public verse-of-the-day API. Pin and verify WEB, reject fallback, keep exact translation wording, credit provider and scripture reference. Once per day or slower per response Cache-Control, conditional ETag.",
+          "license_name": "World English Bible public-domain text; optional API acknowledgement",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "NO",
+          "attribution_text": "World English Bible via Midvash Bible API.",
+          "restrictions": "Free public verse-of-the-day API. Pin and verify WEB, reject fallback, keep exact translation wording, credit provider and scripture reference. Once per day or slower per response Cache-Control, conditional ETag."
+        },
+        {
+          "endpoint_url": "https://api.midvash.com/v1/votd?language=en&version=web",
+          "evidence_url": "https://ebible.org/find/details.php?id=engwebp",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Companion policy supporting the bounded retrieval and textual use described in the associated endpoint note.",
+          "license_name": "World English Bible public-domain text; optional API acknowledgement",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "NO",
+          "attribution_text": "World English Bible via Midvash Bible API.",
+          "restrictions": "Free public verse-of-the-day API. Pin and verify WEB, reject fallback, keep exact translation wording, credit provider and scripture reference. Once per day or slower per response Cache-Control, conditional ETag."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.midvash.com/v1/votd?language=en&version=web",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://github.com/midvash/bible-api#bible-versions-and-attribution",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Free public verse-of-the-day API. Pin and verify WEB, reject fallback, keep exact translation wording, credit provider and scripture reference. Once per day or slower per response Cache-Control, conditional ETag."
+        },
+        {
+          "endpoint_url": "https://api.midvash.com/v1/votd?language=en&version=web",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://api.midvash.com/v1/votd?language=en&version=web",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200,
+          "sample_item_count": 1,
+          "newest_item_date": "2026-12-06",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://api.midvash.com/v1/votd?language=en&version=web",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://api.midvash.com/v1/votd?language=en&version=web",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://api.midvash.com/v1/votd?language=en&version=web",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://api.midvash.com/v1/votd?language=en&version=web",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "newest_item_date": "2026-12-06",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "islamic.app",
+        "homepage_url": "https://islamic.app/",
+        "publisher": "islamic.app",
+        "country_code": "ZZ",
+        "source_class": "OTHER",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "description": "API terms expressly allow commercial API use. Retrieve once per UTC day or slower per Cache-Control; select data.verse.verse_key factual reference only. Do not take the returned Arabic transcription, commentary or audio. Pair with pinned local Pickthall 1930 U.S. public-domain translation."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.islamic.app/v1/verses/today",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Daily scripture: islam",
+          "publication_frequency": "DAILY",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 86400,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": null,
+          "extraction_notes": "API terms expressly allow commercial API use. Retrieve once per UTC day or slower per Cache-Control; select data.verse.verse_key factual reference only. Do not take the returned Arabic transcription, commentary or audio. Pair with pinned local Pickthall 1930 U.S. public-domain translation.",
+          "publication_schedule": {
+            "time": "00:00",
+            "timezone": "UTC",
+            "frequency": "daily"
+          }
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "ZZ",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://islamic.app/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:islam",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:daily-scripture",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.islamic.app/v1/verses/today",
+          "evidence_url": "https://islamic.app/terms",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "API terms expressly allow commercial API use. Retrieve once per UTC day or slower per Cache-Control; select data.verse.verse_key factual reference only. Do not take the returned Arabic transcription, commentary or audio. Pair with pinned local Pickthall 1930 U.S. public-domain translation.",
+          "license_name": "Commercial API terms; factual reference only",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "NO",
+          "attribution_text": "Daily verse reference from islamic.app; translation from the credited edition.",
+          "restrictions": "API terms expressly allow commercial API use. Retrieve once per UTC day or slower per Cache-Control; select data.verse.verse_key factual reference only. Do not take the returned Arabic transcription, commentary or audio. Pair with pinned local Pickthall 1930 U.S. public-domain translation."
+        },
+        {
+          "endpoint_url": "https://api.islamic.app/v1/verses/today",
+          "evidence_url": "https://islamic.app/developers",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Companion policy supporting the bounded retrieval and textual use described in the associated endpoint note.",
+          "license_name": "Commercial API terms; factual reference only",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "NO",
+          "attribution_text": "Daily verse reference from islamic.app; translation from the credited edition.",
+          "restrictions": "API terms expressly allow commercial API use. Retrieve once per UTC day or slower per Cache-Control; select data.verse.verse_key factual reference only. Do not take the returned Arabic transcription, commentary or audio. Pair with pinned local Pickthall 1930 U.S. public-domain translation."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.islamic.app/v1/verses/today",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://islamic.app/terms",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "API terms expressly allow commercial API use. Retrieve once per UTC day or slower per Cache-Control; select data.verse.verse_key factual reference only. Do not take the returned Arabic transcription, commentary or audio. Pair with pinned local Pickthall 1930 U.S. public-domain translation."
+        },
+        {
+          "endpoint_url": "https://api.islamic.app/v1/verses/today",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://api.islamic.app/v1/verses/today",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200,
+          "sample_item_count": 1,
+          "newest_item_date": "2026-12-06",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://api.islamic.app/v1/verses/today",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://api.islamic.app/v1/verses/today",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://api.islamic.app/v1/verses/today",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://api.islamic.app/v1/verses/today",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "newest_item_date": "2026-12-06",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Hindu American Foundation",
+        "homepage_url": "https://www.hinduamerican.org/",
+        "publisher": "Hindu American Foundation",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Verified advocacy organization press statements; primary sources for the organization’s positions, not independent news. Commercial automation not authorized by the statements page."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.hinduamerican.org/press-statements",
+          "endpoint_type": "HTML",
+          "endpoint_name": "News: hinduism",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": 200,
+          "supports_etag": null,
+          "supports_last_modified": null,
+          "extraction_notes": "Verified advocacy organization press statements; primary sources for the organization’s positions, not independent news. Commercial automation not authorized by the statements page."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.hinduamerican.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:hinduism",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:news",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.hinduamerican.org/press-statements",
+          "evidence_url": "https://www.hinduamerican.org/press-statements",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Verified advocacy organization press statements; primary sources for the organization’s positions, not independent news. Commercial automation not authorized by the statements page."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.hinduamerican.org/press-statements",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.hinduamerican.org/press-statements",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Verified advocacy organization press statements; primary sources for the organization’s positions, not independent news. Commercial automation not authorized by the statements page."
+        },
+        {
+          "endpoint_url": "https://www.hinduamerican.org/press-statements",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.hinduamerican.org/press-statements",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-11-20",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.hinduamerican.org/press-statements",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.hinduamerican.org/press-statements",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.hinduamerican.org/press-statements",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.hinduamerican.org/press-statements",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "newest_item_date": "2026-11-20",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Daily Sutta Reading",
+        "homepage_url": "https://daily.readingfaithfully.org/",
+        "publisher": "Daily Sutta Reading",
+        "country_code": "ZZ",
+        "source_class": "OTHER",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "description": "Publisher offers daily syndication via RSS; checked direct XML had fresh daily entries. Parse factual canon reference and date only; discard translated text, descriptions, media and original commentary. Resolve canonical reference separately against verified Bhikkhu Sujato CC0 corpus only; skip nonmatching or unclear excerpts. Link and credit the daily reference and exact translator."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://daily.readingfaithfully.org/feed/",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Daily scripture: buddhism",
+          "publication_frequency": "DAILY",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 86400,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:18:37Z",
+          "last_success_at": "2026-12-06T03:18:37Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "extraction_notes": "Publisher offers daily syndication via RSS; checked direct XML had fresh daily entries. Parse factual canon reference and date only; discard translated text, descriptions, media and original commentary. Resolve canonical reference separately against verified Bhikkhu Sujato CC0 corpus only; skip nonmatching or unclear excerpts. Link and credit the daily reference and exact translator.",
+          "publication_schedule": {
+            "time": "00:00",
+            "timezone": "UTC",
+            "frequency": "daily",
+            "evidence": "Three successive dated samples; confirm on subsequent checks."
+          }
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "religion-faith",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "ZZ",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://daily.readingfaithfully.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "faith:buddhism",
+          "relevance_score": 95
+        },
+        {
+          "topic": "faith-role:daily-scripture",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://daily.readingfaithfully.org/feed/",
+          "evidence_url": "https://daily.readingfaithfully.org/how-to-use-rss/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Publisher offers daily syndication via RSS; checked direct XML had fresh daily entries. Parse factual canon reference and date only; discard translated text, descriptions, media and original commentary. Resolve canonical reference separately against verified Bhikkhu Sujato CC0 corpus only; skip nonmatching or unclear excerpts. Link and credit the daily reference and exact translator.",
+          "license_name": "Factual reading reference only; source translations vary by author",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "NO",
+          "attribution_text": "Daily selection reference: Reading Faithfully. Scripture translation: Bhikkhu Sujato, SuttaCentral (CC0 1.0).",
+          "restrictions": "Publisher offers daily syndication via RSS; checked direct XML had fresh daily entries. Parse factual canon reference and date only; discard translated text, descriptions, media and original commentary. Resolve canonical reference separately against verified Bhikkhu Sujato CC0 corpus only; skip nonmatching or unclear excerpts. Link and credit the daily reference and exact translator."
+        },
+        {
+          "endpoint_url": "https://daily.readingfaithfully.org/feed/",
+          "evidence_url": "https://daily.readingfaithfully.org/copyright/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:18:37Z",
+          "review_notes": "Companion policy supporting the bounded retrieval and textual use described in the associated endpoint note.",
+          "license_name": "Factual reading reference only; source translations vary by author",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "NO",
+          "attribution_text": "Daily selection reference: Reading Faithfully. Scripture translation: Bhikkhu Sujato, SuttaCentral (CC0 1.0).",
+          "restrictions": "Publisher offers daily syndication via RSS; checked direct XML had fresh daily entries. Parse factual canon reference and date only; discard translated text, descriptions, media and original commentary. Resolve canonical reference separately against verified Bhikkhu Sujato CC0 corpus only; skip nonmatching or unclear excerpts. Link and credit the daily reference and exact translator."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://daily.readingfaithfully.org/feed/",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://daily.readingfaithfully.org/how-to-use-rss/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "notes": "Publisher offers daily syndication via RSS; checked direct XML had fresh daily entries. Parse factual canon reference and date only; discard translated text, descriptions, media and original commentary. Resolve canonical reference separately against verified Bhikkhu Sujato CC0 corpus only; skip nonmatching or unclear excerpts. Link and credit the daily reference and exact translator."
+        },
+        {
+          "endpoint_url": "https://daily.readingfaithfully.org/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://daily.readingfaithfully.org/feed/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200,
+          "sample_item_count": 57,
+          "newest_item_date": "2026-12-06",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://daily.readingfaithfully.org/feed/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://daily.readingfaithfully.org/feed/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://daily.readingfaithfully.org/feed/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://daily.readingfaithfully.org/feed/",
+          "checked_at": "2026-12-06T03:18:37Z",
+          "newest_item_date": "2026-12-06",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    }
+  ]
+}

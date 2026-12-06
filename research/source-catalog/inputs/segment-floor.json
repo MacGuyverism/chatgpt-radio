@@ -1,0 +1,2750 @@
+{
+  "as_of": "2026-12-06T03:18:37Z",
+  "research_area": "Five-source floor for specialized segments",
+  "priority": 2,
+  "next_action": "Resolve commercial permissions and verify licensed live sports data, entertainment news, and accessible dated alternatives.",
+  "records": [
+    {
+      "source": {
+        "name": "European Southern Observatory",
+        "homepage_url": "https://www.eso.org/public/",
+        "publisher": "European Southern Observatory",
+        "country_code": "DE",
+        "source_class": "RESEARCH",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "description": "Public ESO press releases are CC BY 4.0 unless noted, expressly addressed for news reporting. Limit to released ESO-authored text. Credit ESO with link, licence and changes; exclude marks, embargoed items and third-party assets."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.eso.org/public/news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "European Southern Observatory",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 86400,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:13:40Z",
+          "last_success_at": "2026-12-06T03:13:40Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "extraction_notes": "Public ESO press releases are CC BY 4.0 unless noted, expressly addressed for news reporting. Limit to released ESO-authored text. Credit ESO with link, licence and changes; exclude marks, embargoed items and third-party assets."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "astronomy-space",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "DE",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.eso.org/public/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.eso.org/public/news/",
+          "evidence_url": "https://www.eso.org/public/copyright/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:13:40Z",
+          "review_notes": "Public ESO press releases are CC BY 4.0 unless noted, expressly addressed for news reporting. Limit to released ESO-authored text. Credit ESO with link, licence and changes; exclude marks, embargoed items and third-party assets.",
+          "license_name": "CC BY 4.0",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES",
+          "attribution_text": "Source: European Southern Observatory (ESO). CC BY 4.0. Summarized by Briefsona.",
+          "restrictions": "Public ESO press releases are CC BY 4.0 unless noted, expressly addressed for news reporting. Limit to released ESO-authored text. Credit ESO with link, licence and changes; exclude marks, embargoed items and third-party assets."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.eso.org/public/news/",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://www.eso.org/public/copyright/",
+          "checked_at": "2026-12-06T03:13:40Z",
+          "notes": "Public ESO press releases are CC BY 4.0 unless noted, expressly addressed for news reporting. Limit to released ESO-authored text. Credit ESO with link, licence and changes; exclude marks, embargoed items and third-party assets."
+        },
+        {
+          "endpoint_url": "https://www.eso.org/public/news/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.eso.org/public/news/",
+          "checked_at": "2026-12-06T03:13:40Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-11-26",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.eso.org/public/news/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.eso.org/public/news/",
+          "checked_at": "2026-12-06T03:13:40Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.eso.org/public/news/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.eso.org/public/news/",
+          "checked_at": "2026-12-06T03:13:40Z",
+          "newest_item_date": "2026-11-26",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "ESA Hubble",
+        "homepage_url": "https://esahubble.org/",
+        "publisher": "ESA Hubble",
+        "country_code": "DE",
+        "source_class": "RESEARCH",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "description": "Public ESA/Hubble press-release text licensed CC BY 4.0 unless otherwise specified. Apply credits and article-level exceptions; do not use marks or third-party media."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://esahubble.org/news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "ESA Hubble",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 86400,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:13:39Z",
+          "last_success_at": "2026-12-06T03:13:39Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "extraction_notes": "Public ESA/Hubble press-release text licensed CC BY 4.0 unless otherwise specified. Apply credits and article-level exceptions; do not use marks or third-party media."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "astronomy-space",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "DE",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://esahubble.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://esahubble.org/news/",
+          "evidence_url": "https://esahubble.org/copyright/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:13:39Z",
+          "review_notes": "Public ESA/Hubble press-release text licensed CC BY 4.0 unless otherwise specified. Apply credits and article-level exceptions; do not use marks or third-party media.",
+          "license_name": "CC BY 4.0",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES",
+          "attribution_text": "Source: ESA/Hubble. CC BY 4.0. Summarized by Briefsona.",
+          "restrictions": "Public ESA/Hubble press-release text licensed CC BY 4.0 unless otherwise specified. Apply credits and article-level exceptions; do not use marks or third-party media."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://esahubble.org/news/",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://esahubble.org/copyright/",
+          "checked_at": "2026-12-06T03:13:39Z",
+          "notes": "Public ESA/Hubble press-release text licensed CC BY 4.0 unless otherwise specified. Apply credits and article-level exceptions; do not use marks or third-party media."
+        },
+        {
+          "endpoint_url": "https://esahubble.org/news/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://esahubble.org/news/",
+          "checked_at": "2026-12-06T03:13:39Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-10-29",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://esahubble.org/news/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://esahubble.org/news/",
+          "checked_at": "2026-12-06T03:13:39Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://esahubble.org/news/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://esahubble.org/news/",
+          "checked_at": "2026-12-06T03:13:39Z",
+          "newest_item_date": "2026-10-29",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "CERT-EU",
+        "homepage_url": "https://cert.europa.eu/",
+        "publisher": "CERT-EU",
+        "country_code": "BE",
+        "source_class": "GOVERNMENT",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Official defensive advisory RSS. General notice refers to this document; check rights statements and source credit on each underlying advisory before automation."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://cert.europa.eu/publications/security-advisories-rss",
+          "endpoint_type": "RSS",
+          "endpoint_name": "CERT-EU",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:13:39Z",
+          "last_success_at": "2026-12-06T03:13:39Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "extraction_notes": "Official defensive advisory RSS. General notice refers to this document; check rights statements and source credit on each underlying advisory before automation."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "cybersecurity",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "BE",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://cert.europa.eu/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://cert.europa.eu/publications/security-advisories-rss",
+          "evidence_url": "https://cert.europa.eu/legal-notice/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:13:39Z",
+          "review_notes": "Official defensive advisory RSS. General notice refers to this document; check rights statements and source credit on each underlying advisory before automation."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://cert.europa.eu/publications/security-advisories-rss",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://cert.europa.eu/legal-notice/",
+          "checked_at": "2026-12-06T03:13:39Z",
+          "notes": "Official defensive advisory RSS. General notice refers to this document; check rights statements and source credit on each underlying advisory before automation."
+        },
+        {
+          "endpoint_url": "https://cert.europa.eu/publications/security-advisories-rss",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://cert.europa.eu/publications/security-advisories-rss",
+          "checked_at": "2026-12-06T03:13:39Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-11-18",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://cert.europa.eu/publications/security-advisories-rss",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://cert.europa.eu/publications/security-advisories-rss",
+          "checked_at": "2026-12-06T03:13:39Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://cert.europa.eu/publications/security-advisories-rss",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://cert.europa.eu/publications/security-advisories-rss",
+          "checked_at": "2026-12-06T03:13:39Z",
+          "newest_item_date": "2026-11-18",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Canadian Centre for Cyber Security",
+        "homepage_url": "https://www.cyber.gc.ca/en",
+        "publisher": "Canadian Centre for Cyber Security",
+        "country_code": "CA",
+        "source_class": "GOVERNMENT",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Official alerts and advisories listing. Review rights on the public site and any linked alerts separately; private portal rules do not clear the public feed."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.cyber.gc.ca/en/alerts-advisories",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Canadian Centre for Cyber Security",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:13:42Z",
+          "last_success_at": "2026-12-06T03:13:42Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "extraction_notes": "Official alerts and advisories listing. Review rights on the public site and any linked alerts separately; private portal rules do not clear the public feed."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "cybersecurity",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "CA",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.cyber.gc.ca/en",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.cyber.gc.ca/en/alerts-advisories",
+          "evidence_url": "https://www.cyber.gc.ca/en/alerts-advisories",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:13:42Z",
+          "review_notes": "Official alerts and advisories listing. Review rights on the public site and any linked alerts separately; private portal rules do not clear the public feed."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.cyber.gc.ca/en/alerts-advisories",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.cyber.gc.ca/en/alerts-advisories",
+          "checked_at": "2026-12-06T03:13:42Z",
+          "notes": "Official alerts and advisories listing. Review rights on the public site and any linked alerts separately; private portal rules do not clear the public feed."
+        },
+        {
+          "endpoint_url": "https://www.cyber.gc.ca/en/alerts-advisories",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.cyber.gc.ca/en/alerts-advisories",
+          "checked_at": "2026-12-06T03:13:42Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-10-13",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.cyber.gc.ca/en/alerts-advisories",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.cyber.gc.ca/en/alerts-advisories",
+          "checked_at": "2026-12-06T03:13:42Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.cyber.gc.ca/en/alerts-advisories",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.cyber.gc.ca/en/alerts-advisories",
+          "checked_at": "2026-12-06T03:13:42Z",
+          "newest_item_date": "2026-10-13",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "GitHub Advisory Database",
+        "homepage_url": "https://github.com/github/advisory-database",
+        "publisher": "GitHub Advisory Database",
+        "country_code": "US",
+        "source_class": "COMMERCIAL",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "description": "Public advisory REST API, restricted to database records covered by CC BY 4.0. Only defensive identifiers, affected versions and patch/mitigation notes in Briefsona; exclude third-party writeups and exploit details. Respect API rate limits and caching headers."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.github.com/advisories?per_page=3",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "GitHub Advisory Database",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": 86400,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:13:40Z",
+          "last_success_at": "2026-12-06T03:13:40Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "extraction_notes": "Public advisory REST API, restricted to database records covered by CC BY 4.0. Only defensive identifiers, affected versions and patch/mitigation notes in Briefsona; exclude third-party writeups and exploit details. Respect API rate limits and caching headers."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "cybersecurity",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://github.com/github/advisory-database",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.github.com/advisories?per_page=3",
+          "evidence_url": "https://github.com/github/advisory-database/blob/main/LICENSE.md",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:13:40Z",
+          "review_notes": "Public advisory REST API, restricted to database records covered by CC BY 4.0. Only defensive identifiers, affected versions and patch/mitigation notes in Briefsona; exclude third-party writeups and exploit details. Respect API rate limits and caching headers.",
+          "license_name": "CC BY 4.0",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES",
+          "attribution_text": "Source: GitHub Advisory Database. CC BY 4.0. Summarized by Briefsona.",
+          "restrictions": "Public advisory REST API, restricted to database records covered by CC BY 4.0. Only defensive identifiers, affected versions and patch/mitigation notes in Briefsona; exclude third-party writeups and exploit details. Respect API rate limits and caching headers."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.github.com/advisories?per_page=3",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://github.com/github/advisory-database/blob/main/LICENSE.md",
+          "checked_at": "2026-12-06T03:13:40Z",
+          "notes": "Public advisory REST API, restricted to database records covered by CC BY 4.0. Only defensive identifiers, affected versions and patch/mitigation notes in Briefsona; exclude third-party writeups and exploit details. Respect API rate limits and caching headers."
+        },
+        {
+          "endpoint_url": "https://api.github.com/advisories?per_page=3",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://api.github.com/advisories?per_page=3",
+          "checked_at": "2026-12-06T03:13:40Z",
+          "http_status": 200,
+          "sample_item_count": 3,
+          "newest_item_date": "2026-12-05",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://api.github.com/advisories?per_page=3",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://api.github.com/advisories?per_page=3",
+          "checked_at": "2026-12-06T03:13:40Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://api.github.com/advisories?per_page=3",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://api.github.com/advisories?per_page=3",
+          "checked_at": "2026-12-06T03:13:40Z",
+          "newest_item_date": "2026-12-05",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "JPCERT/CC",
+        "homepage_url": "https://www.jpcert.or.jp/english/",
+        "publisher": "JPCERT/CC",
+        "country_code": "JP",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Publisher English security alert RSS lists dated defensive notices. No documented exact commercial workflow grant; verify final content rights and limits."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
+          "endpoint_type": "RSS",
+          "endpoint_name": "JPCERT/CC",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:13:39Z",
+          "last_success_at": "2026-12-06T03:13:39Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "extraction_notes": "Publisher English security alert RSS lists dated defensive notices. No documented exact commercial workflow grant; verify final content rights and limits."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "cybersecurity",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "JP",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.jpcert.or.jp/english/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
+          "evidence_url": "https://www.jpcert.or.jp/english/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:13:39Z",
+          "review_notes": "Publisher English security alert RSS lists dated defensive notices. No documented exact commercial workflow grant; verify final content rights and limits."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.jpcert.or.jp/english/",
+          "checked_at": "2026-12-06T03:13:39Z",
+          "notes": "Publisher English security alert RSS lists dated defensive notices. No documented exact commercial workflow grant; verify final content rights and limits."
+        },
+        {
+          "endpoint_url": "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
+          "checked_at": "2026-12-06T03:13:39Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-12-01",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
+          "checked_at": "2026-12-06T03:13:39Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
+          "checked_at": "2026-12-06T03:13:39Z",
+          "newest_item_date": "2026-12-01",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "US Olympic and Paralympic Committee",
+        "homepage_url": "https://www.usopc.org/",
+        "publisher": "US Olympic and Paralympic Committee",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "Publisher announcements. The Team USA platform terms limit content reuse to personal, noncommercial use; no verified feed-specific exception for the commercial workflow."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.usopc.org/press-releases",
+          "endpoint_type": "HTML",
+          "endpoint_name": "US Olympic and Paralympic Committee",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:13:40Z",
+          "last_success_at": "2026-12-06T03:13:40Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "extraction_notes": "Publisher announcements. The Team USA platform terms limit content reuse to personal, noncommercial use; no verified feed-specific exception for the commercial workflow."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "sports",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.usopc.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.usopc.org/press-releases",
+          "evidence_url": "https://www.teamusa.com/terms-of-use",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "PROHIBITED",
+          "reviewed_at": "2026-12-06T03:13:40Z",
+          "review_notes": "Publisher announcements. The Team USA platform terms limit content reuse to personal, noncommercial use; no verified feed-specific exception for the commercial workflow.",
+          "restrictions": "Publisher announcements. The Team USA platform terms limit content reuse to personal, noncommercial use; no verified feed-specific exception for the commercial workflow."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.usopc.org/press-releases",
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://www.teamusa.com/terms-of-use",
+          "checked_at": "2026-12-06T03:13:40Z",
+          "notes": "Publisher announcements. The Team USA platform terms limit content reuse to personal, noncommercial use; no verified feed-specific exception for the commercial workflow."
+        },
+        {
+          "endpoint_url": "https://www.usopc.org/press-releases",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.usopc.org/press-releases",
+          "checked_at": "2026-12-06T03:13:40Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-11-26",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.usopc.org/press-releases",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.usopc.org/press-releases",
+          "checked_at": "2026-12-06T03:13:40Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.usopc.org/press-releases",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.usopc.org/press-releases",
+          "checked_at": "2026-12-06T03:13:40Z",
+          "newest_item_date": "2026-11-26",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "National Collegiate Athletic Association",
+        "homepage_url": "https://www.ncaa.com/",
+        "publisher": "National Collegiate Athletic Association",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "NCAA.com official Division I baseball RSS; terms restrict commercial exploitation. RSS existence does not authorize paid app use."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.ncaa.com/news/baseball/d1/rss.xml",
+          "endpoint_type": "RSS",
+          "endpoint_name": "National Collegiate Athletic Association",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:13:44Z",
+          "last_success_at": "2026-12-06T03:13:44Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "extraction_notes": "NCAA.com official Division I baseball RSS; terms restrict commercial exploitation. RSS existence does not authorize paid app use."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "sports",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.ncaa.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.ncaa.com/news/baseball/d1/rss.xml",
+          "evidence_url": "https://www.ncaa.com/tos",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "PROHIBITED",
+          "reviewed_at": "2026-12-06T03:13:44Z",
+          "review_notes": "NCAA.com official Division I baseball RSS; terms restrict commercial exploitation. RSS existence does not authorize paid app use.",
+          "restrictions": "NCAA.com official Division I baseball RSS; terms restrict commercial exploitation. RSS existence does not authorize paid app use."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.ncaa.com/news/baseball/d1/rss.xml",
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://www.ncaa.com/tos",
+          "checked_at": "2026-12-06T03:13:44Z",
+          "notes": "NCAA.com official Division I baseball RSS; terms restrict commercial exploitation. RSS existence does not authorize paid app use."
+        },
+        {
+          "endpoint_url": "https://www.ncaa.com/news/baseball/d1/rss.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.ncaa.com/news/baseball/d1/rss.xml",
+          "checked_at": "2026-12-06T03:13:44Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-10-22",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.ncaa.com/news/baseball/d1/rss.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.ncaa.com/news/baseball/d1/rss.xml",
+          "checked_at": "2026-12-06T03:13:44Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.ncaa.com/news/baseball/d1/rss.xml",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.ncaa.com/news/baseball/d1/rss.xml",
+          "checked_at": "2026-12-06T03:13:44Z",
+          "newest_item_date": "2026-10-22",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "International Olympic Committee",
+        "homepage_url": "https://www.olympics.com/ioc",
+        "publisher": "International Olympic Committee",
+        "country_code": "CH",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "IOC news terms expressly restrict commercial reuse, automated access and AI; editorial leads only."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.olympics.com/ioc/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "International Olympic Committee",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:13:44Z",
+          "last_success_at": "2026-12-06T03:13:44Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "extraction_notes": "IOC news terms expressly restrict commercial reuse, automated access and AI; editorial leads only."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "sports",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "CH",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.olympics.com/ioc",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.olympics.com/ioc/news",
+          "evidence_url": "https://www.olympics.com/en/terms-of-service",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "PROHIBITED",
+          "reviewed_at": "2026-12-06T03:13:44Z",
+          "review_notes": "IOC news terms expressly restrict commercial reuse, automated access and AI; editorial leads only.",
+          "restrictions": "IOC news terms expressly restrict commercial reuse, automated access and AI; editorial leads only."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.olympics.com/ioc/news",
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://www.olympics.com/en/terms-of-service",
+          "checked_at": "2026-12-06T03:13:44Z",
+          "notes": "IOC news terms expressly restrict commercial reuse, automated access and AI; editorial leads only."
+        },
+        {
+          "endpoint_url": "https://www.olympics.com/ioc/news",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.olympics.com/ioc/news",
+          "checked_at": "2026-12-06T03:13:44Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-12-04",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.olympics.com/ioc/news",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.olympics.com/ioc/news",
+          "checked_at": "2026-12-06T03:13:44Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.olympics.com/ioc/news",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.olympics.com/ioc/news",
+          "checked_at": "2026-12-06T03:13:44Z",
+          "newest_item_date": "2026-12-04",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "National Basketball Association",
+        "homepage_url": "https://www.nba.com/",
+        "publisher": "National Basketball Association",
+        "country_code": "US",
+        "source_class": "COMMERCIAL",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "Official NBA newsroom is technically available. Terms restrict reproduction and reuse; the qualified stats reporting clause is not approval for this automated newsroom workflow."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.nba.com/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "National Basketball Association",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:13:45Z",
+          "last_success_at": "2026-12-06T03:13:45Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "extraction_notes": "Official NBA newsroom is technically available. Terms restrict reproduction and reuse; the qualified stats reporting clause is not approval for this automated newsroom workflow."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "sports",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.nba.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.nba.com/news",
+          "evidence_url": "https://www.nba.com/termsofuse",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "PROHIBITED",
+          "reviewed_at": "2026-12-06T03:13:45Z",
+          "review_notes": "Official NBA newsroom is technically available. Terms restrict reproduction and reuse; the qualified stats reporting clause is not approval for this automated newsroom workflow.",
+          "restrictions": "Official NBA newsroom is technically available. Terms restrict reproduction and reuse; the qualified stats reporting clause is not approval for this automated newsroom workflow."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.nba.com/news",
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://www.nba.com/termsofuse",
+          "checked_at": "2026-12-06T03:13:45Z",
+          "notes": "Official NBA newsroom is technically available. Terms restrict reproduction and reuse; the qualified stats reporting clause is not approval for this automated newsroom workflow."
+        },
+        {
+          "endpoint_url": "https://www.nba.com/news",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.nba.com/news",
+          "checked_at": "2026-12-06T03:13:45Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-12-04",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.nba.com/news",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.nba.com/news",
+          "checked_at": "2026-12-06T03:13:45Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.nba.com/news",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.nba.com/news",
+          "checked_at": "2026-12-06T03:13:45Z",
+          "newest_item_date": "2026-12-04",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "National Hockey League",
+        "homepage_url": "https://www.nhl.com/",
+        "publisher": "National Hockey League",
+        "country_code": "US",
+        "source_class": "COMMERCIAL",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "Official NHL news site; terms prohibit unauthorized scraping and automated compiling. No production use under reviewed terms."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.nhl.com/news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "National Hockey League",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:13:44Z",
+          "last_success_at": "2026-12-06T03:13:44Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "extraction_notes": "Official NHL news site; terms prohibit unauthorized scraping and automated compiling. No production use under reviewed terms."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "sports",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.nhl.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.nhl.com/news/",
+          "evidence_url": "https://www.nhl.com/info/terms-of-service",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "PROHIBITED",
+          "reviewed_at": "2026-12-06T03:13:44Z",
+          "review_notes": "Official NHL news site; terms prohibit unauthorized scraping and automated compiling. No production use under reviewed terms.",
+          "restrictions": "Official NHL news site; terms prohibit unauthorized scraping and automated compiling. No production use under reviewed terms."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.nhl.com/news/",
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://www.nhl.com/info/terms-of-service",
+          "checked_at": "2026-12-06T03:13:44Z",
+          "notes": "Official NHL news site; terms prohibit unauthorized scraping and automated compiling. No production use under reviewed terms."
+        },
+        {
+          "endpoint_url": "https://www.nhl.com/news/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.nhl.com/news/",
+          "checked_at": "2026-12-06T03:13:44Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-12-06",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.nhl.com/news/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.nhl.com/news/",
+          "checked_at": "2026-12-06T03:13:44Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.nhl.com/news/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.nhl.com/news/",
+          "checked_at": "2026-12-06T03:13:44Z",
+          "newest_item_date": "2026-12-06",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Major League Baseball",
+        "homepage_url": "https://www.mlb.com/",
+        "publisher": "Major League Baseball",
+        "country_code": "US",
+        "source_class": "COMMERCIAL",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "Official MLB news site. Terms bar automated scripts and restrict commercial redistribution and derivative works."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.mlb.com/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Major League Baseball",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:13:45Z",
+          "last_success_at": "2026-12-06T03:13:45Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "extraction_notes": "Official MLB news site. Terms bar automated scripts and restrict commercial redistribution and derivative works."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "sports",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.mlb.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.mlb.com/news",
+          "evidence_url": "https://www.mlb.com/official-information/terms-of-use",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "PROHIBITED",
+          "reviewed_at": "2026-12-06T03:13:45Z",
+          "review_notes": "Official MLB news site. Terms bar automated scripts and restrict commercial redistribution and derivative works.",
+          "restrictions": "Official MLB news site. Terms bar automated scripts and restrict commercial redistribution and derivative works."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.mlb.com/news",
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://www.mlb.com/official-information/terms-of-use",
+          "checked_at": "2026-12-06T03:13:45Z",
+          "notes": "Official MLB news site. Terms bar automated scripts and restrict commercial redistribution and derivative works."
+        },
+        {
+          "endpoint_url": "https://www.mlb.com/news",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.mlb.com/news",
+          "checked_at": "2026-12-06T03:13:45Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-12-04",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.mlb.com/news",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.mlb.com/news",
+          "checked_at": "2026-12-06T03:13:45Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.mlb.com/news",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.mlb.com/news",
+          "checked_at": "2026-12-06T03:13:45Z",
+          "newest_item_date": "2026-12-04",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Recording Academy",
+        "homepage_url": "https://www.grammy.com/",
+        "publisher": "Recording Academy",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Official Recording Academy and Grammy announcements; article and promotional material rights not cleared."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.grammy.com/news/category/press-room/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Recording Academy",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:13:46Z",
+          "last_success_at": "2026-12-06T03:13:46Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "extraction_notes": "Official Recording Academy and Grammy announcements; article and promotional material rights not cleared."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "entertainment",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.grammy.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.grammy.com/news/category/press-room/",
+          "evidence_url": "https://www.grammy.com/press-room/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:13:46Z",
+          "review_notes": "Official Recording Academy and Grammy announcements; article and promotional material rights not cleared."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.grammy.com/news/category/press-room/",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.grammy.com/press-room/",
+          "checked_at": "2026-12-06T03:13:46Z",
+          "notes": "Official Recording Academy and Grammy announcements; article and promotional material rights not cleared."
+        },
+        {
+          "endpoint_url": "https://www.grammy.com/news/category/press-room/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.grammy.com/news/category/press-room/",
+          "checked_at": "2026-12-06T03:13:46Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-11-16",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.grammy.com/news/category/press-room/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.grammy.com/news/category/press-room/",
+          "checked_at": "2026-12-06T03:13:46Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.grammy.com/news/category/press-room/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.grammy.com/news/category/press-room/",
+          "checked_at": "2026-12-06T03:13:46Z",
+          "newest_item_date": "2026-11-16",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Television Academy",
+        "homepage_url": "https://www.televisionacademy.com/",
+        "publisher": "Television Academy",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Official Television Academy press releases and dates; no automated commercial rights found for this page."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.televisionacademy.com/features/news/press-releases",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Television Academy",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:13:47Z",
+          "last_success_at": "2026-12-06T03:13:47Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "extraction_notes": "Official Television Academy press releases and dates; no automated commercial rights found for this page."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "entertainment",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.televisionacademy.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.televisionacademy.com/features/news/press-releases",
+          "evidence_url": "https://www.televisionacademy.com/features/news/press-releases",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:13:47Z",
+          "review_notes": "Official Television Academy press releases and dates; no automated commercial rights found for this page."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.televisionacademy.com/features/news/press-releases",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.televisionacademy.com/features/news/press-releases",
+          "checked_at": "2026-12-06T03:13:47Z",
+          "notes": "Official Television Academy press releases and dates; no automated commercial rights found for this page."
+        },
+        {
+          "endpoint_url": "https://www.televisionacademy.com/features/news/press-releases",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.televisionacademy.com/features/news/press-releases",
+          "checked_at": "2026-12-06T03:13:47Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-12-04",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.televisionacademy.com/features/news/press-releases",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.televisionacademy.com/features/news/press-releases",
+          "checked_at": "2026-12-06T03:13:47Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.televisionacademy.com/features/news/press-releases",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.televisionacademy.com/features/news/press-releases",
+          "checked_at": "2026-12-06T03:13:47Z",
+          "newest_item_date": "2026-12-04",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "British Film Institute",
+        "homepage_url": "https://www.bfi.org.uk/",
+        "publisher": "British Film Institute",
+        "country_code": "GB",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "Terms limit general site materials to personal, noncommercial use. No press release carve-out was verified."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.bfi.org.uk/press-releases-media-enquiries/press-releases",
+          "endpoint_type": "HTML",
+          "endpoint_name": "British Film Institute",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:13:47Z",
+          "last_success_at": "2026-12-06T03:13:47Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "extraction_notes": "Terms limit general site materials to personal, noncommercial use. No press release carve-out was verified."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "entertainment",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "GB",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.bfi.org.uk/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.bfi.org.uk/press-releases-media-enquiries/press-releases",
+          "evidence_url": "https://www.bfi.org.uk/terms-use",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "PROHIBITED",
+          "reviewed_at": "2026-12-06T03:13:47Z",
+          "review_notes": "Terms limit general site materials to personal, noncommercial use. No press release carve-out was verified.",
+          "restrictions": "Terms limit general site materials to personal, noncommercial use. No press release carve-out was verified."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.bfi.org.uk/press-releases-media-enquiries/press-releases",
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://www.bfi.org.uk/terms-use",
+          "checked_at": "2026-12-06T03:13:47Z",
+          "notes": "Terms limit general site materials to personal, noncommercial use. No press release carve-out was verified."
+        },
+        {
+          "endpoint_url": "https://www.bfi.org.uk/press-releases-media-enquiries/press-releases",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.bfi.org.uk/press-releases-media-enquiries/press-releases",
+          "checked_at": "2026-12-06T03:13:47Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-11-25",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.bfi.org.uk/press-releases-media-enquiries/press-releases",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.bfi.org.uk/press-releases-media-enquiries/press-releases",
+          "checked_at": "2026-12-06T03:13:47Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.bfi.org.uk/press-releases-media-enquiries/press-releases",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.bfi.org.uk/press-releases-media-enquiries/press-releases",
+          "checked_at": "2026-12-06T03:13:47Z",
+          "newest_item_date": "2026-11-25",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "U.S. Anti-Doping Agency",
+        "homepage_url": "https://www.usada.org/",
+        "publisher": "U.S. Anti-Doping Agency",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "Official USADA newsroom. Site terms limit use to personal and noncommercial and prohibit scraping."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.usada.org/news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "U.S. Anti-Doping Agency",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:14:16Z",
+          "last_success_at": "2026-12-06T03:14:16Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "extraction_notes": "Official USADA newsroom. Site terms limit use to personal and noncommercial and prohibit scraping."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "sports",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.usada.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.usada.org/news/",
+          "evidence_url": "https://www.usada.org/terms-of-use/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "PROHIBITED",
+          "reviewed_at": "2026-12-06T03:14:16Z",
+          "review_notes": "Official USADA newsroom. Site terms limit use to personal and noncommercial and prohibit scraping.",
+          "restrictions": "Official USADA newsroom. Site terms limit use to personal and noncommercial and prohibit scraping."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.usada.org/news/",
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://www.usada.org/terms-of-use/",
+          "checked_at": "2026-12-06T03:14:16Z",
+          "notes": "Official USADA newsroom. Site terms limit use to personal and noncommercial and prohibit scraping."
+        },
+        {
+          "endpoint_url": "https://www.usada.org/news/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.usada.org/news/",
+          "checked_at": "2026-12-06T03:14:16Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-10-30",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.usada.org/news/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.usada.org/news/",
+          "checked_at": "2026-12-06T03:14:16Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.usada.org/news/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.usada.org/news/",
+          "checked_at": "2026-12-06T03:14:16Z",
+          "newest_item_date": "2026-10-30",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "World Athletics",
+        "homepage_url": "https://worldathletics.org/",
+        "publisher": "World Athletics",
+        "country_code": "MC",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "Publisher athletics results and news. Terms expressly restrict bots and AI without written authorization; no automated follow-up."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://worldathletics.org/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "World Athletics",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:14:15Z",
+          "last_success_at": "2026-12-06T03:14:15Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "extraction_notes": "Publisher athletics results and news. Terms expressly restrict bots and AI without written authorization; no automated follow-up."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "sports",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "MC",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://worldathletics.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://worldathletics.org/news",
+          "evidence_url": "https://worldathletics.org/terms-and-conditions",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "PROHIBITED",
+          "reviewed_at": "2026-12-06T03:14:15Z",
+          "review_notes": "Publisher athletics results and news. Terms expressly restrict bots and AI without written authorization; no automated follow-up.",
+          "restrictions": "Publisher athletics results and news. Terms expressly restrict bots and AI without written authorization; no automated follow-up."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://worldathletics.org/news",
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://worldathletics.org/terms-and-conditions",
+          "checked_at": "2026-12-06T03:14:15Z",
+          "notes": "Publisher athletics results and news. Terms expressly restrict bots and AI without written authorization; no automated follow-up."
+        },
+        {
+          "endpoint_url": "https://worldathletics.org/news",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://worldathletics.org/news",
+          "checked_at": "2026-12-06T03:14:15Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://worldathletics.org/news",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://worldathletics.org/news",
+          "checked_at": "2026-12-06T03:14:15Z",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "International Paralympic Committee",
+        "homepage_url": "https://www.paralympic.org/",
+        "publisher": "International Paralympic Committee",
+        "country_code": "DE",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Official Paralympic and para sports news with publisher headlines; review content terms and each item’s rights before automation."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.paralympic.org/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "International Paralympic Committee",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:14:15Z",
+          "last_success_at": "2026-12-06T03:14:15Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": true,
+          "extraction_notes": "Official Paralympic and para sports news with publisher headlines; review content terms and each item’s rights before automation."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "sports",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "DE",
+          "coverage_type": "GLOBAL",
+          "geographic_evidence_url": "https://www.paralympic.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.paralympic.org/news",
+          "evidence_url": "https://www.paralympic.org/news",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:14:15Z",
+          "review_notes": "Official Paralympic and para sports news with publisher headlines; review content terms and each item’s rights before automation."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.paralympic.org/news",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.paralympic.org/news",
+          "checked_at": "2026-12-06T03:14:15Z",
+          "notes": "Official Paralympic and para sports news with publisher headlines; review content terms and each item’s rights before automation."
+        },
+        {
+          "endpoint_url": "https://www.paralympic.org/news",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.paralympic.org/news",
+          "checked_at": "2026-12-06T03:14:15Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.paralympic.org/news",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.paralympic.org/news",
+          "checked_at": "2026-12-06T03:14:15Z",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Sundance Institute",
+        "homepage_url": "https://www.sundance.org/",
+        "publisher": "Sundance Institute",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Official film festival and institute newsroom; platform policy for Sundance Collab is not licence evidence for this publisher endpoint."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.sundance.org/blogs/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Sundance Institute",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:14:16Z",
+          "last_success_at": "2026-12-06T03:14:16Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "extraction_notes": "Official film festival and institute newsroom; platform policy for Sundance Collab is not licence evidence for this publisher endpoint."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "entertainment",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.sundance.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.sundance.org/blogs/",
+          "evidence_url": "https://www.sundance.org/about/press",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:14:16Z",
+          "review_notes": "Official film festival and institute newsroom; platform policy for Sundance Collab is not licence evidence for this publisher endpoint."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.sundance.org/blogs/",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.sundance.org/about/press",
+          "checked_at": "2026-12-06T03:14:16Z",
+          "notes": "Official film festival and institute newsroom; platform policy for Sundance Collab is not licence evidence for this publisher endpoint."
+        },
+        {
+          "endpoint_url": "https://www.sundance.org/blogs/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.sundance.org/blogs/",
+          "checked_at": "2026-12-06T03:14:16Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-12-04",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.sundance.org/blogs/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.sundance.org/blogs/",
+          "checked_at": "2026-12-06T03:14:16Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.sundance.org/blogs/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.sundance.org/blogs/",
+          "checked_at": "2026-12-06T03:14:16Z",
+          "newest_item_date": "2026-12-04",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Edinburgh Festival Fringe Society",
+        "homepage_url": "https://www.edfringe.com/",
+        "publisher": "Edinburgh Festival Fringe Society",
+        "country_code": "GB",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Official festival updates and blog. No grant located for automated commercial audio use."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.edfringe.com/about/news-and-blogs/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Edinburgh Festival Fringe Society",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:14:21Z",
+          "last_success_at": "2026-12-06T03:14:21Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "extraction_notes": "Official festival updates and blog. No grant located for automated commercial audio use."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "entertainment",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "GB",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.edfringe.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.edfringe.com/about/news-and-blogs/",
+          "evidence_url": "https://www.edfringe.com/about-us/news-and-blog/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:14:21Z",
+          "review_notes": "Official festival updates and blog. No grant located for automated commercial audio use."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.edfringe.com/about/news-and-blogs/",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.edfringe.com/about-us/news-and-blog/",
+          "checked_at": "2026-12-06T03:14:21Z",
+          "notes": "Official festival updates and blog. No grant located for automated commercial audio use."
+        },
+        {
+          "endpoint_url": "https://www.edfringe.com/about/news-and-blogs/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.edfringe.com/about/news-and-blogs/",
+          "checked_at": "2026-12-06T03:14:21Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-11-24",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.edfringe.com/about/news-and-blogs/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.edfringe.com/about/news-and-blogs/",
+          "checked_at": "2026-12-06T03:14:21Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.edfringe.com/about/news-and-blogs/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.edfringe.com/about/news-and-blogs/",
+          "checked_at": "2026-12-06T03:14:21Z",
+          "newest_item_date": "2026-11-24",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "OpenFootball",
+        "homepage_url": "https://github.com/openfootball/football.json",
+        "publisher": "OpenFootball",
+        "country_code": "AT",
+        "source_class": "COMMUNITY",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "description": "Community-published CC0 score and fixture data only; updates documented at 05:00 UTC once per day, not live. Validate results separately before broadcast. No league images, logos or video. Credit recommended, not legally mandated by CC0."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+          "endpoint_type": "JSON",
+          "endpoint_name": "OpenFootball",
+          "publication_frequency": "DAILY",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 86400,
+          "publication_timezone": "UTC",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:14:47Z",
+          "last_success_at": "2026-12-06T03:14:47Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "extraction_notes": "Community-published CC0 score and fixture data only; updates documented at 05:00 UTC once per day, not live. Validate results separately before broadcast. No league images, logos or video. Credit recommended, not legally mandated by CC0.",
+          "publication_schedule": {
+            "time": "05:00",
+            "timezone": "UTC",
+            "frequency": "daily"
+          }
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "sports",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "AT",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://github.com/openfootball/football.json",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+          "evidence_url": "https://raw.githubusercontent.com/openfootball/football.json/master/LICENSE.md",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:14:47Z",
+          "review_notes": "Community-published CC0 score and fixture data only; updates documented at 05:00 UTC once per day, not live. Validate results separately before broadcast. No league images, logos or video. Credit recommended, not legally mandated by CC0.",
+          "license_name": "CC0 1.0",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "NO",
+          "attribution_text": "Source: OpenFootball (CC0 1.0); Briefsona summary.",
+          "restrictions": "Community-published CC0 score and fixture data only; updates documented at 05:00 UTC once per day, not live. Validate results separately before broadcast. No league images, logos or video. Credit recommended, not legally mandated by CC0."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://raw.githubusercontent.com/openfootball/football.json/master/LICENSE.md",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "notes": "Community-published CC0 score and fixture data only; updates documented at 05:00 UTC once per day, not live. Validate results separately before broadcast. No league images, logos or video. Credit recommended, not legally mandated by CC0."
+        },
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "nflverse",
+        "homepage_url": "https://github.com/nflverse/nfldata",
+        "publisher": "nflverse",
+        "country_code": "US",
+        "source_class": "COMMUNITY",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Project-published historical/current game data. Upstream data rights are distinct from package code rights; do not assume MIT covers all game data."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+          "endpoint_type": "DATASET",
+          "endpoint_name": "nflverse",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:14:47Z",
+          "last_success_at": "2026-12-06T03:14:47Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "extraction_notes": "Project-published historical/current game data. Upstream data rights are distinct from package code rights; do not assume MIT covers all game data."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "sports",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://github.com/nflverse/nfldata",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+          "evidence_url": "https://github.com/nflverse/nfldata",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:14:47Z",
+          "review_notes": "Project-published historical/current game data. Upstream data rights are distinct from package code rights; do not assume MIT covers all game data."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://github.com/nflverse/nfldata",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "notes": "Project-published historical/current game data. Upstream data rights are distinct from package code rights; do not assume MIT covers all game data."
+        },
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Jolpica F1",
+        "homepage_url": "https://github.com/jolpica/jolpica-f1",
+        "publisher": "Jolpica F1",
+        "country_code": "GB",
+        "source_class": "COMMUNITY",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "Jolpica Formula One results API. API Terms expressly limit data to noncommercial use via CC BY-NC-SA 4.0; server code licence is separate."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://api.jolpi.ca/ergast/f1/current/last/results/",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Jolpica F1",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:14:47Z",
+          "last_success_at": "2026-12-06T03:14:47Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": true,
+          "extraction_notes": "Jolpica Formula One results API. API Terms expressly limit data to noncommercial use via CC BY-NC-SA 4.0; server code licence is separate."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "sports",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "GB",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://github.com/jolpica/jolpica-f1",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://api.jolpi.ca/ergast/f1/current/last/results/",
+          "evidence_url": "https://github.com/jolpica/jolpica-f1/blob/main/TERMS.md",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "PROHIBITED",
+          "reviewed_at": "2026-12-06T03:14:47Z",
+          "review_notes": "Jolpica Formula One results API. API Terms expressly limit data to noncommercial use via CC BY-NC-SA 4.0; server code licence is separate.",
+          "restrictions": "Jolpica Formula One results API. API Terms expressly limit data to noncommercial use via CC BY-NC-SA 4.0; server code licence is separate."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://api.jolpi.ca/ergast/f1/current/last/results/",
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://github.com/jolpica/jolpica-f1/blob/main/TERMS.md",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "notes": "Jolpica Formula One results API. API Terms expressly limit data to noncommercial use via CC BY-NC-SA 4.0; server code licence is separate."
+        },
+        {
+          "endpoint_url": "https://api.jolpi.ca/ergast/f1/current/last/results/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://api.jolpi.ca/ergast/f1/current/last/results/",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "http_status": 200,
+          "sample_item_count": 1,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://api.jolpi.ca/ergast/f1/current/last/results/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://api.jolpi.ca/ergast/f1/current/last/results/",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "U.S. Soccer Federation",
+        "homepage_url": "https://www.ussoccer.com/",
+        "publisher": "U.S. Soccer Federation",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "Publisher terms bar robots and other extraction devices and restrict use to personal, noncommercial home use."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.ussoccer.com/stories",
+          "endpoint_type": "HTML",
+          "endpoint_name": "U.S. Soccer Federation",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:14:47Z",
+          "last_success_at": "2026-12-06T03:14:47Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": false,
+          "extraction_notes": "Publisher terms bar robots and other extraction devices and restrict use to personal, noncommercial home use."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "sports",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.ussoccer.com/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.ussoccer.com/stories",
+          "evidence_url": "https://www.ussoccer.com/terms-of-use",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "PROHIBITED",
+          "reviewed_at": "2026-12-06T03:14:47Z",
+          "review_notes": "Publisher terms bar robots and other extraction devices and restrict use to personal, noncommercial home use.",
+          "restrictions": "Publisher terms bar robots and other extraction devices and restrict use to personal, noncommercial home use."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.ussoccer.com/stories",
+          "check_type": "LICENSING",
+          "result": "FAILED",
+          "evidence_url": "https://www.ussoccer.com/terms-of-use",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "notes": "Publisher terms bar robots and other extraction devices and restrict use to personal, noncommercial home use."
+        },
+        {
+          "endpoint_url": "https://www.ussoccer.com/stories",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.ussoccer.com/stories",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-12-05",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.ussoccer.com/stories",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.ussoccer.com/stories",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.ussoccer.com/stories",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.ussoccer.com/stories",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "newest_item_date": "2026-12-05",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "UK National Cyber Security Centre",
+        "homepage_url": "https://www.ncsc.gov.uk/",
+        "publisher": "UK National Cyber Security Centre",
+        "country_code": "GB",
+        "source_class": "GOVERNMENT",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "description": "Publisher report feed; OGL v3.0 permits reuse of covered Crown content. Only agency-authored public report metadata and defensive summaries, exclude personal data and third-party content; preserve source acknowledgement, link, and no endorsement."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.ncsc.gov.uk/api/1/services/v1/report-rss-feed.xml",
+          "endpoint_type": "RSS",
+          "endpoint_name": "UK National Cyber Security Centre",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 21600,
+          "retention_period_seconds": 86400,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:14:47Z",
+          "last_success_at": "2026-12-06T03:14:47Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "extraction_notes": "Publisher report feed; OGL v3.0 permits reuse of covered Crown content. Only agency-authored public report metadata and defensive summaries, exclude personal data and third-party content; preserve source acknowledgement, link, and no endorsement."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "cybersecurity",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "GB",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.ncsc.gov.uk/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.ncsc.gov.uk/api/1/services/v1/report-rss-feed.xml",
+          "evidence_url": "https://www.ncsc.gov.uk/section/about-this-website/terms-and-conditions",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:14:47Z",
+          "review_notes": "Publisher report feed; OGL v3.0 permits reuse of covered Crown content. Only agency-authored public report metadata and defensive summaries, exclude personal data and third-party content; preserve source acknowledgement, link, and no endorsement.",
+          "license_name": "Open Government Licence v3.0",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES",
+          "attribution_text": "Contains public sector information licensed under the Open Government Licence v3.0. Source: UK National Cyber Security Centre.",
+          "restrictions": "Publisher report feed; OGL v3.0 permits reuse of covered Crown content. Only agency-authored public report metadata and defensive summaries, exclude personal data and third-party content; preserve source acknowledgement, link, and no endorsement."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.ncsc.gov.uk/api/1/services/v1/report-rss-feed.xml",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://www.ncsc.gov.uk/section/about-this-website/terms-and-conditions",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "notes": "Publisher report feed; OGL v3.0 permits reuse of covered Crown content. Only agency-authored public report metadata and defensive summaries, exclude personal data and third-party content; preserve source acknowledgement, link, and no endorsement."
+        },
+        {
+          "endpoint_url": "https://www.ncsc.gov.uk/api/1/services/v1/report-rss-feed.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.ncsc.gov.uk/api/1/services/v1/report-rss-feed.xml",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": "2026-11-03",
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.ncsc.gov.uk/api/1/services/v1/report-rss-feed.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.ncsc.gov.uk/api/1/services/v1/report-rss-feed.xml",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.ncsc.gov.uk/api/1/services/v1/report-rss-feed.xml",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.ncsc.gov.uk/api/1/services/v1/report-rss-feed.xml",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "newest_item_date": "2026-11-03",
+          "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Film Independent",
+        "homepage_url": "https://www.filmindependent.org/",
+        "publisher": "Film Independent",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Official independent film and Spirit Awards notices; no documented commercial automated newsroom grant."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.filmindependent.org/blog/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Film Independent",
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": null,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:14:47Z",
+          "last_success_at": "2026-12-06T03:14:47Z",
+          "last_http_status": 200,
+          "supports_etag": false,
+          "supports_last_modified": true,
+          "extraction_notes": "Official independent film and Spirit Awards notices; no documented commercial automated newsroom grant."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "entertainment",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.filmindependent.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.filmindependent.org/blog/",
+          "evidence_url": "https://www.filmindependent.org/privacy-policy/",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T03:14:47Z",
+          "review_notes": "Official independent film and Spirit Awards notices; no documented commercial automated newsroom grant."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.filmindependent.org/blog/",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "evidence_url": "https://www.filmindependent.org/privacy-policy/",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "notes": "Official independent film and Spirit Awards notices; no documented commercial automated newsroom grant."
+        },
+        {
+          "endpoint_url": "https://www.filmindependent.org/blog/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.filmindependent.org/blog/",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.filmindependent.org/blog/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.filmindependent.org/blog/",
+          "checked_at": "2026-12-06T03:14:47Z",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Retrosheet",
+        "homepage_url": "https://www.retrosheet.org/",
+        "publisher": "Retrosheet",
+        "country_code": "US",
+        "source_class": "NONPROFIT",
+        "language_code": "en",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "description": "Historical MLB game logs; not a live score source. Retrosheet expressly allows commercial data-derived products with a prominent notice. Download release once, use only game-level facts, not player personal details. Honour corrections and keep the dataset link."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.retrosheet.org/gamelogs/gl2025.zip",
+          "endpoint_type": "DATASET",
+          "endpoint_name": "historical mlb game results",
+          "publication_frequency": "OTHER",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": 7776000,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:17:47Z",
+          "last_success_at": "2026-12-06T03:17:47Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "extraction_notes": "Historical MLB game logs; not a live score source. Retrosheet expressly allows commercial data-derived products with a prominent notice. Download release once, use only game-level facts, not player personal details. Honour corrections and keep the dataset link."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "sports",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.retrosheet.org/",
+          "confidence_level": "MEDIUM",
+          "notes": "Country is publisher jurisdiction; category relevance is not a geographic entitlement."
+        }
+      ],
+      "topics": [
+        {
+          "topic": "baseball",
+          "relevance_score": 95
+        },
+        {
+          "topic": "historical mlb game results",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.retrosheet.org/gamelogs/gl2025.zip",
+          "evidence_url": "https://www.retrosheet.org/notice.txt",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:17:47Z",
+          "review_notes": "Historical MLB game logs; not a live score source. Retrosheet expressly allows commercial data-derived products with a prominent notice. Download release once, use only game-level facts, not player personal details. Honour corrections and keep the dataset link.",
+          "license_name": "Retrosheet commercial data reuse with attribution",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES",
+          "attribution_text": "The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at \"www.retrosheet.org\".",
+          "restrictions": "Historical MLB game logs; not a live score source. Retrosheet expressly allows commercial data-derived products with a prominent notice. Download release once, use only game-level facts, not player personal details. Honour corrections and keep the dataset link."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.retrosheet.org/gamelogs/gl2025.zip",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://www.retrosheet.org/notice.txt",
+          "checked_at": "2026-12-06T03:17:47Z",
+          "notes": "Historical MLB game logs; not a live score source. Retrosheet expressly allows commercial data-derived products with a prominent notice. Download release once, use only game-level facts, not player personal details. Honour corrections and keep the dataset link."
+        },
+        {
+          "endpoint_url": "https://www.retrosheet.org/gamelogs/gl2025.zip",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.retrosheet.org/gamelogs/gl2025.zip",
+          "checked_at": "2026-12-06T03:17:47Z",
+          "http_status": 200,
+          "sample_item_count": 2430,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://www.retrosheet.org/gamelogs/gl2025.zip",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.retrosheet.org/gamelogs/gl2025.zip",
+          "checked_at": "2026-12-06T03:17:47Z",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Sport England",
+        "homepage_url": "https://www.sportengland.org/",
+        "publisher": "Sport England",
+        "country_code": "GB",
+        "source_class": "GOVERNMENT",
+        "language_code": "en",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "description": "Open Sport England grant awards data compiled under the 360Giving standard, for community and organized sports funding stories, not results or standings. OGL v3.0 on this workbook only; exclude contact or personal fields and do not infer other Sport England datasets use the same licence. Include publication year, access date, credit and licence link."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/2026-05/360giving-sport-england-data-final-2026-03-31.xlsx?VersionId=beqSD3ANj.X_tNmTgWwazar2PAp.2uCP",
+          "endpoint_type": "DATASET",
+          "endpoint_name": "sport funding",
+          "publication_frequency": "OTHER",
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 2592000,
+          "publication_timezone": null,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-06T03:17:48Z",
+          "last_success_at": "2026-12-06T03:17:48Z",
+          "last_http_status": 200,
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "extraction_notes": "Open Sport England grant awards data compiled under the 360Giving standard, for community and organized sports funding stories, not results or standings. OGL v3.0 on this workbook only; exclude contact or personal fields and do not infer other Sport England datasets use the same licence. Include publication year, access date, credit and licence link."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "sports",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "GB",
+          "region_code": "GB-ENG",
+          "region_name": "England",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://www.sportengland.org/research-and-data/tools",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "topics": [
+        {
+          "topic": "community sports",
+          "relevance_score": 95
+        },
+        {
+          "topic": "sport funding",
+          "relevance_score": 95
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/2026-05/360giving-sport-england-data-final-2026-03-31.xlsx?VersionId=beqSD3ANj.X_tNmTgWwazar2PAp.2uCP",
+          "evidence_url": "https://www.sportengland.org/research-and-data/tools",
+          "document_title": "Publisher policy, licence, or documentation",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "reviewed_at": "2026-12-06T03:17:48Z",
+          "review_notes": "Open Sport England grant awards data compiled under the 360Giving standard, for community and organized sports funding stories, not results or standings. OGL v3.0 on this workbook only; exclude contact or personal fields and do not infer other Sport England datasets use the same licence. Include publication year, access date, credit and licence link.",
+          "license_name": "Open Government Licence v3.0",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES",
+          "attribution_text": "Contains public sector grants data from Sport England, {publication_year}, licensed under the Open Government Licence v3.0, accessed on {access_date_dd_mm_yy}.",
+          "restrictions": "Open Sport England grant awards data compiled under the 360Giving standard, for community and organized sports funding stories, not results or standings. OGL v3.0 on this workbook only; exclude contact or personal fields and do not infer other Sport England datasets use the same licence. Include publication year, access date, credit and licence link."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/2026-05/360giving-sport-england-data-final-2026-03-31.xlsx?VersionId=beqSD3ANj.X_tNmTgWwazar2PAp.2uCP",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "evidence_url": "https://www.sportengland.org/research-and-data/tools",
+          "checked_at": "2026-12-06T03:17:48Z",
+          "notes": "Open Sport England grant awards data compiled under the 360Giving standard, for community and organized sports funding stories, not results or standings. OGL v3.0 on this workbook only; exclude contact or personal fields and do not infer other Sport England datasets use the same licence. Include publication year, access date, credit and licence link."
+        },
+        {
+          "endpoint_url": "https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/2026-05/360giving-sport-england-data-final-2026-03-31.xlsx?VersionId=beqSD3ANj.X_tNmTgWwazar2PAp.2uCP",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/2026-05/360giving-sport-england-data-final-2026-03-31.xlsx?VersionId=beqSD3ANj.X_tNmTgWwazar2PAp.2uCP",
+          "checked_at": "2026-12-06T03:17:48Z",
+          "http_status": 200,
+          "sample_item_count": 380,
+          "newest_item_date": null,
+          "notes": "Usable publisher data or editorial listing was inspected; no payload retained."
+        },
+        {
+          "endpoint_url": "https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/2026-05/360giving-sport-england-data-final-2026-03-31.xlsx?VersionId=beqSD3ANj.X_tNmTgWwazar2PAp.2uCP",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/2026-05/360giving-sport-england-data-final-2026-03-31.xlsx?VersionId=beqSD3ANj.X_tNmTgWwazar2PAp.2uCP",
+          "checked_at": "2026-12-06T03:17:48Z",
+          "http_status": 200
+        }
+      ]
+    }
+  ]
+}

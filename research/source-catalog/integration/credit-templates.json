@@ -494,6 +494,223 @@
       ],
       "usage_notes": "Crossref classifies bibliographic facts as public domain and makes most metadata unrestricted but explicitly excludes publisher/author-copyrighted abstracts. Scope only DOI, bibliographic title, date parts and type; no abstracts or article full text, no third-party assets. Use reputable published-record validation and reject future date anomalies; do not read deposited dates as publication timestamps. Temporary cache/nontraining inference are inferred from unrestricted factual reuse; obey current public rate/concurrency limits and backoff. Link the DOI and attribute substantive findings to the original researchers, not Crossref. No abstracts, full text, or linked media.",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "european-southern-observatory": {
+      "spoken_attribution": "Source: European Southern Observatory",
+      "display_credit": "Source: European Southern Observatory (ESO). CC BY 4.0. Summarized by Briefsona.",
+      "source_url": "https://www.eso.org/public/",
+      "publisher_attribution": "REQUIRED",
+      "item_fields": [
+        "publication_date",
+        "record_id",
+        "item_url"
+      ],
+      "usage_notes": "Public ESO press releases are CC BY 4.0 unless noted, expressly addressed for news reporting. Limit to released ESO-authored text. Credit ESO with link, licence and changes; exclude marks, embargoed items and third-party assets.",
+      "license_url": "https://www.eso.org/public/copyright/"
+    },
+    "esa-hubble": {
+      "spoken_attribution": "Source: ESA Hubble",
+      "display_credit": "Source: ESA/Hubble. CC BY 4.0. Summarized by Briefsona.",
+      "source_url": "https://esahubble.org/",
+      "publisher_attribution": "REQUIRED",
+      "item_fields": [
+        "publication_date",
+        "record_id",
+        "item_url"
+      ],
+      "usage_notes": "Public ESA/Hubble press-release text licensed CC BY 4.0 unless otherwise specified. Apply credits and article-level exceptions; do not use marks or third-party media.",
+      "license_url": "https://esahubble.org/copyright/"
+    },
+    "github-advisory-database": {
+      "spoken_attribution": "Source: GitHub Advisory Database",
+      "display_credit": "Source: GitHub Advisory Database. CC BY 4.0. Summarized by Briefsona.",
+      "source_url": "https://github.com/github/advisory-database",
+      "publisher_attribution": "REQUIRED",
+      "item_fields": [
+        "publication_date",
+        "record_id",
+        "item_url"
+      ],
+      "usage_notes": "Public advisory REST API, restricted to database records covered by CC BY 4.0. Only defensive identifiers, affected versions and patch/mitigation notes in Briefsona; exclude third-party writeups and exploit details. Respect API rate limits and caching headers.",
+      "license_url": "https://github.com/github/advisory-database/blob/main/LICENSE.md"
+    },
+    "openfootball": {
+      "spoken_attribution": "Source: OpenFootball",
+      "display_credit": "Source: OpenFootball (CC0 1.0); Briefsona summary.",
+      "source_url": "https://github.com/openfootball/football.json",
+      "publisher_attribution": "NOT_REQUIRED",
+      "item_fields": [
+        "publication_date",
+        "record_id",
+        "item_url"
+      ],
+      "usage_notes": "Community-published CC0 score and fixture data only; updates documented at 05:00 UTC once per day, not live. Validate results separately before broadcast. No league images, logos or video. Credit recommended, not legally mandated by CC0.",
+      "license_url": "https://raw.githubusercontent.com/openfootball/football.json/master/LICENSE.md"
+    },
+    "uk-national-cyber-security-centre": {
+      "spoken_attribution": "Source: UK National Cyber Security Centre",
+      "display_credit": "Contains public sector information licensed under the Open Government Licence v3.0. Source: UK National Cyber Security Centre.",
+      "source_url": "https://www.ncsc.gov.uk/",
+      "publisher_attribution": "REQUIRED",
+      "item_fields": [
+        "publication_date",
+        "record_id",
+        "item_url"
+      ],
+      "usage_notes": "Publisher report feed; OGL v3.0 permits reuse of covered Crown content. Only agency-authored public report metadata and defensive summaries, exclude personal data and third-party content; preserve source acknowledgement, link, and no endorsement.",
+      "license_url": "https://www.ncsc.gov.uk/section/about-this-website/terms-and-conditions"
+    },
+    "retrosheet": {
+      "spoken_attribution": "Source: Retrosheet",
+      "display_credit": "The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at \"www.retrosheet.org\".",
+      "source_url": "https://www.retrosheet.org/",
+      "publisher_attribution": "REQUIRED",
+      "item_fields": [
+        "publication_date",
+        "record_id",
+        "item_url"
+      ],
+      "usage_notes": "Historical MLB game logs; not a live score source. Retrosheet expressly allows commercial data-derived products with a prominent notice. Download release once, use only game-level facts, not player personal details. Honour corrections and keep the dataset link.",
+      "license_url": "https://www.retrosheet.org/notice.txt"
+    },
+    "sport-england": {
+      "spoken_attribution": "Source: Sport England",
+      "display_credit": "Contains public sector grants data from Sport England, {publication_year}, licensed under the Open Government Licence v3.0, accessed on {access_date_dd_mm_yy}.",
+      "source_url": "https://www.sportengland.org/",
+      "publisher_attribution": "REQUIRED",
+      "item_fields": [
+        "publication_date",
+        "record_id",
+        "item_url"
+      ],
+      "usage_notes": "Open Sport England grant awards data compiled under the 360Giving standard, for community and organized sports funding stories, not results or standings. OGL v3.0 on this workbook only; exclude contact or personal fields and do not infer other Sport England datasets use the same licence. Include publication year, access date, credit and licence link.",
+      "license_url": "https://www.sportengland.org/research-and-data/tools"
+    },
+    "ebible-org": {
+      "spoken_attribution": "Today’s reading comes from the credited translation",
+      "display_credit": "World English Bible, Protestant Edition (WEBP). Public-domain text from eBible.org.",
+      "source_url": "https://ebible.org/",
+      "publisher_attribution": "NOT_REQUIRED",
+      "item_fields": [
+        "author_or_translator",
+        "edition_or_release",
+        "publication_date",
+        "item_url"
+      ],
+      "usage_notes": "World English Bible Protestant edition (WEBP) text only, exact wording. Download once using archive, rotate readings offline. Do not call modified text World English Bible or reuse pre-existing audio.",
+      "license_url": "https://ebible.org/find/details.php?id=engwebp"
+    },
+    "project-gutenberg": {
+      "spoken_attribution": "Today’s reading comes from the credited translation",
+      "display_credit": "Source copy: Project Gutenberg. Credit the exact work, translator and edition listed in the endpoint record.",
+      "source_url": "https://www.gutenberg.org/",
+      "publisher_attribution": "NOT_REQUIRED",
+      "item_fields": [
+        "author_or_translator",
+        "edition_or_release",
+        "publication_date",
+        "item_url"
+      ],
+      "usage_notes": "The Koran corpus contains multiple translations. United States-only use; isolate exact Pickthall 1930 public-domain translation, strip Project Gutenberg trademark/header/license from public text copies, acquire once by permitted route and rotate offline. No automated access to ordinary site pages. Companion policy supporting the bounded retrieval and textual use described in the associated endpoint note. The Song Celestial (Bhagavad Gita), Sir Edwin Arnold, 1885. United States-only workflow. Acquire once through permitted route, strip Project Gutenberg trademark/header/license from public text copies and rotate offline. No automated access to ordinary site pages.",
+      "license_url": "https://www.gutenberg.org/ebooks/16955"
+    },
+    "suttacentral": {
+      "spoken_attribution": "Today’s reading comes from the credited translation",
+      "display_credit": "Dhammapada, translated by Bhikkhu Sujato. SuttaCentral (CC0 1.0).",
+      "source_url": "https://suttacentral.net/",
+      "publisher_attribution": "NOT_REQUIRED",
+      "item_fields": [
+        "author_or_translator",
+        "edition_or_release",
+        "publication_date",
+        "item_url"
+      ],
+      "usage_notes": "Exact Bhikkhu Sujato Dhammapada English translation, CC0. Download published corpus through source repository. Pick readings offline and keep translation wording unchanged. Companion policy supporting the bounded retrieval and textual use described in the associated endpoint note.",
+      "license_url": "https://suttacentral.net/licensing?lang=en"
+    },
+    "wikisource": {
+      "spoken_attribution": "Today’s reading comes from the credited translation",
+      "display_credit": "Japji, translated by M. A. Macauliffe, The Sikh Religion, volume 1 (1909).",
+      "source_url": "https://en.wikisource.org/",
+      "publisher_attribution": "NOT_REQUIRED",
+      "item_fields": [
+        "author_or_translator",
+        "edition_or_release",
+        "publication_date",
+        "item_url"
+      ],
+      "usage_notes": "M. A. Macauliffe, The Sikh Religion, volume 1, Oxford Clarendon 1909, exact Japji translation only. U.S. public-domain scope; exclude modern editorial text. Rotate passages offline; this is not the official daily Hukamnama. Companion policy supporting the bounded retrieval and textual use described in the associated endpoint note.",
+      "license_url": "https://www.cambridge.org/core/books/sikh-religion/0FD1C70A81FD54F87F5EFF25E6238A93"
+    },
+    "sefaria": {
+      "spoken_attribution": "Today’s reading comes from the credited translation",
+      "display_credit": "Reading reference: Sefaria calendar (929 Tanakh); text: The Holy Scriptures: A New Translation (JPS 1917).",
+      "source_url": "https://www.sefaria.org/",
+      "publisher_attribution": "NOT_REQUIRED",
+      "item_fields": [
+        "author_or_translator",
+        "edition_or_release",
+        "publication_date",
+        "item_url"
+      ],
+      "usage_notes": "Use daily 929 Tanakh reading factual references only; no calendar descriptions, programme copy, other versions or assets. Link to exact dated reference and retrieve only pinned public-domain text. Only exact public-domain JPS 1917 text, pinned by version query and validated in response; reject unexpected or fallback versions. The checked passage is an example, not a fixed daily reading.",
+      "license_url": "https://developers.sefaria.org/docs/usage-of-our-name-and-logo"
+    },
+    "global-voices": {
+      "spoken_attribution": "Source: Global Voices",
+      "display_credit": "Source: {author}, Global Voices. CC BY 3.0. Summarized by Briefsona.",
+      "source_url": "https://globalvoices.org/",
+      "publisher_attribution": "REQUIRED",
+      "item_fields": [
+        "author_or_translator",
+        "edition_or_release",
+        "publication_date",
+        "item_url"
+      ],
+      "usage_notes": "Verified religion topics RSS. CC BY 3.0 only for original cleared Global Voices text; show author and original link, license and changes, exclude third-party media and any item with non-default rights. Multi-faith news, not counted as a dedicated outlet for any of six faiths.",
+      "license_url": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
+    "midvash-bible-api": {
+      "spoken_attribution": "Source: Midvash Bible API",
+      "display_credit": "World English Bible via Midvash Bible API.",
+      "source_url": "https://github.com/midvash/bible-api",
+      "publisher_attribution": "NOT_REQUIRED",
+      "item_fields": [
+        "author_or_translator",
+        "edition_or_release",
+        "publication_date",
+        "item_url"
+      ],
+      "usage_notes": "Free public verse-of-the-day API. Pin and verify WEB, reject fallback, keep exact translation wording, credit provider and scripture reference. Once per day or slower per response Cache-Control, conditional ETag. Companion policy supporting the bounded retrieval and textual use described in the associated endpoint note.",
+      "license_url": "https://github.com/midvash/bible-api#bible-versions-and-attribution"
+    },
+    "islamic-app": {
+      "spoken_attribution": "Source: islamic.app",
+      "display_credit": "Daily verse reference from islamic.app; translation from the credited edition.",
+      "source_url": "https://islamic.app/",
+      "publisher_attribution": "NOT_REQUIRED",
+      "item_fields": [
+        "author_or_translator",
+        "edition_or_release",
+        "publication_date",
+        "item_url"
+      ],
+      "usage_notes": "API terms expressly allow commercial API use. Retrieve once per UTC day or slower per Cache-Control; select data.verse.verse_key factual reference only. Do not take the returned Arabic transcription, commentary or audio. Pair with pinned local Pickthall 1930 U.S. public-domain translation. Companion policy supporting the bounded retrieval and textual use described in the associated endpoint note.",
+      "license_url": "https://islamic.app/terms"
+    },
+    "daily-sutta-reading": {
+      "spoken_attribution": "Source: Daily Sutta Reading",
+      "display_credit": "Daily selection reference: Reading Faithfully. Scripture translation: Bhikkhu Sujato, SuttaCentral (CC0 1.0).",
+      "source_url": "https://daily.readingfaithfully.org/",
+      "publisher_attribution": "NOT_REQUIRED",
+      "item_fields": [
+        "author_or_translator",
+        "edition_or_release",
+        "publication_date",
+        "item_url"
+      ],
+      "usage_notes": "Publisher offers daily syndication via RSS; checked direct XML had fresh daily entries. Parse factual canon reference and date only; discard translated text, descriptions, media and original commentary. Resolve canonical reference separately against verified Bhikkhu Sujato CC0 corpus only; skip nonmatching or unclear excerpts. Link and credit the daily reference and exact translator. Companion policy supporting the bounded retrieval and textual use described in the associated endpoint note.",
+      "license_url": "https://daily.readingfaithfully.org/how-to-use-rss/"
     }
   }
 }

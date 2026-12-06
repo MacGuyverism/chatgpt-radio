@@ -201,9 +201,15 @@ def exports(db):
                  AND s.verification_status='VERIFIED' AND s.licensing_status NOT IN ('PROHIBITED','PAID_ONLY','UNAVAILABLE') AND sc.category_id='local-news') size FROM json_each(?)
           )
           UNION ALL
-          SELECT '','','Category: '||c.category_name,'No verified mapped source',0,'Identify primary providers'
-          FROM categories c WHERE NOT EXISTS (SELECT 1 FROM source_categories sc JOIN sources s USING(source_id)
-            WHERE sc.category_id=c.category_id AND s.verification_status='VERIFIED')
+          SELECT '','','Category: '||category_name,'Below five endpoint-verified candidates without a known disqualifier',
+                 num_verified,'Verify distinct candidate providers; separately review commercial workflow rights'
+          FROM (
+            SELECT c.category_name,COUNT(DISTINCT s.source_id) num_verified FROM categories c
+            LEFT JOIN source_categories sc USING(category_id) LEFT JOIN sources s
+              ON s.source_id=sc.source_id AND s.verification_status='VERIFIED'
+              AND s.licensing_status NOT IN ('PROHIBITED','PAID_ONLY','UNAVAILABLE')
+            WHERE c.category_id NOT IN ('local-news','regional-news') GROUP BY c.category_id
+          ) WHERE num_verified<5
         ) ORDER BY country_code,region_code,area""",(json.dumps(STATES),)))
     n=lambda sql: db.execute(sql).fetchone()[0]
     counts=[("Unique sources cataloged",n("SELECT count(*) FROM sources")),
@@ -217,10 +223,18 @@ def exports(db):
     counts.append(("Endpoint verified and documented scoped rights",n("SELECT count(*) FROM sources WHERE verification_status='VERIFIED' AND licensing_status IN ('APPROVED','APPROVED_WITH_CONDITIONS')")))
     lines=["# Research progress","","Counts are from the SQLite snapshot. Verified means usable data was checked, not clearance to use it commercially.","",
         "| Metric | Count |","|---|---:|",*(f"| {k} | {v} |" for k,v in counts),
-        "","## Verified source coverage","","Category counts overlap. Geographic counts reflect explicit submitted coverage records, not inferred coverage.","","| Segment | Verified sources |","|---|---:|"]
-    for row in db.execute("""SELECT c.category_name,COUNT(DISTINCT s.source_id) FROM categories c LEFT JOIN source_categories sc USING(category_id)
-                         LEFT JOIN sources s ON s.source_id=sc.source_id AND s.verification_status='VERIFIED' GROUP BY c.category_id ORDER BY c.category_name"""):
-        lines.append(f"| {row[0]} | {row[1]} |")
+        "","## Verified source coverage","",
+        "Verified candidates exclude known prohibited, paid-only or unavailable workflows. Rights-cleared counts are scoped, not production-enabled. The five-source floor excludes Local and Regional News, which have geographic goals instead.","",
+        "| Segment | Verified candidates | With scoped commercial rights | Below floor |","|---|---:|---:|---:|"]
+    for name,category,verified,cleared in db.execute("""SELECT c.category_name,c.category_id,
+        COUNT(DISTINCT CASE WHEN s.licensing_status NOT IN ('PROHIBITED','PAID_ONLY','UNAVAILABLE') THEN s.source_id END),
+        COUNT(DISTINCT CASE WHEN s.licensing_status IN ('APPROVED','APPROVED_WITH_CONDITIONS') THEN s.source_id END)
+        FROM categories c LEFT JOIN source_categories sc USING(category_id)
+        LEFT JOIN sources s ON s.source_id=sc.source_id AND s.verification_status='VERIFIED'
+        GROUP BY c.category_id ORDER BY c.category_name"""):
+        gap = '—' if category in ('local-news','regional-news') else max(0,5-verified)
+        lines.append(f"| {name} | {verified} | {cleared} | {gap} |")
+    lines += ["","See [faith source coverage](faith-coverage.md) for the daily scripture / news split. Geographic counts below reflect explicit evidence records and include all technically verified sources."]
     lines+=["","| Country / subdivision | Verified sources |","|---|---:|"]
     for row in db.execute("""SELECT g.country_code,coalesce(g.region_code,'(no subdivision)'),COUNT(DISTINCT g.source_id) FROM geographic_coverage g
                          JOIN sources s USING(source_id) WHERE s.verification_status='VERIFIED' GROUP BY g.country_code,g.region_code ORDER BY 1,2"""):

@@ -4,18 +4,39 @@ source_id,topic,relevance_score
 035e72db-5247-5fc8-b999-d3a56341b6b7,municipal government,100
 075d64ce-19b9-577e-ab75-e21e5b2d4e55,executive office,100
 0a98772d-aad5-5547-a578-4d9b773a9dc3,municipal government,100
+119d0f02-aa01-5076-85d8-1bfafcd83710,faith-role:daily-scripture,95
+119d0f02-aa01-5076-85d8-1bfafcd83710,faith-role:news,95
+119d0f02-aa01-5076-85d8-1bfafcd83710,faith:sikhism,95
 13e5c85c-7269-51cf-9c8f-bb57596a6e27,municipal government,100
 17798e9c-2dbb-5453-8652-d2d96fe05c0a,municipal government,100
 1a7c7b17-d2bf-5891-b925-2db6c53ed981,municipal government,100
 1a9cf446-bcaf-5388-85e4-2289742aa3f5,municipal government,100
+1c73562f-e070-56eb-959f-5bb25c4f83b2,faith-role:scripture-corpus,95
+1c73562f-e070-56eb-959f-5bb25c4f83b2,faith:sikhism,95
 23977248-9f74-5bab-9c9d-fba65097cb46,municipal government,100
+2595ec2b-d88d-5337-84ff-a1c1cc4c8ed3,faith-role:daily-scripture,95
+2595ec2b-d88d-5337-84ff-a1c1cc4c8ed3,faith:buddhism,95
 26078358-2c3a-5429-8ab0-2d2ef1fbe2e2,municipal government,100
+2fb35001-ab27-5def-b44c-8ee19ca1028b,faith-role:scripture-corpus,95
+2fb35001-ab27-5def-b44c-8ee19ca1028b,faith:buddhism,95
 317aac7c-57d6-5a4f-b56a-544024a7b54b,municipal government,100
 33229a7f-da91-511f-95ce-e066a4cad8a2,municipal government,100
+3587c3fd-3c71-528d-b3b0-44630d8cb96d,faith-role:scripture-corpus,95
+3587c3fd-3c71-528d-b3b0-44630d8cb96d,faith:christianity,95
 373170c7-3bf5-5aae-aaad-c1d7e8c2caaf,housing,100
 37357ae0-31e5-5f94-8a72-d5a47704e8c5,legislature,100
 3e24f49e-0e9e-55da-901a-2a1fa842ed0c,agricultural statistics,95
+3e81098e-d055-5da0-a515-52c7ca55de09,faith-role:daily-scripture,95
+3e81098e-d055-5da0-a515-52c7ca55de09,faith:hinduism,95
+3ef484c1-cb75-544b-847b-48eb1109b332,faith-role:daily-scripture,95
+3ef484c1-cb75-544b-847b-48eb1109b332,faith:sikhism,95
+3feb3030-7e92-5e7a-bb5b-09f3ca7d59cb,faith-role:news,95
+3feb3030-7e92-5e7a-bb5b-09f3ca7d59cb,faith:christianity,95
 4041ec8b-6786-5aed-952f-5802e7e7721c,municipal government,100
+4092a6b6-3733-5db5-959d-06265ef5901c,faith-role:daily-scripture,95
+4092a6b6-3733-5db5-959d-06265ef5901c,faith:islam,95
+465740d5-8598-563e-86a0-16a1b66bc759,faith-role:daily-scripture,95
+465740d5-8598-563e-86a0-16a1b66bc759,faith:christianity,95
 474c8db6-76ce-5a58-a9fb-efeb29392df9,municipal government,100
 4eade13d-038f-586c-beae-927ce619f3e8,state treasury,100
 51288433-2485-5b20-ac37-c68fe75a12ff,emergency management,100
@@ -23,6 +44,8 @@ source_id,topic,relevance_score
 56824a86-ce00-50a2-8f7e-08c5de7d4746,municipal government,100
 57303326-7111-58ca-9f8c-621fbc7fbe43,state justice,100
 57ec12de-2fa5-5ae5-b11b-24d8626d254a,state justice,100
+5940eba9-e31d-5bd2-9ad4-7a943a244de4,faith-role:news,95
+5940eba9-e31d-5bd2-9ad4-7a943a244de4,faith:hinduism,95
 5998720b-02b2-591c-81ed-2b3e79595ab8,municipal government,100
 5d4228dd-f9d3-5036-b951-2ed0333b52bf,public education,100
 5e588112-32f0-5ace-86cc-56cce12baf9e,defensive security advisories,95
@@ -37,20 +60,37 @@ source_id,topic,relevance_score
 7b52d985-b5f9-5c7d-b2a1-cda4c7d9462b,municipal government,100
 7b567e6f-24b4-52dc-9a5e-cba53c229ace,municipal government,100
 7cb960b9-2d38-5f61-ae65-d1ae7b023cfc,courts,100
+8e8e28c0-874a-5885-82d7-ca1752ec11e6,faith-role:news,95
+8e8e28c0-874a-5885-82d7-ca1752ec11e6,faith:judaism,95
 8ef79cf6-cfaa-57d3-b4c1-f73c28025b73,municipal government,100
+8f6cee55-b400-59f0-89e3-0e29b4d7f6b4,faith-role:news,95
+8f6cee55-b400-59f0-89e3-0e29b4d7f6b4,faith:buddhism,95
 91048029-f228-5d90-bd5f-d09d6e1f7081,municipal government,100
 9340ffd1-50f9-5672-b88d-8248f727f5bc,municipal government,100
 96d41cc6-88a6-54c1-ab71-65df82fc14fe,christianity,95
 96d41cc6-88a6-54c1-ab71-65df82fc14fe,roman catholic,95
+9f55539d-a9b4-56f9-9766-3990fa316c26,faith-role:news,95
+9f55539d-a9b4-56f9-9766-3990fa316c26,faith:islam,95
 9f78ed4a-e0c0-5566-ae96-147b8d9357e9,public education,100
+a4cd794d-c2ca-50ff-a14b-5536ed14c8d3,faith-role:daily-scripture,95
+a4cd794d-c2ca-50ff-a14b-5536ed14c8d3,faith:islam,95
 a6f1d792-cd2c-5291-a575-ff359e8f7b00,municipal government,100
+a80e59c7-686c-587e-8571-1a00a57f6f7b,faith-role:daily-scripture,95
+a80e59c7-686c-587e-8571-1a00a57f6f7b,faith-role:scripture-corpus,95
+a80e59c7-686c-587e-8571-1a00a57f6f7b,faith:judaism,95
+abdc7beb-d6f0-5e55-89d0-be7faf8c6452,faith-role:daily-scripture,95
+abdc7beb-d6f0-5e55-89d0-be7faf8c6452,faith:hinduism,95
 acd60e97-629f-50ab-86af-65e7bcc62c86,automotive industry,95
 acd60e97-629f-50ab-86af-65e7bcc62c86,labor unions,95
+af09b048-777a-50fb-84a6-5d78b1e316b4,community sports,95
+af09b048-777a-50fb-84a6-5d78b1e316b4,sport funding,95
 af80283b-f836-5cd7-a6e6-d46d3d2cc422,municipal government,100
 b258ef17-b847-5e78-8736-225343f9bb53,municipal government,100
 b36e4b30-04a3-5f82-84c2-924a11db665e,municipal government,100
 b6ac5663-922d-5f31-8270-df87159d2a35,municipal government,100
 b965fca2-05cb-56c8-9ba4-89ffde3ee9d4,economic development,100
+bce90083-14ac-51b0-9623-5fb053619945,baseball,95
+bce90083-14ac-51b0-9623-5fb053619945,historical mlb game results,95
 be5838dd-48c2-5e26-af16-6e2fbab98731,labor and employment,100
 c09c1272-5d28-5f4a-acc8-06779146b070,labor unions,95
 c09c1272-5d28-5f4a-acc8-06779146b070,logistics,95
@@ -61,16 +101,35 @@ ca7a2fbc-1817-5f7d-993e-ddc67c15720e,collegiate sports,95
 ca7a2fbc-1817-5f7d-993e-ddc67c15720e,ncaa big ten,95
 d36213bd-547c-57a6-8047-c7ee4f649af1,municipal government,100
 d4b8fd6d-03f7-5482-8201-6b13adcf78b5,elections,100
+d4e4cd93-8de3-5770-b335-6b60e6d3eaf3,faith-role:news,95
+d4e4cd93-8de3-5770-b335-6b60e6d3eaf3,faith:interfaith,95
 d6aee5ca-3a25-5ba5-ad67-92f83874ed12,higher education,100
+d6ca4e82-eaa4-55ab-9640-2fd7a01e8641,faith-role:news,95
+d6ca4e82-eaa4-55ab-9640-2fd7a01e8641,faith:sikhism,95
 df2ec2c8-b693-5dd0-be91-97a83d47526e,municipal government,100
 e000575f-5797-5143-9775-1a1569a770da,public health,100
+e565e1ad-af56-5786-a909-bcbb88989495,faith-role:news,95
+e565e1ad-af56-5786-a909-bcbb88989495,faith:hinduism,95
+e59a7134-6236-5880-be82-68bb9f00a94b,faith-role:daily-scripture,95
+e59a7134-6236-5880-be82-68bb9f00a94b,faith:buddhism,95
 e7898e3b-32f5-557c-bd70-0685cb4cad0e,open meetings,100
 e7a834a8-c72e-50c7-8beb-6740bab4da26,municipal government,100
 e8119393-61fd-5f8f-9ddd-cea616693e2b,municipal government,100
+e86b5d81-0c7c-5868-9b06-87bce8dc539c,faith-role:scripture-corpus,95
+e86b5d81-0c7c-5868-9b06-87bce8dc539c,faith:hinduism,95
+e86b5d81-0c7c-5868-9b06-87bce8dc539c,faith:islam,95
 eb8c72bd-ce91-58b9-bce1-c8adf720b938,government announcements,100
+ecca1fda-d61e-5e41-92b1-8f2af2c792b5,faith-role:daily-scripture,95
+ecca1fda-d61e-5e41-92b1-8f2af2c792b5,faith:islam,95
+edb85558-dca8-5ff4-bf51-96b486991026,faith-role:daily-scripture,95
+edb85558-dca8-5ff4-bf51-96b486991026,faith:christianity,95
 f02d416a-6e77-5a22-9264-8570cd42d2a5,municipal government,100
 f5ab79ef-f31d-50b9-93b2-edc523db959d,municipal government,100
 f67138dd-1e60-58c2-9883-2647924d706f,housing,100
+f8be7ab8-ecf3-541a-b329-e85f6e8f5b77,faith-role:news,95
+f8be7ab8-ecf3-541a-b329-e85f6e8f5b77,faith:christianity,95
 fbc21bc0-5022-583e-943a-123203fc2084,municipal government,100
 fbd15d40-ecbd-544d-b933-8cba3c0404e1,municipal government,100
 fc451f8e-8688-5152-99ac-21b07499c204,transportation,100
+fdbf3021-b649-54b3-95b9-3a9c1fd81c06,faith-role:daily-scripture,95
+fdbf3021-b649-54b3-95b9-3a9c1fd81c06,faith:christianity,95
