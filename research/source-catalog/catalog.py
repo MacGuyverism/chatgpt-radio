@@ -146,6 +146,24 @@ def ingest(db, record, stamp):
             if col=="topic": a[col]=a[col].strip().lower()
             insert(db,table,a,("source_id",col))
 
+def apply_fact_gathering_reviews(db):
+    for file in sorted((HERE/"fact-gathering-reviews").glob("*.json")):
+        batch=json.loads(file.read_text(encoding="utf-8"))
+        for record in batch["reviews"]:
+            r=dict(record)
+            slug=r.pop("slug")
+            url=norm_url(r.pop("endpoint_url"))
+            row=db.execute("""
+              SELECT s.source_id,e.endpoint_id FROM sources s JOIN source_endpoints e USING(source_id)
+              WHERE s.slug=? AND e.endpoint_url=?
+            """,(slug,url)).fetchone()
+            if not row:
+                raise ValueError(f"Missing endpoint for fact gathering review: {slug}, {url}")
+            sid,eid=row
+            reviewed_at=r.setdefault("reviewed_at",batch["as_of"])
+            r.update(source_id=sid,endpoint_id=eid,review_id=uid(eid,"fact-gathering",reviewed_at))
+            insert(db,"fact_gathering_reviews",adapt("fact_gathering_reviews",r))
+
 def write_csv(path, cur):
     path.parent.mkdir(parents=True,exist_ok=True)
     with path.open("w",encoding="utf-8",newline="") as f:
@@ -161,12 +179,17 @@ def validate(db):
         "SELECT slug FROM sources WHERE production_eligible!=0",
         "SELECT slug FROM sources s WHERE verification_status='VERIFIED' AND NOT EXISTS (SELECT 1 FROM source_endpoints e WHERE e.source_id=s.source_id AND e.verification_status='VERIFIED')",
         "SELECT slug FROM sources s WHERE licensing_status IN ('APPROVED','APPROVED_WITH_CONDITIONS') AND NOT EXISTS (SELECT 1 FROM licensing_evidence l WHERE l.source_id=s.source_id AND l.review_conclusion=s.licensing_status)",
+        "SELECT slug FROM fact_gathering_endpoints WHERE fact_gathering_status='AVAILABLE' AND (policy_url IS NULL OR verification_status!='VERIFIED')",
         "SELECT slug FROM sources s JOIN geographic_coverage g USING(source_id) WHERE g.center_latitude NOT BETWEEN -90 AND 90 OR g.center_longitude NOT BETWEEN -180 AND 180",
     ):
         bad=list(db.execute(sql))
         if bad: raise ValueError(f"Catalog QA failed: {sql}; {bad}")
 
 def exports(db):
+    write_csv(HERE/"exports"/"fact-gathering.csv",db.execute("""
+      SELECT * FROM fact_gathering_endpoints
+      ORDER BY CASE WHEN fact_gathering_status='AVAILABLE' THEN 0 ELSE 1 END,slug,endpoint_url
+    """))
     for table,base in MAP.items():
         write_csv(HERE/"exports"/(base+".csv"),db.execute(f"SELECT * FROM {table} ORDER BY 1,2"))
     write_csv(HERE/"exports"/"source-workflow-status.csv",db.execute("""
@@ -174,9 +197,17 @@ def exports(db):
         'Citation and independently verified facts assessed separately' AS editorial_status,
         s.verification_status AS endpoint_verification_status,s.licensing_status AS commercial_automation_status,
         CASE WHEN s.licensing_status IN ('APPROVED','APPROVED_WITH_CONDITIONS')
-          THEN 'Documented scoped rights; stays off until implementation and release checks'
-          WHEN s.licensing_status='REVIEW_REQUIRED' THEN 'Permitted editorial lead only; no automatic ingestion'
-          ELSE 'Do not ingest' END AS automation_disposition,
+          THEN 'Full workflow: documented scoped rights; production stays off until implementation checks'
+          WHEN s.licensing_status='REVIEW_REQUIRED' THEN 'Full workflow: not cleared; see separate automated fact-gathering status'
+          ELSE 'Full workflow: do not ingest' END AS automation_disposition,
+        CASE
+          WHEN EXISTS (SELECT 1 FROM fact_gathering_endpoints f WHERE f.source_id=s.source_id AND f.fact_gathering_status='AVAILABLE') THEN 'AVAILABLE'
+          WHEN EXISTS (SELECT 1 FROM fact_gathering_endpoints f WHERE f.source_id=s.source_id AND f.fact_gathering_status='REFERENCE_CORPUS_ONLY') THEN 'REFERENCE_CORPUS_ONLY'
+          WHEN s.licensing_status IN ('PROHIBITED','PAID_ONLY','UNAVAILABLE') THEN 'NOT_AVAILABLE'
+          WHEN NOT EXISTS (SELECT 1 FROM source_endpoints e WHERE e.source_id=s.source_id AND e.verification_status='VERIFIED') THEN 'NEEDS_VERIFICATION'
+          ELSE 'REVIEW_REQUIRED'
+        END AS automated_fact_gathering_status,
+        (SELECT count(*) FROM fact_gathering_endpoints f WHERE f.source_id=s.source_id AND f.fact_gathering_status='AVAILABLE') AS available_fact_endpoints,
         s.production_eligible
       FROM sources s ORDER BY s.slug"""))
     write_csv(HERE/"licensing-review.csv",db.execute("""
@@ -364,10 +395,14 @@ def export_licensing_summary(db):
     verified = sum(row[1] for row in columns.values())
     cleared = sum(columns.get(status, (0, 0))[1] for status in order[:2])
     enabled = db.execute("SELECT count(*) FROM sources WHERE production_eligible=1").fetchone()[0]
+    fact_sources,fact_endpoints = db.execute("""
+      SELECT count(DISTINCT source_id),count(*) FROM fact_gathering_endpoints WHERE fact_gathering_status='AVAILABLE'
+    """).fetchone()
     lines = [
         "# Source licensing audit", "",
         "This summary is generated from the current SQLite catalog. Historical batch decisions are linked separately below.", "",
         f"**{total}** sources cataloged; **{verified}** endpoint-verified; **{cleared}** endpoint-verified with documented scoped commercial rights; **{enabled}** production-enabled.", "",
+        f"**{fact_sources}** source providers have **{fact_endpoints}** verified endpoints available for [automated fact gathering](exports/fact-gathering.csv) under documented conditions. This separate count does not authorize verbatim reproduction or enable production.", "",
         "| Licensing status | All sources | Endpoint-verified sources |",
         "|---|---:|---:|",
     ]
@@ -382,6 +417,7 @@ def export_licensing_summary(db):
         "- PROHIBITED excludes the reviewed workflow as offered. It does not prevent independent reporting of uncopyrightable facts.",
         "", "## Current source-by-source records", "",
         "- [Source workflow status](exports/source-workflow-status.csv)",
+        "- [Fact-gathering workflow and safeguards](integration/automated-fact-gathering.md)",
         "- [Endpoint-specific licensing evidence](exports/licensing_evidence.csv)",
         "- [Open licensing reviews](licensing-review.csv)",
         "- [Credits for approved scopes](exports/source-credits.csv)",
@@ -493,6 +529,7 @@ def main():
                     "next_action":document.get("next_action","Verify the next identified coverage gaps."),
                     "blocker":document.get("blocker")}, ("task_id",))
     apply_licensing_audits(db)
+    apply_fact_gathering_reviews(db)
     export_source_credits(db)
     for area, ids in area_members.items():
         if not ids: continue

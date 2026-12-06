@@ -1,4 +1,4 @@
--- Briefsona source catalog schema v1. Run on a new SQLite 3 database.
+-- Briefsona source catalog schema v2. Run on a new SQLite 3 database.
 -- SQLite foreign-key enforcement is per connection: every client must turn it on.
 -- IDs are application-supplied, canonical lowercase UUIDs (except category slugs).
 -- UTC timestamps use ISO 8601 with a trailing Z. Unknown timestamps are NULL.
@@ -6,7 +6,7 @@
 PRAGMA foreign_keys = ON;
 PRAGMA encoding = 'UTF-8';
 BEGIN IMMEDIATE;
-PRAGMA user_version = 1;
+PRAGMA user_version = 2;
 
 CREATE TABLE sources (
     source_id TEXT PRIMARY KEY NOT NULL CHECK (
@@ -406,6 +406,84 @@ WHEN EXISTS (
 BEGIN
    SELECT RAISE(ABORT,'disable source production eligibility before invalidating its final approved endpoint');
 END;
+
+-- Research availability is not permission to republish source material or a production flag.
+-- A narrower positive review must document the exact endpoint, fields and acquisition limits.
+CREATE TABLE fact_gathering_reviews (
+    review_id TEXT PRIMARY KEY NOT NULL,
+    source_id TEXT NOT NULL,
+    endpoint_id TEXT NOT NULL,
+    reviewed_at TEXT NOT NULL CHECK (datetime(reviewed_at) IS NOT NULL AND reviewed_at GLOB '????-??-??T??:??:??Z'),
+    status TEXT NOT NULL CHECK (status IN ('AVAILABLE','EDITORIAL_ONLY','REFERENCE_CORPUS_ONLY','REVIEW_REQUIRED')),
+    policy_url TEXT NOT NULL CHECK (policy_url LIKE 'https://_%'),
+    supporting_urls TEXT NOT NULL DEFAULT '[]' CHECK (json_valid(supporting_urls) AND json_type(supporting_urls)='array'),
+    scope TEXT NOT NULL CHECK (length(trim(scope))>0),
+    minimum_refresh_seconds INTEGER CHECK (minimum_refresh_seconds>0),
+    raw_content_retention_limit_seconds INTEGER CHECK (raw_content_retention_limit_seconds>=0),
+    attribution_text TEXT,
+    UNIQUE (endpoint_id,reviewed_at),
+    FOREIGN KEY (source_id,endpoint_id) REFERENCES source_endpoints(source_id,endpoint_id) ON DELETE RESTRICT
+);
+
+CREATE VIEW fact_gathering_endpoints AS
+WITH latest_review AS (
+    SELECT *, ROW_NUMBER() OVER (PARTITION BY endpoint_id ORDER BY reviewed_at DESC) AS rn
+    FROM fact_gathering_reviews
+), rights_rows AS (
+    SELECT l.*, ROW_NUMBER() OVER (
+        PARTITION BY endpoint_id
+        ORDER BY reviewed_at DESC, evidence_id
+    ) AS rn
+    FROM licensing_evidence l
+    WHERE endpoint_id IS NOT NULL AND review_conclusion IN ('APPROVED','APPROVED_WITH_CONDITIONS')
+      AND commercial_use_allowed IN ('YES','CONDITIONAL')
+      AND automated_access_allowed IN ('YES','CONDITIONAL')
+      AND caching_allowed IN ('YES','CONDITIONAL')
+      AND ai_processing_allowed IN ('YES','CONDITIONAL')
+      AND summary_distribution_allowed IN ('YES','CONDITIONAL')
+      AND length(trim(COALESCE(review_notes,restrictions,'')))>0
+      AND NOT EXISTS (
+        SELECT 1 FROM licensing_evidence newer
+        WHERE newer.endpoint_id=l.endpoint_id AND newer.reviewed_at>l.reviewed_at
+      )
+), joined AS (
+    SELECT s.slug,s.name,s.source_id,e.endpoint_id,e.endpoint_url,e.endpoint_type,
+        s.licensing_status AS full_workflow_status,e.verification_status,e.authentication_required,
+        CASE
+          WHEN s.licensing_status IN ('PAID_ONLY','UNAVAILABLE') THEN s.licensing_status
+          WHEN r.status IN ('EDITORIAL_ONLY','REFERENCE_CORPUS_ONLY','REVIEW_REQUIRED') THEN r.status
+          WHEN EXISTS (
+              SELECT 1 FROM licensing_evidence x
+              WHERE x.source_id=s.source_id AND (x.endpoint_id IS NULL OR x.endpoint_id=e.endpoint_id)
+                AND x.reviewed_at >= COALESCE(r.reviewed_at,l.reviewed_at,'')
+                AND (x.automated_access_allowed='NO' OR x.ai_processing_allowed='NO')
+          ) THEN 'EDITORIAL_ONLY'
+          WHEN e.verification_status <> 'VERIFIED' OR s.verification_status <> 'VERIFIED' THEN 'NEEDS_VERIFICATION'
+          WHEN r.status='AVAILABLE' THEN 'AVAILABLE'
+          WHEN s.licensing_status IN ('APPROVED','APPROVED_WITH_CONDITIONS')
+               AND l.review_conclusion=s.licensing_status THEN 'AVAILABLE'
+          WHEN s.licensing_status='PROHIBITED' THEN 'EDITORIAL_ONLY'
+          ELSE 'REVIEW_REQUIRED'
+        END AS fact_gathering_status,
+        CASE WHEN r.review_id IS NOT NULL THEN 'FACT_WORKFLOW_REVIEW'
+             WHEN l.evidence_id IS NOT NULL THEN 'SCOPED_COMMERCIAL_EVIDENCE'
+             ELSE 'NOT_CLEARED' END AS review_basis,
+        COALESCE(r.policy_url,l.evidence_url) policy_url,
+        COALESCE(r.supporting_urls,'[]') supporting_policy_urls,
+        COALESCE(r.reviewed_at,l.reviewed_at) reviewed_at,
+        COALESCE(r.scope,l.review_notes,l.restrictions,
+            'No clearance for automated factual research. Check endpoint terms before use.') fact_scope_and_conditions,
+        CASE WHEN r.minimum_refresh_seconds IS NOT NULL THEN
+            max(r.minimum_refresh_seconds,COALESCE(e.refresh_interval_seconds,0))
+            ELSE e.refresh_interval_seconds END AS minimum_refresh_seconds,
+        COALESCE(r.raw_content_retention_limit_seconds,l.maximum_retention_seconds) AS raw_content_retention_limit_seconds,
+        COALESCE(r.attribution_text,l.attribution_text) attribution_text,
+        s.production_eligible
+    FROM source_endpoints e JOIN sources s USING(source_id)
+    LEFT JOIN latest_review r ON r.endpoint_id=e.endpoint_id AND r.rn=1
+    LEFT JOIN rights_rows l ON l.endpoint_id=e.endpoint_id AND l.rn=1
+)
+SELECT * FROM joined;
 
 INSERT INTO categories(category_id,category_name,description) VALUES
     ('local-news', 'Local News', 'Municipal, county and community reporting and primary announcements.'),

@@ -4,6 +4,8 @@ This summary is generated from the current SQLite catalog. Historical batch deci
 
 **234** sources cataloged; **200** endpoint-verified; **54** endpoint-verified with documented scoped commercial rights; **0** production-enabled.
 
+**52** source providers have **54** verified endpoints available for [automated fact gathering](exports/fact-gathering.csv) under documented conditions. This separate count does not authorize verbatim reproduction or enable production.
+
 | Licensing status | All sources | Endpoint-verified sources |
 |---|---:|---:|
 | APPROVED | 2 | 2 |
@@ -23,6 +25,7 @@ This summary is generated from the current SQLite catalog. Historical batch deci
 ## Current source-by-source records
 
 - [Source workflow status](exports/source-workflow-status.csv)
+- [Fact-gathering workflow and safeguards](integration/automated-fact-gathering.md)
 - [Endpoint-specific licensing evidence](exports/licensing_evidence.csv)
 - [Open licensing reviews](licensing-review.csv)
 - [Credits for approved scopes](exports/source-credits.csv)

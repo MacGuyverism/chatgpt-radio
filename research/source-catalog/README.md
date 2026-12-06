@@ -4,7 +4,7 @@ Research-only staging, not a production allowlist. The database contains provide
 
 ## Files and reproduction
 
-- `briefsona_sources.sqlite3`: UTF-8 SQLite snapshot. `schema.sql` is the authoritative v1 DDL, and `schema-version.txt` matches SQLite's `user_version`.
+- `briefsona_sources.sqlite3`: UTF-8 SQLite snapshot. `schema.sql` is the authoritative v2 DDL, and `schema-version.txt` matches SQLite's `user_version`.
 - `inputs/*.json`: reviewed, metadata-only research batches. Keep stable slugs and append new observations to `checks` when re-verifying an existing source.
 - `exports/*.csv`: normalized UTF-8 exchange files. Empty cells are SQL NULL unless the schema declares a text default; consult the SQLite snapshot when the distinction matters.
 - `research-progress.md`, `coverage-gaps.csv`, `licensing-review.csv`: generated status and triage views.
@@ -36,3 +36,7 @@ For future recommendations, resolve the listener postal code locally to an area/
 PostgreSQL/Supabase migration: map stable text UUIDs to `uuid`, UTC text to `timestamptz`, SQLite flags to `boolean`, schedule JSON to `jsonb`, and preserve NULL and composite keys. Recreate coverage indexes with optional PostGIS for radius lookups. Port the eligibility triggers and append-only rights before importing. Import parents and category definitions first, then endpoints/mappings/coverage, then evidence/history. No connection to production is needed for research.
 
 For the distinction between citing a source, reporting independently checked facts, and clearing automated commercial ingestion, see [editorial use](integration/editorial-use.md) and the [source workflow status matrix](exports/source-workflow-status.csv).
+
+## Automated factual research
+
+See [the fact-gathering workflow](integration/automated-fact-gathering.md). Filter the [fact-gathering export](exports/fact-gathering.csv) or SQLite fact_gathering_endpoints view to fact_gathering_status=AVAILABLE. Availability is limited to the exact route and documented facts; it does not grant permission to copy articles, enable production or use other publisher endpoints. The fact-gathering-reviews directory holds dated narrow-scope decisions.
