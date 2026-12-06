@@ -1,0 +1,177 @@
+{
+  "as_of": "2026-12-06T04:41:53Z",
+  "scopes": [
+    {
+      "slug": "national-highway-traffic-safety-administration",
+      "endpoint_url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=acura&model=rdx&modelYear=2012",
+      "lane": "FACTS",
+      "decision": "ALLOW_SCOPED",
+      "site_policy_url": "https://www.nhtsa.gov/about-nhtsa/terms-use",
+      "route_evidence_url": "https://www.nhtsa.gov/nhtsa-datasets-and-apis",
+      "additional_policy_urls": [],
+      "explanation": "Documented machine endpoint and NHTSA public-information reuse terms support original reporting of the limited campaign metadata. Exact query rechecked HTTP 200 with two historical records. Verify campaign date and applicability with NHTSA; do not imply that a specific vehicle has a recall, was repaired or needs a particular action. Exclude manufacturer summaries, remedies, other wording, VINs and linked materials. Parse in memory only; daily or slower with backoff.",
+      "permitted_facts": "NHTSA campaign number; make; model; model year; report received date",
+      "credit_text": "Source: National Highway Traffic Safety Administration (NHTSA). Include the official campaign link.",
+      "corroboration_code": "RECORD",
+      "ai_conditions": "AI receives solely the listed normalized factual fields; no verbatim source text, raw response, training or vendor reuse."
+    },
+    {
+      "slug": "usaspending-gov",
+      "endpoint_url": "https://api.usaspending.gov/api/v2/references/toptier_agencies/",
+      "lane": "FACTS",
+      "decision": "ALLOW_SCOPED",
+      "site_policy_url": "https://www.usaspending.gov/data/data-sources-download.pdf",
+      "route_evidence_url": "https://api.usaspending.gov/docs/endpoints",
+      "additional_policy_urls": [
+        "https://api.usaspending.gov/docs/intro-tutorial",
+        "https://www.usaspending.gov/federal-spending-guide"
+      ],
+      "explanation": "Treasury documents computer access and use of federal spending data by journalists and businesses. Exact documented GET rechecked HTTP 200 with 111 results. Use federal aggregate fields only. Label fiscal period, measure and USD; do not call budget authority, obligations and outlays interchangeable. Verify reported numbers against the authoritative agency record, check publication date for current claims and exclude linked justifications or contractor records. No persistent raw response; daily or slower with backoff.",
+      "permitted_facts": "Agency code/name; active fiscal year and quarter; separately labelled aggregate outlay, obligated and budget authority values where present",
+      "credit_text": "Source: USAspending.gov, U.S. Department of the Treasury. Include the official dataset link.",
+      "corroboration_code": "RECORD",
+      "ai_conditions": "AI receives solely the listed normalized factual fields; no verbatim source text, raw response, training or vendor reuse."
+    },
+    {
+      "slug": "transport-canada",
+      "endpoint_url": "https://wwwapps.tc.gc.ca/saf-sec-sur/7/vrdb-bdrv/search-recherche/rss.aspx?lang=eng",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://tc.canada.ca/en/corporate-services/important-notices",
+      "route_evidence_url": "https://recalls-rappels.canada.ca/en/rss-feeds",
+      "additional_policy_urls": [],
+      "explanation": "Transport Canada web-feed terms require prior written permission for any commercial use. No automated gathering or corroboration from this exact feed, including a no-quotation workflow; a separate written permission or independently permitted route is needed."
+    },
+    {
+      "slug": "national-aeronautics-and-space-administration",
+      "endpoint_url": "https://www.nasa.gov/news-release/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "route_evidence_url": "https://www.nasa.gov/rss-feeds/",
+      "additional_policy_urls": [],
+      "explanation": "RSS availability does not settle the reporting workflow. NASA synthetic-intelligence guidance restricts direct attribution to NASA after information passes through an LLM. Do not authorize this direct attributed AI workflow. Separately review whether source disclosure outside the model, without implied endorsement, satisfies publisher policy."
+    },
+    {
+      "slug": "transport-for-london",
+      "endpoint_url": "https://api.tfl.gov.uk/Line/Mode/tube/Status",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://tfl.gov.uk/info-for/open-data-users/our-open-data",
+      "route_evidence_url": "https://api-portal.tfl.gov.uk/products",
+      "additional_policy_urls": [],
+      "explanation": "Publisher documents the Unified API and anonymous rate tier, but applicable transport-data-service terms and exact route could not be confirmed on this pass (403 reported). Do not retry through a bypass or authorize AI, raw retention or corroboration until policy and access are confirmed."
+    },
+    {
+      "slug": "maryland-state-highway-administration",
+      "endpoint_url": "https://opendata.maryland.gov/resource/ts37-7nfd.json?%24limit=3",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": null,
+      "route_evidence_url": "https://opendata.maryland.gov/api/views/ts37-7nfd.json",
+      "additional_policy_urls": [],
+      "explanation": "Dataset metadata is accessible and identifies MDOT SHA Park and Ride Facilities, but this metadata does not state license, attribution or commercial processing terms. Related metadata is not an exact feed clearance. No automated corroboration; verify authoritative site/host terms and freshness separately."
+    },
+    {
+      "slug": "cert-eu",
+      "endpoint_url": "https://cert.europa.eu/publications/security-advisories-rss",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.cert.europa.eu/legal-notice",
+      "route_evidence_url": "https://cert.europa.eu/blog/read-feed-and-lead-fresh-features-for-our-cyber-fans",
+      "additional_policy_urls": [],
+      "explanation": "Publisher advertises the advisory RSS; legal notice wording does not conclusively extend its document copyright terms to this feed. Exact route returned 403 in this pass. No automated access, raw retention, or AI processing until applicable exact permission and availability are confirmed. Catalog intended for defensive advisories only."
+    },
+    {
+      "slug": "bank-of-canada",
+      "endpoint_url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=3",
+      "lane": "FACTS",
+      "decision": "ALLOW_SCOPED",
+      "site_policy_url": "https://www.bankofcanada.ca/terms/",
+      "route_evidence_url": "https://www.bankofcanada.ca/valet/docs",
+      "additional_policy_urls": [
+        "https://www.bankofcanada.ca/valet-api-how-to/",
+        "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/"
+      ],
+      "explanation": "Bank content reuse and automated integration are documented. Before any sale disclose to prospective purchasers that the underlying rates were obtained from the Bank of Canada and are available free on its website; do not bury this disclosure in source code. Credit the Bank; disclose changes, avoid endorsement, and report only its own indicative figures, not third-party quotes. Validate date/value against the official daily table. Once daily aligned to the official release, normalized numeric fields only, no raw cache. Not a live quote or recommendation.",
+      "permitted_facts": "Observation date; FXUSDCAD series identifier; numeric indicative CAD per USD rate",
+      "credit_text": "Source: Bank of Canada. Include official daily rates link; disclose free availability before purchase and identify modifications.",
+      "corroboration_code": "RECORD",
+      "ai_conditions": "AI receives solely the listed normalized factual fields; no verbatim source text, raw response, training or vendor reuse."
+    },
+    {
+      "slug": "pennsylvania-department-of-labor-industry",
+      "endpoint_url": "https://data.pa.gov/resource/bm6e-y9xf.json?%24limit=3",
+      "lane": "FACTS",
+      "decision": "ALLOW_SCOPED",
+      "site_policy_url": "https://data.pa.gov/data-policy",
+      "route_evidence_url": "https://data.pa.gov/Workforce-Development/Quarterly-Census-of-Employment-and-Wages-QCEW-2019/bm6e-y9xf",
+      "additional_policy_urls": [
+        "https://data.pa.gov/stories/s/Commonwealth-of-Pennsylvania-Open-Data-Portal-info/myf2-zg4e/"
+      ],
+      "explanation": "Commonwealth open-data policy, dataset Public Domain U.S. label, and explicit programmatic access documentation. Exact route verified HTTP 200 by auditor, three rows. The limit-three response is archival, not representative, complete, or a current rate. Cross-check quarter, location and industry against agency dataset and do not infer suppressed fields. Metadata and aggregate count only. No raw storage. At most weekly or slower with backoff.",
+      "permitted_facts": "Published area name and county FIPS; archive calendar quarter; NAICS label/code; published establishments aggregate",
+      "credit_text": "Source: Pennsylvania Department of Labor & Industry, via Open Data PA. Include official QCEW dataset link.",
+      "corroboration_code": "RECORD",
+      "ai_conditions": "AI receives solely the listed normalized factual fields; no verbatim source text, raw response, training or vendor reuse."
+    },
+    {
+      "slug": "national-science-foundation",
+      "endpoint_url": "https://api.nsf.gov/services/v1/awards.json?keyword=manufacturing&printFields=id,title,date&offset=1",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.nsf.gov/policies/digital",
+      "route_evidence_url": "https://resources.research.gov/common/webapi/awardapisearch-v1.htm",
+      "additional_policy_urls": [
+        "https://www.nsf.gov/funding/award-search"
+      ],
+      "explanation": "Public award data and API are documented, but this exact query returned unexpected extra contact fields despite requested printFields. Reject this route for now; do not retain or transmit the payload. Check an independently verified narrower route or a safe parsing design before clearance."
+    },
+    {
+      "slug": "u-s-census-bureau",
+      "endpoint_url": "https://www.census.gov/economic-indicators/indicator.xml",
+      "lane": "FACTS",
+      "decision": "ALLOW_SCOPED",
+      "site_policy_url": "https://www.census.gov/topics/research/research-transparency-public-access/open-data.html",
+      "route_evidence_url": "https://www.census.gov/about/contact-us/feeds.html",
+      "additional_policy_urls": [
+        "https://www.census.gov/about/policies/citation.html"
+      ],
+      "explanation": "Census open data policy supports commercial activity and the exact indicators feed is advertised for automated RSS readers. Auditor tested exact XML HTTP 200, 18 items, newest 2026-12-03T15:00:00Z. Verify release date, indicator and publication link against official material; do not automatically follow linked pages, use quoted narrative, or infer statistics not present in structured fields. See Census citation guidance, parse in memory only and check at most daily.",
+      "permitted_facts": "Official indicator name; publication date; linked official release URL",
+      "credit_text": "Source: U.S. Census Bureau. Include official indicator release link and date.",
+      "corroboration_code": "RECORD",
+      "ai_conditions": "AI receives solely the listed normalized factual fields; no verbatim source text, raw response, training or vendor reuse."
+    },
+    {
+      "slug": "art-institute-of-chicago",
+      "endpoint_url": "https://api.artic.edu/api/v1/artworks?limit=2",
+      "lane": "FACTS",
+      "decision": "ALLOW_SCOPED",
+      "site_policy_url": "https://www.artic.edu/terms",
+      "route_evidence_url": "https://api.artic.edu/docs/",
+      "additional_policy_urls": [],
+      "explanation": "Publisher documents the exact programmatic collection API family and licenses machine readable fields identified by the API as CC0. Reviewer confirmed HTTP 200 structured results. Use only technical record facts, omit descriptions, title prose, image fields, third-party material and the image bytes. Verify item record and date qualifier; never equate item metadata permissions with image rights. No raw storage; monthly with backoff.",
+      "permitted_facts": "Museum record ID; date_start; date_end; artwork type; canonical museum item link",
+      "credit_text": "Source: Art Institute of Chicago. Link to the museum item record.",
+      "corroboration_code": "RECORD",
+      "ai_conditions": "AI receives solely the listed normalized factual fields; no verbatim source text, raw response, training or vendor reuse."
+    },
+    {
+      "slug": "federal-deposit-insurance-corporation",
+      "endpoint_url": "https://api.fdic.gov/banks/failures?fields=NAME,CITY,ST,CERT,FAILDATE&sort_by=FAILDATE&sort_order=DESC&limit=3&format=json",
+      "lane": "FACTS",
+      "decision": "ALLOW_SCOPED",
+      "site_policy_url": "https://catalog.data.gov/dataset/bank-failures-and-assistance-data",
+      "route_evidence_url": "https://api.fdic.gov/banks/docs/",
+      "additional_policy_urls": [
+        "https://banks.data.fdic.gov/bankfind-suite/failures"
+      ],
+      "explanation": "Public-domain official failure/assistance event dataset with documented computer access; exact structured limit-three query verified by reviewer. Only use returned factual fields. Verify event type and date against the FDIC record before characterizing an institution; not a status check of current solvency or a trend sample. No raw storage, daily or slower.",
+      "permitted_facts": "Institution name; city; FDIC certificate number; event date as labeled (state excluded if absent)",
+      "credit_text": "Source: Federal Deposit Insurance Corporation, BankFind Suite. Include the official event record.",
+      "corroboration_code": "RECORD",
+      "ai_conditions": "AI receives solely the listed normalized factual fields; no verbatim source text, raw response, training or vendor reuse."
+    }
+  ]
+}

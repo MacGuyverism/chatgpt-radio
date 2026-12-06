@@ -1,0 +1,113 @@
+{
+  "as_of": "2026-12-06T04:41:53Z",
+  "reviews": [
+    {
+      "slug": "national-highway-traffic-safety-administration",
+      "endpoint_url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=acura&model=rdx&modelYear=2012",
+      "status": "AVAILABLE",
+      "policy_url": "https://www.nhtsa.gov/about-nhtsa/terms-use",
+      "scope": "Documented machine endpoint and NHTSA public-information reuse terms support original reporting of the limited campaign metadata. Exact query rechecked HTTP 200 with two historical records. Verify campaign date and applicability with NHTSA; do not imply that a specific vehicle has a recall, was repaired or needs a particular action. Exclude manufacturer summaries, remedies, other wording, VINs and linked materials. Parse in memory only; daily or slower with backoff.",
+      "supporting_urls": [
+        "https://www.nhtsa.gov/nhtsa-datasets-and-apis"
+      ],
+      "minimum_refresh_seconds": 86400,
+      "raw_content_retention_limit_seconds": 0,
+      "attribution_text": "Source: National Highway Traffic Safety Administration (NHTSA). Include the official campaign link."
+    },
+    {
+      "slug": "usaspending-gov",
+      "endpoint_url": "https://api.usaspending.gov/api/v2/references/toptier_agencies/",
+      "status": "AVAILABLE",
+      "policy_url": "https://www.usaspending.gov/data/data-sources-download.pdf",
+      "scope": "Treasury documents computer access and use of federal spending data by journalists and businesses. Exact documented GET rechecked HTTP 200 with 111 results. Use federal aggregate fields only. Label fiscal period, measure and USD; do not call budget authority, obligations and outlays interchangeable. Verify reported numbers against the authoritative agency record, check publication date for current claims and exclude linked justifications or contractor records. No persistent raw response; daily or slower with backoff.",
+      "supporting_urls": [
+        "https://api.usaspending.gov/docs/endpoints",
+        "https://api.usaspending.gov/docs/intro-tutorial",
+        "https://www.usaspending.gov/federal-spending-guide"
+      ],
+      "minimum_refresh_seconds": 86400,
+      "raw_content_retention_limit_seconds": 0,
+      "attribution_text": "Source: USAspending.gov, U.S. Department of the Treasury. Include the official dataset link."
+    },
+    {
+      "slug": "transport-canada",
+      "endpoint_url": "https://wwwapps.tc.gc.ca/saf-sec-sur/7/vrdb-bdrv/search-recherche/rss.aspx?lang=eng",
+      "status": "EDITORIAL_ONLY",
+      "policy_url": "https://tc.canada.ca/en/corporate-services/important-notices",
+      "scope": "Transport Canada web-feed terms require prior written permission for any commercial use. No automated gathering or corroboration from this exact feed, including a no-quotation workflow; a separate written permission or independently permitted route is needed.",
+      "supporting_urls": [
+        "https://recalls-rappels.canada.ca/en/rss-feeds"
+      ]
+    },
+    {
+      "slug": "bank-of-canada",
+      "endpoint_url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=3",
+      "status": "AVAILABLE",
+      "policy_url": "https://www.bankofcanada.ca/terms/",
+      "scope": "Bank content reuse and automated integration are documented. Before any sale disclose to prospective purchasers that the underlying rates were obtained from the Bank of Canada and are available free on its website; do not bury this disclosure in source code. Credit the Bank; disclose changes, avoid endorsement, and report only its own indicative figures, not third-party quotes. Validate date/value against the official daily table. Once daily aligned to the official release, normalized numeric fields only, no raw cache. Not a live quote or recommendation.",
+      "supporting_urls": [
+        "https://www.bankofcanada.ca/valet/docs",
+        "https://www.bankofcanada.ca/valet-api-how-to/",
+        "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/"
+      ],
+      "minimum_refresh_seconds": 86400,
+      "raw_content_retention_limit_seconds": 0,
+      "attribution_text": "Source: Bank of Canada. Include official daily rates link; disclose free availability before purchase and identify modifications."
+    },
+    {
+      "slug": "pennsylvania-department-of-labor-industry",
+      "endpoint_url": "https://data.pa.gov/resource/bm6e-y9xf.json?%24limit=3",
+      "status": "AVAILABLE",
+      "policy_url": "https://data.pa.gov/data-policy",
+      "scope": "Commonwealth open-data policy, dataset Public Domain U.S. label, and explicit programmatic access documentation. Exact route verified HTTP 200 by auditor, three rows. The limit-three response is archival, not representative, complete, or a current rate. Cross-check quarter, location and industry against agency dataset and do not infer suppressed fields. Metadata and aggregate count only. No raw storage. At most weekly or slower with backoff.",
+      "supporting_urls": [
+        "https://data.pa.gov/Workforce-Development/Quarterly-Census-of-Employment-and-Wages-QCEW-2019/bm6e-y9xf",
+        "https://data.pa.gov/stories/s/Commonwealth-of-Pennsylvania-Open-Data-Portal-info/myf2-zg4e/"
+      ],
+      "minimum_refresh_seconds": 604800,
+      "raw_content_retention_limit_seconds": 0,
+      "attribution_text": "Source: Pennsylvania Department of Labor & Industry, via Open Data PA. Include official QCEW dataset link."
+    },
+    {
+      "slug": "u-s-census-bureau",
+      "endpoint_url": "https://www.census.gov/economic-indicators/indicator.xml",
+      "status": "AVAILABLE",
+      "policy_url": "https://www.census.gov/topics/research/research-transparency-public-access/open-data.html",
+      "scope": "Census open data policy supports commercial activity and the exact indicators feed is advertised for automated RSS readers. Auditor tested exact XML HTTP 200, 18 items, newest 2026-12-03T15:00:00Z. Verify release date, indicator and publication link against official material; do not automatically follow linked pages, use quoted narrative, or infer statistics not present in structured fields. See Census citation guidance, parse in memory only and check at most daily.",
+      "supporting_urls": [
+        "https://www.census.gov/about/contact-us/feeds.html",
+        "https://www.census.gov/about/policies/citation.html"
+      ],
+      "minimum_refresh_seconds": 86400,
+      "raw_content_retention_limit_seconds": 0,
+      "attribution_text": "Source: U.S. Census Bureau. Include official indicator release link and date."
+    },
+    {
+      "slug": "art-institute-of-chicago",
+      "endpoint_url": "https://api.artic.edu/api/v1/artworks?limit=2",
+      "status": "AVAILABLE",
+      "policy_url": "https://www.artic.edu/terms",
+      "scope": "Publisher documents the exact programmatic collection API family and licenses machine readable fields identified by the API as CC0. Reviewer confirmed HTTP 200 structured results. Use only technical record facts, omit descriptions, title prose, image fields, third-party material and the image bytes. Verify item record and date qualifier; never equate item metadata permissions with image rights. No raw storage; monthly with backoff.",
+      "supporting_urls": [
+        "https://api.artic.edu/docs/"
+      ],
+      "minimum_refresh_seconds": 2592000,
+      "raw_content_retention_limit_seconds": 0,
+      "attribution_text": "Source: Art Institute of Chicago. Link to the museum item record."
+    },
+    {
+      "slug": "federal-deposit-insurance-corporation",
+      "endpoint_url": "https://api.fdic.gov/banks/failures?fields=NAME,CITY,ST,CERT,FAILDATE&sort_by=FAILDATE&sort_order=DESC&limit=3&format=json",
+      "status": "AVAILABLE",
+      "policy_url": "https://catalog.data.gov/dataset/bank-failures-and-assistance-data",
+      "scope": "Public-domain official failure/assistance event dataset with documented computer access; exact structured limit-three query verified by reviewer. Only use returned factual fields. Verify event type and date against the FDIC record before characterizing an institution; not a status check of current solvency or a trend sample. No raw storage, daily or slower.",
+      "supporting_urls": [
+        "https://api.fdic.gov/banks/docs/",
+        "https://banks.data.fdic.gov/bankfind-suite/failures"
+      ],
+      "minimum_refresh_seconds": 86400,
+      "raw_content_retention_limit_seconds": 0,
+      "attribution_text": "Source: Federal Deposit Insurance Corporation, BankFind Suite. Include the official event record."
+    }
+  ]
+}

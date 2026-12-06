@@ -4,15 +4,15 @@ Counts are from the SQLite snapshot. Verified means usable data was checked, not
 
 | Metric | Count |
 |---|---:|
-| Unique sources cataloged | 234 |
-| Endpoint-verified sources | 200 |
+| Unique sources cataloged | 245 |
+| Endpoint-verified sources | 211 |
 | Commercially approved | 2 |
 | Conditionally approved | 52 |
-| Licensing review required | 150 |
+| Licensing review required | 161 |
 | Prohibited | 30 |
 | Paid only | 0 |
 | Unavailable | 0 |
-| Endpoint verified, excluding known prohibited/paid/unavailable | 174 |
+| Endpoint verified, excluding known prohibited/paid/unavailable | 185 |
 | Production eligible | 0 |
 | Endpoint verified and documented scoped rights | 54 |
 
@@ -23,19 +23,19 @@ Verified candidates exclude known prohibited, paid-only or unavailable workflows
 | Segment | Verified candidates | With scoped commercial rights | Below floor |
 |---|---:|---:|---:|
 | Astronomy & Space | 6 | 2 | 0 |
-| Business News | 31 | 16 | 0 |
+| Business News | 37 | 16 | 0 |
 | Cybersecurity | 6 | 2 | 0 |
 | Daily Detour | 8 | 7 | 0 |
 | Entertainment | 6 | 0 | 0 |
-| Financial Markets | 18 | 10 | 0 |
+| Financial Markets | 19 | 10 | 0 |
 | Health & Medicine | 12 | 4 | 0 |
 | History | 15 | 11 | 0 |
 | Interesting Facts | 13 | 9 | 0 |
 | International News | 17 | 6 | 0 |
 | Local News | 24 | 0 | — |
 | National News | 18 | 8 | 0 |
-| Personal Finance | 6 | 4 | 0 |
-| Politics | 34 | 6 | 0 |
+| Personal Finance | 9 | 4 | 0 |
+| Politics | 35 | 6 | 0 |
 | Positive News | 9 | 2 | 0 |
 | Regional News | 38 | 2 | — |
 | Religion & Faith | 22 | 9 | 0 |
@@ -62,10 +62,11 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | JP / (no subdivision) | 1 |
 | MC / (no subdivision) | 1 |
 | SA / (no subdivision) | 1 |
-| US / (no subdivision) | 80 |
+| US / (no subdivision) | 88 |
 | US / US-AZ | 1 |
+| US / US-CA | 1 |
 | US / US-CO | 1 |
-| US / US-CT | 7 |
+| US / US-CT | 8 |
 | US / US-MA | 10 |
 | US / US-MD | 1 |
 | US / US-MN | 1 |
@@ -74,6 +75,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | US / US-OR | 1 |
 | US / US-PA | 1 |
 | US / US-RI | 53 |
+| US / US-TX | 1 |
 | US / US-WA | 1 |
 | ZZ / (no subdivision) | 9 |
 
@@ -81,14 +83,18 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 
 | Provider | Endpoint | Status |
 |---|---|---|
+| Alternative Fuels Data Center | <https://afdc.energy.gov/files/docs/historical-station-counts.xlsx> | VERIFIED |
 | Archives of American Art | <https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/aaa/00.txt> | VERIFIED |
 | Art Institute of Chicago | <https://api.artic.edu/api/v1/artworks?limit=2> | VERIFIED |
 | BaniDB | <https://api.banidb.com/v2/hukamnamas/today> | VERIFIED |
 | Bank of Canada | <https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=3> | VERIFIED |
+| California Employment Development Department | <https://publish.data.ca.gov/dataset/59218446-5760-4683-b52e-f6210021840a/resource/6d4a9892-a8e2-4df9-b364-59056e0f38cd/download/ca-msa-sa-labor-force-2610.csv> | VERIFIED |
 | Cleveland Museum of Art | <https://openaccess-api.clevelandart.org/api/artworks/?cc0&limit=2> | VERIFIED |
 | ClinicalTrials.gov | <https://clinicaltrials.gov/api/v2/studies?pageSize=3&fields=NCTId%2CBriefTitle%2CStudyType%2CStudyFirstPostDate> | VERIFIED |
 | Colorado Information Marketplace | <https://data.colorado.gov/resource/2cpa-vbur.json?%24limit=3> | VERIFIED |
 | Commodity Futures Trading Commission | <https://publicreporting.cftc.gov/resource/gpe5-46if.json?%24order=report_date_as_yyyy_mm_dd%20DESC&%24limit=3> | VERIFIED |
+| Connecticut Office of Policy and Management | <https://data.ct.gov/resource/rn4x-2mrw.json> | VERIFIED |
+| Consumer Financial Protection Bureau | <https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=0> | VERIFIED |
 | Cooper Hewitt, Smithsonian Design Museum | <https://raw.githubusercontent.com/cooperhewitt/collection/master/objects/187/042/35/18704235.json> | VERIFIED |
 | Crossref | <https://api.crossref.org/works?rows=3&sort=published&order=desc&select=DOI,title,published,type> | VERIFIED |
 | eBible.org | <https://ebible.org/Scriptures/engwebp_usfm.zip> | VERIFIED |
@@ -96,26 +102,22 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | Environment and Climate Change Canada | <https://api.weather.gc.ca/collections/aqhi-forecasts-realtime/items?limit=2&f=json> | VERIFIED |
 | Federal Deposit Insurance Corporation | <https://api.fdic.gov/banks/failures?fields=NAME,CITY,ST,CERT,FAILDATE&sort_by=FAILDATE&sort_order=DESC&limit=3&format=json> | VERIFIED |
 | Federal Emergency Management Agency | <https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$orderby=declarationDate%20desc&$top=5> | VERIFIED |
+| Federal Housing Finance Agency | <https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_state.txt> | VERIFIED |
 | Federal Register | <https://www.federalregister.gov/api/v1/documents.json?per_page=5> | VERIFIED |
 | Geetanjali | <https://geetanjaliapp.com/api/v1/verses/daily> | VERIFIED |
 | GitHub Advisory Database | <https://api.github.com/advisories?per_page=3> | VERIFIED |
+| Internal Revenue Service | <https://www.irs.gov/pub/irs-soi/23zpallnoagi.csv> | VERIFIED |
 | islamic.app | <https://api.islamic.app/v1/verses/today> | VERIFIED |
 | J. Paul Getty Museum | <https://data.getty.edu/museum/collection/object/c88b3df0-de91-4f5b-a9ef-7b2b9a6d8abb> | VERIFIED |
 | Jolpica F1 | <https://api.jolpi.ca/ergast/f1/current/last/results/> | VERIFIED |
 | Library of Congress | <https://www.loc.gov/collections/chronicling-america/?fo=json> | VERIFIED |
 | Maryland State Highway Administration | <https://opendata.maryland.gov/resource/ts37-7nfd.json?%24limit=3> | VERIFIED |
 | Massachusetts Education-to-Career Research and Data Hub | <https://educationtocareer.data.mass.gov/resource/a9ye-ac8e.json?%24limit=3> | VERIFIED |
-| Midvash Bible API | <https://api.midvash.com/v1/votd?language=en&version=web> | VERIFIED |
-| Museum of Modern Art | <https://media.githubusercontent.com/media/MuseumofModernArt/collection/main/Artworks.csv> | VERIFIED |
-| National Gallery of Art | <https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/data/objects.csv> | VERIFIED |
-| National Highway Traffic Safety Administration | <https://api.nhtsa.gov/recalls/recallsByVehicle?make=acura&model=rdx&modelYear=2012> | VERIFIED |
-| National Science Foundation | <https://api.nsf.gov/services/v1/awards.json?keyword=manufacturing&printFields=id,title,date&offset=1> | VERIFIED |
-| National Vulnerability Database | <https://services.nvd.nist.gov/rest/json/cves/2.0?resultsPerPage=2> | VERIFIED |
 
 ## Milestone 1 verification
 
 The initial verified discovery target is 100 distinct usable endpoint sources, excluding known prohibited, paid-only or unavailable workflows. This bar is separate from commercial-use clearance and production readiness.
-- Endpoint verification: **174/100** excluding known disqualifiers.
+- Endpoint verification: **185/100** excluding known disqualifiers.
 - Technically verified and supported by scoped commercial-use evidence: **54**.
 - [Editorial citation vs. automated use](integration/editorial-use.md) · [Source-level status matrix](exports/source-workflow-status.csv).
 

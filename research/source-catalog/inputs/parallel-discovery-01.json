@@ -1,0 +1,839 @@
+{
+  "research_area": "Parallel discovery: U.S. public economic and government data",
+  "as_of": "2026-12-06T04:41:53Z",
+  "priority": 2,
+  "next_action": "Review exact policies and freshness for these verified sources, then integrate independently verified rural civic feeds.",
+  "records": [
+    {
+      "source": {
+        "name": "Federal Housing Finance Agency",
+        "publisher": "Federal Housing Finance Agency",
+        "homepage_url": "https://www.fhfa.gov/",
+        "description": "Quarterly state purchase-only house price index",
+        "coverage_level": "NATIONAL",
+        "source_class": "GOVERNMENT",
+        "language_code": "en",
+        "country_code": "US",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_state.txt",
+          "endpoint_type": "DATASET",
+          "endpoint_name": "Quarterly state purchase-only house price index",
+          "documentation_url": "https://www.fhfa.gov/faqs/hpi",
+          "verification_status": "VERIFIED",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_checked_at": "2026-12-06T04:41:53Z",
+          "extraction_notes": "Official HPI FAQ describes reuse and citation; reviewer parsed annual/quarter state index fields as applicable. Confirm exact dataset timestamps and site policy interaction with machine/AI processing before clearance. Do not assume index is a sale price or real-time rate. No raw retention.",
+          "last_success_at": "2026-12-06T04:41:53Z",
+          "last_http_status": 200
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "business-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.fhfa.gov/faqs/hpi",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_state.txt",
+          "evidence_url": "https://www.fhfa.gov/about/fhfa-policies/website-privacy-policy",
+          "document_title": "Publisher policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T04:41:53Z",
+          "review_notes": "Official HPI FAQ describes reuse and citation; reviewer parsed annual/quarter state index fields as applicable. Confirm exact dataset timestamps and site policy interaction with machine/AI processing before clearance. Do not assume index is a sale price or real-time rate. No raw retention."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_state.txt",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_state.txt",
+          "notes": "Checked by discovery reviewer; no raw payload retained."
+        },
+        {
+          "endpoint_url": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_state.txt",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": null,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_state.txt",
+          "notes": "Parsed by discovery reviewer; release age addressed in endpoint notes."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "United States International Trade Commission",
+        "publisher": "United States International Trade Commission",
+        "homepage_url": "https://www.usitc.gov/",
+        "description": "Official Harmonized Tariff Schedule lookup sample",
+        "coverage_level": "NATIONAL",
+        "source_class": "GOVERNMENT",
+        "language_code": "en",
+        "country_code": "US",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://hts.usitc.gov/reststop/search?keyword=copper",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Official Harmonized Tariff Schedule lookup sample",
+          "documentation_url": "https://www.usitc.gov/documents/hts/hts_external_user_guide.pdf",
+          "verification_status": "VERIFIED",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_checked_at": "2026-12-06T04:41:53Z",
+          "extraction_notes": "Exact sample parsed by reviewer. It is not an authoritative duty quote for a shipment. Intent of search backend, coverage of numeric fields, current tariff edition and AI processing remain under review. No raw retention.",
+          "last_success_at": "2026-12-06T04:41:53Z",
+          "last_http_status": 200
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "business-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.usitc.gov/documents/hts/hts_external_user_guide.pdf",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://hts.usitc.gov/reststop/search?keyword=copper",
+          "evidence_url": "https://www.usitc.gov/disclaimers.htm",
+          "document_title": "Publisher policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T04:41:53Z",
+          "review_notes": "Exact sample parsed by reviewer. It is not an authoritative duty quote for a shipment. Intent of search backend, coverage of numeric fields, current tariff edition and AI processing remain under review. No raw retention."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://hts.usitc.gov/reststop/search?keyword=copper",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://hts.usitc.gov/reststop/search?keyword=copper",
+          "notes": "Checked by discovery reviewer; no raw payload retained."
+        },
+        {
+          "endpoint_url": "https://hts.usitc.gov/reststop/search?keyword=copper",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": null,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://hts.usitc.gov/reststop/search?keyword=copper",
+          "notes": "Parsed by discovery reviewer; release age addressed in endpoint notes."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Internal Revenue Service",
+        "publisher": "Internal Revenue Service",
+        "homepage_url": "https://www.irs.gov/",
+        "description": "2023 ZIP code aggregate income tax statistics",
+        "coverage_level": "NATIONAL",
+        "source_class": "GOVERNMENT",
+        "language_code": "en",
+        "country_code": "US",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.irs.gov/pub/irs-soi/23zpallnoagi.csv",
+          "endpoint_type": "DATASET",
+          "endpoint_name": "2023 ZIP code aggregate income tax statistics",
+          "documentation_url": "https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-statistics-2023-zip-code-data-soi",
+          "verification_status": "VERIFIED",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_checked_at": "2026-12-06T04:41:53Z",
+          "extraction_notes": "Exact CSV parsed by reviewer; it is a dated archive, not live tax news/current guidance. Only public ZIP aggregates are candidates; verify release and exact API/download, AI, retention and attribution policy before clearance.",
+          "last_success_at": "2026-12-06T04:41:53Z",
+          "last_http_status": 200
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "personal-finance",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-statistics-2023-zip-code-data-soi",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.irs.gov/pub/irs-soi/23zpallnoagi.csv",
+          "evidence_url": "https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-statistics-2023-zip-code-data-soi",
+          "document_title": "Publisher policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T04:41:53Z",
+          "review_notes": "Exact CSV parsed by reviewer; it is a dated archive, not live tax news/current guidance. Only public ZIP aggregates are candidates; verify release and exact API/download, AI, retention and attribution policy before clearance."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.irs.gov/pub/irs-soi/23zpallnoagi.csv",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://www.irs.gov/pub/irs-soi/23zpallnoagi.csv",
+          "notes": "Checked by discovery reviewer; no raw payload retained."
+        },
+        {
+          "endpoint_url": "https://www.irs.gov/pub/irs-soi/23zpallnoagi.csv",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": null,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://www.irs.gov/pub/irs-soi/23zpallnoagi.csv",
+          "notes": "Parsed by discovery reviewer; release age addressed in endpoint notes."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "California Employment Development Department",
+        "publisher": "California Employment Development Department",
+        "homepage_url": "https://edd.ca.gov/",
+        "description": "California local area unemployment statistics, October 2026",
+        "coverage_level": "REGIONAL",
+        "source_class": "GOVERNMENT",
+        "language_code": "en",
+        "country_code": "US",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://publish.data.ca.gov/dataset/59218446-5760-4683-b52e-f6210021840a/resource/6d4a9892-a8e2-4df9-b364-59056e0f38cd/download/ca-msa-sa-labor-force-2610.csv",
+          "endpoint_type": "DATASET",
+          "endpoint_name": "California local area unemployment statistics, October 2026",
+          "documentation_url": "https://publish.data.ca.gov/dataset/local-area-unemployment-statistics-laus",
+          "verification_status": "VERIFIED",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_checked_at": "2026-12-06T04:41:53Z",
+          "extraction_notes": "Reviewer verified published October 2026 CSV with state/MSA counts and rates. Dataset bears CC Attribution; do not cache signed storage redirects, confirm recurring update route and automation scope before approval. Not real-time.",
+          "last_success_at": "2026-12-06T04:41:53Z",
+          "last_http_status": 200
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "business-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://publish.data.ca.gov/dataset/local-area-unemployment-statistics-laus",
+          "confidence_level": "HIGH",
+          "region_code": "US-CA",
+          "region_name": "California"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://publish.data.ca.gov/dataset/59218446-5760-4683-b52e-f6210021840a/resource/6d4a9892-a8e2-4df9-b364-59056e0f38cd/download/ca-msa-sa-labor-force-2610.csv",
+          "evidence_url": "https://data.ca.gov/docs/open-data-policy",
+          "document_title": "Publisher policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T04:41:53Z",
+          "review_notes": "Reviewer verified published October 2026 CSV with state/MSA counts and rates. Dataset bears CC Attribution; do not cache signed storage redirects, confirm recurring update route and automation scope before approval. Not real-time."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://publish.data.ca.gov/dataset/59218446-5760-4683-b52e-f6210021840a/resource/6d4a9892-a8e2-4df9-b364-59056e0f38cd/download/ca-msa-sa-labor-force-2610.csv",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://publish.data.ca.gov/dataset/59218446-5760-4683-b52e-f6210021840a/resource/6d4a9892-a8e2-4df9-b364-59056e0f38cd/download/ca-msa-sa-labor-force-2610.csv",
+          "notes": "Checked by discovery reviewer; no raw payload retained."
+        },
+        {
+          "endpoint_url": "https://publish.data.ca.gov/dataset/59218446-5760-4683-b52e-f6210021840a/resource/6d4a9892-a8e2-4df9-b364-59056e0f38cd/download/ca-msa-sa-labor-force-2610.csv",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": null,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://publish.data.ca.gov/dataset/59218446-5760-4683-b52e-f6210021840a/resource/6d4a9892-a8e2-4df9-b364-59056e0f38cd/download/ca-msa-sa-labor-force-2610.csv",
+          "notes": "Parsed by discovery reviewer; release age addressed in endpoint notes."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Texas Workforce Commission",
+        "publisher": "Texas Workforce Commission",
+        "homepage_url": "https://www.twc.texas.gov/",
+        "description": "Texas unemployment insurance claims by county",
+        "coverage_level": "REGIONAL",
+        "source_class": "GOVERNMENT",
+        "language_code": "en",
+        "country_code": "US",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://lmi.twc.texas.gov/uidashboard/downloads/UI_By_COUNTY.csv",
+          "endpoint_type": "DATASET",
+          "endpoint_name": "Texas unemployment insurance claims by county",
+          "documentation_url": "https://lmi.twc.texas.gov/uidashboard/maintenance.asp",
+          "verification_status": "VERIFIED",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_checked_at": "2026-12-06T04:41:53Z",
+          "extraction_notes": "Verified current maintenance-page link as CSV. Claim counts are not unemployment rates. Temporary official link; automated collection, exact reference period, caching and AI need separate review.",
+          "last_success_at": "2026-12-06T04:41:53Z",
+          "last_http_status": 200
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "business-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://lmi.twc.texas.gov/uidashboard/maintenance.asp",
+          "confidence_level": "HIGH",
+          "region_code": "US-TX",
+          "region_name": "Texas"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://lmi.twc.texas.gov/uidashboard/downloads/UI_By_COUNTY.csv",
+          "evidence_url": "https://lmi.twc.texas.gov/uidashboard/maintenance.asp",
+          "document_title": "Publisher policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T04:41:53Z",
+          "review_notes": "Verified current maintenance-page link as CSV. Claim counts are not unemployment rates. Temporary official link; automated collection, exact reference period, caching and AI need separate review."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://lmi.twc.texas.gov/uidashboard/downloads/UI_By_COUNTY.csv",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://lmi.twc.texas.gov/uidashboard/downloads/UI_By_COUNTY.csv",
+          "notes": "Checked by discovery reviewer; no raw payload retained."
+        },
+        {
+          "endpoint_url": "https://lmi.twc.texas.gov/uidashboard/downloads/UI_By_COUNTY.csv",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": null,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://lmi.twc.texas.gov/uidashboard/downloads/UI_By_COUNTY.csv",
+          "notes": "Parsed by discovery reviewer; release age addressed in endpoint notes."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "U.S. Department of Housing and Urban Development",
+        "publisher": "U.S. Department of Housing and Urban Development",
+        "homepage_url": "https://www.hud.gov/",
+        "description": "FY 2027 Fair Market Rent estimates",
+        "coverage_level": "NATIONAL",
+        "source_class": "GOVERNMENT",
+        "language_code": "en",
+        "country_code": "US",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.huduser.gov/portal/datasets/fmr/fmr2027/FY27_FMRs.xlsx",
+          "endpoint_type": "DATASET",
+          "endpoint_name": "FY 2027 Fair Market Rent estimates",
+          "documentation_url": "https://www.huduser.gov/portal/datasets/fmr.html",
+          "verification_status": "VERIFIED",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_checked_at": "2026-12-06T04:41:53Z",
+          "extraction_notes": "Verified two workbook sheets. Covers year-specific official rent estimates by area/bedrooms, not property listings; verify local schedule and exceptions. Review HUD User automated/AI terms separately.",
+          "last_success_at": "2026-12-06T04:41:53Z",
+          "last_http_status": 200
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "personal-finance",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.huduser.gov/portal/datasets/fmr.html",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.huduser.gov/portal/datasets/fmr/fmr2027/FY27_FMRs.xlsx",
+          "evidence_url": "https://www.huduser.gov/portal/about/gtr_guide.pdf",
+          "document_title": "Publisher policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T04:41:53Z",
+          "review_notes": "Verified two workbook sheets. Covers year-specific official rent estimates by area/bedrooms, not property listings; verify local schedule and exceptions. Review HUD User automated/AI terms separately."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.huduser.gov/portal/datasets/fmr/fmr2027/FY27_FMRs.xlsx",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://www.huduser.gov/portal/datasets/fmr/fmr2027/FY27_FMRs.xlsx",
+          "notes": "Checked by discovery reviewer; no raw payload retained."
+        },
+        {
+          "endpoint_url": "https://www.huduser.gov/portal/datasets/fmr/fmr2027/FY27_FMRs.xlsx",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": 2,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://www.huduser.gov/portal/datasets/fmr/fmr2027/FY27_FMRs.xlsx",
+          "notes": "Parsed by discovery reviewer; release age addressed in endpoint notes."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "U.S. Small Business Administration",
+        "publisher": "U.S. Small Business Administration",
+        "homepage_url": "https://www.sba.gov/",
+        "description": "Monthly SBA 7(a) and 504 lending aggregate report",
+        "coverage_level": "NATIONAL",
+        "source_class": "GOVERNMENT",
+        "language_code": "en",
+        "country_code": "US",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://sba-llms-prd-public.sbalenderportal.com/SBA-Monthly-MonthlyYearlyActivity7a504.xlsx",
+          "endpoint_type": "DATASET",
+          "endpoint_name": "Monthly SBA 7(a) and 504 lending aggregate report",
+          "documentation_url": "https://data.sba.gov/dataset/7a-504-activity-reports-current-month",
+          "verification_status": "VERIFIED",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_checked_at": "2026-12-06T04:41:53Z",
+          "extraction_notes": "HTTP 200 workbook with three sheets and Last-Modified 2026-12-04 during review. Federal works listing does not resolve rights for this separate storage host; leave AI/retention unresolved.",
+          "last_success_at": "2026-12-06T04:41:53Z",
+          "last_http_status": 200
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "business-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://data.sba.gov/dataset/7a-504-activity-reports-current-month",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://sba-llms-prd-public.sbalenderportal.com/SBA-Monthly-MonthlyYearlyActivity7a504.xlsx",
+          "evidence_url": "https://www.sba.gov/about-sba/open-government/about-the-sba-gov-website/",
+          "document_title": "Publisher policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T04:41:53Z",
+          "review_notes": "HTTP 200 workbook with three sheets and Last-Modified 2026-12-04 during review. Federal works listing does not resolve rights for this separate storage host; leave AI/retention unresolved."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://sba-llms-prd-public.sbalenderportal.com/SBA-Monthly-MonthlyYearlyActivity7a504.xlsx",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://sba-llms-prd-public.sbalenderportal.com/SBA-Monthly-MonthlyYearlyActivity7a504.xlsx",
+          "notes": "Checked by discovery reviewer; no raw payload retained."
+        },
+        {
+          "endpoint_url": "https://sba-llms-prd-public.sbalenderportal.com/SBA-Monthly-MonthlyYearlyActivity7a504.xlsx",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": 3,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://sba-llms-prd-public.sbalenderportal.com/SBA-Monthly-MonthlyYearlyActivity7a504.xlsx",
+          "notes": "Parsed by discovery reviewer; release age addressed in endpoint notes."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "National Credit Union Administration",
+        "publisher": "National Credit Union Administration",
+        "homepage_url": "https://ncua.gov/",
+        "description": "2026 Q2 credit union aggregate data summary",
+        "coverage_level": "NATIONAL",
+        "source_class": "GOVERNMENT",
+        "language_code": "en",
+        "country_code": "US",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://ncua.gov/files/publications/analysis/quarterly-data-summary-2026-Q2.pdf",
+          "endpoint_type": "DATASET",
+          "endpoint_name": "2026 Q2 credit union aggregate data summary",
+          "documentation_url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data-summary-reports",
+          "verification_status": "VERIFIED",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_checked_at": "2026-12-06T04:41:53Z",
+          "extraction_notes": "Verified publisher PDF for Q2 2026, not live. Prefer public machine-readable dataset and verify exact automation and commercial processing permission.",
+          "last_success_at": "2026-12-06T04:41:53Z",
+          "last_http_status": 200
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "financial-markets",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data-summary-reports",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://ncua.gov/files/publications/analysis/quarterly-data-summary-2026-Q2.pdf",
+          "evidence_url": "https://ncua.gov/about/open-government/website-policies",
+          "document_title": "Publisher policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T04:41:53Z",
+          "review_notes": "Verified publisher PDF for Q2 2026, not live. Prefer public machine-readable dataset and verify exact automation and commercial processing permission."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://ncua.gov/files/publications/analysis/quarterly-data-summary-2026-Q2.pdf",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://ncua.gov/files/publications/analysis/quarterly-data-summary-2026-Q2.pdf",
+          "notes": "Checked by discovery reviewer; no raw payload retained."
+        },
+        {
+          "endpoint_url": "https://ncua.gov/files/publications/analysis/quarterly-data-summary-2026-Q2.pdf",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": null,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://ncua.gov/files/publications/analysis/quarterly-data-summary-2026-Q2.pdf",
+          "notes": "Parsed by discovery reviewer; release age addressed in endpoint notes."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Consumer Financial Protection Bureau",
+        "publisher": "Consumer Financial Protection Bureau",
+        "homepage_url": "https://www.consumerfinance.gov/",
+        "description": "Public complaint database aggregate total only",
+        "coverage_level": "NATIONAL",
+        "source_class": "GOVERNMENT",
+        "language_code": "en",
+        "country_code": "US",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=0",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Public complaint database aggregate total only",
+          "documentation_url": "https://cfpb.github.io/consumerfinance.gov/consumer-complaint-database/",
+          "verification_status": "VERIFIED",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_checked_at": "2026-12-06T04:41:53Z",
+          "extraction_notes": "Exact HTTP 200 JSON with no complaint documents by size=0 and an aggregate total. No complaint narratives, allegations or person-level facts; version is a published corpus count, not current incidence. Before clearance confirm count semantics, terms and credits.",
+          "last_success_at": "2026-12-06T04:41:53Z",
+          "last_http_status": 200
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "personal-finance",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://cfpb.github.io/consumerfinance.gov/consumer-complaint-database/",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=0",
+          "evidence_url": "https://www.consumerfinance.gov/privacy/website-privacy-policy/",
+          "document_title": "Publisher policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T04:41:53Z",
+          "review_notes": "Exact HTTP 200 JSON with no complaint documents by size=0 and an aggregate total. No complaint narratives, allegations or person-level facts; version is a published corpus count, not current incidence. Before clearance confirm count semantics, terms and credits."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=0",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=0",
+          "notes": "Checked by discovery reviewer; no raw payload retained."
+        },
+        {
+          "endpoint_url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=0",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": null,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=0",
+          "notes": "Parsed by discovery reviewer; release age addressed in endpoint notes."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Alternative Fuels Data Center",
+        "publisher": "Alternative Fuels Data Center",
+        "homepage_url": "https://afdc.energy.gov/",
+        "description": "Historical alternative fuels stations by state",
+        "coverage_level": "NATIONAL",
+        "source_class": "GOVERNMENT",
+        "language_code": "en",
+        "country_code": "US",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://afdc.energy.gov/files/docs/historical-station-counts.xlsx",
+          "endpoint_type": "DATASET",
+          "endpoint_name": "Historical alternative fuels stations by state",
+          "documentation_url": "https://afdc.energy.gov/stations/states",
+          "verification_status": "VERIFIED",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_checked_at": "2026-12-06T04:41:53Z",
+          "extraction_notes": "Reviewer verified workbook sheets with dates through 2025; distinguish station and port counts. Official public route; third-party inputs and exact automation/AI scope still need review. Exclude any station personal or contact detail.",
+          "last_success_at": "2026-12-06T04:41:53Z",
+          "last_http_status": 200
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "business-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://afdc.energy.gov/stations/states",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://afdc.energy.gov/files/docs/historical-station-counts.xlsx",
+          "evidence_url": "https://www.energy.gov/web-policies",
+          "document_title": "Publisher policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T04:41:53Z",
+          "review_notes": "Reviewer verified workbook sheets with dates through 2025; distinguish station and port counts. Official public route; third-party inputs and exact automation/AI scope still need review. Exclude any station personal or contact detail."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://afdc.energy.gov/files/docs/historical-station-counts.xlsx",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://afdc.energy.gov/files/docs/historical-station-counts.xlsx",
+          "notes": "Checked by discovery reviewer; no raw payload retained."
+        },
+        {
+          "endpoint_url": "https://afdc.energy.gov/files/docs/historical-station-counts.xlsx",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": null,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://afdc.energy.gov/files/docs/historical-station-counts.xlsx",
+          "notes": "Parsed by discovery reviewer; release age addressed in endpoint notes."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Connecticut Office of Policy and Management",
+        "publisher": "Connecticut Office of Policy and Management",
+        "homepage_url": "https://portal.ct.gov/opm",
+        "description": "Historical forms of Connecticut municipal government",
+        "coverage_level": "REGIONAL",
+        "source_class": "GOVERNMENT",
+        "language_code": "en",
+        "country_code": "US",
+        "verification_status": "VERIFIED"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://data.ct.gov/resource/rn4x-2mrw.json",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Historical forms of Connecticut municipal government",
+          "documentation_url": "https://data.ct.gov/Government/Forms-of-Municipal-Government/rn4x-2mrw",
+          "verification_status": "VERIFIED",
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "publication_timezone": "America/New_York",
+          "last_checked_at": "2026-12-06T04:41:53Z",
+          "extraction_notes": "Verified 169 municipal records; publisher Public Domain metadata and documentation at https://data.ct.gov/stories/s/t2k6-59kk. Data as published Oct 2024; no claims of current status without current official corroboration.",
+          "last_success_at": "2026-12-06T04:41:53Z",
+          "last_http_status": 200
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "politics",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://data.ct.gov/Government/Forms-of-Municipal-Government/rn4x-2mrw",
+          "confidence_level": "HIGH",
+          "region_code": "US-CT",
+          "region_name": "Connecticut"
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://data.ct.gov/resource/rn4x-2mrw.json",
+          "evidence_url": "https://data.ct.gov/terms",
+          "document_title": "Publisher policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "reviewed_at": "2026-12-06T04:41:53Z",
+          "review_notes": "Verified 169 municipal records; publisher Public Domain metadata and documentation at https://data.ct.gov/stories/s/t2k6-59kk. Data as published Oct 2024; no claims of current status without current official corroboration."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://data.ct.gov/resource/rn4x-2mrw.json",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://data.ct.gov/resource/rn4x-2mrw.json",
+          "notes": "Checked by discovery reviewer; no raw payload retained."
+        },
+        {
+          "endpoint_url": "https://data.ct.gov/resource/rn4x-2mrw.json",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "sample_item_count": 169,
+          "checked_at": "2026-12-06T04:41:53Z",
+          "evidence_url": "https://data.ct.gov/resource/rn4x-2mrw.json",
+          "notes": "Parsed by discovery reviewer; release age addressed in endpoint notes."
+        }
+      ]
+    }
+  ]
+}
