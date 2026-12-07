@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 const db=new PGlite();
 await db.exec(`create role anon; create role authenticated; create role service_role bypassrls; create schema auth; create table auth.users(id uuid primary key); create function auth.uid() returns uuid language sql as $$select current_setting('request.jwt.claim.sub')::uuid$$; create schema storage; create table storage.buckets(id text,name text, public boolean,file_size_limit bigint); create table storage.objects(bucket_id text,name text); create function storage.foldername(text) returns text[] language sql as $$select (string_to_array($1,'/'))[1:array_length(string_to_array($1,'/'),1)-1]$$;`);
 const dir=new URL('../../supabase/migrations/',import.meta.url).pathname;
-for (const file of ['20261126000000_private_station_backups.sql','202612030001_station_production.sql','202612030002_manual_jobs.sql','202612030003_publish_job.sql','202612060002_manual_editions.sql','202612060003_worker_snapshot_access.sql','20261207162908_station_production_controls.sql']) await db.exec(fs.readFileSync(dir+file,'utf8'));
+for (const file of ['20261126000000_private_station_backups.sql','202612030001_station_production.sql','202612030002_manual_jobs.sql','202612030003_publish_job.sql','202612060002_manual_editions.sql','202612060003_worker_snapshot_access.sql','20261207162908_station_production_controls.sql','20261207163859_station_release_lifecycle.sql']) await db.exec(fs.readFileSync(dir+file,'utf8'));
 const owner=crypto.randomUUID(),station=crypto.randomUUID(),key=crypto.randomUUID();
 await db.exec(`set request.jwt.claim.sub='${owner}'; insert into auth.users values ('${owner}'); insert into briefsona_station_backups(id,revision,profile) values ('${station}',1,'{"id":"${station}"}'); set role authenticated;`);
 let revision=1;
@@ -95,7 +95,50 @@ await db.exec(`set request.jwt.claim.sub='${owner}'`);
 assert.equal((await db.query('select cancel_briefsona_edition($1) as ok',[cancelledJob])).rows[0].ok,true);
 assert.equal((await db.query('select cancel_briefsona_edition($1) as ok',[cancelledJob])).rows[0].ok,false);
 console.log('PASS global and owner capacity, emergency stop, owner-scoped cancellation and cancellation idempotence');
+await db.exec("reset role; update public.briefsona_jobs set state='cancelled' where state in ('queued','running')");
+const scheduledOwner = crypto.randomUUID();
+const scheduledStation = crypto.randomUUID();
+await db.query('insert into auth.users values ($1)',[scheduledOwner]);
+await db.query(`insert into public.briefsona_station_backups values
+    ($1,$2,1,jsonb_build_object('id',$2::uuid::text,'mode','SCHEDULED'))`,[scheduledOwner,scheduledStation]);
+await db.exec(`set request.jwt.claim.sub='${scheduledOwner}'; set role authenticated`);
+await db.query(`select public.save_briefsona_schedule($1,'daily','07:00','America/New_York','2026-01-01',
+    array[0,1,2,3,4,5,6],null,'{"anchor":{"name":"Scheduled Anchor","voice":"nova"}}','anchor')`,
+    [scheduledStation]);
+await assert.rejects(db.query(`select public.save_briefsona_schedule($1,'daily','07:00','America/New_York','2026-01-01',
+    array[0,1,2,3,4,5,6],null,'{"anchor":{"name":"Scheduled Anchor","voice":"nova"}}','anchor')`,
+    [cancelledStation]), /synchronization required/);
+await db.exec('reset role; set role service_role');
+const [scheduled] = (await db.query('select * from public.active_briefsona_schedules()')).rows;
+assert.equal(scheduled.station_id,scheduledStation);
+const release = (await db.query("select now()+interval '30 minutes' as instant")).rows[0].instant;
+const enqueue = async version => (await db.query('select public.enqueue_briefsona_occurrence($1,$2,$3,$4) as id',
+    [scheduledOwner,scheduledStation,version,release])).rows[0].id;
+assert.equal(await enqueue(crypto.randomUUID()),null);
+const scheduledId = await enqueue(scheduled.schedule_version);
+assert.ok(scheduledId);
+assert.equal(await enqueue(scheduled.schedule_version),null);
+const [scheduledAttempt] = await claim();
+assert.equal(scheduledAttempt.id,scheduledId);
+assert.equal(scheduledAttempt.snapshot.schedule_zone,'America/New_York');
+assert.equal((await db.query('select public.retry_briefsona_job($1,$2) as ok',[scheduledId,scheduledAttempt.lease_token])).rows[0].ok,true);
+assert.deepEqual(await claim(),[]);
+await db.exec("update public.briefsona_jobs set available_at=clock_timestamp() where kind='scheduled'");
+const [scheduledRetry] = await claim();
+const staged = () => db.query('select public.complete_briefsona_job($1,$2,true) as state',[scheduledId,scheduledRetry.lease_token]);
+await assert.rejects(staged(),/upload incomplete/);
 await db.exec('reset role');
+for(const file of ['edition.mp3','chapters.json']) await db.query("insert into storage.objects values ('briefsona-editions',$1)",
+    [[scheduledOwner,scheduledStation,scheduledId,scheduledRetry.lease_token,file].join('/')]);
+await db.exec('set role service_role');
+assert.equal((await staged()).rows[0].state,'awaiting_release');
+assert.deepEqual((await db.query('select * from public.due_briefsona_releases()')).rows,[]);
+assert.equal((await db.query('select public.publish_briefsona_job($1,$2) as ok',[scheduledId,scheduledRetry.lease_token])).rows[0].ok,false);
+await db.exec("update public.briefsona_jobs set release_at=clock_timestamp() where kind='scheduled'");
+assert.equal((await db.query('select * from public.due_briefsona_releases()')).rows[0].id,scheduledId);
+assert.equal((await db.query('select public.publish_briefsona_job($1,$2) as ok',[scheduledId,scheduledRetry.lease_token])).rows[0].ok,true);
+console.log('PASS schedule owner authorization, occurrence idempotence, delayed retry, early staging and due publication');
+await db.exec(`reset role; set request.jwt.claim.sub='${owner}';`);
 for (const name of ['202612060001_research_geography','202612070001_catalog_staging',
     '202612070002_catalog_v3','202612070003_catalog_fact_access']) {
     await db.exec(fs.readFileSync(dir+name+'.sql','utf8'));

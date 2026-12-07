@@ -1,11 +1,12 @@
 import json
 import subprocess
 import unittest
+from datetime import datetime, timezone
 from unittest.mock import call
 from unittest.mock import Mock, patch
 from uuid import uuid4
 
-from radio_station_worker import process
+from radio_station_worker import dispatch_station_editions, process
 from radio_storage import supabase_server_headers
 
 
@@ -71,6 +72,20 @@ class ManualStationProduction(unittest.TestCase):
         self.assertEqual(supabase_server_headers("sb_secret_example"), {"apikey": "sb_secret_example"})
         self.assertEqual(supabase_server_headers("legacy.jwt"),
                          {"apikey": "legacy.jwt", "Authorization": "Bearer legacy.jwt"})
+
+    def test_dispatch_sends_occurrence_and_paginates(self):
+        schedule = {"owner_id": self.job["owner_id"], "station_id": self.job["station_id"],
+                    "schedule_version": str(uuid4()), "frequency": "daily", "local_time": "07:00:00",
+                    "zone": "America/New_York", "anchor": "2026-01-01", "weekdays": list(range(7)),
+                    "month_day": None, "effective_at": "2026-12-06T12:00:00Z"}
+        self.service.rpc.side_effect = [[schedule], None, []]
+        dispatch_station_editions(self.service, datetime(2026, 12, 7, 11, 15, tzinfo=timezone.utc))
+        self.assertEqual(self.service.rpc.call_args_list, [call("active_briefsona_schedules"),
+                         call("enqueue_briefsona_occurrence", schedule_owner=schedule["owner_id"],
+                              station=schedule["station_id"], expected_schedule=schedule["schedule_version"],
+                              release_instant="2026-12-07T12:00:00+00:00"),
+                         call("active_briefsona_schedules", after_owner=schedule["owner_id"],
+                              after_station=schedule["station_id"])])
 
     def test_no_evidence_fails_before_provider_or_upload(self):
         self.service.facts.return_value = []

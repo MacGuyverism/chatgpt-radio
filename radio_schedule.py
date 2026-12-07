@@ -3,6 +3,9 @@ import calendar
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
+PRODUCTION_LEAD = timedelta(minutes=45)
+LATE_WINDOW = timedelta(hours=1)
+
 
 def releases_on(day, *, frequency, local_time, zone, anchor, weekdays=(), month_day=None):
     if day < anchor or frequency == "manual":
@@ -34,3 +37,18 @@ def releases_on(day, *, frequency, local_time, zone, anchor, weekdays=(), month_
                 break
             wall += timedelta(minutes=1)
     return sorted(set(releases))
+
+
+def due_releases(now, *, effective_at, frequency, local_time, zone, anchor, weekdays=(), month_day=None):
+    """Find eligible release instants in the dispatch window, including across local midnight."""
+    tz = ZoneInfo(zone)
+    start = (now - LATE_WINDOW).astimezone(tz).date()
+    end = (now + PRODUCTION_LEAD).astimezone(tz).date()
+    releases = set()
+    for offset in range((end - start).days + 1):
+        day = start + timedelta(days=offset)
+        for release in releases_on(day, frequency=frequency, local_time=local_time, zone=zone,
+                                   anchor=anchor, weekdays=weekdays, month_day=month_day):
+            if effective_at <= release and release - PRODUCTION_LEAD <= now < release + LATE_WINDOW:
+                releases.add(release)
+    return sorted(releases)

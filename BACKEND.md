@@ -56,6 +56,17 @@ clients can read the maintenance status and cancel their own jobs with
 lease before provider calls and publication. The worker records provider-reported
 script tokens and requested narration characters per lease attempt.
 
+The station release lifecycle migration adds `save_briefsona_schedule` for an
+owner's backed-up station. It accepts the recurrence, local release time, IANA
+zone, stable anchor date, weekdays (Monday is 0), optional month day, and the
+reporter settings the client uses for production. Schedule records only dispatch
+while the saved station is scheduled. Each invocation of `radio_station_worker.py`
+publishes due staged editions, reconciles the dispatch window, and claims one
+edition if capacity allows. An early edition keeps both files private until its
+release time. Transient provider or network failures can requeue a scheduled
+edition after five minutes, within its one-hour late window. Use a separate
+preview runner before changing the existing Render morning cron.
+
 ### Catalog approval for station production
 
 Apply the catalog migrations through `202612070003_catalog_fact_access.sql` before

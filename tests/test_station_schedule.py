@@ -1,6 +1,6 @@
 import unittest
-from datetime import date, time
-from radio_schedule import releases_on
+from datetime import date, datetime, time, timezone
+from radio_schedule import due_releases, releases_on
 
 
 class StationTime(unittest.TestCase):
@@ -15,3 +15,12 @@ class StationTime(unittest.TestCase):
     def test_month_end(self):
         self.assertEqual(self.times(date(2024,2,29),7,frequency="monthly",month_day=31), ["12:30"])
         self.assertEqual(self.times(date(2025,2,28),7,frequency="monthly",month_day=31), ["12:30"])
+
+    def test_dispatch_window_crosses_midnight_without_backfilling(self):
+        release = datetime(2026, 12, 7, 5, 15, tzinfo=timezone.utc)
+        options = dict(frequency="daily", local_time=time(0, 15), zone="America/New_York",
+                       anchor=date(2026, 1, 1), weekdays=tuple(range(7)), effective_at=release)
+        self.assertEqual(due_releases(release.replace(hour=4, minute=30), **options), [release])
+        self.assertEqual(due_releases(release.replace(hour=4, minute=29), **options), [])
+        self.assertEqual(due_releases(release.replace(hour=6, minute=15), **options), [])
+        self.assertEqual(due_releases(release, **(options | {"effective_at": release.replace(minute=16)})), [])

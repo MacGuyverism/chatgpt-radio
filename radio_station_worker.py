@@ -6,12 +6,15 @@ import os
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from threading import Event, Thread
+from urllib.error import HTTPError, URLError
 from uuid import UUID, uuid4
+from zoneinfo import ZoneInfo
 
 import radio_production
 from radio_production import http, produce
 from radio_audio import validate_chapters
 from radio_storage import supabase_server_headers
+from radio_schedule import due_releases
 
 
 class StationService:
@@ -88,7 +91,11 @@ def process(service):
     thread.start()
     try:
         with TemporaryDirectory() as tmp:
-            audio, _ = produce(dt.date.fromisoformat(job["created_at"][:10]), station=job["snapshot"],
+            day = dt.date.fromisoformat(job["created_at"][:10])
+            if job.get("release_at") and job["snapshot"].get("schedule_zone"):
+                day = dt.datetime.fromisoformat(job["release_at"]).astimezone(
+                    ZoneInfo(job["snapshot"]["schedule_zone"])).date()
+            audio, _ = produce(day, station=job["snapshot"],
                                directory=Path(tmp), order_seed=job["id"],
                                read_cue=lambda cue: service.cue(job["owner_id"], cue),
                                read_facts=lambda eid: service.facts(job["owner_id"], eid), provider=provider)
@@ -98,10 +105,23 @@ def process(service):
             require_lease()
             service.upload(prefix + "/edition.mp3", data, "audio/mpeg")
             service.upload(prefix + "/chapters.json", json.dumps(metadata).encode(), "application/json")
-            if not service.rpc("publish_briefsona_job", **args):
+            if job.get("kind") == "scheduled":
+                result = service.rpc("complete_briefsona_job", **args, stage_early=True)
+                if result == "awaiting_release":
+                    print("Station edition awaiting release:", job["id"], flush=True)
+                    return
+                published = result == "published"
+            else:
+                published = service.rpc("publish_briefsona_job", **args)
+            if not published:
                 raise RuntimeError("Station publication declined")
             print("MP3 published to Supabase:", job["station_id"], job["id"], len(data), flush=True)
-    except Exception:
+    except Exception as failure:
+        retryable = (failure.code in (408, 429, 500, 502, 503, 504) if isinstance(failure, HTTPError)
+                     else isinstance(failure, (TimeoutError, URLError)))
+        if job.get("kind") == "scheduled" and retryable and service.rpc("retry_briefsona_job", **args):
+            print("Station edition queued for retry:", job["id"], flush=True)
+            return
         service.rpc("fail_station_edition", **args)
         raise
     finally:
@@ -109,7 +129,31 @@ def process(service):
         thread.join()
 
 
+def release_due_editions(service):
+    for job in service.rpc("due_briefsona_releases"):
+        if service.rpc("publish_briefsona_job", job=job["id"], token=job["lease_token"]):
+            print("Staged station edition published:", job["id"], flush=True)
+
+
+def dispatch_station_editions(service, now):
+    cursor = {}
+    while schedules := service.rpc("active_briefsona_schedules", **cursor):
+        for schedule in schedules:
+            releases = due_releases(now, effective_at=dt.datetime.fromisoformat(schedule["effective_at"]),
+                                    frequency=schedule["frequency"], local_time=dt.time.fromisoformat(schedule["local_time"]),
+                                    zone=schedule["zone"], anchor=dt.date.fromisoformat(schedule["anchor"]),
+                                    weekdays=schedule["weekdays"], month_day=schedule["month_day"])
+            for instant in releases:
+                service.rpc("enqueue_briefsona_occurrence", schedule_owner=schedule["owner_id"],
+                            station=schedule["station_id"], expected_schedule=schedule["schedule_version"],
+                            release_instant=instant.isoformat())
+        cursor = {"after_owner": schedules[-1]["owner_id"], "after_station": schedules[-1]["station_id"]}
+
+
 if __name__ == "__main__":
     if os.environ.get("RADIO_TEST_ONLY") != "0":
         raise SystemExit("Live station worker requires RADIO_TEST_ONLY=0")
-    process(StationService())
+    service = StationService()
+    release_due_editions(service)
+    dispatch_station_editions(service, dt.datetime.now(dt.timezone.utc))
+    process(service)
