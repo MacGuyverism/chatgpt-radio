@@ -1,0 +1,81 @@
+name: Stage Briefsona preview catalog
+
+on:
+  push:
+    branches:
+      - ops/briefsona-preview-catalog-import
+
+permissions:
+  contents: read
+
+concurrency:
+  group: briefsona-preview-catalog-import
+  cancel-in-progress: false
+
+jobs:
+  stage-preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify pinned catalog
+        run: |
+          git fetch --no-tags origin refs/heads/research/source-catalog
+          git merge-base --is-ancestor 980511d35447c280c11ce6a5cbc11ab26aa5305b FETCH_HEAD
+          python3 radio_catalog_stage.py . 980511d35447c280c11ce6a5cbc11ab26aa5305b
+      - name: Install PostgreSQL driver
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install 'psycopg[binary]==3.3.9'
+      - name: Stage and verify preview catalog
+        env:
+          CATALOG_DATABASE_URL: ${{ secrets.BRIEFSONA_PREVIEW_CATALOG_DATABASE_URL }}
+          PGSSLMODE: require
+          PGCONNECT_TIMEOUT: '10'
+        run: |
+          .venv/bin/python - <<'PY'
+          import os
+          import subprocess
+          import sys
+
+          import psycopg
+          from psycopg.conninfo import conninfo_to_dict
+
+          revision = "980511d35447c280c11ce6a5cbc11ab26aa5305b"
+          dsn = os.environ.get("CATALOG_DATABASE_URL")
+          if not dsn:
+              raise SystemExit("The preview catalog Actions secret is missing")
+          try:
+              params = conninfo_to_dict(dsn)
+          except psycopg.Error:
+              raise SystemExit("The preview connection string is invalid") from None
+          if (not params.get("host", "").endswith(".pooler.supabase.com")
+                  or not params.get("user", "").endswith(".ajzdjudlckbciipuliyr")
+                  or params.get("port", "5432") != "5432"
+                  or params.get("hostaddr")):
+              raise SystemExit("Use the Session pooler for the Briefsona preview branch")
+          dsn = psycopg.conninfo.make_conninfo(dsn, sslmode="require", connect_timeout=10)
+          result = subprocess.run(
+              [sys.executable, "radio_catalog_stage.py", ".", revision, "--stage"],
+              env={**os.environ, "CATALOG_DATABASE_URL": dsn},
+              capture_output=True, text=True,
+          )
+          if result.returncode:
+              error = result.stderr.lower()
+              reason = next((message for message in (
+                  "could not translate host name", "timeout expired", "connection refused",
+                  "password authentication failed", "tenant or user not found", "permission denied",
+              ) if message in error), "see preview database logs")
+              raise SystemExit(f"Catalog loader failed: {reason}")
+          print(result.stdout.strip())
+          with psycopg.connect(dsn) as conn:
+              counts = conn.execute("""
+                  select
+                    (select count(*) from briefsona_research.source_versions where source_commit = %(revision)s),
+                    (select count(*) from briefsona_research.endpoint_versions where source_commit = %(revision)s),
+                    (select count(*) from briefsona_research.coverage_versions where source_commit = %(revision)s)
+                  """, {"revision": revision}).fetchone()
+          if counts != (295, 313, 312):
+              raise SystemExit(f"Unexpected stored catalog counts: {counts}")
+          print("Verified hosted preview catalog: 295 sources, 313 endpoints, 312 coverage records")
+          PY
