@@ -1,0 +1,1699 @@
+{
+  "as_of": "2026-12-07T15:24:34Z",
+  "research_area": "Dec 7 Local News: newsroom and narrow municipal data routes",
+  "priority": 1,
+  "next_action": "Find independent local newsrooms and licensed municipal records in missing states; verify exact route scope and continue original backlog.",
+  "records": [
+    {
+      "source": {
+        "name": "Black Belt News Network",
+        "publisher": "Black Belt News Network",
+        "parent_organization": "Kingfisher Media LLC",
+        "homepage_url": "https://www.blackbeltnewsnetwork.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and its public news listing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.blackbeltnewsnetwork.com/news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.blackbeltnewsnetwork.com/news/",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Publisher limits copying and access means; no explicit commercial automated facts workflow. No automated access, caching, corroboration or AI use unless separately cleared.",
+          "publication_frequency": "IRREGULAR"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-AL",
+          "region_name": "Alabama",
+          "geographic_evidence_url": "https://www.blackbeltnewsnetwork.com/site/about.html",
+          "coverage_type": "COUNTY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "county_name": "Dallas"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-AL",
+          "region_name": "Alabama",
+          "geographic_evidence_url": "https://www.blackbeltnewsnetwork.com/site/about.html",
+          "coverage_type": "COUNTY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "county_name": "Marengo"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-AL",
+          "region_name": "Alabama",
+          "geographic_evidence_url": "https://www.blackbeltnewsnetwork.com/site/about.html",
+          "coverage_type": "COUNTY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "county_name": "Perry"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-AL",
+          "region_name": "Alabama",
+          "geographic_evidence_url": "https://www.blackbeltnewsnetwork.com/site/about.html",
+          "coverage_type": "COUNTY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "county_name": "Lowndes"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-AL",
+          "region_name": "Alabama",
+          "geographic_evidence_url": "https://www.blackbeltnewsnetwork.com/site/about.html",
+          "coverage_type": "COUNTY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "county_name": "Wilcox"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.blackbeltnewsnetwork.com/news/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://www.blackbeltnewsnetwork.com/news/",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://www.blackbeltnewsnetwork.com/news/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://www.blackbeltnewsnetwork.com/news/",
+          "check_type": "PARSING",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://www.blackbeltnewsnetwork.com/news/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.blackbeltnewsnetwork.com/site/about.html",
+          "notes": "Only named areas; no ZIP/radius inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.blackbeltnewsnetwork.com/news/",
+          "evidence_url": "https://www.blackbeltnewsnetwork.com/site/terms.html",
+          "document_title": "Publisher or host policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Publisher limits copying and access means; no explicit commercial automated facts workflow."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "KUAF Ozarks at Large",
+        "publisher": "KUAF Ozarks at Large",
+        "parent_organization": "University of Arkansas",
+        "homepage_url": "https://www.kuaf.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and its public news listing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.kuaf.com/show/ozarks-at-large",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.kuaf.com/show/ozarks-at-large",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Local program includes wider northwest Arkansas; do not treat syndicated contributions as independent. No automated access, caching, corroboration or AI use unless separately cleared.",
+          "publication_frequency": "IRREGULAR"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-AR",
+          "region_name": "Arkansas",
+          "geographic_evidence_url": "https://www.kuaf.com/show/ozarks-at-large",
+          "coverage_type": "MUNICIPALITY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "municipality_name": "Fayetteville"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.kuaf.com/show/ozarks-at-large",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://www.kuaf.com/show/ozarks-at-large",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://www.kuaf.com/show/ozarks-at-large",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://www.kuaf.com/show/ozarks-at-large",
+          "check_type": "PARSING",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://www.kuaf.com/show/ozarks-at-large",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.kuaf.com/show/ozarks-at-large",
+          "notes": "Only named areas; no ZIP/radius inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.kuaf.com/show/ozarks-at-large",
+          "evidence_url": "https://www.kuaf.com/privacy-policy",
+          "document_title": "Publisher or host policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Local program includes wider northwest Arkansas; do not treat syndicated contributions as independent."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "The Current GA",
+        "publisher": "The Current GA",
+        "parent_organization": "The Current GA",
+        "homepage_url": "https://thecurrentga.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and its public news listing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://thecurrentga.org/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://thecurrentga.org/",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Republication terms do not grant commercial facts automation. No automated access, caching, corroboration or AI use unless separately cleared.",
+          "publication_frequency": "IRREGULAR"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-GA",
+          "region_name": "Georgia",
+          "geographic_evidence_url": "https://thecurrentga.org/editorial-standards-and-practices/",
+          "coverage_type": "MUNICIPALITY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "municipality_name": "Savannah"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://thecurrentga.org/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://thecurrentga.org/",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://thecurrentga.org/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://thecurrentga.org/",
+          "check_type": "PARSING",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://thecurrentga.org/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://thecurrentga.org/editorial-standards-and-practices/",
+          "notes": "Only named areas; no ZIP/radius inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://thecurrentga.org/",
+          "evidence_url": "https://thecurrentga.org/republication-rights-such/",
+          "document_title": "Publisher or host policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Republication terms do not grant commercial facts automation."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "The Lens",
+        "publisher": "The Lens",
+        "parent_organization": "The Lens",
+        "homepage_url": "https://thelensnola.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and its public news listing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://thelensnola.org/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://thelensnola.org/",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "First-party article republication conditions are separate; exact route commercial AI access not established. No automated access, caching, corroboration or AI use unless separately cleared.",
+          "publication_frequency": "IRREGULAR"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-LA",
+          "region_name": "Louisiana",
+          "geographic_evidence_url": "https://thelensnola.org/about-us/",
+          "coverage_type": "MUNICIPALITY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "municipality_name": "New Orleans"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://thelensnola.org/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://thelensnola.org/",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://thelensnola.org/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://thelensnola.org/",
+          "check_type": "PARSING",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://thelensnola.org/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://thelensnola.org/about-us/",
+          "notes": "Only named areas; no ZIP/radius inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://thelensnola.org/",
+          "evidence_url": "https://thelensnola.org/about-us/republish-our-stories/",
+          "document_title": "Publisher or host policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "First-party article republication conditions are separate; exact route commercial AI access not established."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Mississippi Free Press",
+        "publisher": "Mississippi Free Press",
+        "parent_organization": "Mississippi Journalism and Education Group",
+        "homepage_url": "https://www.mississippifreepress.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and its public news listing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.mississippifreepress.org/bureaus/capital-region/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.mississippifreepress.org/bureaus/capital-region/",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Registration or terms for the exact route remain unresolved. No automated access, caching, corroboration or AI use unless separately cleared.",
+          "publication_frequency": "IRREGULAR"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MS",
+          "region_name": "Mississippi",
+          "geographic_evidence_url": "https://www.mississippifreepress.org/bureaus/capital-region/",
+          "coverage_type": "MUNICIPALITY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "municipality_name": "Jackson"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.mississippifreepress.org/bureaus/capital-region/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://www.mississippifreepress.org/bureaus/capital-region/",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://www.mississippifreepress.org/bureaus/capital-region/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://www.mississippifreepress.org/bureaus/capital-region/",
+          "check_type": "PARSING",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://www.mississippifreepress.org/bureaus/capital-region/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.mississippifreepress.org/bureaus/capital-region/",
+          "notes": "Only named areas; no ZIP/radius inferred."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Smoky Mountain News",
+        "publisher": "Smoky Mountain News",
+        "parent_organization": "Smoky Mountain News",
+        "homepage_url": "https://smokymountainnews.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and its public news listing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://smokymountainnews.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://smokymountainnews.com/",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Public listing observed; no automated reuse documentation located. No automated access, caching, corroboration or AI use unless separately cleared.",
+          "publication_frequency": "IRREGULAR"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-NC",
+          "region_name": "North Carolina",
+          "geographic_evidence_url": "https://smokymountainnews.com/contact/",
+          "coverage_type": "COUNTY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "county_name": "Haywood"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-NC",
+          "region_name": "North Carolina",
+          "geographic_evidence_url": "https://smokymountainnews.com/contact/",
+          "coverage_type": "COUNTY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "county_name": "Jackson"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-NC",
+          "region_name": "North Carolina",
+          "geographic_evidence_url": "https://smokymountainnews.com/contact/",
+          "coverage_type": "COUNTY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "county_name": "Macon"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-NC",
+          "region_name": "North Carolina",
+          "geographic_evidence_url": "https://smokymountainnews.com/contact/",
+          "coverage_type": "COUNTY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "county_name": "Swain"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://smokymountainnews.com/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://smokymountainnews.com/",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://smokymountainnews.com/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://smokymountainnews.com/",
+          "check_type": "PARSING",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://smokymountainnews.com/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://smokymountainnews.com/contact/",
+          "notes": "Only named areas; no ZIP/radius inferred."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "The Voice of Blythewood and Fairfield County",
+        "publisher": "The Voice of Blythewood and Fairfield County",
+        "parent_organization": "The Voice of Blythewood and Fairfield County",
+        "homepage_url": "https://thevoicenewspaper.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and its public news listing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://thevoicenewspaper.com/category/news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://thevoicenewspaper.com/category/news/",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Public news listing only; no automation clearance. No automated access, caching, corroboration or AI use unless separately cleared.",
+          "publication_frequency": "IRREGULAR"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-SC",
+          "region_name": "South Carolina",
+          "geographic_evidence_url": "https://www.blythewoodonline.com/wp-content/uploads/2026/03/BW-Binder-03-12-26.pdf#page=4",
+          "coverage_type": "MUNICIPALITY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "municipality_name": "Blythewood"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-SC",
+          "region_name": "South Carolina",
+          "geographic_evidence_url": "https://www.blythewoodonline.com/wp-content/uploads/2026/03/BW-Binder-03-12-26.pdf#page=4",
+          "coverage_type": "COUNTY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "county_name": "Fairfield"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://thevoicenewspaper.com/category/news/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://thevoicenewspaper.com/category/news/",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://thevoicenewspaper.com/category/news/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://thevoicenewspaper.com/category/news/",
+          "check_type": "PARSING",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://thevoicenewspaper.com/category/news/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.blythewoodonline.com/wp-content/uploads/2026/03/BW-Binder-03-12-26.pdf#page=4",
+          "notes": "Only named areas; no ZIP/radius inferred."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Lookout Mountain Mirror",
+        "publisher": "Lookout Mountain Mirror",
+        "parent_organization": "Mountain City Publishing Co. Inc.",
+        "homepage_url": "https://www.mountainmirror.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and its public news listing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.mountainmirror.com/lookout-community",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.mountainmirror.com/lookout-community",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Publisher names Lookout Mountain on both sides of the TN-GA border. Same owner as Signal Mountain Mirror; not independent corroboration. No automated access, caching, corroboration or AI use unless separately cleared.",
+          "publication_frequency": "IRREGULAR"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-TN",
+          "region_name": "Tennessee",
+          "geographic_evidence_url": "https://www.mountainmirror.com/about.html",
+          "coverage_type": "MUNICIPALITY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "municipality_name": "Lookout Mountain"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-GA",
+          "region_name": "Georgia",
+          "geographic_evidence_url": "https://www.mountainmirror.com/about.html",
+          "coverage_type": "MUNICIPALITY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "municipality_name": "Lookout Mountain"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.mountainmirror.com/lookout-community",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://www.mountainmirror.com/lookout-community",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://www.mountainmirror.com/lookout-community",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://www.mountainmirror.com/lookout-community",
+          "check_type": "PARSING",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://www.mountainmirror.com/lookout-community",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.mountainmirror.com/about.html",
+          "notes": "Only named areas; no ZIP/radius inferred."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Weelunk",
+        "publisher": "Weelunk",
+        "parent_organization": "Wheeling Heritage",
+        "homepage_url": "https://weelunk.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and its public news listing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://weelunk.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://weelunk.com/",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Community and culture reporting only. Separate partner announcements from independent reporting. No automated access, caching, corroboration or AI use unless separately cleared.",
+          "publication_frequency": "IRREGULAR"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-WV",
+          "region_name": "West Virginia",
+          "geographic_evidence_url": "https://weelunk.com/about-us/",
+          "coverage_type": "MUNICIPALITY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "municipality_name": "Wheeling"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://weelunk.com/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://weelunk.com/",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://weelunk.com/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://weelunk.com/",
+          "check_type": "PARSING",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://weelunk.com/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://weelunk.com/about-us/",
+          "notes": "Only named areas; no ZIP/radius inferred."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Storm Lake Times Pilot",
+        "publisher": "Storm Lake Times Pilot",
+        "parent_organization": "Storm Lake Times Pilot",
+        "homepage_url": "https://www.stormlake.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and its public news listing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.stormlake.com/news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.stormlake.com/news/",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Owner described as employee-owned by the masthead; submission policy is not intake permission. No automated access, caching, corroboration or AI use unless separately cleared.",
+          "publication_frequency": "IRREGULAR"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-IA",
+          "region_name": "Iowa",
+          "geographic_evidence_url": "https://gamma.creativecirclecdn.com/storm/files/20260730-112500-516-073126_SLT.pdf#page=2",
+          "coverage_type": "MUNICIPALITY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "municipality_name": "Storm Lake"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-IA",
+          "region_name": "Iowa",
+          "geographic_evidence_url": "https://gamma.creativecirclecdn.com/storm/files/20260730-112500-516-073126_SLT.pdf#page=2",
+          "coverage_type": "COUNTY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "county_name": "Buena Vista"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.stormlake.com/news/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://www.stormlake.com/news/",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://www.stormlake.com/news/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://www.stormlake.com/news/",
+          "check_type": "PARSING",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://www.stormlake.com/news/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://gamma.creativecirclecdn.com/storm/files/20260730-112500-516-073126_SLT.pdf#page=2",
+          "notes": "Only named areas; no ZIP/radius inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.stormlake.com/news/",
+          "evidence_url": "https://www.stormlake.com/tos/",
+          "document_title": "Publisher or host policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Owner described as employee-owned by the masthead; submission policy is not intake permission."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Iola Register",
+        "publisher": "Iola Register",
+        "parent_organization": "Iola Register",
+        "homepage_url": "https://www.iolaregister.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and its public news listing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.iolaregister.com/category/news/local-news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.iolaregister.com/category/news/local-news",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Publisher prohibits website content scraping; no exact override. No automated access, caching, corroboration or AI use unless separately cleared.",
+          "publication_frequency": "IRREGULAR"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-KS",
+          "region_name": "Kansas",
+          "geographic_evidence_url": "https://www.iolaregister.com/about-us",
+          "coverage_type": "MUNICIPALITY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "municipality_name": "Iola"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-KS",
+          "region_name": "Kansas",
+          "geographic_evidence_url": "https://www.iolaregister.com/about-us",
+          "coverage_type": "COUNTY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "county_name": "Allen"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.iolaregister.com/category/news/local-news",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://www.iolaregister.com/category/news/local-news",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://www.iolaregister.com/category/news/local-news",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://www.iolaregister.com/category/news/local-news",
+          "check_type": "PARSING",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://www.iolaregister.com/category/news/local-news",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.iolaregister.com/about-us",
+          "notes": "Only named areas; no ZIP/radius inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.iolaregister.com/category/news/local-news",
+          "evidence_url": "https://www.iolaregister.com/terms-of-use",
+          "document_title": "Publisher or host policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Publisher prohibits website content scraping; no exact override."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "New Rockford Transcript",
+        "publisher": "New Rockford Transcript",
+        "parent_organization": "AWE LLC dba Transcript Publishing",
+        "homepage_url": "https://www.newrockfordtranscript.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and its public news listing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.newrockfordtranscript.com/section/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.newrockfordtranscript.com/section/news",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Site forbids commercial operation and scraping/RSS services absent authorization; commonly owned Foster County title is not independent. No automated access, caching, corroboration or AI use unless separately cleared.",
+          "publication_frequency": "IRREGULAR"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-ND",
+          "region_name": "North Dakota",
+          "geographic_evidence_url": "https://www.newrockfordtranscript.com/about",
+          "coverage_type": "MUNICIPALITY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "municipality_name": "New Rockford"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-ND",
+          "region_name": "North Dakota",
+          "geographic_evidence_url": "https://www.newrockfordtranscript.com/about",
+          "coverage_type": "COUNTY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "county_name": "Eddy"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.newrockfordtranscript.com/section/news",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://www.newrockfordtranscript.com/section/news",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://www.newrockfordtranscript.com/section/news",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://www.newrockfordtranscript.com/section/news",
+          "check_type": "PARSING",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://www.newrockfordtranscript.com/section/news",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.newrockfordtranscript.com/about",
+          "notes": "Only named areas; no ZIP/radius inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.newrockfordtranscript.com/section/news",
+          "evidence_url": "https://www.newrockfordtranscript.com/terms",
+          "document_title": "Publisher or host policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Site forbids commercial operation and scraping/RSS services absent authorization; commonly owned Foster County title is not independent."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Sandhills Express",
+        "publisher": "Sandhills Express",
+        "parent_organization": "Custer County Broadcasting",
+        "homepage_url": "https://sandhillsexpress.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and its public news listing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://sandhillsexpress.com/news/?news=local-news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://sandhillsexpress.com/news/?news=local-news",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Terms require express permission for commercial exploitation. No exact retrieval or AI permission found. No automated access, caching, corroboration or AI use unless separately cleared.",
+          "publication_frequency": "IRREGULAR"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-NE",
+          "region_name": "Nebraska",
+          "geographic_evidence_url": "https://sandhillsexpress.com/about-us/",
+          "coverage_type": "MUNICIPALITY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "municipality_name": "Broken Bow"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-NE",
+          "region_name": "Nebraska",
+          "geographic_evidence_url": "https://sandhillsexpress.com/about-us/",
+          "coverage_type": "COUNTY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "county_name": "Custer"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://sandhillsexpress.com/news/?news=local-news",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://sandhillsexpress.com/news/?news=local-news",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://sandhillsexpress.com/news/?news=local-news",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://sandhillsexpress.com/news/?news=local-news",
+          "check_type": "PARSING",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://sandhillsexpress.com/news/?news=local-news",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://sandhillsexpress.com/about-us/",
+          "notes": "Only named areas; no ZIP/radius inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://sandhillsexpress.com/news/?news=local-news",
+          "evidence_url": "https://sandhillsexpress.com/copyright-and-eeo-information/",
+          "document_title": "Publisher or host policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Terms require express permission for commercial exploitation. No exact retrieval or AI permission found."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Purcell Register",
+        "publisher": "Purcell Register",
+        "parent_organization": "McClain County Publishing Company Inc.",
+        "homepage_url": "https://purcellregister.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and its public news listing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://purcellregister.com/news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://purcellregister.com/news/",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Documented core city only; do not infer entire print subscription region or automation permission. No automated access, caching, corroboration or AI use unless separately cleared.",
+          "publication_frequency": "IRREGULAR"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-OK",
+          "region_name": "Oklahoma",
+          "geographic_evidence_url": "https://alpha.creativecirclecdn.com/register/files/20250617-150010-6da-06-19-2025.pdf#page=4",
+          "coverage_type": "MUNICIPALITY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "municipality_name": "Purcell"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://purcellregister.com/news/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://purcellregister.com/news/",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://purcellregister.com/news/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://purcellregister.com/news/",
+          "check_type": "PARSING",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://purcellregister.com/news/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://alpha.creativecirclecdn.com/register/files/20250617-150010-6da-06-19-2025.pdf#page=4",
+          "notes": "Only named areas; no ZIP/radius inferred."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Dakota Scout",
+        "publisher": "Dakota Scout",
+        "parent_organization": "The Dakota Scout",
+        "homepage_url": "https://www.thedakotascout.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and its public news listing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.thedakotascout.com/metro",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.thedakotascout.com/metro",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Publisher metro label; hosting terms are a lead not route permission. No automated access, caching, corroboration or AI use unless separately cleared.",
+          "publication_frequency": "IRREGULAR"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-SD",
+          "region_name": "South Dakota",
+          "geographic_evidence_url": "https://www.thedakotascout.com/metro",
+          "coverage_type": "MUNICIPALITY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "municipality_name": "Sioux Falls"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.thedakotascout.com/metro",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://www.thedakotascout.com/metro",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://www.thedakotascout.com/metro",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://www.thedakotascout.com/metro",
+          "check_type": "PARSING",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://www.thedakotascout.com/metro",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.thedakotascout.com/metro",
+          "notes": "Only named areas; no ZIP/radius inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.thedakotascout.com/metro",
+          "evidence_url": "https://substack.com/tos",
+          "document_title": "Publisher or host policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Publisher metro label; hosting terms are a lead not route permission."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Custer County Chronicle",
+        "publisher": "Custer County Chronicle",
+        "parent_organization": "Southern Hills Publishing",
+        "homepage_url": "https://www.myblackhillscountry.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and its public news listing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.myblackhillscountry.com/category/custer-county-chronicle",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.myblackhillscountry.com/category/custer-county-chronicle",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Public index only; complete issues require subscription. Common owner with Hill City Prevailer. No automated access, caching, corroboration or AI use unless separately cleared.",
+          "publication_frequency": "IRREGULAR"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-SD",
+          "region_name": "South Dakota",
+          "geographic_evidence_url": "https://www.sdna.com/directory/custer-county-chronicle",
+          "coverage_type": "COUNTY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "county_name": "Custer"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.myblackhillscountry.com/category/custer-county-chronicle",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://www.myblackhillscountry.com/category/custer-county-chronicle",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://www.myblackhillscountry.com/category/custer-county-chronicle",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://www.myblackhillscountry.com/category/custer-county-chronicle",
+          "check_type": "PARSING",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://www.myblackhillscountry.com/category/custer-county-chronicle",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.sdna.com/directory/custer-county-chronicle",
+          "notes": "Only named areas; no ZIP/radius inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.myblackhillscountry.com/category/custer-county-chronicle",
+          "evidence_url": "https://myblackhillscountry.com/content/subscribe",
+          "document_title": "Publisher or host policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Public index only; complete issues require subscription. Common owner with Hill City Prevailer."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Buckrail",
+        "publisher": "Buckrail",
+        "parent_organization": "Teton Media Works",
+        "homepage_url": "https://buckrail.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and its public news listing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://buckrail.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://buckrail.com/",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Teton Media Works also owns Jackson Hole News and Guide and Jackson Hole Daily; filter out syndication. No documented commercial automated workflow. No automated access, caching, corroboration or AI use unless separately cleared.",
+          "publication_frequency": "IRREGULAR"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-WY",
+          "region_name": "Wyoming",
+          "geographic_evidence_url": "https://buckrail.com/about-us/",
+          "coverage_type": "MUNICIPALITY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "municipality_name": "Jackson"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://buckrail.com/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://buckrail.com/",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://buckrail.com/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://buckrail.com/",
+          "check_type": "PARSING",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://buckrail.com/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://buckrail.com/about-us/",
+          "notes": "Only named areas; no ZIP/radius inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://buckrail.com/",
+          "evidence_url": "https://buckrail.com/terms-of-use/",
+          "document_title": "Publisher or host policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Teton Media Works also owns Jackson Hole News and Guide and Jackson Hole Daily; filter out syndication. No documented commercial automated workflow."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Flathead Beacon",
+        "publisher": "Flathead Beacon",
+        "parent_organization": "Flathead Citizen LLC",
+        "homepage_url": "https://flatheadbeacon.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and its public news listing."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://flatheadbeacon.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://flatheadbeacon.com/",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Documented Flathead Valley editorial geography, exact boundaries not mapped. Terms limit machine-readable downloads and bar commercial website use. No automated access, caching, corroboration or AI use unless separately cleared.",
+          "publication_frequency": "IRREGULAR"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MT",
+          "region_name": "Montana",
+          "geographic_evidence_url": "https://flatheadbeacon.com/about-us/",
+          "coverage_type": "REGION",
+          "confidence_level": "MEDIUM",
+          "notes": "Publisher identifies northwest Montana and the Flathead Valley; do not treat the whole state or any county as covered."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://flatheadbeacon.com/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://flatheadbeacon.com/",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://flatheadbeacon.com/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://flatheadbeacon.com/",
+          "check_type": "PARSING",
+          "notes": "Research reviewer inspected a usable public listing on December 6, 2026. Web observation only; no Briefsona polling authorization or current freshness guarantee."
+        },
+        {
+          "endpoint_url": "https://flatheadbeacon.com/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://flatheadbeacon.com/about-us/",
+          "notes": "Only named areas; no ZIP/radius inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://flatheadbeacon.com/",
+          "evidence_url": "https://flatheadbeacon.com/terms/",
+          "document_title": "Publisher or host policy reviewed",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Documented Flathead Valley editorial geography, exact boundaries not mapped. Terms limit machine-readable downloads and bar commercial website use."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Seattle Department of Transportation",
+        "publisher": "Seattle Department of Transportation",
+        "parent_organization": "City of Seattle",
+        "homepage_url": "https://data.seattle.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Official scoped civic records."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://data.seattle.gov/resource/ium9-iqtc.json?%24select=permit_number%2Cpermit_type%2Cstart_date%2Cend_date%2Cstreet_on%2Cstreet_from%2Cstreet_to%2Csunday%2Cmonday%2Ctuesday%2Cwednesday%2Cthursday%2Cfriday%2Csaturday&%24limit=500",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Permitted non-construction street closures",
+          "documentation_url": "https://data.seattle.gov/Built-Environment/Street-Closures/ium9-iqtc",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Official open data policy §1(C)-(D) and exact Public Domain dataset. Contains permitted non-construction street closures, not construction or live incidents. Use valid date/weekday recurrence in America/Los_Angeles, omit implausible years and ambiguous times, and confirm current permit status with official notice before reporting. Response is bounded; if 500 rows, do not treat it as complete. Anonymous shared quota; maximum daily or slower and back off; no raw cache. Report permitted closures, not a real-time traffic guarantee.",
+          "publication_frequency": "IRREGULAR",
+          "last_http_status": 200,
+          "retention_period_seconds": 0,
+          "refresh_interval_seconds": 86400
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-WA",
+          "region_name": "Washington",
+          "geographic_evidence_url": "https://data.seattle.gov/Built-Environment/Street-Closures/ium9-iqtc",
+          "coverage_type": "MUNICIPALITY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "municipality_name": "Seattle"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://data.seattle.gov/resource/ium9-iqtc.json?%24select=permit_number%2Cpermit_type%2Cstart_date%2Cend_date%2Cstreet_on%2Cstreet_from%2Cstreet_to%2Csunday%2Cmonday%2Ctuesday%2Cwednesday%2Cthursday%2Cfriday%2Csaturday&%24limit=500",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://data.seattle.gov/resource/ium9-iqtc.json?%24select=permit_number%2Cpermit_type%2Cstart_date%2Cend_date%2Cstreet_on%2Cstreet_from%2Cstreet_to%2Csunday%2Cmonday%2Ctuesday%2Cwednesday%2Cthursday%2Cfriday%2Csaturday&%24limit=500",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Exact endpoint tested independently Dec 6 approximately 17:59 UTC, HTTP 200, public-domain metadata verified. No raw payload retained.",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://data.seattle.gov/resource/ium9-iqtc.json?%24select=permit_number%2Cpermit_type%2Cstart_date%2Cend_date%2Cstreet_on%2Cstreet_from%2Cstreet_to%2Csunday%2Cmonday%2Ctuesday%2Cwednesday%2Cthursday%2Cfriday%2Csaturday&%24limit=500",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://data.seattle.gov/resource/ium9-iqtc.json?%24select=permit_number%2Cpermit_type%2Cstart_date%2Cend_date%2Cstreet_on%2Cstreet_from%2Cstreet_to%2Csunday%2Cmonday%2Ctuesday%2Cwednesday%2Cthursday%2Cfriday%2Csaturday&%24limit=500",
+          "check_type": "PARSING",
+          "notes": "Exact endpoint tested independently Dec 6 approximately 17:59 UTC, HTTP 200, public-domain metadata verified. No raw payload retained.",
+          "sample_item_count": 53
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "City of Cambridge Open Data",
+        "publisher": "City of Cambridge Open Data",
+        "parent_organization": "City of Cambridge",
+        "homepage_url": "https://data.cambridgema.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "coverage_level": "LOCAL",
+        "language_code": "en-US",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Official scoped civic records."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://data.cambridgema.gov/resource/ixyv-mje6.json?fiscal_year=2027&%24select=fiscal_year%2Cfund%2Csum%28amount%29+AS+budgeted_revenue_usd&%24group=fiscal_year%2Cfund&%24order=fund&%24limit=100",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "FY2027 budgeted operating revenues by fund",
+          "documentation_url": "https://data.cambridgema.gov/Budget-Finance/Budget-Operating-Revenues/ixyv-mje6",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "City open-data program applies PDDL to this exact dataset; main municipal website has distinct restrictions and is not an automatic source. Only FY2027 budgeted operating revenues grouped by fund, not actual receipts, allocations beyond this dataset, real-time funding or any other years. Confirm against the city adopted budget and identify periods or corrections. Recheck after budget publications, no more often than quarterly; respect anonymous shared quota and backoff. No raw storage or prose.",
+          "publication_frequency": "IRREGULAR",
+          "last_http_status": 200,
+          "retention_period_seconds": 0,
+          "refresh_interval_seconds": 7776000
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MA",
+          "region_name": "Massachusetts",
+          "geographic_evidence_url": "https://data.cambridgema.gov/Budget-Finance/Budget-Operating-Revenues/ixyv-mje6",
+          "coverage_type": "MUNICIPALITY",
+          "confidence_level": "HIGH",
+          "notes": "Documented editorial or government service area; no ZIP/radius inferred.",
+          "municipality_name": "Cambridge"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://data.cambridgema.gov/resource/ixyv-mje6.json?fiscal_year=2027&%24select=fiscal_year%2Cfund%2Csum%28amount%29+AS+budgeted_revenue_usd&%24group=fiscal_year%2Cfund&%24order=fund&%24limit=100",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://data.cambridgema.gov/resource/ixyv-mje6.json?fiscal_year=2027&%24select=fiscal_year%2Cfund%2Csum%28amount%29+AS+budgeted_revenue_usd&%24group=fiscal_year%2Cfund&%24order=fund&%24limit=100",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Exact endpoint independently checked Dec 6 approximately 17:59 UTC, HTTP 200; PDDL in metadata; no raw payload retained.",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://data.cambridgema.gov/resource/ixyv-mje6.json?fiscal_year=2027&%24select=fiscal_year%2Cfund%2Csum%28amount%29+AS+budgeted_revenue_usd&%24group=fiscal_year%2Cfund&%24order=fund&%24limit=100",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://data.cambridgema.gov/resource/ixyv-mje6.json?fiscal_year=2027&%24select=fiscal_year%2Cfund%2Csum%28amount%29+AS+budgeted_revenue_usd&%24group=fiscal_year%2Cfund&%24order=fund&%24limit=100",
+          "check_type": "PARSING",
+          "notes": "Exact endpoint independently checked Dec 6 approximately 17:59 UTC, HTTP 200; PDDL in metadata; no raw payload retained.",
+          "sample_item_count": 6
+        }
+      ]
+    }
+  ]
+}

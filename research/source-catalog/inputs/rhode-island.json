@@ -6271,8 +6271,8 @@
           "retention_period_seconds": 604800,
           "publication_frequency": "IRREGULAR",
           "publication_timezone": "America/New_York",
-          "last_success_at": "2026-12-06T00:59:34Z",
-          "last_checked_at": "2026-12-06T00:59:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "last_checked_at": "2026-12-07T15:24:34Z",
           "last_http_status": 200,
           "full_content_available": null,
           "extraction_notes": "390 distinct usable item links found. Newest date observed: 2026-12-01T00:02:00Z. Freshness uses source filing timestamps, not event time labeled pubDate. Provisional polling recommendation is informed by median observed dated-item spacing (not an announced publishing schedule). Refresh/retention are provisional only; do not use until rights review.",
@@ -6289,6 +6289,12 @@
           "category_id": "regional-news",
           "relevance_score": 86,
           "is_primary_category": false
+        },
+        {
+          "category_id": "local-news",
+          "relevance_score": 88,
+          "is_primary_category": false,
+          "notes": "Municipal meetings only; statewide feed is routed by a documented public body."
         }
       ],
       "coverage": [
@@ -6299,6 +6305,16 @@
           "coverage_type": "REGION",
           "confidence_level": "HIGH",
           "geographic_evidence_url": "https://www.ri.gov/rss/"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-RI",
+          "region_name": "Rhode Island",
+          "geographic_evidence_url": "https://opengov.sos.ri.gov/OpenMeetingsPublic/OpenMeetingDashboard?EntityID=353&MeetingID=1096183&subtopmenuId=201",
+          "coverage_type": "MUNICIPALITY",
+          "confidence_level": "HIGH",
+          "notes": "Municipal public meeting notices for the documented public body only, not statewide local reporting. Verify body and times for each record.",
+          "municipality_name": "Burrillville"
         }
       ],
       "evidence": [
@@ -6372,6 +6388,32 @@
           "result": "INCONCLUSIVE",
           "evidence_url": "https://www.ri.gov/rex/downloads/RSSguidelines.pdf",
           "notes": "Published syndication and attribution guidance does not settle commercial AI-assisted audio distribution or retention."
+        },
+        {
+          "endpoint_url": "https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=1&entityID=0&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=1&PublicBodies=",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=1&entityID=0&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=1&PublicBodies=",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Exact RSS GET December 7 returned HTTP 200, Cache-Control private, 399 items. No raw payload saved.",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=1&entityID=0&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=1&PublicBodies=",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=1&entityID=0&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=1&PublicBodies=",
+          "check_type": "PARSING",
+          "notes": "Matched public body and official notice ID once; meeting time Dec 7 19:00 America/New_York (Dec 8 00:00 UTC).",
+          "sample_item_count": 399
+        },
+        {
+          "endpoint_url": "https://opengov.sos.ri.gov/RSSFeed/Rss?feedType=1&entityID=0&filter1=&filter2=&Keywords=&FromDate=&ToDate=&RefineSearch=1&PublicBodies=",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "evidence_url": "https://opengov.sos.ri.gov/OpenMeetingsPublic/OpenMeetingDashboard?EntityID=353&MeetingID=1096183&subtopmenuId=201",
+          "notes": "Manual state notice and revised town agenda corroborate scheduled meeting. Agenda omitted from automated intake; stale town listing did not supersede revised agenda."
         }
       ],
       "topics": [

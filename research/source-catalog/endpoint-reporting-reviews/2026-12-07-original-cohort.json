@@ -1,0 +1,50 @@
+{
+  "as_of": "2026-12-07T15:24:57Z",
+  "scopes": [
+    {
+      "slug": "british-film-institute",
+      "endpoint_url": "https://www.bfi.org.uk/press-releases-media-enquiries/press-releases",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.bfi.org.uk/terms-use",
+      "route_evidence_url": "https://www.bfi.org.uk/press-releases-media-enquiries",
+      "explanation": "Section 2.2 limits use of the site to personal and noncommercial purposes. The press directory does not establish a commercial automated workflow exception. No automated gathering or corroboration for Briefsona at this route."
+    },
+    {
+      "slug": "ct-examiner",
+      "endpoint_url": "https://ctexaminer.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://ctexaminer.com/terms-conditions/",
+      "route_evidence_url": "https://ctexaminer.com/feed/",
+      "explanation": "Publisher terms define site and service broadly and prohibit automatic monitoring or access by robot or spider. No separate permission for this feed was documented. Do not automatically retrieve it even for fact-only verification."
+    },
+    {
+      "slug": "recording-academy",
+      "endpoint_url": "https://www.grammy.com/news/category/press-room/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.grammy.com/legal/",
+      "route_evidence_url": "https://www.grammy.com/press-room/media-contacts/",
+      "explanation": "Site/service terms limit use to personal noncommercial purposes and bar unauthorized automatic devices. A press contact directory does not establish an automated commercial exception. No automated retrieval, AI, retention or corroboration for this workflow."
+    },
+    {
+      "slug": "christianity-today",
+      "endpoint_url": "https://www.christianitytoday.com/news/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.christianitytoday.com/terms-of-use/",
+      "route_evidence_url": "https://www.christianitytoday.com/news/",
+      "explanation": "Section 7 disallows commercial site use outside designated areas. Section 9.4 linking/excerpt rules do not grant exact automated commercial access. Keep this exact route unavailable unless a separate written permission applies."
+    },
+    {
+      "slug": "rhode-island-current",
+      "endpoint_url": "https://rhodeislandcurrent.com/feed/localFeed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://rhodeislandcurrent.com/republishing-guidelines/",
+      "route_evidence_url": "https://rhodeislandcurrent.com/feed/localFeed/",
+      "explanation": "Noncommercial article republication guidance is not an automation permission or a blanket restriction on separately verified facts. Editorial AI policy is internal; no exact automated commercial AI workflow, retention or corroboration permission found."
+    }
+  ]
+}

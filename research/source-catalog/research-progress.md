@@ -4,15 +4,15 @@ Counts are from the SQLite snapshot. Verified means usable data was checked, not
 
 | Metric | Count |
 |---|---:|
-| Unique sources cataloged | 295 |
-| Endpoint-verified sources | 261 |
+| Unique sources cataloged | 315 |
+| Endpoint-verified sources | 281 |
 | Commercially approved | 2 |
 | Conditionally approved | 52 |
-| Licensing review required | 211 |
+| Licensing review required | 231 |
 | Prohibited | 30 |
 | Paid only | 0 |
 | Unavailable | 0 |
-| Endpoint verified, excluding known prohibited/paid/unavailable | 235 |
+| Endpoint verified, excluding known prohibited/paid/unavailable | 255 |
 | Production eligible | 0 |
 | Endpoint verified and documented scoped rights | 54 |
 
@@ -32,7 +32,7 @@ Verified candidates exclude known prohibited, paid-only or unavailable workflows
 | History | 15 | 11 | 0 |
 | Interesting Facts | 13 | 9 | 0 |
 | International News | 17 | 6 | 0 |
-| Local News | 74 | 0 | — |
+| Local News | 95 | 0 | — |
 | National News | 18 | 8 | 0 |
 | Personal Finance | 9 | 4 | 0 |
 | Politics | 35 | 6 | 0 |
@@ -64,8 +64,8 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | SA / (no subdivision) | 1 |
 | US / (no subdivision) | 88 |
 | US / US-AK | 2 |
-| US / US-AL | 1 |
-| US / US-AR | 1 |
+| US / US-AL | 2 |
+| US / US-AR | 2 |
 | US / US-AZ | 2 |
 | US / US-CA | 2 |
 | US / US-CO | 2 |
@@ -73,47 +73,47 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | US / US-DC | 1 |
 | US / US-DE | 1 |
 | US / US-FL | 1 |
-| US / US-GA | 1 |
+| US / US-GA | 3 |
 | US / US-HI | 1 |
-| US / US-IA | 1 |
+| US / US-IA | 2 |
 | US / US-ID | 1 |
 | US / US-IL | 1 |
 | US / US-IN | 1 |
-| US / US-KS | 1 |
+| US / US-KS | 2 |
 | US / US-KY | 1 |
-| US / US-LA | 1 |
-| US / US-MA | 10 |
+| US / US-LA | 2 |
+| US / US-MA | 11 |
 | US / US-MD | 2 |
 | US / US-ME | 1 |
 | US / US-MI | 1 |
 | US / US-MN | 2 |
 | US / US-MO | 1 |
-| US / US-MS | 1 |
-| US / US-MT | 1 |
-| US / US-NC | 1 |
-| US / US-ND | 1 |
-| US / US-NE | 1 |
+| US / US-MS | 2 |
+| US / US-MT | 2 |
+| US / US-NC | 2 |
+| US / US-ND | 2 |
+| US / US-NE | 2 |
 | US / US-NH | 1 |
 | US / US-NJ | 2 |
 | US / US-NM | 1 |
 | US / US-NV | 1 |
 | US / US-NY | 2 |
 | US / US-OH | 1 |
-| US / US-OK | 1 |
+| US / US-OK | 2 |
 | US / US-OR | 2 |
 | US / US-PA | 2 |
 | US / US-RI | 53 |
-| US / US-SC | 1 |
-| US / US-SD | 1 |
-| US / US-TN | 1 |
+| US / US-SC | 2 |
+| US / US-SD | 3 |
+| US / US-TN | 2 |
 | US / US-TX | 2 |
 | US / US-UT | 1 |
 | US / US-VA | 1 |
 | US / US-VT | 1 |
-| US / US-WA | 2 |
+| US / US-WA | 3 |
 | US / US-WI | 1 |
-| US / US-WV | 1 |
-| US / US-WY | 1 |
+| US / US-WV | 2 |
+| US / US-WY | 2 |
 | ZZ / (no subdivision) | 9 |
 
 ## Structured endpoints
@@ -126,6 +126,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | BaniDB | <https://api.banidb.com/v2/hukamnamas/today> | VERIFIED |
 | Bank of Canada | <https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=3> | VERIFIED |
 | California Employment Development Department | <https://publish.data.ca.gov/dataset/59218446-5760-4683-b52e-f6210021840a/resource/6d4a9892-a8e2-4df9-b364-59056e0f38cd/download/ca-msa-sa-labor-force-2610.csv> | VERIFIED |
+| City of Cambridge Open Data | <https://data.cambridgema.gov/resource/ixyv-mje6.json?fiscal_year=2027&%24select=fiscal_year%2Cfund%2Csum%28amount%29+AS+budgeted_revenue_usd&%24group=fiscal_year%2Cfund&%24order=fund&%24limit=100> | VERIFIED |
 | Cleveland Museum of Art | <https://openaccess-api.clevelandart.org/api/artworks/?cc0&limit=2> | VERIFIED |
 | ClinicalTrials.gov | <https://clinicaltrials.gov/api/v2/studies?pageSize=3&fields=NCTId%2CBriefTitle%2CStudyType%2CStudyFirstPostDate> | VERIFIED |
 | Colorado Information Marketplace | <https://data.colorado.gov/resource/2cpa-vbur.json?%24limit=3> | VERIFIED |
@@ -149,12 +150,11 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | Jolpica F1 | <https://api.jolpi.ca/ergast/f1/current/last/results/> | VERIFIED |
 | Library of Congress | <https://www.loc.gov/collections/chronicling-america/?fo=json> | VERIFIED |
 | Maryland State Highway Administration | <https://opendata.maryland.gov/resource/ts37-7nfd.json?%24limit=3> | VERIFIED |
-| Massachusetts Education-to-Career Research and Data Hub | <https://educationtocareer.data.mass.gov/resource/a9ye-ac8e.json?%24limit=3> | VERIFIED |
 
 ## Milestone 1 verification
 
 The initial verified discovery target is 100 distinct usable endpoint sources, excluding known prohibited, paid-only or unavailable workflows. This bar is separate from commercial-use clearance and production readiness.
-- Endpoint verification: **235/100** excluding known disqualifiers.
+- Endpoint verification: **255/100** excluding known disqualifiers.
 - Technically verified and supported by scoped commercial-use evidence: **54**.
 - [Editorial citation vs. automated use](integration/editorial-use.md) · [Source-level status matrix](exports/source-workflow-status.csv).
 

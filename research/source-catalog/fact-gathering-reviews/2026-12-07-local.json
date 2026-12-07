@@ -1,0 +1,57 @@
+{
+  "as_of": "2026-12-07T15:24:34Z",
+  "reviews": [
+    {
+      "slug": "iola-register",
+      "endpoint_url": "https://www.iolaregister.com/category/news/local-news",
+      "status": "EDITORIAL_ONLY",
+      "policy_url": "https://www.iolaregister.com/terms-of-use",
+      "scope": "Publisher prohibits website content scraping; no exact override. Do not automate this route for commercial reporting; a separately permitted source may support underlying facts."
+    },
+    {
+      "slug": "new-rockford-transcript",
+      "endpoint_url": "https://www.newrockfordtranscript.com/section/news",
+      "status": "EDITORIAL_ONLY",
+      "policy_url": "https://www.newrockfordtranscript.com/terms",
+      "scope": "Site forbids commercial operation and scraping/RSS services absent authorization; commonly owned Foster County title is not independent. Do not automate this route for commercial reporting; a separately permitted source may support underlying facts."
+    },
+    {
+      "slug": "flathead-beacon",
+      "endpoint_url": "https://flatheadbeacon.com/",
+      "status": "EDITORIAL_ONLY",
+      "policy_url": "https://flatheadbeacon.com/terms/",
+      "scope": "Documented Flathead Valley editorial geography, exact boundaries not mapped. Terms limit machine-readable downloads and bar commercial website use. Do not automate this route for commercial reporting; a separately permitted source may support underlying facts."
+    },
+    {
+      "slug": "seattle-department-of-transportation",
+      "endpoint_url": "https://data.seattle.gov/resource/ium9-iqtc.json?%24select=permit_number%2Cpermit_type%2Cstart_date%2Cend_date%2Cstreet_on%2Cstreet_from%2Cstreet_to%2Csunday%2Cmonday%2Ctuesday%2Cwednesday%2Cthursday%2Cfriday%2Csaturday&%24limit=500",
+      "status": "AVAILABLE",
+      "policy_url": "https://seattle.gov/Documents/Departments/Tech/OpenData/COS_OpenDataPolicy.pdf#page=3",
+      "scope": "Official open data policy §1(C)-(D) and exact Public Domain dataset. Contains permitted non-construction street closures, not construction or live incidents. Use valid date/weekday recurrence in America/Los_Angeles, omit implausible years and ambiguous times, and confirm current permit status with official notice before reporting. Response is bounded; if 500 rows, do not treat it as complete. Anonymous shared quota; maximum daily or slower and back off; no raw cache. Report permitted closures, not a real-time traffic guarantee.",
+      "supporting_urls": [
+        "https://data.seattle.gov/Built-Environment/Street-Closures/ium9-iqtc",
+        "https://data.seattle.gov/api/views/ium9-iqtc.json",
+        "https://dev.socrata.com/docs/app-tokens.html"
+      ],
+      "minimum_refresh_seconds": 86400,
+      "raw_content_retention_limit_seconds": 0,
+      "attribution_text": "Source: Seattle Department of Transportation, Seattle Open Data Street Closures. Include data update timestamp, link and disclose filtering or changes."
+    },
+    {
+      "slug": "city-of-cambridge-open-data",
+      "endpoint_url": "https://data.cambridgema.gov/resource/ixyv-mje6.json?fiscal_year=2027&%24select=fiscal_year%2Cfund%2Csum%28amount%29+AS+budgeted_revenue_usd&%24group=fiscal_year%2Cfund&%24order=fund&%24limit=100",
+      "status": "AVAILABLE",
+      "policy_url": "https://www.cambridgema.gov/en/departments/opendata/news/2024/02/cambridgeadoptspddllicenseforopendataamilestoneforenhancedusabilityandpublictrust",
+      "scope": "City open-data program applies PDDL to this exact dataset; main municipal website has distinct restrictions and is not an automatic source. Only FY2027 budgeted operating revenues grouped by fund, not actual receipts, allocations beyond this dataset, real-time funding or any other years. Confirm against the city adopted budget and identify periods or corrections. Recheck after budget publications, no more often than quarterly; respect anonymous shared quota and backoff. No raw storage or prose.",
+      "supporting_urls": [
+        "https://data.cambridgema.gov/Budget-Finance/Budget-Operating-Revenues/ixyv-mje6",
+        "https://data.cambridgema.gov/api/views/ixyv-mje6.json",
+        "https://www.cambridgema.gov/disclaimer",
+        "https://www.cambridgema.gov/departments/budget"
+      ],
+      "minimum_refresh_seconds": 7776000,
+      "raw_content_retention_limit_seconds": 0,
+      "attribution_text": "Source: City of Cambridge Open Data, FY2027 Budgeted Operating Revenues. Include the dataset link, fiscal year, and indicate any modifications."
+    }
+  ]
+}

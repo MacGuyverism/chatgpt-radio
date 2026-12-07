@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-07T15:24:57Z",
+  "reviews": [
+    {
+      "slug": "british-film-institute",
+      "endpoint_url": "https://www.bfi.org.uk/press-releases-media-enquiries/press-releases",
+      "status": "EDITORIAL_ONLY",
+      "policy_url": "https://www.bfi.org.uk/terms-use",
+      "scope": "Section 2.2 limits use of the site to personal and noncommercial purposes. The press directory does not establish a commercial automated workflow exception. No automated gathering or corroboration for Briefsona at this route.",
+      "supporting_urls": [
+        "https://www.bfi.org.uk/press-releases-media-enquiries"
+      ]
+    },
+    {
+      "slug": "ct-examiner",
+      "endpoint_url": "https://ctexaminer.com/feed/",
+      "status": "EDITORIAL_ONLY",
+      "policy_url": "https://ctexaminer.com/terms-conditions/",
+      "scope": "Publisher terms define site and service broadly and prohibit automatic monitoring or access by robot or spider. No separate permission for this feed was documented. Do not automatically retrieve it even for fact-only verification.",
+      "supporting_urls": [
+        "https://ctexaminer.com/feed/"
+      ]
+    },
+    {
+      "slug": "recording-academy",
+      "endpoint_url": "https://www.grammy.com/news/category/press-room/",
+      "status": "EDITORIAL_ONLY",
+      "policy_url": "https://www.grammy.com/legal/",
+      "scope": "Site/service terms limit use to personal noncommercial purposes and bar unauthorized automatic devices. A press contact directory does not establish an automated commercial exception. No automated retrieval, AI, retention or corroboration for this workflow.",
+      "supporting_urls": [
+        "https://www.grammy.com/press-room/media-contacts/"
+      ]
+    },
+    {
+      "slug": "christianity-today",
+      "endpoint_url": "https://www.christianitytoday.com/news/",
+      "status": "EDITORIAL_ONLY",
+      "policy_url": "https://www.christianitytoday.com/terms-of-use/",
+      "scope": "Section 7 disallows commercial site use outside designated areas. Section 9.4 linking/excerpt rules do not grant exact automated commercial access. Keep this exact route unavailable unless a separate written permission applies.",
+      "supporting_urls": [
+        "https://www.christianitytoday.com/news/"
+      ]
+    }
+  ]
+}

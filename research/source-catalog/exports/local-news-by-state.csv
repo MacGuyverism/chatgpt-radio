@@ -1,7 +1,7 @@
 region_code,documented_local_providers,verified_local_providers,newsroom_providers,verified_newsroom_providers,government_providers,facts_available_providers,next_priority
 US-AK,2,2,1,1,1,0,Clear exact endpoint reporting permissions
-US-AL,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
-US-AR,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
+US-AL,2,2,1,1,1,0,Clear exact endpoint reporting permissions
+US-AR,2,2,1,1,1,0,Clear exact endpoint reporting permissions
 US-AZ,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
 US-CA,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
 US-CO,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
@@ -9,44 +9,44 @@ US-CT,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint 
 US-DC,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
 US-DE,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
 US-FL,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
-US-GA,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
+US-GA,3,3,2,2,1,0,Clear exact endpoint reporting permissions
 US-HI,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
-US-IA,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
+US-IA,2,2,1,1,1,0,Clear exact endpoint reporting permissions
 US-ID,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
 US-IL,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
 US-IN,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
-US-KS,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
+US-KS,2,2,1,1,1,0,Clear exact endpoint reporting permissions
 US-KY,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
-US-LA,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
-US-MA,4,4,4,4,0,0,Clear exact endpoint reporting permissions
+US-LA,2,2,1,1,1,0,Clear exact endpoint reporting permissions
+US-MA,5,5,4,4,1,1,Expand rural coverage and independently operated corroboration
 US-MD,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
 US-ME,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
 US-MI,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
 US-MN,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
 US-MO,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
-US-MS,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
+US-MS,2,2,1,1,1,0,Clear exact endpoint reporting permissions
 US-MT,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
-US-NC,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
-US-ND,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
-US-NE,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
+US-NC,2,2,1,1,1,0,Clear exact endpoint reporting permissions
+US-ND,2,2,1,1,1,0,Clear exact endpoint reporting permissions
+US-NE,2,2,1,1,1,0,Clear exact endpoint reporting permissions
 US-NH,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
 US-NJ,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
 US-NM,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
 US-NV,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
 US-NY,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
 US-OH,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
-US-OK,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
+US-OK,2,2,1,1,1,0,Clear exact endpoint reporting permissions
 US-OR,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
 US-PA,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
-US-RI,49,24,10,8,39,0,Clear exact endpoint reporting permissions
-US-SC,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
-US-SD,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
-US-TN,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
+US-RI,50,25,10,8,40,1,Expand rural coverage and independently operated corroboration
+US-SC,2,2,1,1,1,0,Clear exact endpoint reporting permissions
+US-SD,3,3,2,2,1,0,Clear exact endpoint reporting permissions
+US-TN,2,2,1,1,1,0,Clear exact endpoint reporting permissions
 US-TX,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
 US-UT,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
 US-VA,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
 US-VT,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
-US-WA,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
+US-WA,2,2,0,0,2,1,Add rural and independent reporting
 US-WI,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
-US-WV,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
-US-WY,1,1,0,0,1,0,Add independently operated local reporting and clear endpoint rights
+US-WV,2,2,1,1,1,0,Clear exact endpoint reporting permissions
+US-WY,2,2,1,1,1,0,Clear exact endpoint reporting permissions

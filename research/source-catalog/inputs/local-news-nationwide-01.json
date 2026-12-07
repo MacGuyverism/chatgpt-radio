@@ -2438,6 +2438,32 @@
           "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
           "publication_frequency": "IRREGULAR",
           "last_success_at": "2026-12-06T04:59:38Z"
+        },
+        {
+          "endpoint_url": "https://lascruces.gov/category/public-works-news/feed/",
+          "endpoint_type": "RSS",
+          "endpoint_name": "City public works news feed",
+          "documentation_url": "https://lascruces.gov/multimedia-center/sign-up-for-notifications/",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Official advertised RSS and valid dated items checked on Dec 6; site privacy policy does not grant commercial AI access or retention. Do not automate, follow articles or extract private person information until reviewed.",
+          "publication_frequency": "IRREGULAR",
+          "last_http_status": 200,
+          "retention_period_seconds": 0
+        },
+        {
+          "endpoint_url": "https://lascruces.gov/category/news-releases/feed/",
+          "endpoint_type": "RSS",
+          "endpoint_name": "City news releases feed",
+          "documentation_url": "https://lascruces.gov/multimedia-center/sign-up-for-notifications/",
+          "last_checked_at": "2026-12-07T15:24:34Z",
+          "last_success_at": "2026-12-07T15:24:34Z",
+          "verification_status": "VERIFIED",
+          "extraction_notes": "Official advertised RSS and valid dated items checked on Dec 6; site privacy policy does not grant commercial AI access or retention. Do not automate, follow articles or extract private person information until reviewed.",
+          "publication_frequency": "IRREGULAR",
+          "last_http_status": 200,
+          "retention_period_seconds": 0
         }
       ],
       "coverage": [
@@ -2484,9 +2510,60 @@
           "checked_at": "2026-12-06T04:59:38Z",
           "evidence_url": "https://lascruces.gov/news/",
           "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-12-03."
+        },
+        {
+          "endpoint_url": "https://lascruces.gov/category/public-works-news/feed/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://lascruces.gov/category/public-works-news/feed/",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Reviewer tested exact HTTPS GET and parsed RSS Dec 6; observed latest 2026-12-03T23:15:20Z.",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://lascruces.gov/category/public-works-news/feed/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://lascruces.gov/category/public-works-news/feed/",
+          "check_type": "PARSING",
+          "notes": "Reviewer tested exact HTTPS GET and parsed RSS Dec 6; observed latest 2026-12-03T23:15:20Z.",
+          "sample_item_count": 35
+        },
+        {
+          "endpoint_url": "https://lascruces.gov/category/news-releases/feed/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://lascruces.gov/category/news-releases/feed/",
+          "check_type": "ACCESSIBILITY",
+          "notes": "Reviewer tested exact HTTPS GET and parsed RSS Dec 6; observed latest 2026-12-03T23:15:20Z.",
+          "http_status": 200
+        },
+        {
+          "endpoint_url": "https://lascruces.gov/category/news-releases/feed/",
+          "checked_at": "2026-12-07T15:24:34Z",
+          "result": "PASSED",
+          "evidence_url": "https://lascruces.gov/category/news-releases/feed/",
+          "check_type": "PARSING",
+          "notes": "Reviewer tested exact HTTPS GET and parsed RSS Dec 6; observed latest 2026-12-03T23:15:20Z.",
+          "sample_item_count": 50
         }
       ],
-      "evidence": []
+      "evidence": [
+        {
+          "endpoint_url": "https://lascruces.gov/category/public-works-news/feed/",
+          "evidence_url": "https://lascruces.gov/privacy-policy/",
+          "document_title": "Las Cruces website privacy policy",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Official advertised RSS and valid dated items checked on Dec 6; site privacy policy does not grant commercial AI access or retention. Do not automate, follow articles or extract private person information until reviewed."
+        },
+        {
+          "endpoint_url": "https://lascruces.gov/category/news-releases/feed/",
+          "evidence_url": "https://lascruces.gov/privacy-policy/",
+          "document_title": "Las Cruces website privacy policy",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Official advertised RSS and valid dated items checked on Dec 6; site privacy policy does not grant commercial AI access or retention. Do not automate, follow articles or extract private person information until reviewed."
+        }
+      ]
     },
     {
       "source": {
