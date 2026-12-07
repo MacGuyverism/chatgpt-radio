@@ -130,6 +130,10 @@ internal fun EditSegment(segment: StationSegment, profile: StationProfile, pinne
     val estimate = budget.estimates[segment.id] ?: 0
     val fixed = profile.fixedSeconds(segment)
     val automatic = fixed == null
+    val maximum = if (segment.enabled) {
+        (fixed ?: 0) + budget.remaining - budget.automaticCount + (if (automatic) 1 else 0)
+    } else profile.minutes * 60
+    val lastStop = maximum.coerceIn(0, 3600) / 15 * 15
     Panel {
         OutlinedTextField(segment.name, { update(segment.copy(name = it)) }, enabled = !saving,
             label = { RequiredNameLabel("Segment name") }, singleLine = true, modifier = Modifier.fillMaxWidth())
@@ -151,19 +155,23 @@ internal fun EditSegment(segment: StationSegment, profile: StationProfile, pinne
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 FilterChip(automatic, { update(segment.copy(durationSeconds = null)) },
                     enabled = !saving, label = { Text("Automatic") })
-                FilterChip(!automatic, { if (automatic) update(segment.copy(durationSeconds = estimate.coerceAtLeast(1))) },
-                    enabled = !saving, label = { Text("Set time") })
+                FilterChip(!automatic, { if (automatic) update(segment.copy(durationSeconds = (((estimate + 7) / 15) * 15).coerceIn(15, lastStop))) },
+                    enabled = !saving && lastStop >= 15, label = { Text("Set time") })
             }
         }
         if (fixed != null) {
-            val maximum = if (segment.enabled) {
-                (fixed + budget.remaining - budget.automaticCount).coerceIn(1, 3600)
+            if (lastStop > 15) {
+                DurationSlider("Approximate time", fixed, 15..lastStop, lastStop / 15 - 2, !saving,
+                    format = ::durationText) { seconds ->
+                    update(segment.copy(durationSeconds = seconds))
+                }
             } else {
-                (profile.minutes * 60).coerceIn(1, 3600)
-            }
-            DurationSlider("Approximate time", fixed, 1..maximum, 0, !saving && maximum > 1,
-                format = ::durationText) { seconds ->
-                update(segment.copy(durationSeconds = seconds.coerceAtMost(maximum)))
+                Text("Approximate time · ${durationText(fixed)}")
+                if (lastStop == 15 && fixed != 15) {
+                    TextButton(onClick = { update(segment.copy(durationSeconds = 15)) }, enabled = !saving) {
+                        Text("Set to ${durationText(15)}")
+                    }
+                }
             }
         } else if (segment.enabled) {
             Text("Approximate time · ${durationText(estimate)}")
