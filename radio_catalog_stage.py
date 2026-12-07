@@ -1,0 +1,53 @@
+"""Validate and stage an immutable schema-v2 research catalog commit in PostgreSQL."""
+import argparse
+from contextlib import closing
+import json
+import os
+from pathlib import Path
+import sqlite3
+import subprocess
+import tempfile
+
+from radio_catalog import read_snapshot
+
+
+def snapshot(repository, revision):
+    def git(*args):
+        return subprocess.check_output(["git", "-C", str(repository), *args])
+
+    commit = git("rev-parse", "--verify", "--end-of-options", revision + "^{commit}").decode().strip()
+    with tempfile.TemporaryDirectory() as directory:
+        root = Path(directory)
+        for relative in ("briefsona_sources.sqlite3", "exports/fact-gathering.csv"):
+            file = root / relative
+            file.parent.mkdir(exist_ok=True)
+            file.write_bytes(git("show", f"{commit}:research/source-catalog/{relative}"))
+        endpoints = read_snapshot(root)
+        with closing(sqlite3.connect((root / "briefsona_sources.sqlite3").as_uri() + "?mode=ro", uri=True)) as db:
+            db.row_factory = sqlite3.Row
+            if db.execute("pragma foreign_key_check").fetchone():
+                raise ValueError("Broken catalog references")
+            sources = [dict(row) for row in db.execute("select * from sources order by source_id")]
+            coverage = [dict(row) for row in db.execute("select * from geographic_coverage order by coverage_id")]
+            all_ids = {row[0] for row in db.execute("select endpoint_id from source_endpoints")}
+            if set(endpoints) != all_ids:
+                raise ValueError("Fact-gathering inventory does not cover every endpoint")
+    return commit, {"sources": sources, "endpoints": list(endpoints.values()), "coverage": coverage}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("repository", type=Path)
+    parser.add_argument("revision")
+    parser.add_argument("--stage", action="store_true", help="Write to the catalog database using CATALOG_DATABASE_URL")
+    args = parser.parse_args()
+    commit, data = snapshot(args.repository, args.revision)
+    if args.stage:
+        import psycopg
+        with psycopg.connect(os.environ["CATALOG_DATABASE_URL"]) as conn:
+            conn.execute("select briefsona_research.stage_snapshot(%s,%s::jsonb)", (commit, json.dumps(data)))
+    print(commit, "staged" if args.stage else "validated", {key: len(rows) for key, rows in data.items()})
+
+
+if __name__ == "__main__":
+    main()
