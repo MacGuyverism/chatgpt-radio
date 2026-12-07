@@ -1,4 +1,4 @@
-"""Validate and stage an immutable schema-v2 research catalog commit in PostgreSQL."""
+"""Validate and stage an immutable schema-v2 or schema-v3 research catalog commit in PostgreSQL."""
 import argparse
 from contextlib import closing
 import json
@@ -22,8 +22,13 @@ def snapshot(repository, revision):
             file = root / relative
             file.parent.mkdir(exist_ok=True)
             file.write_bytes(git("show", f"{commit}:research/source-catalog/{relative}"))
-        endpoints = read_snapshot(root)
+
         with closing(sqlite3.connect((root / "briefsona_sources.sqlite3").as_uri() + "?mode=ro", uri=True)) as db:
+            version = db.execute("pragma user_version").fetchone()[0]
+            if version == 3:
+                relative = "exports/endpoint-reporting-decisions.csv"
+                (root / relative).write_bytes(git("show", f"{commit}:research/source-catalog/{relative}"))
+            endpoints = read_snapshot(root, version=version)
             db.row_factory = sqlite3.Row
             if db.execute("pragma foreign_key_check").fetchone():
                 raise ValueError("Broken catalog references")
@@ -32,7 +37,7 @@ def snapshot(repository, revision):
             all_ids = {row[0] for row in db.execute("select endpoint_id from source_endpoints")}
             if set(endpoints) != all_ids:
                 raise ValueError("Fact-gathering inventory does not cover every endpoint")
-    return commit, {"sources": sources, "endpoints": list(endpoints.values()), "coverage": coverage}
+    return commit, {"schema_version": version, "sources": sources, "endpoints": list(endpoints.values()), "coverage": coverage}
 
 
 def main():
@@ -46,7 +51,7 @@ def main():
         import psycopg
         with psycopg.connect(os.environ["CATALOG_DATABASE_URL"]) as conn:
             conn.execute("select briefsona_research.stage_snapshot(%s,%s::jsonb)", (commit, json.dumps(data)))
-    print(commit, "staged" if args.stage else "validated", {key: len(rows) for key, rows in data.items()})
+    print(commit, "staged" if args.stage else "validated", {key: len(rows) for key, rows in data.items() if isinstance(rows, list)})
 
 
 if __name__ == "__main__":

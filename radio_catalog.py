@@ -8,17 +8,53 @@ from pathlib import Path
 import sqlite3
 
 
-def read_snapshot(root):
+def checked_inventory(cursor, export):
+    columns = [column[0] for column in cursor.description]
+    records = {}
+    for result in cursor:
+        row = dict(result)
+        key = row["endpoint_id"]
+        if not key or key in records:
+            raise ValueError("Missing or duplicate endpoint ID")
+        records[key] = row
+    with export.open(newline="", encoding="utf8") as stream:
+        reader = csv.DictReader(stream)
+        if reader.fieldnames != columns:
+            raise ValueError(f"Unexpected columns in {export.name}")
+        exported = list(reader)
+    expected = [{k: "" if v is None else str(v) for k, v in row.items()} for row in records.values()]
+    if sorted(exported, key=lambda r: r["endpoint_id"]) != sorted(expected, key=lambda r: r["endpoint_id"]):
+        raise ValueError(f"Research database and {export.name} differ")
+    return records
+
+
+def read_snapshot(root, *, version=2):
     with closing(sqlite3.connect((root / "briefsona_sources.sqlite3").as_uri() + "?mode=ro&immutable=1", uri=True)) as db:
         db.row_factory = sqlite3.Row
-        if db.execute("pragma user_version").fetchone()[0] != 2:
-            raise ValueError("Expected research schema version 2")
-        rows = {r["endpoint_id"]: dict(r) for r in db.execute("select * from fact_gathering_endpoints")}
-        with (root / "exports/fact-gathering.csv").open(newline="", encoding="utf8") as stream:
-            exported = list(csv.DictReader(stream))
-        expected = [{k: "" if v is None else str(v) for k, v in r.items()} for r in rows.values()]
-        if sorted(exported, key=lambda r: r["endpoint_id"]) != sorted(expected, key=lambda r: r["endpoint_id"]):
-            raise ValueError("Research database and export differ")
+        if version not in (2, 3) or db.execute("pragma user_version").fetchone()[0] != version:
+            raise ValueError("Unexpected research schema version")
+        fact_query = "select * from fact_gathering_endpoints" if version == 2 else """
+            select slug,name,source_id,endpoint_id,endpoint_url,endpoint_type,full_workflow_status,
+                   verification_status,authentication_type,reporting_status as fact_gathering_status,
+                   site_policy_url,route_evidence_url,review_date as reviewed_at,permitted_facts,
+                   decision_reason as fact_scope_and_conditions,minimum_refresh_seconds,
+                   raw_persistence_seconds as raw_content_retention_limit_seconds,
+                   credited_as as attribution_text,production_eligible
+            from endpoint_reporting_decisions"""
+        rows = checked_inventory(db.execute(fact_query),
+                                 root / "exports/fact-gathering.csv")
+        if version == 3:
+            decisions = checked_inventory(db.execute("select * from endpoint_reporting_decisions"),
+                                          root / "exports/endpoint-reporting-decisions.csv")
+            if decisions.keys() != rows.keys():
+                raise ValueError("Incomplete reporting decisions")
+            scopes = {r["endpoint_id"]: dict(r) for r in db.execute("select * from endpoint_reporting_scopes")}
+            for key, row in rows.items():
+                decision = decisions[key]
+                if any(decision[k] != row[k] for k in ("source_id", "endpoint_url")):
+                    raise ValueError("Reporting decision refers to another endpoint")
+                row["reporting_decision"] = decision
+                row["reporting_scope"] = scopes.get(key)
         for key, row in rows.items():
             row["access"] = dict(db.execute("select * from source_endpoints where endpoint_id=?", (key,)).fetchone())
             row["evidence"] = [dict(r) for r in db.execute(
