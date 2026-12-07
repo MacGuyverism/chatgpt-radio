@@ -47,3 +47,20 @@ server secret, and OpenAI service key on that job. The live worker requires
 `RADIO_TEST_ONLY=0`; component tests use injected providers and local audio.
 A published edition has both objects under the same fenced private prefix and
 a published job row. Use Retrieve broadcast on the loaded station, then Play.
+
+### Catalog approval for station production
+
+Apply the catalog migrations through `202612070003_catalog_fact_access.sql` before
+deploying the station worker that calls `read_station_facts`. Stage a pinned v3
+catalog and choose its commit in the singleton `briefsona_research.production_catalog`
+row. A catalog maintainer approves individual endpoints in
+`briefsona_research.endpoint_approvals` after testing the endpoint-specific
+controls. Record the test evidence in `control_evidence`. Attach the returned
+`approval_id` to each reviewed fact cleared under that policy.
+
+Set `revoked_at=now()` on the approval to withdraw its facts from subsequent
+worker reads and the preferred-source picker. Changing the production commit
+also excludes approvals for other commits. Reapproval creates a new approval
+ID; previously reviewed facts require review under that approval before reuse.
+Existing facts without an approval ID are excluded. Restriction changes do not
+recall facts already returned to an in-flight worker.

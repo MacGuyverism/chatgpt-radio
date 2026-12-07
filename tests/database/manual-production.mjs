@@ -56,4 +56,41 @@ await db.exec(`set request.jwt.claim.sub='${owner}'; set role authenticated`);
 assert.deepEqual((await db.query('select available_station_sources() as sources')).rows[0].sources,['mine','shared']);
 await assert.rejects(db.query('select fact_note from briefsona_reviewed_facts'),/permission denied/);
 console.log('PASS source selection excludes expired, inactive and other-owner facts');
+await db.exec('reset role');
+for (const name of ['202612060001_research_geography','202612070001_catalog_staging',
+    '202612070002_catalog_v3','202612070003_catalog_fact_access']) {
+    await db.exec(fs.readFileSync(dir+name+'.sql','utf8'));
+}
+const commit='b'.repeat(40), source=crypto.randomUUID(), endpoint=crypto.randomUUID();
+const policy={source_id:source,endpoint_id:endpoint,endpoint_url:'https://example.org/feed',
+    reporting_scope:{lane:'FACTS',decision:'ALLOW_SCOPED'},
+    reporting_decision:{endpoint_id:endpoint,endpoint_url:'https://example.org/feed',reporting_status:'AVAILABLE',
+        may_gather_facts_for_original_attributed_report:'YES_WITH_CONDITIONS',credited_as:'Port authority'}};
+await db.query('select briefsona_research.stage_snapshot($1,$2)',[commit,JSON.stringify({
+    schema_version:3,sources:[{source_id:source}],endpoints:[policy],coverage:[]})]);
+const approve=async()=>(await db.query(`insert into briefsona_research.endpoint_approvals
+    (source_commit,endpoint_id,control_evidence) values($1,$2,'fixture control test') returning approval_id`,
+    [commit,endpoint])).rows[0].approval_id;
+const approval=await approve();
+await db.query(`insert into briefsona_reviewed_facts
+    (endpoint_id,owner_id,title,category,url,fact_note,expires_at,approved_for_production,approval_id)
+    values($1,$2,'Transit','Local','https://example.org','Service resumed',now()+interval '1 hour',true,$3)`,
+    [endpoint,owner,approval]);
+const read=async who=>(await db.query('select * from read_station_facts($1,$2)',[who,endpoint])).rows;
+assert.equal((await read(owner)).length,0);
+await db.query('insert into briefsona_research.production_catalog(source_commit) values ($1)',[commit]);
+await db.exec('set role service_role');
+await assert.rejects(db.query('select fact_note from briefsona_reviewed_facts'),/permission denied/);
+assert.equal((await read(owner))[0].credit,'Port authority');
+assert.equal((await read(other)).length,0);
+await db.exec('reset role; set role authenticated');
+assert.deepEqual((await db.query('select available_station_sources() as ids')).rows[0].ids,[endpoint]);
+await assert.rejects(read(owner),/permission denied/);
+await db.exec('reset role');
+await db.query('update briefsona_research.endpoint_approvals set revoked_at=now() where approval_id=$1',[approval]);
+assert.equal((await read(owner)).length,0);
+assert.deepEqual((await db.query('select available_station_sources() as ids')).rows[0].ids,[]);
+await approve();
+assert.equal((await read(owner)).length,0);
+console.log('PASS production revision, approval, revocation, isolated reads and reapproval without reviving old facts');
 await db.close();

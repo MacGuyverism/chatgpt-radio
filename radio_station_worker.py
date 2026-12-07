@@ -6,7 +6,6 @@ import os
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from threading import Event, Thread
-from urllib.parse import urlencode
 from uuid import UUID
 
 from radio_production import http, produce
@@ -25,12 +24,7 @@ class StationService:
         return json.loads(data) if data else None
 
     def facts(self, owner, endpoint):
-        query = urlencode({"endpoint_id": "eq." + endpoint, "approved_for_production": "eq.true",
-                           "or": f"(owner_id.is.null,owner_id.eq.{UUID(owner)})",
-                           "expires_at": "gt." + dt.datetime.now(dt.timezone.utc).isoformat(),
-                           "select": "title,category,url,article:fact_note", "order": "id", "limit": 64})
-        return json.loads(http(self.origin + "/rest/v1/briefsona_reviewed_facts?" + query,
-                               headers=self.headers))
+        return self.rpc("read_station_facts", station_owner=str(UUID(owner)), endpoint=endpoint)
 
     def cue(self, owner, cue):
         return http(self.origin + f"/storage/v1/object/authenticated/briefsona-station-cues/{UUID(owner)}/{UUID(cue)}",
