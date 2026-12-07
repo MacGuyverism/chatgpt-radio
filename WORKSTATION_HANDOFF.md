@@ -23,3 +23,14 @@ Android CI expects secret names BRIEFSONA_DEBUG_KEYSTORE and BRIEFSONA_DEBUG_PAS
 5. Finish live scoped collection, shared caching, corroboration and listener credits.
 6. Finish recurrence, queue fairness, cancellation, diagnostics, costs and operational controls.
 7. Complete device and release acceptance before signing v0.0.40. Keep subscriptions, visible accounts and duration calibration for Phase 5.
+
+## Google Drive recovery backup
+
+The owner-only Google Drive folder Briefsona / Workstation Recovery contains
+the existing password-protected `briefsona-debug.p12` keystore and recovery
+information. Retrieve the keystore there and obtain its password separately
+from the existing secure copy or an authorized secret store. The old
+workstation stored the password in `/workspace/.briefsona-signing/password`.
+Verify the certificate against PHASE4_BASELINE.md before signing.
+
+[Workstation Recovery](https://drive.google.com/drive/folders/1YVu1PNkTqDUR3YnnOu1el3i7MM1DlfsH)
