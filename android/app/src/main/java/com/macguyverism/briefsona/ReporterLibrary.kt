@@ -44,6 +44,26 @@ private val roster = listOf(
 )
 private val traits = listOf("Warmth", "Professionalism", "Humor", "Enthusiasm", "Confidence", "Analytical depth")
 
+private val defaultMarkdown = listOf("Personality" to "Warm and professional", "Speaking style" to "Conversational",
+        "Vocabulary" to "Everyday", "Humor" to "Subtle", "Reporting approach" to "Factual",
+        "Reporter interactions" to "Occasional", "Additional instructions" to "").joinToString("\n\n") { (title, text) -> "## $title\n$text" }
+
+internal fun productionReporters(context: Context, profile: StationProfile): Pair<String, JSONObject> {
+    val prefs = context.getSharedPreferences("reporter_profiles", Context.MODE_PRIVATE)
+    val default = prefs.getString("default", "samantha") ?: "samantha"
+    val library = JSONObject()
+    for (id in profile.segments.mapNotNull { it.reporterId }.toSet() + default) {
+        val preset = roster.find { it.id == id } ?: roster.first().copy(name = "New reporter")
+        val item = JSONObject(prefs.getString(id, "{}") ?: "{}")
+        item.put("name", item.optString("name", preset.name))
+        item.put("voice", item.optString("voice", preset.voice))
+        item.put("markdown", item.optString("markdown", defaultMarkdown))
+        traits.forEachIndexed { index, trait -> item.put(trait, item.optInt(trait, preset.traits[index])) }
+        library.put(id, item)
+    }
+    return default to library
+}
+
 @Composable
 internal fun ReporterLibrary(scroll: ScrollState, close: () -> Unit) {
     val context = LocalContext.current
@@ -176,9 +196,6 @@ internal fun ReporterLibrary(scroll: ScrollState, close: () -> Unit) {
     Text("Speaking speed · " + "%.2f×".format(speed))
     Slider(speed, { set("speaking_speed", (it * 100).roundToInt() / 100.0) },
         valueRange = 0.75f..1.5f, steps = 14, modifier = Modifier.semantics { contentDescription = "Speaking speed" })
-    val defaultMarkdown = listOf("Personality" to "Warm and professional", "Speaking style" to "Conversational",
-        "Vocabulary" to "Everyday", "Humor" to "Subtle", "Reporting approach" to "Factual",
-        "Reporter interactions" to "Occasional", "Additional instructions" to "").joinToString("\n\n") { (title, text) -> "## $title\n$text" }
     val markdown = profile.optString("markdown", defaultMarkdown)
     val sections = linkedMapOf(
         "Personality" to listOf("Warm and professional", "Serious", "Cheerful", "Witty", "Enthusiastic"),

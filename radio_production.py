@@ -1,5 +1,5 @@
 import datetime as dt
-from radio_audio import presenters, render_episode, prepare_cues, validate_chapters
+from radio_audio import normalize, presenters, render_episode, prepare_cues, validate_chapters
 from radio_articles import enrich_articles, cluster_stories
 from radio_feeds import collect_feeds
 import json
@@ -40,6 +40,7 @@ class Section(NamedTuple):
     guidance: str
     random_position: bool = False
     reporter_id: str | None = None
+    segment_id: str | None = None
 
 
 def station_sections(profile):
@@ -66,7 +67,7 @@ def station_sections(profile):
             random_position = row.get("random_position", profile.get("random", False))
             template = title if title in templates and title not in ("Opening headlines", "Closing") else None
         words, guide = templates.get(template, (250, "Report verified developments relevant to this segment."))
-        lineup.append(Section(title, template, words, " ".join((guide, row.get("instructions", ""), row.get("station_override", ""))).strip(), random_position, row.get("reporter_id")))
+        lineup.append(Section(title, template, words, " ".join((guide, row.get("instructions", ""), row.get("station_override", ""))).strip(), random_position, row.get("reporter_id"), row.get("id")))
 
     return lineup
 
@@ -93,13 +94,13 @@ def reporter_delivery(section, profile):
     return name, voice, style, speed
 
 
-def broadcast_order(reports):
+def broadcast_order(reports, rng=random):
     # Shuffle only completed reports so an omitted story cannot displace a fixed segment.
     lineup = list(reports)
     free_slots = [index for index, (section, _) in enumerate(lineup) if section.random_position]
     if len(free_slots) > 1:
         free = [lineup[index] for index in free_slots]
-        random.shuffle(free)
+        rng.shuffle(free)
         for index, report in zip(free_slots, free):
             lineup[index] = report
     return lineup
@@ -137,16 +138,17 @@ def selected_research(profile, read_facts):
     return by_segment
 
 
-def produce(day, *, read_facts=None):
+def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None, order_seed=None):
     raw_profile = os.environ.get("RADIO_STATION_PROFILE")
-    profile = json.loads(raw_profile) if raw_profile else None
+    profile = station if station is not None else json.loads(raw_profile) if raw_profile else None
     sections = station_sections(profile)
     station_guidance = (profile or {}).get("instructions", "").strip()
     date = str(day)
-    out = Path(os.environ.get("RADIO_BUILD_DIR", "build"))
+    out = directory or Path(os.environ.get("RADIO_BUILD_DIR", "build"))
     out.mkdir(parents=True, exist_ok=True)
-    prepare_cues(out)
-    scoped = profile and any(row.get("template_id") for row in profile["segments"])
+    if station is None:
+        prepare_cues(out)
+    scoped = station is not None or profile and any(row.get("template_id") for row in profile["segments"])
     evidence = {}
     if scoped:
         if read_facts is None:
@@ -185,8 +187,21 @@ def produce(day, *, read_facts=None):
         instructions += (" Reports may air in a different order. Write each as a standalone segment "
                          "and avoid references or handoffs to preceding or following presenters.")
     selected_rows = [row for row in profile["segments"] if row.get("enabled", True)] if scoped else []
+    rows_by_section = dict(zip(sections, selected_rows)) if scoped else {}
+    if station is not None:
+        minutes = station["minutes"]
+        if not isinstance(minutes, int) or not 5 <= minutes <= 60:
+            raise ValueError("Invalid station duration")
+        durations = [row.get("duration_seconds") or (30 if row in (selected_rows[0], selected_rows[-1]) else None)
+                     for row in selected_rows]
+        remaining = minutes * 60 - sum(value for value in durations if value is not None)
+        if remaining < durations.count(None) or any(v is not None and v < 1 for v in durations):
+            raise ValueError("Invalid segment duration budget")
     for slot, section in enumerate(sections):
         title, template, target, guidance = section.title, section.template, section.words, section.guidance
+        if station is not None:
+            seconds = durations[slot] or remaining / durations.count(None)
+            target = max(1, round(seconds * 2.3))
         relevant = [
             h for h in stories if h["category"] == {
                 "Northern Rhode Island": "Northern Rhode Island",
@@ -244,7 +259,7 @@ def produce(day, *, read_facts=None):
             raise RuntimeError(f"Truncated segment: {title}")
         segment = (choice["message"]["content"] or "").strip()
         if not segment or segment == "OMIT":
-            if raw_profile and template in ("Opening headlines", "Closing"):
+            if profile and template in ("Opening headlines", "Closing"):
                 raise RuntimeError(f"Missing required segment: {title}")
             continue
         count = len(segment.split())
@@ -254,22 +269,46 @@ def produce(day, *, read_facts=None):
         previous_presenter = presenter
     if not any(section.template not in ("Opening headlines", "Closing", "Daily Detour") for section, _ in generated):
         raise RuntimeError("No substantive news was produced")
-    generated = broadcast_order(generated)
+    generated = broadcast_order(generated, random.Random(order_seed)) if order_seed else broadcast_order(generated)
     if shuffle_requested and profile and "reporters" in profile:
         generated = finalize_shuffled_introductions(generated, profile)
     script = "\n\n".join(text for _, text in generated)
     word_count = len(script.split())
     print("Total script words", word_count, flush=True)
     (out / "script.txt").write_text(script)
-    if not generated or word_count > 4700:
+    if not generated or word_count > (minutes * 180 if station is not None else 4700):
         raise RuntimeError("Script outside safe length bounds; no narration or publish")
 
     final = out / ("chatgpt-radio-" + date + ".mp3")
+    options = {}
+    if station is not None:
+        assets = Path(__file__).parent / "android/app/src/main/assets/station-cues"
+        paths = []
+        for index, (section, _) in enumerate(generated):
+            cue = rows_by_section[section].get("cue")
+            if not cue:
+                paths.append(None)
+                continue
+            kind, key = cue.split(":", 1)
+            if kind == "bundled" and key.isascii() and key.replace("_", "").isalnum():
+                source = assets / (key + ".mp3")
+            elif kind == "file" and read_cue:
+                data = read_cue(key)
+                if not 0 < len(data) <= 47185920:
+                    raise ValueError("Invalid station cue size")
+                source = out / f"input-{index}.audio"
+                source.write_bytes(data)
+            else:
+                raise ValueError("Invalid station cue")
+            path = out / f"station-cue-{index}.wav"
+            normalize(source, path, -19)
+            paths.append(path)
+        options = {"station_cues": paths, "maximum_seconds": minutes * 60}
     duration = render_episode([(section.title, text) for section, text in generated], out, final, ai,
                               [section.template for section, _ in generated],
-                              [reporter_delivery(section, profile) for section, _ in generated])
+                              [reporter_delivery(section, profile) for section, _ in generated], **options)
 
-    if not 0 < duration <= 1740:
+    if not 0 < duration <= (minutes * 60 if station is not None else 1740):
         raise RuntimeError("Invalid episode duration")
     validate_chapters(final)
     return final, duration

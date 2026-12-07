@@ -4,14 +4,19 @@ import assert from 'node:assert/strict';
 const db=new PGlite();
 await db.exec(`create role anon; create role authenticated; create role service_role bypassrls; create schema auth; create table auth.users(id uuid primary key); create function auth.uid() returns uuid language sql as $$select current_setting('request.jwt.claim.sub')::uuid$$; create schema storage; create table storage.buckets(id text,name text, public boolean,file_size_limit bigint); create table storage.objects(bucket_id text,name text); create function storage.foldername(text) returns text[] language sql as $$select (string_to_array($1,'/'))[1:array_length(string_to_array($1,'/'),1)-1]$$;`);
 const dir=new URL('../../supabase/migrations/',import.meta.url).pathname;
-for (const file of ['20261126000000_private_station_backups.sql','202612030001_station_production.sql','202612030002_manual_jobs.sql','202612030003_publish_job.sql']) await db.exec(fs.readFileSync(dir+file,'utf8'));
+for (const file of ['20261126000000_private_station_backups.sql','202612030001_station_production.sql','202612030002_manual_jobs.sql','202612030003_publish_job.sql','202612060002_manual_editions.sql','202612060003_worker_snapshot_access.sql']) await db.exec(fs.readFileSync(dir+file,'utf8'));
 const owner=crypto.randomUUID(),station=crypto.randomUUID(),key=crypto.randomUUID();
 await db.exec(`set request.jwt.claim.sub='${owner}'; insert into auth.users values ('${owner}'); insert into briefsona_station_backups(id,revision,profile) values ('${station}',1,'{"id":"${station}"}'); set role authenticated;`);
-const request=async k=>(await db.query('select request_briefsona_production($1,1,$2) as id',[station,k])).rows[0].id;
+let revision=1;
+const request=async k=>(await db.query(`select queue_station_edition($1,$3,$2,'{"anchor":{"name":"Test Anchor"}}','anchor') as id`,[station,k,revision])).rows[0].id;
 const id=await request(key); assert.equal(await request(key),id);assert.equal(await request(crypto.randomUUID()),id);
 await db.exec('reset role');
-const claim=async()=>(await db.query('select * from claim_briefsona_job()')).rows;
-const [job]=await claim();assert.equal(job.id,id);assert.equal((await claim()).length,0);
+await db.query("update briefsona_station_backups set revision=2,profile=profile || jsonb_build_object('instructions','Latest saved prompt') where id=$1",[station]);
+revision=2;
+const claim=async()=>(await db.query('select * from claim_station_edition()')).rows;
+await db.exec("set role service_role");
+const [job]=await claim();assert.equal(job.id,id);assert.equal(job.snapshot.reporters.anchor.name,"Test Anchor");assert.equal(job.snapshot.instructions,"Latest saved prompt");assert.equal((await claim()).length,0);
+await db.exec("reset role");
 await db.exec("update briefsona_jobs set lease_until=now()-interval '1 second'");
 const [retry]=await claim();assert.notEqual(retry.lease_token,job.lease_token);assert.deepEqual(retry.snapshot,job.snapshot);
 assert.equal((await db.query('select heartbeat_briefsona_job($1,$2) as ok',[id,job.lease_token])).rows[0].ok,false);
@@ -35,4 +40,20 @@ await db.exec(`set request.jwt.claim.sub='${crypto.randomUUID()}'`);
 assert.equal((await assets()).length, 0);
 await assert.rejects(request(crypto.randomUUID()), /no rows/);
 console.log('PASS published objects visible to owner only; other owner cannot queue this station');
+await db.exec('reset role');
+const other = crypto.randomUUID();
+await db.query('insert into auth.users values ($1)',[other]);
+for (const [endpoint, who, approved, hours] of [
+    ['shared',null,true,1],['mine',owner,true,1],['theirs',other,true,1],
+    ['withdrawn',null,false,1],['expired',null,true,-1]
+]) {
+    await db.query(`insert into briefsona_reviewed_facts
+        (endpoint_id,owner_id,title,category,url,fact_note,expires_at,approved_for_production)
+        values ($1,$2,'Ferry','Transit','https://example.org','Service resumed',
+                now()+make_interval(hours=>$3),$4)`,[endpoint,who,hours,approved]);
+}
+await db.exec(`set request.jwt.claim.sub='${owner}'; set role authenticated`);
+assert.deepEqual((await db.query('select available_station_sources() as sources')).rows[0].sources,['mine','shared']);
+await assert.rejects(db.query('select fact_note from briefsona_reviewed_facts'),/permission denied/);
+console.log('PASS source selection excludes expired, inactive and other-owner facts');
 await db.close();

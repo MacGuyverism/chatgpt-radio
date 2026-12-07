@@ -170,7 +170,7 @@ internal fun EditSegment(segment: StationSegment, profile: StationProfile, pinne
         }
         TimeRemaining(budget)
         HorizontalDivider()
-        TextButton(onClick = {}, enabled = false) { Text("Preferred sources") }
+        if (!pinned) PreferredSources(segment, saving, update)
         OutlinedButton(onClick = { openSoundBites?.invoke() }, enabled = !saving && openSoundBites != null,
             modifier = Modifier.fillMaxWidth()) {
             val cue = segment.cue
@@ -183,4 +183,43 @@ internal fun EditSegment(segment: StationSegment, profile: StationProfile, pinne
     }
     Button(onClick = onSave, enabled = !saving && segment.name.isNotBlank() && (fixed == null || fixed in 1..3600)
         && budget.remaining >= budget.automaticCount, modifier = Modifier.fillMaxWidth()) { Text("Save segment") }
+}
+
+@Composable
+private fun PreferredSources(segment: StationSegment, saving: Boolean, update: (StationSegment) -> Unit) {
+    val context = androidx.compose.ui.platform.LocalContext.current
+    var open by remember { mutableStateOf(false) }
+    var sources by remember { mutableStateOf(emptyList<String>()) }
+    var message by remember { mutableStateOf("") }
+    TextButton(onClick = { open = true }, enabled = !saving) {
+        Text("Preferred sources · ${segment.endpointIds.size}/5")
+    }
+    if (!open) return
+    LaunchedEffect(Unit) {
+        message = "Loading sources…"
+        try {
+            sources = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+                StationBackupApi(context, BuildConfig.STATION_BACKUP_ORIGIN, BuildConfig.STATION_BACKUP_KEY).availableSources()
+            }
+            message = if (sources.isEmpty()) "No approved sources have current facts." else ""
+        } catch (cancel: kotlinx.coroutines.CancellationException) {
+            throw cancel
+        } catch (_: Exception) {
+            message = "Could not load sources."
+        }
+    }
+    AlertDialog(onDismissRequest = { open = false }, title = { Text("Preferred sources") },
+        text = {
+            androidx.compose.foundation.lazy.LazyColumn {
+                if (message.isNotEmpty()) item { Text(message) }
+                (segment.endpointIds + sources).distinct().forEach { id ->
+                    item(key = id) {
+                        val selected = id in segment.endpointIds
+                        FilterChip(selected, onClick = {
+                            update(segment.copy(endpointIds = if (selected) segment.endpointIds - id else segment.endpointIds + id))
+                        }, enabled = selected || segment.endpointIds.size < 5, label = { Text(id) })
+                    }
+                }
+            }
+        }, confirmButton = { TextButton(onClick = { open = false }) { Text("Done") } })
 }

@@ -66,7 +66,7 @@ def chunks(text):
     if current:
         yield current
 
-def render_episode(generated,out,final,ai,templates=None,deliveries=None,*,ads_before=None):
+def render_episode(generated,out,final,ai,templates=None,deliveries=None,*,ads_before=None,station_cues=None,maximum_seconds=1740):
     parts=[]
     boundaries=[]
     caption_parts=[]
@@ -97,8 +97,9 @@ def render_episode(generated,out,final,ai,templates=None,deliveries=None,*,ads_b
             print("Narrated",name,title,j+1,flush=True)
         section=out / f"section-{i:02d}.wav"
         concat(speech,section,out)
-        if template in cues:
-            cue=out / ("cue-"+cues[template]+".wav")
+        cue = (station_cues[i] if station_cues is not None else
+               out / ("cue-"+cues[template]+".wav") if template in cues else None)
+        if cue is not None:
             if template=="Daily Detour":
                 parts.append(cue)
             else:
@@ -116,11 +117,12 @@ def render_episode(generated,out,final,ai,templates=None,deliveries=None,*,ads_b
             caption_parts.append((len(parts), cursor, cursor + seconds, caption))
             cursor += seconds
         parts.append(section)
-    parts.append(out / "cue-outro.wav")
+    if station_cues is None:
+        parts.append(out / "cue-outro.wav")
     master=out / "master.wav"
     concat(parts,master,out)
     length=duration(master)
-    tempo=1 if length<=1740 else length/1680
+    tempo=1 if length<=maximum_seconds else length/(maximum_seconds * 0.98)
     if not 0.88<=tempo<=1.12:
         raise RuntimeError("Episode outside safe tempo adjustment range")
     ff("-i",master,"-af",f"atempo={tempo:.6f},loudnorm=I=-16:TP=-1.5:LRA=7",

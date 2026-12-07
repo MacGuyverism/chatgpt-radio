@@ -139,13 +139,13 @@ class PlaybackService : MediaSessionService() {
         @Volatile var activeId: String? = null
             private set
 
-        fun metadata(segments: List<Chapter>, position: Long = 0): androidx.media3.common.MediaMetadata {
+        fun metadata(segments: List<Chapter>, position: Long = 0, edition: String = "Morning Edition"): androidx.media3.common.MediaMetadata {
             val chapter = segments.getOrNull(chapterIndex(segments.map { it.start }, position))
-            val title = chapter?.title ?: "Morning Edition"
+            val title = chapter?.title ?: edition
             return androidx.media3.common.MediaMetadata.Builder()
                 .setTitle(title)
                 .setDisplayTitle(title)
-                .setAlbumTitle("Morning Edition")
+                .setAlbumTitle(edition)
                 .setArtist(chapter?.reporter?.takeIf { it.isNotBlank() } ?: "Briefsona")
                 .setExtras(Bundle().apply {
                     putLongArray("chapter_starts", segments.map { it.start }.toLongArray())

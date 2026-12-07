@@ -5,6 +5,7 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY radio_*.py chatgpt-radio-audio.zip ./
+COPY android/app/src/main/assets/station-cues/ android/app/src/main/assets/station-cues/
 COPY master/ master/
 COPY infra/render/run.py ./render_run.py
 CMD ["python", "-u", "render_run.py"]

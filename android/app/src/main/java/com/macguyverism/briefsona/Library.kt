@@ -43,6 +43,7 @@ object Prefs {
     val lastSync = longPreferencesKey("last_sync")
     val loadedStation = stringPreferencesKey("loaded_station")
     val selected = stringPreferencesKey("selected")
+    fun productionState(station: String) = stringPreferencesKey("production_$station")
 }
 
 @Entity
@@ -106,7 +107,7 @@ interface LibraryDao {
     @Query("UPDATE Episode SET position=:position WHERE id=:id")
     suspend fun position(id: String, position: Long)
 
-    @Query("UPDATE Episode SET remote=0")
+    @Query("UPDATE Episode SET remote=0 WHERE id LIKE 'episodes/%'")
     suspend fun markUnavailable()
 }
 
@@ -127,10 +128,11 @@ private class WaitingForWifi : IOException()
 private class MissingObject : IOException()
 private const val MAX_AUDIO = 45L * 1024 * 1024
 
-private fun <T> read(url: String, network: Network? = null, consume: (InputStream, Long) -> T): T {
+private fun <T> read(url: String, network: Network? = null, headers: Map<String, String> = emptyMap(), consume: (InputStream, Long) -> T): T {
     val endpoint = URL(url)
     require(endpoint.protocol == "https" && endpoint.userInfo == null && endpoint.host.isNotBlank())
     val connection = (network?.openConnection(endpoint) ?: endpoint.openConnection()) as HttpURLConnection
+    headers.forEach { (key, value) -> connection.setRequestProperty(key, value) }
     connection.connectTimeout = 12_000
     connection.readTimeout = 20_000
     connection.instanceFollowRedirects = false
@@ -149,7 +151,7 @@ private fun <T> read(url: String, network: Network? = null, consume: (InputStrea
     }
 }
 
-private fun readJson(url: String, network: Network? = null): String = read(url, network) { stream, _ ->
+private fun readJson(url: String, network: Network? = null, headers: Map<String, String> = emptyMap()): String = read(url, network, headers) { stream, _ ->
     val buffer = ByteArray(1_048_577)
     var size = 0
     while (size < buffer.size) {
@@ -205,7 +207,7 @@ class Retrieval(context: Context, params: WorkerParameters) : CoroutineWorker(co
             }
             if (attempt < 12) {
                 request(applicationContext, inputData.getString("episode"), 300_000,
-                    retryAttempt = attempt + 1, retrySeries = inputData.getString("retry_series") ?: id.toString())
+                    retryAttempt = attempt + 1, retrySeries = inputData.getString("retry_series") ?: id.toString(), station = inputData.getString("station"))
             }
             Result.failure()
         }
@@ -214,6 +216,29 @@ class Retrieval(context: Context, params: WorkerParameters) : CoroutineWorker(co
     private suspend fun sync() {
         val context = applicationContext
         val prefs = context.settings.data.first()
+        val cutoff = LocalDate.now().minusDays((prefs[Prefs.retention] ?: 7).toLong() - 1).toString()
+        val library = Library.get(context).episodes()
+        for (episode in library.all()) {
+            val path = episode.local ?: continue
+            if (episode.date < cutoff && episode.id != PlaybackService.activeId) {
+                if (!File(path).exists() || File(path).delete()) library.downloaded(episode.id, null, "")
+            }
+        }
+        val station = inputData.getString("station") ?: prefs[Prefs.loadedStation] ?: StationProfile.morningCommute.id
+        val requested = inputData.getString("episode")
+        val privateRequested = requested?.startsWith("private/") == true
+        if (station != StationProfile.morningCommute.id || privateRequested ||
+            (BuildConfig.STATION_BACKUP_KEY.isNotBlank() && StationDatabase.get(context).find(station) != null)) {
+            val found = try {
+                syncPrivate(station, prefs, requested)
+            } catch (cancel: kotlinx.coroutines.CancellationException) {
+                throw cancel
+            } catch (error: Exception) {
+                if (station != StationProfile.morningCommute.id || privateRequested) throw error
+                false
+            }
+            if (station != StationProfile.morningCommute.id || privateRequested || (found && requested == "")) return
+        }
         val project = (prefs[Prefs.endpoint] ?: BuildConfig.PROJECT_ORIGIN).trimEnd('/').ifBlank { return }
         val base = "$project/storage/v1/object/public/chatgpt-radio"
         val status = try { readJson("$base/status.json") } catch (_: MissingObject) { "" }
@@ -247,14 +272,6 @@ class Retrieval(context: Context, params: WorkerParameters) : CoroutineWorker(co
             it[Prefs.lastSync] = System.currentTimeMillis()
         }
         releaseDelay(status)?.let { request(context, delay = it) }
-        val cutoff = LocalDate.now().minusDays((prefs[Prefs.retention] ?: 7).toLong() - 1).toString()
-        for (episode in dao.all()) {
-            val path = episode.local ?: continue
-            if (episode.date < cutoff && episode.id != PlaybackService.activeId) {
-                if (!File(path).exists() || File(path).delete()) dao.downloaded(episode.id, null, "")
-            }
-        }
-        val requested = inputData.getString("episode")
         val manual = if (requested == "") episodes.firstOrNull()?.first?.id ?: return else requested
         val auto = prefs[Prefs.auto] ?: true
         if (!auto && manual == null) return
@@ -290,9 +307,63 @@ class Retrieval(context: Context, params: WorkerParameters) : CoroutineWorker(co
         }
     }
 
-    private suspend fun download(episode: Episode, item: JSONObject, base: String, dao: LibraryDao, network: Network?) {
+    private suspend fun syncPrivate(station: String, prefs: Preferences, requested: String?): Boolean {
+        val context = applicationContext
+        val origin = BuildConfig.STATION_BACKUP_ORIGIN
+        val key = BuildConfig.STATION_BACKUP_KEY
+        if (key.isBlank() || origin.isBlank()) throw IOException("Station production setup required")
+        val session = StationBackupApi(context, origin, key).session()
+        val headers = mapOf("apikey" to key, "Authorization" to "Bearer ${session.token}")
+        val id = java.util.UUID.fromString(station)
+        val statusQuery = "station_id=eq.$id&select=state&order=created_at.desc&limit=1"
+        val latestJob = org.json.JSONArray(readJson("$origin/rest/v1/briefsona_jobs?$statusQuery", headers = headers))
+            .optJSONObject(0)?.getString("state")
+        val status = when (latestJob) {
+            "queued" -> "Waiting for production…"
+            "running" -> "Producing broadcast"
+            "awaiting_release" -> "Awaiting release"
+            "published" -> "Broadcast published"
+            "failed" -> "Production failed"
+            "cancelled" -> "Production cancelled"
+            else -> ""
+        }
+        context.settings.edit { it[Prefs.productionState(station)] = status }
+        val query = "station_id=eq.$id&state=eq.published&order=published_at.desc&select=id,asset_prefix,published_at"
+        val rows = org.json.JSONArray(readJson("$origin/rest/v1/briefsona_jobs?$query", headers = headers))
+        val dao = Library.get(context).episodes()
+        val cutoff = LocalDate.now().minusDays((prefs[Prefs.retention] ?: 7).toLong() - 1).toString()
+        for (i in 0 until rows.length()) {
+            val row = rows.getJSONObject(i)
+            val job = java.util.UUID.fromString(row.getString("id"))
+            val episodeId = "private/$id/$job.mp3"
+            val published = row.getString("published_at")
+            val date = published.take(10)
+            if (date < cutoff && requested != episodeId) continue
+            val prefix = row.getString("asset_prefix")
+            val token = java.util.UUID.fromString(prefix.substringAfterLast('/'))
+            require(prefix == "${session.userId}/$id/$job/$token")
+            if (dao.find(episodeId)?.local?.let { File(it).isFile } == true) continue
+            val base = "$origin/storage/v1/object/authenticated/briefsona-editions/$prefix"
+            val metadata = readJson("$base/chapters.json", headers = headers)
+            val item = JSONObject(metadata)
+            chapters(metadata)
+            val episode = Episode(episodeId, date, "$base/edition.mp3", metadata, item.getLong("duration_ms"), published = published)
+            dao.insert(episode)
+            if (!(requested == episodeId || (requested == "" && i == 0) || (requested == null && prefs[Prefs.auto] != false))) continue
+            val network = if (prefs[Prefs.wifi] == true) {
+                val manager = context.getSystemService(ConnectivityManager::class.java)
+                manager.activeNetwork?.takeIf { manager.getNetworkCapabilities(it)?.hasTransport(NetworkCapabilities.TRANSPORT_WIFI) == true }
+                    ?: throw WaitingForWifi()
+            } else null
+            download(episode, item, base, dao, network, headers, metadata)
+        }
+        return rows.length() > 0
+    }
+
+    private suspend fun download(episode: Episode, item: JSONObject, base: String, dao: LibraryDao, network: Network?,
+        headers: Map<String, String> = emptyMap(), metadata: String? = null) {
         val chapterHash = item.optString("chapter_sha256")
-        val chapterData = if (item.has("chapter_url")) {
+        val chapterData = metadata ?: if (item.has("chapter_url")) {
             readJson("$base/${episode.id.removeSuffix(".mp3")}.json", network)
         } else ""
         if (chapterHash.isNotBlank()) {
@@ -304,7 +375,7 @@ class Retrieval(context: Context, params: WorkerParameters) : CoroutineWorker(co
         val temp = File.createTempFile("broadcast-", ".part", directory)
         try {
             val hash = item.optString("sha256")
-            read(episode.audio, network) { stream, length ->
+            read(episode.audio, network, headers) { stream, length ->
                 copyVerified(stream, temp, item.optLong("bytes", length), hash)
             }
             val reader = MediaMetadataRetriever()
@@ -334,9 +405,10 @@ class Retrieval(context: Context, params: WorkerParameters) : CoroutineWorker(co
         }
 
         fun request(context: Context, episode: String? = null, delay: Long = 0,
-            retryAttempt: Int = 0, retrySeries: String? = null) {
+            retryAttempt: Int = 0, retrySeries: String? = null, station: String? = null) {
             val work = OneTimeWorkRequestBuilder<Retrieval>()
                 .setInputData(Data.Builder().apply {
+                    if (station != null) putString("station", station)
                     if (episode != null) putString("episode", episode)
                     if (retrySeries != null) putString("retry_series", retrySeries)
                     putInt("retry_attempt", retryAttempt)
@@ -349,7 +421,7 @@ class Retrieval(context: Context, params: WorkerParameters) : CoroutineWorker(co
                     retrySeries != null -> "archive-retry-$retrySeries-$retryAttempt"
                     delay > 0 -> "archive-release"
                     episode == null -> "archive-refresh"
-                    else -> "archive-manual-$episode"
+                    else -> "archive-manual-$station-$episode"
                 },
                 ExistingWorkPolicy.KEEP, work)
         }

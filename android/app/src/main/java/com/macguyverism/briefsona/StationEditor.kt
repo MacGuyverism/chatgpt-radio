@@ -220,11 +220,38 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
             style = MaterialTheme.typography.headlineSmall)
     }
     error?.let { Text(it, color = MaterialTheme.colorScheme.error) }
+    val savedRecord = records.find { it.id == draft.id }
+    val canProduce = !saving && savedRecord?.decode() == draft &&
+        BuildConfig.STATION_BACKUP_KEY.isNotBlank() && draft.mode != StationMode.PAUSED
+    var requestId by rememberSaveable(draft.id, savedRecord?.revision) { mutableStateOf(java.util.UUID.randomUUID().toString()) }
+    var productionNotice by rememberSaveable(draft.id) { mutableStateOf("") }
+    fun produceNow() {
+        val record = savedRecord ?: return
+        saving = true
+        scope.launch {
+            try {
+                kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+                    val api = StationBackupApi(context, BuildConfig.STATION_BACKUP_ORIGIN, BuildConfig.STATION_BACKUP_KEY)
+                    api.queue(api.session(), record, requestId)
+                }
+                productionNotice = "Waiting for production…"
+                Retrieval.request(context, station = draft.id)
+                requestId = java.util.UUID.randomUUID().toString()
+            } catch (cancel: CancellationException) {
+                throw cancel
+            } catch (_: Exception) {
+                productionNotice = "Could not queue production. Check station sync and the release interval."
+            } finally {
+                saving = false
+            }
+        }
+    }
+    if (productionNotice.isNotEmpty()) Text(productionNotice)
     val mode = scheduleMode
     if (mode != null) {
         val isBroadcastStation = draft.id == morning.id
         StationSchedule(draft.name, mode, saving, if (isBroadcastStation) status else "",
-            if (isBroadcastStation) retrievePublished else null, onMode = {
+            if (draft.id == loadedId) retrievePublished else null, if (canProduce) ::produceNow else null, onMode = {
                 scheduleMode = it
                 error = null
             }, onSave = {
@@ -362,14 +389,13 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
         OutlinedButton(onClick = { save(draft.duplicate(), copy = true) }, enabled = !saving) { Text("Create a copy") }
     }
     OutlinedButton(onClick = { reportersOpen = true }, enabled = !saving) { Text("Reporter library") }
-    listOf("Produce broadcast now", "Delete station").forEach { label ->
-        OutlinedButton(onClick = {}, enabled = false) { Text(label) }
-    }
+    OutlinedButton(onClick = ::produceNow, enabled = canProduce) { Text("Produce broadcast now") }
+    OutlinedButton(onClick = {}, enabled = false) { Text("Delete station") }
 }
 
 @Composable
 private fun StationSchedule(name: String, mode: StationMode, saving: Boolean, status: String,
-    retrievePublished: (() -> Unit)?, onMode: (StationMode) -> Unit, onSave: () -> Unit) {
+    retrievePublished: (() -> Unit)?, produce: (() -> Unit)?, onMode: (StationMode) -> Unit, onSave: () -> Unit) {
     if (name.isNotBlank()) Text(name, style = MaterialTheme.typography.titleMedium)
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         FilterChip(mode == StationMode.MANUAL, { onMode(StationMode.MANUAL) },
@@ -400,7 +426,7 @@ private fun StationSchedule(name: String, mode: StationMode, saving: Boolean, st
         }
     }
     if (mode == StationMode.MANUAL) {
-        OutlinedButton(onClick = {}, enabled = false) { Text("Produce broadcast now") }
+        OutlinedButton(onClick = { produce?.invoke() }, enabled = produce != null) { Text("Produce broadcast now") }
         OutlinedButton(onClick = {}, enabled = false) { Text("Retry production") }
     }
     OutlinedButton(onClick = { retrievePublished?.invoke() }, enabled = retrievePublished != null && !saving) {

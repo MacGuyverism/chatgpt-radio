@@ -27,3 +27,23 @@ The Actions APK embeds the public HTTPS Supabase project origin. Locally built A
 Use a separate Supabase project for feature-branch backup testing. Enable anonymous sign-ins and apply the SQL migration under `supabase/migrations/`. Set `BRIEFSONA_BACKUP_URL` and `BRIEFSONA_BACKUP_PUBLISHABLE_KEY` as repository variables for Android CI or environment variables for a local build. Use the project's public `sb_publishable_` key. The broadcast project origin continues to use `BRIEFSONA_PROJECT_URL`. With no backup configuration, station edits remain available on-device and show **Backup setup required**.
 
 Station backups store profile revisions and their imported sound bites under the installation's anonymous user ID. The private bucket and profile table are separate from the broadcast archive. Clearing app data removes the installation's credentials. Account linking and recovery are future work.
+
+### Manual station editions (Phase 4 feature branch)
+
+Apply the station backup and production migrations through
+`202612060002_manual_editions.sql` to the test project. Build the Android client
+with the same backup project origin and publishable key. Save the station first.
+Under a research segment, Preferred sources lists endpoints with unexpired,
+production-approved fact notes visible to this owner. Save the selection and use
+Produce broadcast now. A service-role research process supplies reviewed facts
+to `briefsona_reviewed_facts`. Supply independently written factual notes and
+provenance URLs only after the endpoint and the use of the notes have been
+cleared. A missing eligible source leaves the previous edition available.
+
+Use the existing Render Docker image with command
+`python -u radio_station_worker.py` in a **separate job** for the manual queue.
+It claims at most one edition per invocation. Configure the test Supabase origin,
+server secret, and OpenAI service key on that job. The live worker requires
+`RADIO_TEST_ONLY=0`; component tests use injected providers and local audio.
+A published edition has both objects under the same fenced private prefix and
+a published job row. Use Retrieve broadcast on the loaded station, then Play.

@@ -161,6 +161,28 @@ internal class StationBackupApi(private val context: Context, private val origin
         }
     }
 
+    fun availableSources(): List<String> {
+        val data = post("/rest/v1/rpc/available_station_sources", session().token, "application/json", 2) {
+            it.write("{}".toByteArray())
+        }
+        val ids = org.json.JSONArray(data)
+        return List(ids.length()) { ids.getString(it) }
+    }
+
+    fun queue(session: Session, record: StationRecord, requestId: String): String {
+        val profile = record.decode()
+        profile.segments.mapNotNull { it.cue }.filter { it.startsWith("file:") }.distinct().forEach { upload(session, it) }
+        save(session, record)
+        val (default, library) = productionReporters(context, profile)
+        val body = JSONObject().put("station", record.id).put("revision", record.revision)
+            .put("request_id", requestId).put("default_reporter", default).put("reporters", library)
+            .toString().toByteArray()
+        val result = post("/rest/v1/rpc/queue_station_edition", session.token, "application/json", body.size.toLong()) {
+            it.write(body)
+        }
+        return UUID.fromString(org.json.JSONTokener(result).nextValue() as String).toString()
+    }
+
     fun save(session: Session, record: StationRecord) {
         jsonPost("/rest/v1/rpc/save_briefsona_station",
             JSONObject().put("station_id", record.id).put("station_revision", record.revision)

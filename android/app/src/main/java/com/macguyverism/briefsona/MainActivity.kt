@@ -111,7 +111,7 @@ private fun Briefsona() {
         screen = "Radio"
     }
     // The legacy archive belongs exclusively to the built-in station.
-    val archive = if (loaded.id == morning.id) items else emptyList()
+    val archive = items.filter { it.id.startsWith("private/${loaded.id}/") || (loaded.id == morning.id && !it.id.startsWith("private/")) }
     val visible = archive.filter { (it.remote || it.local != null) && it.date >= today.minusDays(6).toString() }
     val active = archive.firstOrNull { it.id == liveId }
     val selected = visible.firstOrNull { it.id == prefs[Prefs.selected] }
@@ -146,7 +146,7 @@ private fun Briefsona() {
         manager.registerDefaultNetworkCallback(callback)
         onDispose { manager.unregisterNetworkCallback(callback) }
     }
-    LaunchedEffect(endpoint, wifi, prefs[Prefs.auto], prefs[Prefs.retention]) {
+    LaunchedEffect(loaded.id, endpoint, wifi, prefs[Prefs.auto], prefs[Prefs.retention]) {
         if (endpoint != null) {
             Retrieval.schedule(context)
             Retrieval.request(context)
@@ -163,7 +163,7 @@ private fun Briefsona() {
     fun select(episode: Episode) {
         save { it[Prefs.selected] = episode.id }
         if (active?.id != episode.id && episode.local?.let { !File(it).isFile } != false) {
-            Retrieval.request(context, episode.id)
+            Retrieval.request(context, episode.id, station = loaded.id)
             return
         }
         val player = controller ?: return
@@ -172,7 +172,7 @@ private fun Briefsona() {
             val segments = runCatching { chapters(episode.chapters) }.getOrDefault(emptyList())
             val start = resumePosition(episode.position, episode.duration, prefs[Prefs.resume] ?: true)
             val media = MediaItem.Builder().setMediaId(episode.id).setUri(Uri.fromFile(file))
-                .setMediaMetadata(PlaybackService.metadata(segments, start)).build()
+                .setMediaMetadata(PlaybackService.metadata(segments, start, if (episode.id.startsWith("private/")) loaded.name else "Morning Edition")).build()
             player.setMediaItem(media, start)
             player.setPlaybackSpeed(prefs[Prefs.speed] ?: 1f)
             player.prepare()
@@ -234,13 +234,12 @@ private fun Briefsona() {
                         "Stations" -> screenState.SaveableStateProvider("station-pages") {
                             StationPages(scroll, viewportHeight, stations.value, morning, loaded.id,
                                 status = status,
-                                retrievePublished = if (endpoint != null && visible.any { it.remote }) {
-                                    { Retrieval.request(context, "") }
+                                retrievePublished = if (endpoint != null) {
+                                    { Retrieval.request(context, "", station = loaded.id) }
                                 } else null,
                                 loadStation = ::loadProfile) {
-                                if (loaded.id != morning.id) Text("No broadcasts for ${loaded.name} yet")
-                                else Stations(status, visible, prefs, endpoint != null, {
-                                    Retrieval.request(context, "")
+                                Stations(if (loaded.id == morning.id) status else "", visible, prefs, endpoint != null, loaded, {
+                                    Retrieval.request(context, "", station = loaded.id)
                                 })
                             }
                         }
@@ -327,7 +326,7 @@ private fun Radio(
             Column {
                 dayMenu.forEach { item ->
                     TextButton(onClick = { onSelect(item); dayMenu = emptyList() }) {
-                        Text("Morning Edition · ${localTime(item.published)}")
+                        Text("${if (item.id.startsWith("private/")) station.name else "Morning Edition"} · ${localTime(item.published)}")
                     }
                 }
             }
@@ -338,7 +337,7 @@ private fun Radio(
             .border(1.dp, muted.copy(alpha = .18f), shape).padding(15.dp),
             verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                Text(episode?.date?.let { LocalDate.parse(it).format(DateTimeFormatter.ofPattern("MMM d")).uppercase() + " · MORNING EDITION" }
+                Text(episode?.date?.let { LocalDate.parse(it).format(DateTimeFormatter.ofPattern("MMM d")).uppercase() + " · " + (if (episode.id.startsWith("private/")) station.name.uppercase() else "MORNING EDITION") }
                     ?: station.name.uppercase(), color = accent, fontSize = 13.sp)
                 if (bluetoothConnected()) Text("Bluetooth", color = blue, fontSize = 13.sp)
             }
@@ -491,7 +490,7 @@ internal fun productionSummary(status: String): String {
 }
 
 @Composable
-private fun Stations(status: String, episodes: List<Episode>, prefs: Preferences, configured: Boolean,
+private fun Stations(status: String, episodes: List<Episode>, prefs: Preferences, configured: Boolean, station: StationProfile,
     retrieve: () -> Unit) {
     val json = remember(status) { runCatching { JSONObject(status) }.getOrNull() }
     val idle = json?.optString("state") in listOf("Ready", "Failed", "Expired")
@@ -500,7 +499,7 @@ private fun Stations(status: String, episodes: List<Episode>, prefs: Preferences
     val latest = episodes.firstOrNull()
     Text("LATEST BROADCAST", color = muted)
     Panel {
-        if (latest != null) Text("Morning Edition", style = MaterialTheme.typography.titleLarge)
+        if (latest != null) Text(if (latest.id.startsWith("private/")) station.name else "Morning Edition", style = MaterialTheme.typography.titleLarge)
         Text(latest?.let { "${it.date} · ${clock(it.duration)}" } ?: "No broadcast available", color = muted)
         if (latest?.local != null) Text("Downloaded", color = green)
         OutlinedButton(onClick = retrieve, enabled = configured, modifier = Modifier.fillMaxWidth()) {
@@ -519,6 +518,8 @@ private fun Stations(status: String, episodes: List<Episode>, prefs: Preferences
         prefs[Prefs.retrieval]?.takeUnless { it == "Connected" }?.let { Text(it, color = muted) }
         if (!configured) Text("Set the Supabase project URL in Settings.", color = muted)
     }
+    prefs[Prefs.productionState(station.id)]?.takeIf { it.isNotBlank() }?.let { Text(it) }
+    if (station.id != StationProfile.morningCommute.id) return
     Text("PRODUCTION STATUS", color = muted)
     Panel {
         Text("Next backend broadcast", style = MaterialTheme.typography.titleMedium)
