@@ -138,7 +138,9 @@ def selected_research(profile, read_facts):
     return by_segment
 
 
-def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None, order_seed=None):
+def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None, order_seed=None,
+            provider=None):
+    provider = provider or ai
     raw_profile = os.environ.get("RADIO_STATION_PROFILE")
     profile = station if station is not None else json.loads(raw_profile) if raw_profile else None
     sections = station_sections(profile)
@@ -172,7 +174,7 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
     No headings, bullet points, markdown or spoken URLs. Balanced, thoughtful and professional.
     If evidence is thin, keep the segment short or omit it. Do not make up new current events. Exclude all sports except verified New England Patriots standings following a completed game. Omit standings if not verified."""
 
-    if profile and "reporters" in profile:
+    if scoped or profile and "reporters" in profile:
         instructions = Path(__file__).with_name("master").joinpath("Master.md").read_text()
     instructions += (
         " Each presenter introduces themselves only once in the entire edition. "
@@ -182,6 +184,7 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
     generated = []
     heard_presenters = set()
     previous_presenter = None
+    handoff_opportunities = 0
     shuffle_requested = sum(section.random_position for section in sections) > 1
     if shuffle_requested:
         instructions += (" Reports may air in a different order. Write each as a standalone segment "
@@ -239,17 +242,22 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
         if shuffle_requested and profile and "reporters" in profile:
             introduction = "Do not introduce yourself. The editor adds introductions after ordering."
         handoff = ""
-        if not shuffle_requested and previous_presenter and previous_presenter != presenter:
+        can_handoff = (not shuffle_requested and previous_presenter and previous_presenter != presenter
+                       and handoff_opportunities < 3 and template != "Closing")
+        if can_handoff:
             handoff = f" You may briefly acknowledge the previous presenter, {previous_presenter}, if it flows naturally."
+        else:
+            handoff = " Do not include a reporter handoff."
+        date_guidance = "Announce the broadcast date here." if slot == 0 else "Do not announce the broadcast date."
         prompt = ("Broadcast date " + date + ". Write ONLY the " + title +
                   " segment, up to " + str(target) + " words. Use fewer when justified. " +
-                  guidance + " Presenter: " + presenter + ". Personality: " + style + ". " + introduction + handoff +
+                  date_guidance + " " + guidance + " Presenter: " + presenter + ". Personality: " + style + ". " + introduction + handoff +
                   " Do not invent interviews or claim to be on location. Earlier segment context: " +
                   "\n".join(x[1] for x in generated) +
                   ". Available article records: " + json.dumps(relevant))
         if station_guidance:
             prompt = f"Station-wide broadcast instructions: {station_guidance}\n\n{prompt}"
-        response = json.loads(ai("chat/completions", {
+        response = json.loads(provider("chat/completions", {
             "model": "gpt-4.1-mini", "temperature": 0.45, "max_completion_tokens": max(700, int(target * 2.2)),
             "messages": [{"role": "system", "content": instructions},
                          {"role": "user", "content": prompt}]
@@ -265,6 +273,8 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
         count = len(segment.split())
         print("Section", title, count, "words", flush=True)
         generated.append((section, segment))
+        if can_handoff:
+            handoff_opportunities += 1
         heard_presenters.add(presenter)
         previous_presenter = presenter
     if not any(section.template not in ("Opening headlines", "Closing", "Daily Detour") for section, _ in generated):
@@ -304,7 +314,7 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
             normalize(source, path, -19)
             paths.append(path)
         options = {"station_cues": paths, "maximum_seconds": minutes * 60}
-    duration = render_episode([(section.title, text) for section, text in generated], out, final, ai,
+    duration = render_episode([(section.title, text) for section, text in generated], out, final, provider,
                               [section.template for section, _ in generated],
                               [reporter_delivery(section, profile) for section, _ in generated], **options)
 

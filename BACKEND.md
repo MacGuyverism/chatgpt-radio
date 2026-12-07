@@ -48,6 +48,14 @@ server secret, and OpenAI service key on that job. The live worker requires
 A published edition has both objects under the same fenced private prefix and
 a published job row. Use Retrieve broadcast on the loaded station, then Play.
 
+Apply the station production controls migration before testing cancellation or
+multi-worker capacity. Requests freeze the saved station and reporters when
+queued. Existing queued jobs capture their snapshot on first claim. Authenticated
+clients can read the maintenance status and cancel their own jobs with
+`briefsona_production_status` and `cancel_briefsona_edition`. Workers check the
+lease before provider calls and publication. The worker records provider-reported
+script tokens and requested narration characters per lease attempt.
+
 ### Catalog approval for station production
 
 Apply the catalog migrations through `202612070003_catalog_fact_access.sql` before

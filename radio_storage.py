@@ -12,6 +12,13 @@ EASTERN = ZoneInfo("America/New_York")
 UTC = dt.timezone.utc
 
 
+def supabase_server_headers(secret):
+    headers = {"apikey": secret}
+    if not secret.startswith("sb_secret_"):
+        headers["Authorization"] = "Bearer " + secret
+    return headers
+
+
 def schedule(day):
     release = dt.datetime.combine(day, dt.time(7), EASTERN)
     return release - dt.timedelta(minutes=45), release
@@ -20,7 +27,7 @@ def schedule(day):
 class Releases:
     def __init__(self, base, secret, http):
         self.base = base.rstrip("/") + "/storage/v1/object/"
-        self.headers = {"apikey": secret, "Authorization": "Bearer " + secret}
+        self.headers = supabase_server_headers(secret)
         self.http = http
 
     def public(self, path):
