@@ -34,3 +34,9 @@ workstation stored the password in `/workspace/.briefsona-signing/password`.
 Verify the certificate against PHASE4_BASELINE.md before signing.
 
 [Workstation Recovery](https://drive.google.com/drive/folders/1YVu1PNkTqDUR3YnnOu1el3i7MM1DlfsH)
+
+## APK build manifest
+
+- Signing keystore: `briefsona-debug.p12` in [Briefsona → APK Builds → Signing Key](https://drive.google.com/drive/folders/1FvbTX-cuP3Rn_ozZkdTSsIouwEV4jd9F). Retrieve the password from the separate secure copy and verify the signing certificate against PHASE4_BASELINE.md.
+- Name each new APK `Briefsona-<versionName>.apk` using the version embedded in the APK. For example, version `0.0.12` is `Briefsona-0.0.12.apk`.
+- After verifying each new APK built for delivery, copy it into [Briefsona → APK Builds](https://drive.google.com/drive/folders/1frwN--075abjcnTwsfvXKBxouDzUnQ4p) and verify the filename in Drive. Use a new version for a different build so the archive retains both APKs.

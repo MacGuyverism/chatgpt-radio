@@ -56,11 +56,30 @@ jobs:
           BRIEFSONA_PROJECT_URL: ${{ secrets.SUPABASE_URL }}
           BRIEFSONA_BACKUP_URL: ${{ vars.BRIEFSONA_BACKUP_URL }}
           BRIEFSONA_BACKUP_PUBLISHABLE_KEY: ${{ vars.BRIEFSONA_BACKUP_PUBLISHABLE_KEY }}
+      - name: Name APK from its version
+        id: apk
+        if: github.event_name != 'pull_request' && github.ref_name == 'feature/article-chapters-reliability'
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import shutil
+          from pathlib import Path
+
+          output = Path('android/app/build/outputs/apk/debug')
+          artifact, = json.loads((output / 'output-metadata.json').read_text())['elements']
+          name = f"Briefsona-{artifact['versionName']}"
+          apk = output / f'{name}.apk'
+          shutil.copyfile(output / artifact['outputFile'], apk)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as outputs:
+              print(f'name={name}', file=outputs)
+              print(f'path={apk}', file=outputs)
+          PY
       - uses: actions/upload-artifact@v4
         if: github.event_name != 'pull_request' && github.ref_name == 'feature/article-chapters-reliability'
         with:
-          name: briefsona-0.0.31-debug-${{ github.sha }}
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          name: ${{ steps.apk.outputs.name }}
+          path: ${{ steps.apk.outputs.path }}
           if-no-files-found: error
 
       - name: Enable hardware acceleration for the emulator
