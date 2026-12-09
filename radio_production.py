@@ -183,9 +183,10 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
             "its own contents only when its corroboration rule says so. Every factual claim must be "
             "supported by the supplied fact notes. Describe historical or undated records in their "
             "documented context. Do not imply a recent event, renewed interest, broader impact, "
-            "trend, or milestone without evidence. When the opening receives only titles, preview "
-            "the topics without asserting developments. Keep sparse segments short and never read "
-            "source URLs aloud."
+            "trend, or milestone without evidence. Preview only topics supported by the fact notes. "
+            "Earlier segment text is for continuity only and cannot substantiate claims. "
+            "Keep sparse segments short, and keep the closing free of factual claims. "
+            "Never read source URLs aloud."
         )
     instructions += (
         " Each presenter introduces themselves only once in the entire edition. "
@@ -227,7 +228,7 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
             }.get(template, "")]
         if scoped:
             if slot == 0:
-                relevant = [{"title": story["title"]} for story in stories]
+                relevant = stories
             elif slot == len(sections) - 1:
                 relevant = []
             else:

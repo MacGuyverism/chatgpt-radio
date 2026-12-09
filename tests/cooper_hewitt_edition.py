@@ -14,7 +14,9 @@ def main():
     station = {
         "name": "Cooper Hewitt credit test",
         "minutes": 5,
-        "instructions": "Keep this test edition brief. Use one short paragraph per segment.",
+        "instructions": ("Introduce a historical museum object, then give the institution, model, designer and year. "
+                         "The collection record makes no claim about performance, priority or influence. "
+                         "One or two sentences per segment is enough."),
         "segments": [
             {"id": "open", "name": "Opening"},
             {"id": "history", "name": "Design History", "endpoint_ids": [endpoint], "duration_seconds": 60},
