@@ -176,6 +176,13 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
 
     if scoped or profile and "reporters" in profile:
         instructions = Path(__file__).with_name("master").joinpath("Master.md").read_text()
+    if scoped:
+        instructions += (
+            "\nFor scoped fact records, follow each record's credit, corroboration and AI processing conditions. "
+            "Name the credited source on air when using its facts. Treat a primary record as evidence of "
+            "its own contents only when its corroboration rule says so. Use the supplied fact notes, "
+            "and never read source URLs aloud."
+        )
     instructions += (
         " Each presenter introduces themselves only once in the entire edition. "
         "A returning presenter goes straight into the report without another introduction or name sign-off. "
