@@ -11,8 +11,11 @@ jobs:
       - name: Install FFmpeg
         run: |
           if ! command -v ffmpeg || ! command -v ffprobe; then
-            sudo apt-get update
-            sudo apt-get install -y ffmpeg
+            npm install --prefix "$RUNNER_TEMP/audio-tools" --no-audit --no-fund @ffmpeg-installer/linux-x64@4.1.0 @ffprobe-installer/linux-x64@5.2.0
+            mkdir -p "$RUNNER_TEMP/audio-bin"
+            ln -s "$RUNNER_TEMP/audio-tools/node_modules/@ffmpeg-installer/linux-x64/ffmpeg" "$RUNNER_TEMP/audio-bin/ffmpeg"
+            ln -s "$RUNNER_TEMP/audio-tools/node_modules/@ffprobe-installer/linux-x64/ffprobe" "$RUNNER_TEMP/audio-bin/ffprobe"
+            echo "$RUNNER_TEMP/audio-bin" >> "$GITHUB_PATH"
           fi
       - run: python3 -m pip install -r requirements.txt
       - name: Generate scoped test edition
