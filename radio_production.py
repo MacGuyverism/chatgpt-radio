@@ -10,6 +10,8 @@ from pathlib import Path
 import urllib.request
 from radio_storage import Releases, EASTERN, schedule
 from threading import Event, Thread
+import evening_edition
+import radio_feeds
 
 def http(url, data=None, headers=None, method=None, timeout=120, limit=None):
     req = urllib.request.Request(url, data=data, headers=headers or {}, method=method)
@@ -84,8 +86,18 @@ def broadcast_order(reports):
 
 def produce(day):
     raw_profile = os.environ.get("RADIO_STATION_PROFILE")
-    profile = json.loads(raw_profile) if raw_profile else None
-    sections = station_sections(profile)
+    evening = raw_profile == evening_edition.PROFILE_TRIGGER
+    profile = json.loads(raw_profile) if raw_profile and not evening else None
+    if evening:
+        radio_feeds.TOPICS.update(evening_edition.TOPICS)
+        radio_feeds.SUPPLEMENTAL.update({
+            "Aerospace": ["https://www.nasa.gov/news-release/feed/", "https://www.space.com/feeds/all"],
+            "Bitcoin": ["https://www.coindesk.com/arc/outboundfeeds/rss/", "https://cointelegraph.com/rss"],
+            "Computing": ["https://feeds.arstechnica.com/arstechnica/index", "https://techcrunch.com/feed/"],
+        })
+        sections = [Section(*section) for section in evening_edition.SECTIONS]
+    else:
+        sections = station_sections(profile)
     station_guidance = (profile or {}).get("instructions", "").strip()
     date = str(day)
     out = Path(os.environ.get("RADIO_BUILD_DIR", "build"))
@@ -130,7 +142,14 @@ def produce(day):
                 "Business and markets": "Markets",
                 "Science and technology": "Science"
             }.get(template, "")]
-        if template is None:
+        if evening and title == "Tonight’s sky":
+            relevant = evening_edition.sky_evidence(dt.datetime.now(dt.timezone.utc), EASTERN)
+        elif evening and title in evening_edition.CATEGORIES:
+            relevant = [
+                story for category in evening_edition.CATEGORIES[title]
+                for story in [item for item in stories if item["category"] == category][:9]
+            ]
+        elif template is None:
             relevant = stories
         elif template == "Opening headlines":
             relevant = [{"category": story["category"], "title": story["title"]} for story in stories]
@@ -167,7 +186,7 @@ def produce(day):
             raise RuntimeError(f"Truncated segment: {title}")
         segment = (choice["message"]["content"] or "").strip()
         if not segment or segment == "OMIT":
-            if raw_profile and template in ("Opening headlines", "Closing"):
+            if evening or (raw_profile and template in ("Opening headlines", "Closing")):
                 raise RuntimeError(f"Missing required segment: {title}")
             continue
         count = len(segment.split())
@@ -177,6 +196,8 @@ def produce(day):
         previous_presenter = presenter
     if not any(section.template not in ("Opening headlines", "Closing", "Daily Detour") for section, _ in generated):
         raise RuntimeError("No substantive news was produced")
+    if evening and [section.title for section, _ in generated] != [section.title for section in sections]:
+        raise RuntimeError("Evening edition is missing a required report")
     generated = broadcast_order(generated)
     script = "\n\n".join(text for _, text in generated)
     word_count = len(script.split())
@@ -187,7 +208,7 @@ def produce(day):
 
     final = out / ("chatgpt-radio-" + date + ".mp3")
     duration = render_episode([(section.title, text) for section, text in generated], out, final, ai,
-                              [section.template for section, _ in generated])
+                              [section.template for section, _ in generated], target_seconds=1500 if evening else None)
 
     if not 0 < duration <= 1740:
         raise RuntimeError("Invalid episode duration")
@@ -197,6 +218,23 @@ def produce(day):
 
 def main():
     day = dt.datetime.now(EASTERN).date()
+    if os.environ.get("RADIO_STATION_PROFILE") == evening_edition.PROFILE_TRIGGER:
+        if day != dt.date(2026, 12, 8):
+            raise RuntimeError("This one-off edition is authorized for December 8 Eastern only")
+        final, duration = produce(day)
+        if not 1320 <= duration <= 1680:
+            raise RuntimeError(f"Unexpected evening edition runtime: {duration:.1f}s")
+        releases = Releases(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SECRET_KEY"], http)
+        releases.publish(day, final, duration, dt.datetime.now(dt.timezone.utc))
+        public_latest = json.loads(http(releases.public("latest.json") + "?verification=" + str(dt.datetime.now().timestamp())))
+        public_archive = json.loads(http(releases.public("archive.json") + "?verification=" + str(dt.datetime.now().timestamp())))
+        if public_latest["date"] != str(day) or public_latest["duration_seconds"] != round(duration, 3):
+            raise RuntimeError("Public player pointer failed verification")
+        if not any(row["path"] == public_latest["path"] for row in public_archive["episodes"]):
+            raise RuntimeError("Evening edition missing from public archive")
+        print(f"Tonight's edition published and verified: {duration:.1f}s", flush=True)
+        print("Public audio:", public_latest["audio_url"], flush=True)
+        return
     if os.environ.get("RADIO_TEST_ONLY") == "1":
         produce(day)
         print("Test episode complete; live storage untouched", flush=True)
