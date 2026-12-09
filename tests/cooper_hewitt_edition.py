@@ -1,5 +1,6 @@
 """Generate one private review artifact with the Cooper Hewitt pilot fact."""
 import datetime as dt
+import json
 import os
 from pathlib import Path
 
@@ -23,15 +24,7 @@ def main():
             {"id": "close", "name": "Closing"},
         ],
     }
-    facts = [{
-        "title": "Roomba model 4230 collection record",
-        "category": "History",
-        "article": "The collection lists a 2005 Roomba model 4230 robotic vacuum cleaner designed by iRobot Corp.",
-        "url": "https://raw.githubusercontent.com/cooperhewitt/collection/master/objects/187/042/35/18704235.json",
-        "credit": "Cooper Hewitt, Smithsonian Design Museum",
-        "corroboration": "This primary record supports its own contents only.",
-        "ai_conditions": "Use only extracted facts.",
-    }]
+    facts = json.loads(Path(os.environ["RUNNER_TEMP"], "cooper-hewitt-facts.json").read_text())
     out = Path("build")
     produce(dt.datetime.now(dt.timezone.utc).date(), station=station, directory=out,
             read_facts=lambda requested: facts if requested == endpoint else [])
