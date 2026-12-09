@@ -11,7 +11,7 @@ from psycopg.rows import dict_row
 
 PREVIEW_REF = "ajzdjudlckbciipuliyr"
 CATALOG_REVISION = "980511d35447c280c11ce6a5cbc11ab26aa5305b"
-ENDPOINT = "7a6ec126-2e83-5e9c-9db2-9b27db500bcd"
+ENDPOINT = "f9ee1b9d-327a-527a-982c-efded27f2234"
 
 
 def main():
@@ -26,8 +26,9 @@ def main():
                          password=params["password"], dbname=params.get("dbname", "postgres"),
                          sslmode="require", connect_timeout=10, row_factory=dict_row) as db:
         db.execute("set local statement_timeout = '10s'")
-        if db.execute("select 1 from briefsona_research.production_catalog").fetchone():
-            raise RuntimeError("Preview already has an active catalog")
+        if not db.execute("select 1 from briefsona_research.production_catalog where source_commit=%s",
+                          (CATALOG_REVISION,)).fetchone():
+            raise RuntimeError("Expected the pinned preview catalog to be active")
         db.execute("insert into auth.users(id) values (%s), (%s)", (owner, other))
         approval = db.execute("""
             insert into briefsona_research.endpoint_approvals (source_commit, endpoint_id, control_evidence)
@@ -37,21 +38,20 @@ def main():
             insert into public.briefsona_reviewed_facts
                 (endpoint_id, owner_id, title, category, url, fact_note, expires_at, approved_for_production, approval_id)
             values (%s, %s, %s, 'History', %s, %s, now() + interval '15 minutes', true, %s)
-            """, (ENDPOINT, owner, "Roomba model 4230 collection record",
-                  "https://raw.githubusercontent.com/cooperhewitt/collection/master/objects/187/042/35/18704235.json",
-                  "The collection lists a 2005 Roomba model 4230 robotic vacuum cleaner designed by iRobot Corp.",
+            """, (ENDPOINT, owner, "Buddy Gilmore, Paris",
+                  "https://raw.githubusercontent.com/whitneymuseum/open-access/main/artworks.csv",
+                  "The Whitney catalogs Buddy Gilmore, Paris as a platinum print by Berenice Abbott, dated circa 1926 to 1927.",
                   approval))
-        db.execute("insert into briefsona_research.production_catalog(source_commit) values (%s)", (CATALOG_REVISION,))
         db.execute("set local role service_role")
         query = "select * from public.read_station_facts(%s, %s)"
         facts = db.execute(query, (owner, ENDPOINT)).fetchall()
-        if len(facts) != 1 or "Cooper Hewitt" not in facts[0]["credit"]:
-            raise RuntimeError("Expected one scoped fact with Cooper Hewitt credit")
+        if len(facts) != 1 or "Whitney Museum of American Art" not in facts[0]["credit"]:
+            raise RuntimeError("Expected one scoped fact with Whitney Museum of American Art credit")
         if db.execute(query, (other, ENDPOINT)).fetchone():
-            raise RuntimeError("Cooper Hewitt fixture exposed to another owner")
+            raise RuntimeError("Whitney Museum of American Art fixture exposed to another owner")
         db.rollback()
 
-    Path(os.environ["RUNNER_TEMP"], "cooper-hewitt-facts.json").write_text(json.dumps(facts))
+    Path(os.environ["RUNNER_TEMP"], "whitney-facts.json").write_text(json.dumps(facts))
     print("Preview worker RPC returned the scoped fact and credit; fixture transaction rolled back.")
 
 
