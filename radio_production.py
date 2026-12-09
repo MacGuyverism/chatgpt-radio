@@ -180,8 +180,12 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
         instructions += (
             "\nFor scoped fact records, follow each record's credit, corroboration and AI processing conditions. "
             "Name the credited source on air when using its facts. Treat a primary record as evidence of "
-            "its own contents only when its corroboration rule says so. Use the supplied fact notes, "
-            "and never read source URLs aloud."
+            "its own contents only when its corroboration rule says so. Every factual claim must be "
+            "supported by the supplied fact notes. Describe historical or undated records in their "
+            "documented context. Do not imply a recent event, renewed interest, broader impact, "
+            "trend, or milestone without evidence. When the opening receives only titles, preview "
+            "the topics without asserting developments. Keep sparse segments short and never read "
+            "source URLs aloud."
         )
     instructions += (
         " Each presenter introduces themselves only once in the entire edition. "

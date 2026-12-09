@@ -33,8 +33,9 @@ def main():
     out = Path("build")
     produce(dt.datetime.now(dt.timezone.utc).date(), station=station, directory=out,
             read_facts=lambda requested: facts if requested == endpoint else [])
-    transcript = (out / "script.txt").read_text().casefold()
-    if "cooper hewitt" not in transcript:
+    transcript = (out / "script.txt").read_text()
+    print(transcript)
+    if "cooper hewitt" not in transcript.casefold():
         raise RuntimeError("The rendered script omitted the Cooper Hewitt credit")
 
 
