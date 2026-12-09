@@ -1,0 +1,49 @@
+name: Test Briefsona preview PostgreSQL
+on:
+  push:
+    branches: [ops/briefsona-preview-postgres-check]
+permissions:
+  contents: read
+jobs:
+  connect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - run: python -m pip install 'psycopg[binary]==3.3.9'
+      - name: Verify preview database login
+        env:
+          CATALOG_DATABASE_URL: ${{ secrets.BRIEFSONA_PREVIEW_CATALOG_DATABASE_URL }}
+        run: |
+          python - <<'PY'
+          import os
+          import sys
+          import psycopg
+          from psycopg.conninfo import conninfo_to_dict
+
+          dsn = os.environ.get("CATALOG_DATABASE_URL", "")
+          if not dsn:
+              sys.exit("Missing preview database secret.")
+          try:
+              params = conninfo_to_dict(dsn)
+          except psycopg.Error:
+              sys.exit("Invalid PostgreSQL connection string.")
+          if (not dsn.startswith("postgresql://")
+                  or not params.get("host", "").endswith(".pooler.supabase.com")
+                  or not params.get("user", "").endswith(".ajzdjudlckbciipuliyr")
+                  or params.get("port") != "5432"
+                  or not params.get("password")
+                  or params.get("hostaddr")):
+              sys.exit("Expected the Briefsona preview Session pooler URI with password.")
+          try:
+              with psycopg.connect(host=params["host"], port=5432, user=params["user"],
+                                   dbname=params.get("dbname", "postgres"), password=params["password"],
+                                   sslmode="require", connect_timeout=10, autocommit=True) as conn:
+                  if conn.execute("SELECT 1").fetchone() != (1,):
+                      sys.exit("Unexpected SELECT 1 result.")
+          except psycopg.Error as exc:
+              msg = str(exc).lower()
+              categories = ("password authentication failed", "tenant or user not found",
+                            "timeout expired", "connection refused", "could not translate host name")
+              sys.exit(next((category for category in categories if category in msg), "PostgreSQL connection failed."))
+          print("Preview PostgreSQL connection passed. SELECT 1 returned 1.")
+          PY
