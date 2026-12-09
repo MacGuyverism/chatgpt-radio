@@ -157,3 +157,6 @@ if __name__ == "__main__":
     release_due_editions(service)
     dispatch_station_editions(service, dt.datetime.now(dt.timezone.utc))
     process(service)
+    removed = service.rpc("prune_briefsona_provider_usage")
+    if removed:
+        print("Expired provider usage records removed:", removed, flush=True)

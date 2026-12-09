@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 const db=new PGlite();
 await db.exec(`create role anon; create role authenticated; create role service_role bypassrls; create schema auth; create table auth.users(id uuid primary key); create function auth.uid() returns uuid language sql as $$select current_setting('request.jwt.claim.sub')::uuid$$; create schema storage; create table storage.buckets(id text,name text, public boolean,file_size_limit bigint); create table storage.objects(bucket_id text,name text); create function storage.foldername(text) returns text[] language sql as $$select (string_to_array($1,'/'))[1:array_length(string_to_array($1,'/'),1)-1]$$;`);
 const dir=new URL('../../supabase/migrations/',import.meta.url).pathname;
-for (const file of ['20261126000000_private_station_backups.sql','202612030001_station_production.sql','202612030002_manual_jobs.sql','202612030003_publish_job.sql','202612060002_manual_editions.sql','202612060003_worker_snapshot_access.sql','20261207162908_station_production_controls.sql','20261207163859_station_release_lifecycle.sql']) await db.exec(fs.readFileSync(dir+file,'utf8'));
+for (const file of ['20261126000000_private_station_backups.sql','202612030001_station_production.sql','202612030002_manual_jobs.sql','202612030003_publish_job.sql','202612060002_manual_editions.sql','202612060003_worker_snapshot_access.sql','20261207162908_station_production_controls.sql','20261207163859_station_release_lifecycle.sql','20261209031416_provider_usage_retention.sql']) await db.exec(fs.readFileSync(dir+file,'utf8'));
 const owner=crypto.randomUUID(),station=crypto.randomUUID(),key=crypto.randomUUID();
 await db.exec(`set request.jwt.claim.sub='${owner}'; insert into auth.users values ('${owner}'); insert into briefsona_station_backups(id,revision,profile) values ('${station}',1,'{"id":"${station}"}'); set role authenticated;`);
 let revision=1;
@@ -175,4 +175,20 @@ assert.deepEqual((await db.query('select available_station_sources() as ids')).r
 await approve();
 assert.equal((await read(owner)).length,0);
 console.log('PASS production revision, approval, revocation, isolated reads and reapproval without reviving old facts');
+
+await db.exec(`reset role; set role service_role;
+    insert into public.briefsona_provider_usage
+        (attempt_id,call_id,edition_id,stage,model,units,unit_type,recorded_at)
+    select gen_random_uuid(),gen_random_uuid(),gen_random_uuid(),'script','fixture',1,'input_token',
+        clock_timestamp() - make_interval(days=>age)
+    from generate_series(1,1001) crossed(n)
+    cross join (values (91),(89)) ages(age);`);
+const prune = async () => (await db.query('select public.prune_briefsona_provider_usage() as removed')).rows[0].removed;
+assert.equal(await prune(),1000);
+assert.equal(await prune(),1);
+assert.equal(await prune(),0);
+assert.equal((await db.query('select count(*)::int as retained from public.briefsona_provider_usage')).rows[0].retained,1001);
+await db.exec('reset role; set role authenticated');
+await assert.rejects(prune(),/permission denied/);
+console.log('PASS 90-day provider usage retention, bounded cleanup, and worker-only access');
 await db.close();

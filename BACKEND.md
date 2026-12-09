@@ -55,6 +55,9 @@ clients can read the maintenance status and cancel their own jobs with
 `briefsona_production_status` and `cancel_briefsona_edition`. Workers check the
 lease before provider calls and publication. The worker records provider-reported
 script tokens and requested narration characters per lease attempt.
+The provider usage retention migration lets each completed worker tick remove
+up to 1,000 usage records older than 90 days. This cleanup is independent of
+edition audio retention and station deletion.
 
 The station release lifecycle migration adds `save_briefsona_schedule` for an
 owner's backed-up station. It accepts the recurrence, local release time, IANA
