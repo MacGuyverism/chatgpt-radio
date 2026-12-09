@@ -24,10 +24,16 @@ jobs:
           SIGNING_KEYSTORE: ${{ secrets.BRIEFSONA_DEBUG_KEYSTORE }}
           SIGNING_PASSWORD: ${{ secrets.BRIEFSONA_DEBUG_PASSWORD }}
         run: |
-          if [[ -z "$SIGNING_KEYSTORE" || -z "$SIGNING_PASSWORD" ]]; then
-            echo "::error::The Briefsona signing keystore or password secret is missing."
-            exit 1
+          missing=0
+          if [[ -z "$SIGNING_KEYSTORE" ]]; then
+            echo "::error::BRIEFSONA_DEBUG_KEYSTORE is unavailable to this job."
+            missing=1
           fi
+          if [[ -z "$SIGNING_PASSWORD" ]]; then
+            echo "::error::BRIEFSONA_DEBUG_PASSWORD is unavailable to this job."
+            missing=1
+          fi
+          if [[ "$missing" == 1 ]]; then exit 1; fi
           umask 077
           printf '%s' "$SIGNING_KEYSTORE" | base64 --decode > "$RUNNER_TEMP/briefsona-debug.p12"
           printf '%s' "$SIGNING_PASSWORD" > "$RUNNER_TEMP/briefsona-debug-password"
