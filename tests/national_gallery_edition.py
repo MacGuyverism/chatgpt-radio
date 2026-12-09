@@ -30,7 +30,7 @@ def main():
             read_facts=lambda requested: facts if requested == endpoint else [])
     transcript = (out / "script.txt").read_text()
     print(transcript)
-    if "national-gallery museum of american art" not in transcript.casefold():
+    if "national gallery of art" not in transcript.casefold():
         raise RuntimeError("The rendered script omitted the National Gallery of Art credit")
 
 
