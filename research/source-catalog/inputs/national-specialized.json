@@ -26,8 +26,8 @@
           "endpoint_name": "Official news feed",
           "endpoint_type": "RSS",
           "documentation_url": "https://news.cornell.edu/rss-feeds",
-          "last_success_at": "2026-12-06T00:59:42Z",
-          "last_checked_at": "2026-12-06T00:59:42Z",
+          "last_success_at": "2026-12-09T15:12:51Z",
+          "last_checked_at": "2026-12-09T15:12:51Z",
           "last_http_status": 200,
           "supports_etag": true,
           "supports_last_modified": true,
@@ -75,6 +75,17 @@
           "result": "INCONCLUSIVE",
           "evidence_url": "https://www.cornell.edu/privacy",
           "notes": "No verified commercial audio/AI permissions for the intended workflow."
+        },
+        {
+          "endpoint_url": "https://news.cornell.edu/taxonomy/term/24043/feed",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-09T15:12:51Z",
+          "http_status": 200,
+          "sample_item_count": 50,
+          "evidence_url": "https://news.cornell.edu/taxonomy/term/24043/feed",
+          "notes": "Agent parsed RSS; latest displayed date and cache max-age=180.",
+          "newest_item_date": "2026-12-09T15:12:34Z"
         }
       ]
     },

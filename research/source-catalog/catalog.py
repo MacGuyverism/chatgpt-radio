@@ -291,16 +291,18 @@ def exports(db):
     lines=["# Research progress","","Counts are from the SQLite snapshot. Verified means usable data was checked, not clearance to use it commercially.","",
         "| Metric | Count |","|---|---:|",*(f"| {k} | {v} |" for k,v in counts),
         "","## Verified source coverage","",
-        "Verified candidates exclude known prohibited, paid-only or unavailable workflows. Rights-cleared counts are scoped, not production-enabled. The five-source floor excludes Local and Regional News, which have geographic goals instead.","",
-        "| Segment | Verified candidates | With scoped commercial rights | Below floor |","|---|---:|---:|---:|"]
-    for name,category,verified,cleared in db.execute("""SELECT c.category_name,c.category_id,
+        "Verified candidates exclude known prohibited, paid-only or unavailable workflows. Full-workflow rights and exact-route facts-only availability are separate, and neither enables production. The five-source floor excludes Local and Regional News, which have geographic goals instead.","",
+        "| Segment | Verified candidates | With scoped full-workflow rights | With exact facts-only route | Below floor |","|---|---:|---:|---:|---:|"]
+    for name,category,verified,cleared,facts in db.execute("""SELECT c.category_name,c.category_id,
         COUNT(DISTINCT CASE WHEN s.licensing_status NOT IN ('PROHIBITED','PAID_ONLY','UNAVAILABLE') THEN s.source_id END),
-        COUNT(DISTINCT CASE WHEN s.licensing_status IN ('APPROVED','APPROVED_WITH_CONDITIONS') THEN s.source_id END)
+        COUNT(DISTINCT CASE WHEN s.licensing_status IN ('APPROVED','APPROVED_WITH_CONDITIONS') THEN s.source_id END),
+        COUNT(DISTINCT CASE WHEN EXISTS (SELECT 1 FROM endpoint_reporting_decisions d
+            WHERE d.source_id=s.source_id AND d.reporting_status='AVAILABLE') THEN s.source_id END)
         FROM categories c LEFT JOIN source_categories sc USING(category_id)
         LEFT JOIN sources s ON s.source_id=sc.source_id AND s.verification_status='VERIFIED'
         GROUP BY c.category_id ORDER BY c.category_name"""):
         gap = '—' if category in ('local-news','regional-news') else max(0,5-verified)
-        lines.append(f"| {name} | {verified} | {cleared} | {gap} |")
+        lines.append(f"| {name} | {verified} | {cleared} | {facts} | {gap} |")
     lines += ["","See [faith source coverage](faith-coverage.md) for the daily scripture / news split. Geographic counts below reflect explicit evidence records and include all technically verified sources."]
     lines+=["","| Country / subdivision | Verified sources |","|---|---:|"]
     for row in db.execute("""SELECT g.country_code,coalesce(g.region_code,'(no subdivision)'),COUNT(DISTINCT g.source_id) FROM geographic_coverage g

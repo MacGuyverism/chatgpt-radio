@@ -1,0 +1,50 @@
+{
+  "as_of": "2026-12-09T15:12:51Z",
+  "scopes": [
+    {
+      "slug": "city-of-austin",
+      "endpoint_url": "https://data.austintexas.gov/resource/qyfh-gwei.json?%24select=road_names%2Cdirection%2Cvehicle_impact%2Cstart_date%2Cend_date%2Cis_start_date_verified%2Cis_end_date_verified&%24order=start_date+DESC%2Cid+ASC&%24limit=100",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://data.austintexas.gov/download/2z87-8uh7/application/pdf",
+      "route_evidence_url": "https://data.austintexas.gov/api/views/qyfh-gwei.json",
+      "explanation": "City open-data policy allows unrestricted use of City data and requests credit. The linked dataset exposes the exact fields, but the sampled rows provide no verified dates and do not establish current coverage. Hold pending bounded current and corroborated observation. No raw data was retained in the catalog.",
+      "additional_policy_urls": [
+        "https://dev.socrata.com/docs/app-tokens.html",
+        "https://www.austintexas.gov/transportation-public-works/right-way-row-permits"
+      ]
+    },
+    {
+      "slug": "esa-hubble",
+      "endpoint_url": "https://feeds.feedburner.com/hubble_news/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://policies.google.com/terms",
+      "route_evidence_url": "https://esahubble.org/news/",
+      "explanation": "Open publisher text license and reader route do not establish FeedBurner host authorization for this commercial workflow. No-store header; technically verified but lookup only.",
+      "additional_policy_urls": [
+        "https://esahubble.org/copyright/",
+        "https://support.google.com/feedburner/answer/79408"
+      ]
+    },
+    {
+      "slug": "city-of-sioux-falls",
+      "endpoint_url": "https://gis.siouxfalls.gov/arcgis/rest/services/Data/Traffic/MapServer/40/query?f=json&where=Y2026+IS+NOT+NULL+AND+DATEREAD+%3C%3D+CURRENT_TIMESTAMP&outFields=STATIONID%2CSTREETNAME%2CBETWEENSTREETS%2CDATEREAD%2CY2026%2CY2025&returnGeometry=false&orderByFields=DATEREAD+DESC&resultRecordCount=5",
+      "lane": "FACTS",
+      "decision": "ALLOW_SCOPED",
+      "reviewed_at": "2026-12-09T15:13:27Z",
+      "site_policy_url": "https://www.siouxfalls.gov/government/privacy",
+      "route_evidence_url": "https://catalog.data.gov/dataset/traffic-counts",
+      "additional_policy_urls": [
+        "https://gis.siouxfalls.gov/arcgis/rest/services/Data/Traffic/MapServer/40",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://www.siouxfalls.gov/government/departments/innovation-technology/civic-analytics"
+      ],
+      "permitted_facts": "Documented traffic count station ID, road and public cross streets, dated nonfuture observation, and 2025/2026 labeled weekday traffic volumes only.",
+      "corroboration_code": "RECORD",
+      "credit_text": "Source: City of Sioux Falls GIS, Traffic Counts, CC BY 4.0. Link the dataset and license; disclose that the displayed values were filtered and summarized.",
+      "ai_conditions": "Model receives verified normalized metadata and numeric facts only. No raw payload, prose, geometry, training, vendor reuse, or persistent raw logs.",
+      "explanation": "City GIS dataset publisher lists this exact layer under CC BY 4.0; municipal privacy policy reserves general website material, not this specific data license. Five bounded rows verified HTTP 200; latest nonfuture reading 2026-10-05. These are historical factored weekday two-direction traffic volumes, not live congestion, closures, or safety estimates; do not generalize from the five most recent records to all roads. Validate measurement definition and date with the dataset description and municipal methodology; omit absent, sentinel and noncomparable observations. Geometry suppressed; no personal or private data. Review schema before rolling to a new measurement year. Use at most monthly or after known publication; back off and honor stricter origin directives."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "as_of": "2026-12-09T15:12:51Z",
+  "scopes": [
+    {
+      "slug": "rhode-island-department-of-education",
+      "endpoint_url": "https://ride.ri.gov/press-releases",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.ri.gov/policies/copyright/",
+      "route_evidence_url": "https://ride.ri.gov/news-feeds",
+      "explanation": "Official publisher directs feed readers to separate feeds; that does not establish automated access to this HTML route. Keep manual lookup only."
+    },
+    {
+      "slug": "rhode-island-department-of-education",
+      "endpoint_url": "https://ride.ri.gov/press-releases.xml",
+      "lane": "FACTS",
+      "decision": "ALLOW_SCOPED",
+      "site_policy_url": "https://www.ri.gov/policies/copyright/",
+      "route_evidence_url": "https://ride.ri.gov/news-feeds",
+      "explanation": "Agency advertises its exact press RSS for feed readers; state public information policy permits redistribution with credit and item-specific exclusions. Ten RSS items parsed, first displayed Dec 4 22:04:14 UTC; HTML displayed newer Dec 9 items. Public cache max-age 2764800 observed, not proof of publication cadence. Respect origin directives and no more than weekly, serve no stale current-event claim, verify event/grant against official record or second permitted source; exclude student/person data, third-party text, media, and linked-page crawls.",
+      "permitted_facts": "RIDE publisher, publication date, official release link and public agency-issued program, grant or event identifier only.",
+      "corroboration_code": "CLAIM",
+      "credit_text": "Source: Rhode Island Department of Education (RIDE). Link the official release.",
+      "ai_conditions": "AI receives only verified normalized factual fields; no raw response, source prose, training, persistent raw logs or vendor reuse.",
+      "additional_policy_urls": []
+    },
+    {
+      "slug": "rhode-island-department-of-transportation",
+      "endpoint_url": "https://www.ri.gov/press/?agency_id=25&start=1",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.ri.gov/policies/copyright/",
+      "route_evidence_url": "https://www.ri.gov/rex/feeds.php",
+      "explanation": "Exact dated HTML manual listing only. State distribution terms and linked feeds do not show permission to automate this indexed route for this workflow. Official alternative RIDOT RSS returned HTTP 503 in review; not a validated substitute."
+    },
+    {
+      "slug": "cornell-chronicle",
+      "endpoint_url": "https://news.cornell.edu/taxonomy/term/24043/feed",
+      "lane": "FACTS",
+      "decision": "ALLOW_SCOPED",
+      "site_policy_url": "https://news.cornell.edu/about/copyright",
+      "route_evidence_url": "https://news.cornell.edu/rss-feeds",
+      "explanation": "Publisher advertises this exact RSS for automated readers and grants news/information media permission for Chronicle text separately from graphics and photos. Fifty RSS items parsed; response max-age 180 seconds. Poll every two hours at most or according to stricter directives; pass only selected metadata facts, no prose, headlines, descriptions, images, articles or third-party items. Treat release as Cornell’s announcement; verify scientific result independently before airing as fact.",
+      "permitted_facts": "Publisher, release date, official URL, and non-private institutional release ID or feed category only.",
+      "corroboration_code": "CLAIM",
+      "credit_text": "Source: Cornell Chronicle, Cornell University. Link the official item.",
+      "ai_conditions": "AI receives only verified normalized factual fields; no raw response, source prose, training, persistent raw logs or vendor reuse.",
+      "additional_policy_urls": []
+    },
+    {
+      "slug": "jpcert-cc",
+      "endpoint_url": "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.jpcert.or.jp/guide.html",
+      "route_evidence_url": "https://www.jpcert.or.jp/english/",
+      "explanation": "Publisher advertises exact English RSS, HTTP 200 RDF with six items. Guide permits linking and attributed quotation but asks contact for republication/redistribution; exact commercial reporting, automated corroboration and AI workflow conditions are not sufficiently documented. No contact or automated production use. Defensive metadata only in any later review."
+    },
+    {
+      "slug": "esa-hubble",
+      "endpoint_url": "https://esahubble.org/news/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://esahubble.org/copyright/",
+      "route_evidence_url": "https://esahubble.org/news/",
+      "explanation": "CC BY 4.0 material reuse does not by itself settle automation of this exact HTML listing. Alternate advertised FeedBurner RSS parsed, but host-side commercial automation not established; keep HTML manual only."
+    }
+  ]
+}

@@ -1,0 +1,736 @@
+{
+  "as_of": "2026-12-09T15:12:51Z",
+  "research_area": "Western rural and independent newsroom coverage",
+  "priority": 1,
+  "next_action": "Clear exact routes before automated usage; add independent competing providers and checked civic datasets.",
+  "records": [
+    {
+      "source": {
+        "name": "Patagonia Regional Times",
+        "homepage_url": "https://patagoniaregionaltimes.org/",
+        "publisher": "Patagonia Regional Times",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://patagoniaregionaltimes.org/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://patagoniaregionaltimes.org/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-09T15:11:10Z",
+          "last_success_at": "2026-12-09T15:11:10Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Observed December 8 items; privacy policy is not an automated-use grant. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-AZ",
+          "region_name": "Arizona",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://patagoniaregionaltimes.org/about-us/",
+          "confidence_level": "MEDIUM",
+          "notes": "Eastern Santa Cruz County only",
+          "municipality_name": "Patagonia"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://patagoniaregionaltimes.org/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://patagoniaregionaltimes.org/",
+          "notes": "Observed December 8 items; privacy policy is not an automated-use grant. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        },
+        {
+          "endpoint_url": "https://patagoniaregionaltimes.org/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://patagoniaregionaltimes.org/",
+          "notes": "Observed December 8 items; privacy policy is not an automated-use grant. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        },
+        {
+          "endpoint_url": "https://patagoniaregionaltimes.org/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://patagoniaregionaltimes.org/about-us/",
+          "notes": "Documented locations only; no radial or statewide footprint inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://patagoniaregionaltimes.org/",
+          "evidence_url": "https://patagoniaregionaltimes.org/privacy-policy/",
+          "document_title": "Publisher evidence and public terms review",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Observed December 8 items; privacy policy is not an automated-use grant."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Lost Coast Outpost",
+        "homepage_url": "https://lostcoastoutpost.com/",
+        "publisher": "Lost Coast Communications",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://lostcoastoutpost.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://lostcoastoutpost.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-09T15:11:10Z",
+          "last_success_at": "2026-12-09T15:11:10Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Observed December 9 items; footer privacy link resolves to FAQ and does not grant this workflow. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-CA",
+          "region_name": "California",
+          "coverage_type": "COUNTY",
+          "geographic_evidence_url": "https://lostcoastoutpost.com/about/",
+          "confidence_level": "HIGH",
+          "notes": "Documented local editorial footprint; no ZIP or radius inferred.",
+          "county_name": "Humboldt County"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://lostcoastoutpost.com/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://lostcoastoutpost.com/",
+          "notes": "Observed December 9 items; footer privacy link resolves to FAQ and does not grant this workflow. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        },
+        {
+          "endpoint_url": "https://lostcoastoutpost.com/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://lostcoastoutpost.com/",
+          "notes": "Observed December 9 items; footer privacy link resolves to FAQ and does not grant this workflow. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        },
+        {
+          "endpoint_url": "https://lostcoastoutpost.com/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://lostcoastoutpost.com/about/",
+          "notes": "Documented locations only; no radial or statewide footprint inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://lostcoastoutpost.com/",
+          "evidence_url": "https://lostcoastoutpost.com/faq/",
+          "document_title": "Publisher evidence and public terms review",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Observed December 9 items; footer privacy link resolves to FAQ and does not grant this workflow."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Ouray County Plaindealer",
+        "homepage_url": "https://www.ouraynews.com/",
+        "publisher": "Ouray County Plaindealer",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.ouraynews.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.ouraynews.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-09T15:11:10Z",
+          "last_success_at": "2026-12-09T15:11:10Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Observed December 2 items. Locally owned according to June 11, 2025 publisher announcement; AI policy describes own reporting, not outside permissions. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-CO",
+          "region_name": "Colorado",
+          "coverage_type": "COUNTY",
+          "geographic_evidence_url": "https://www.ouraynews.com/contact/",
+          "confidence_level": "HIGH",
+          "notes": "Documented local editorial footprint; no ZIP or radius inferred.",
+          "county_name": "Ouray County"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-CO",
+          "region_name": "Colorado",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.ouraynews.com/contact/",
+          "confidence_level": "HIGH",
+          "notes": "Documented local editorial footprint; no ZIP or radius inferred.",
+          "municipality_name": "Ouray"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-CO",
+          "region_name": "Colorado",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.ouraynews.com/contact/",
+          "confidence_level": "HIGH",
+          "notes": "Documented local editorial footprint; no ZIP or radius inferred.",
+          "municipality_name": "Ridgway"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.ouraynews.com/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.ouraynews.com/",
+          "notes": "Observed December 2 items. Locally owned according to June 11, 2025 publisher announcement; AI policy describes own reporting, not outside permissions. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        },
+        {
+          "endpoint_url": "https://www.ouraynews.com/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.ouraynews.com/",
+          "notes": "Observed December 2 items. Locally owned according to June 11, 2025 publisher announcement; AI policy describes own reporting, not outside permissions. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        },
+        {
+          "endpoint_url": "https://www.ouraynews.com/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.ouraynews.com/contact/",
+          "notes": "Documented locations only; no radial or statewide footprint inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.ouraynews.com/",
+          "evidence_url": "https://www.ouraynews.com/2026/06/03/plaindealer-promise-human-powered/",
+          "document_title": "Publisher evidence and public terms review",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Observed December 2 items. Locally owned according to June 11, 2025 publisher announcement; AI policy describes own reporting, not outside permissions."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "The Fallon Post",
+        "homepage_url": "https://www.thefallonpost.org/",
+        "publisher": "The Fallon Post",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.thefallonpost.org/articles/149/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.thefallonpost.org/articles/149/news",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-09T15:11:10Z",
+          "last_success_at": "2026-12-09T15:11:10Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Local-news index inspected; publisher documents local ownership. No exact automated rights found. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-NV",
+          "region_name": "Nevada",
+          "coverage_type": "COUNTY",
+          "geographic_evidence_url": "https://www.thefallonpost.org/p/201/about-the-fallon-post",
+          "confidence_level": "HIGH",
+          "notes": "Documented local editorial footprint; no ZIP or radius inferred.",
+          "county_name": "Churchill County"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-NV",
+          "region_name": "Nevada",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://www.thefallonpost.org/p/201/about-the-fallon-post",
+          "confidence_level": "HIGH",
+          "notes": "Documented local editorial footprint; no ZIP or radius inferred.",
+          "municipality_name": "Fallon"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.thefallonpost.org/articles/149/news",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.thefallonpost.org/articles/149/news",
+          "notes": "Local-news index inspected; publisher documents local ownership. No exact automated rights found. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        },
+        {
+          "endpoint_url": "https://www.thefallonpost.org/articles/149/news",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.thefallonpost.org/articles/149/news",
+          "notes": "Local-news index inspected; publisher documents local ownership. No exact automated rights found. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        },
+        {
+          "endpoint_url": "https://www.thefallonpost.org/articles/149/news",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.thefallonpost.org/p/201/about-the-fallon-post",
+          "notes": "Documented locations only; no radial or statewide footprint inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.thefallonpost.org/articles/149/news",
+          "evidence_url": "https://www.thefallonpost.org/p/201/about-the-fallon-post",
+          "document_title": "Publisher evidence and public terms review",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Local-news index inspected; publisher documents local ownership. No exact automated rights found."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Columbia Gorge News",
+        "homepage_url": "https://www.columbiagorgenews.com/",
+        "publisher": "Columbia Gorge News",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.columbiagorgenews.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.columbiagorgenews.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-09T15:11:10Z",
+          "last_success_at": "2026-12-09T15:11:10Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Observed December 3 items. Publisher testimony documents independent ownership and edition towns. Linked terms did not open in review; no bypass. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-OR",
+          "region_name": "Oregon",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/PublicTestimonyDocument/245772#page=1",
+          "confidence_level": "HIGH",
+          "notes": "Documented local editorial footprint; no ZIP or radius inferred.",
+          "municipality_name": "Hood River"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-OR",
+          "region_name": "Oregon",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/PublicTestimonyDocument/245772#page=1",
+          "confidence_level": "HIGH",
+          "notes": "Documented local editorial footprint; no ZIP or radius inferred.",
+          "municipality_name": "The Dalles"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-WA",
+          "region_name": "Washington",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/PublicTestimonyDocument/245772#page=1",
+          "confidence_level": "HIGH",
+          "notes": "Documented local editorial footprint; no ZIP or radius inferred.",
+          "municipality_name": "White Salmon"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.columbiagorgenews.com/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.columbiagorgenews.com/",
+          "notes": "Observed December 3 items. Publisher testimony documents independent ownership and edition towns. Linked terms did not open in review; no bypass. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        },
+        {
+          "endpoint_url": "https://www.columbiagorgenews.com/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.columbiagorgenews.com/",
+          "notes": "Observed December 3 items. Publisher testimony documents independent ownership and edition towns. Linked terms did not open in review; no bypass. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        },
+        {
+          "endpoint_url": "https://www.columbiagorgenews.com/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/PublicTestimonyDocument/245772#page=1",
+          "notes": "Documented locations only; no radial or statewide footprint inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.columbiagorgenews.com/",
+          "evidence_url": "https://www.columbiagorgenews.com/site/terms.html",
+          "document_title": "Publisher evidence and public terms review",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Observed December 3 items. Publisher testimony documents independent ownership and edition towns. Linked terms did not open in review; no bypass."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Moab Sun News",
+        "homepage_url": "https://moabsunnews.com/",
+        "publisher": "Moab Sun News",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://moabsunnews.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://moabsunnews.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-09T15:11:10Z",
+          "last_success_at": "2026-12-09T15:11:10Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Observed December 8 items; independent local ownership described. Editorial policy is not third-party automation permission. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-UT",
+          "region_name": "Utah",
+          "coverage_type": "COUNTY",
+          "geographic_evidence_url": "https://moabsunnews.com/editorial-standards/",
+          "confidence_level": "HIGH",
+          "notes": "Documented local editorial footprint; no ZIP or radius inferred.",
+          "county_name": "Grand County"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-UT",
+          "region_name": "Utah",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://moabsunnews.com/editorial-standards/",
+          "confidence_level": "HIGH",
+          "notes": "Documented local editorial footprint; no ZIP or radius inferred.",
+          "municipality_name": "Moab"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://moabsunnews.com/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://moabsunnews.com/",
+          "notes": "Observed December 8 items; independent local ownership described. Editorial policy is not third-party automation permission. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        },
+        {
+          "endpoint_url": "https://moabsunnews.com/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://moabsunnews.com/",
+          "notes": "Observed December 8 items; independent local ownership described. Editorial policy is not third-party automation permission. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        },
+        {
+          "endpoint_url": "https://moabsunnews.com/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://moabsunnews.com/editorial-standards/",
+          "notes": "Documented locations only; no radial or statewide footprint inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://moabsunnews.com/",
+          "evidence_url": "https://moabsunnews.com/policies/",
+          "document_title": "Publisher evidence and public terms review",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Observed December 8 items; independent local ownership described. Editorial policy is not third-party automation permission."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Salish Current",
+        "homepage_url": "https://salish-current.org/",
+        "publisher": "Salish Current",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://salish-current.org/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://salish-current.org/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-09T15:11:10Z",
+          "last_success_at": "2026-12-09T15:11:10Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Observed December 9 items; independent nonprofit; visitor privacy policy is not a commercial automated-access grant. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-WA",
+          "region_name": "Washington",
+          "coverage_type": "COUNTY",
+          "geographic_evidence_url": "https://salish-current.org/about/",
+          "confidence_level": "HIGH",
+          "notes": "Documented local editorial footprint; no ZIP or radius inferred.",
+          "county_name": "Whatcom County"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-WA",
+          "region_name": "Washington",
+          "coverage_type": "COUNTY",
+          "geographic_evidence_url": "https://salish-current.org/about/",
+          "confidence_level": "HIGH",
+          "notes": "Documented local editorial footprint; no ZIP or radius inferred.",
+          "county_name": "San Juan County"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-WA",
+          "region_name": "Washington",
+          "coverage_type": "COUNTY",
+          "geographic_evidence_url": "https://salish-current.org/about/",
+          "confidence_level": "HIGH",
+          "notes": "Documented local editorial footprint; no ZIP or radius inferred.",
+          "county_name": "Skagit County"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://salish-current.org/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://salish-current.org/",
+          "notes": "Observed December 9 items; independent nonprofit; visitor privacy policy is not a commercial automated-access grant. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        },
+        {
+          "endpoint_url": "https://salish-current.org/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://salish-current.org/",
+          "notes": "Observed December 9 items; independent nonprofit; visitor privacy policy is not a commercial automated-access grant. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        },
+        {
+          "endpoint_url": "https://salish-current.org/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://salish-current.org/about/",
+          "notes": "Documented locations only; no radial or statewide footprint inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://salish-current.org/",
+          "evidence_url": "https://salish-current.org/privacy-policy/",
+          "document_title": "Publisher evidence and public terms review",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Observed December 9 items; independent nonprofit; visitor privacy policy is not a commercial automated-access grant."
+        }
+      ]
+    },
+    {
+      "source": {
+        "name": "Sandpoint Reader",
+        "homepage_url": "https://sandpointreader.com/",
+        "publisher": "Sandpoint Reader",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://sandpointreader.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://sandpointreader.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-09T15:11:10Z",
+          "last_success_at": "2026-12-09T15:11:10Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Observed December 9 items; publisher documents independent local ownership. Copyright footer reserves rights; no precise commercial automation permission found. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-ID",
+          "region_name": "Idaho",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://sandpointreader.com/about-us/",
+          "confidence_level": "HIGH",
+          "notes": "Documented local editorial footprint; no ZIP or radius inferred.",
+          "municipality_name": "Sandpoint"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://sandpointreader.com/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://sandpointreader.com/",
+          "notes": "Observed December 9 items; publisher documents independent local ownership. Copyright footer reserves rights; no precise commercial automation permission found. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        },
+        {
+          "endpoint_url": "https://sandpointreader.com/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://sandpointreader.com/",
+          "notes": "Observed December 9 items; publisher documents independent local ownership. Copyright footer reserves rights; no precise commercial automation permission found. Public newsroom listing inspected in web research; no direct fetch status, automated clearance, raw caching, or AI permission inferred."
+        },
+        {
+          "endpoint_url": "https://sandpointreader.com/",
+          "checked_at": "2026-12-09T15:11:10Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://sandpointreader.com/about-us/",
+          "notes": "Documented locations only; no radial or statewide footprint inferred."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://sandpointreader.com/",
+          "evidence_url": "https://sandpointreader.com/independent-and-local-always/",
+          "document_title": "Publisher evidence and public terms review",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Observed December 9 items; publisher documents independent local ownership. Copyright footer reserves rights; no precise commercial automation permission found."
+        }
+      ]
+    }
+  ]
+}

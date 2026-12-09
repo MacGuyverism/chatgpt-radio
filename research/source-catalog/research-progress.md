@@ -4,45 +4,45 @@ Counts are from the SQLite snapshot. Verified means usable data was checked, not
 
 | Metric | Count |
 |---|---:|
-| Unique sources cataloged | 315 |
-| Endpoint-verified sources | 281 |
+| Unique sources cataloged | 323 |
+| Endpoint-verified sources | 289 |
 | Commercially approved | 2 |
 | Conditionally approved | 52 |
-| Licensing review required | 231 |
+| Licensing review required | 239 |
 | Prohibited | 30 |
 | Paid only | 0 |
 | Unavailable | 0 |
-| Endpoint verified, excluding known prohibited/paid/unavailable | 255 |
+| Endpoint verified, excluding known prohibited/paid/unavailable | 263 |
 | Production eligible | 0 |
 | Endpoint verified and documented scoped rights | 54 |
 
 ## Verified source coverage
 
-Verified candidates exclude known prohibited, paid-only or unavailable workflows. Rights-cleared counts are scoped, not production-enabled. The five-source floor excludes Local and Regional News, which have geographic goals instead.
+Verified candidates exclude known prohibited, paid-only or unavailable workflows. Full-workflow rights and exact-route facts-only availability are separate, and neither enables production. The five-source floor excludes Local and Regional News, which have geographic goals instead.
 
-| Segment | Verified candidates | With scoped commercial rights | Below floor |
-|---|---:|---:|---:|
-| Astronomy & Space | 6 | 2 | 0 |
-| Business News | 37 | 16 | 0 |
-| Cybersecurity | 6 | 2 | 0 |
-| Daily Detour | 8 | 7 | 0 |
-| Entertainment | 6 | 0 | 0 |
-| Financial Markets | 19 | 10 | 0 |
-| Health & Medicine | 12 | 4 | 0 |
-| History | 15 | 11 | 0 |
-| Interesting Facts | 13 | 9 | 0 |
-| International News | 17 | 6 | 0 |
-| Local News | 95 | 0 | — |
-| National News | 18 | 8 | 0 |
-| Personal Finance | 9 | 4 | 0 |
-| Politics | 35 | 6 | 0 |
-| Positive News | 9 | 2 | 0 |
-| Regional News | 38 | 2 | — |
-| Religion & Faith | 22 | 9 | 0 |
-| Science | 17 | 5 | 0 |
-| Sports | 5 | 3 | 0 |
-| Technology | 8 | 1 | 0 |
-| Weather | 7 | 6 | 0 |
+| Segment | Verified candidates | With scoped full-workflow rights | With exact facts-only route | Below floor |
+|---|---:|---:|---:|---:|
+| Astronomy & Space | 6 | 2 | 0 | 0 |
+| Business News | 37 | 16 | 20 | 0 |
+| Cybersecurity | 6 | 2 | 2 | 0 |
+| Daily Detour | 8 | 7 | 8 | 0 |
+| Entertainment | 6 | 0 | 0 | 0 |
+| Financial Markets | 19 | 10 | 14 | 0 |
+| Health & Medicine | 12 | 4 | 4 | 0 |
+| History | 15 | 11 | 12 | 0 |
+| Interesting Facts | 13 | 9 | 10 | 0 |
+| International News | 17 | 6 | 7 | 0 |
+| Local News | 103 | 0 | 4 | — |
+| National News | 18 | 8 | 11 | 0 |
+| Personal Finance | 9 | 4 | 6 | 0 |
+| Politics | 35 | 6 | 8 | 0 |
+| Positive News | 9 | 2 | 2 | 0 |
+| Regional News | 38 | 2 | 6 | — |
+| Religion & Faith | 22 | 9 | 5 | 0 |
+| Science | 17 | 5 | 6 | 0 |
+| Sports | 5 | 3 | 3 | 0 |
+| Technology | 8 | 1 | 2 | 0 |
+| Weather | 7 | 6 | 6 | 0 |
 
 See [faith source coverage](faith-coverage.md) for the daily scripture / news split. Geographic counts below reflect explicit evidence records and include all technically verified sources.
 
@@ -66,9 +66,9 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | US / US-AK | 2 |
 | US / US-AL | 2 |
 | US / US-AR | 2 |
-| US / US-AZ | 2 |
-| US / US-CA | 2 |
-| US / US-CO | 2 |
+| US / US-AZ | 3 |
+| US / US-CA | 3 |
+| US / US-CO | 3 |
 | US / US-CT | 9 |
 | US / US-DC | 1 |
 | US / US-DE | 1 |
@@ -76,7 +76,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | US / US-GA | 3 |
 | US / US-HI | 1 |
 | US / US-IA | 2 |
-| US / US-ID | 1 |
+| US / US-ID | 2 |
 | US / US-IL | 1 |
 | US / US-IN | 1 |
 | US / US-KS | 2 |
@@ -96,21 +96,21 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | US / US-NH | 1 |
 | US / US-NJ | 2 |
 | US / US-NM | 1 |
-| US / US-NV | 1 |
+| US / US-NV | 2 |
 | US / US-NY | 2 |
 | US / US-OH | 1 |
 | US / US-OK | 2 |
-| US / US-OR | 2 |
+| US / US-OR | 3 |
 | US / US-PA | 2 |
 | US / US-RI | 53 |
 | US / US-SC | 2 |
 | US / US-SD | 3 |
 | US / US-TN | 2 |
 | US / US-TX | 2 |
-| US / US-UT | 1 |
+| US / US-UT | 2 |
 | US / US-VA | 1 |
 | US / US-VT | 1 |
-| US / US-WA | 3 |
+| US / US-WA | 5 |
 | US / US-WI | 1 |
 | US / US-WV | 2 |
 | US / US-WY | 2 |
@@ -126,7 +126,9 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | BaniDB | <https://api.banidb.com/v2/hukamnamas/today> | VERIFIED |
 | Bank of Canada | <https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=3> | VERIFIED |
 | California Employment Development Department | <https://publish.data.ca.gov/dataset/59218446-5760-4683-b52e-f6210021840a/resource/6d4a9892-a8e2-4df9-b364-59056e0f38cd/download/ca-msa-sa-labor-force-2610.csv> | VERIFIED |
+| City of Austin | <https://data.austintexas.gov/resource/qyfh-gwei.json?%24select=road_names%2Cdirection%2Cvehicle_impact%2Cstart_date%2Cend_date%2Cis_start_date_verified%2Cis_end_date_verified&%24order=start_date+DESC%2Cid+ASC&%24limit=100> | VERIFIED |
 | City of Cambridge Open Data | <https://data.cambridgema.gov/resource/ixyv-mje6.json?fiscal_year=2027&%24select=fiscal_year%2Cfund%2Csum%28amount%29+AS+budgeted_revenue_usd&%24group=fiscal_year%2Cfund&%24order=fund&%24limit=100> | VERIFIED |
+| City of Sioux Falls | <https://gis.siouxfalls.gov/arcgis/rest/services/Data/Traffic/MapServer/40/query?f=json&where=Y2026+IS+NOT+NULL+AND+DATEREAD+%3C%3D+CURRENT_TIMESTAMP&outFields=STATIONID%2CSTREETNAME%2CBETWEENSTREETS%2CDATEREAD%2CY2026%2CY2025&returnGeometry=false&orderByFields=DATEREAD+DESC&resultRecordCount=5> | VERIFIED |
 | Cleveland Museum of Art | <https://openaccess-api.clevelandart.org/api/artworks/?cc0&limit=2> | VERIFIED |
 | ClinicalTrials.gov | <https://clinicaltrials.gov/api/v2/studies?pageSize=3&fields=NCTId%2CBriefTitle%2CStudyType%2CStudyFirstPostDate> | VERIFIED |
 | Colorado Information Marketplace | <https://data.colorado.gov/resource/2cpa-vbur.json?%24limit=3> | VERIFIED |
@@ -148,13 +150,11 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | islamic.app | <https://api.islamic.app/v1/verses/today> | VERIFIED |
 | J. Paul Getty Museum | <https://data.getty.edu/museum/collection/object/c88b3df0-de91-4f5b-a9ef-7b2b9a6d8abb> | VERIFIED |
 | Jolpica F1 | <https://api.jolpi.ca/ergast/f1/current/last/results/> | VERIFIED |
-| Library of Congress | <https://www.loc.gov/collections/chronicling-america/?fo=json> | VERIFIED |
-| Maryland State Highway Administration | <https://opendata.maryland.gov/resource/ts37-7nfd.json?%24limit=3> | VERIFIED |
 
 ## Milestone 1 verification
 
 The initial verified discovery target is 100 distinct usable endpoint sources, excluding known prohibited, paid-only or unavailable workflows. This bar is separate from commercial-use clearance and production readiness.
-- Endpoint verification: **255/100** excluding known disqualifiers.
+- Endpoint verification: **263/100** excluding known disqualifiers.
 - Technically verified and supported by scoped commercial-use evidence: **54**.
 - [Editorial citation vs. automated use](integration/editorial-use.md) · [Source-level status matrix](exports/source-workflow-status.csv).
 

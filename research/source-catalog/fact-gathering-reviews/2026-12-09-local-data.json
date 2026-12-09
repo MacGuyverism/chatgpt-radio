@@ -1,0 +1,19 @@
+{
+  "as_of": "2026-12-09T15:13:27Z",
+  "reviews": [
+    {
+      "slug": "city-of-sioux-falls",
+      "endpoint_url": "https://gis.siouxfalls.gov/arcgis/rest/services/Data/Traffic/MapServer/40/query?f=json&where=Y2026+IS+NOT+NULL+AND+DATEREAD+%3C%3D+CURRENT_TIMESTAMP&outFields=STATIONID%2CSTREETNAME%2CBETWEENSTREETS%2CDATEREAD%2CY2026%2CY2025&returnGeometry=false&orderByFields=DATEREAD+DESC&resultRecordCount=5",
+      "status": "AVAILABLE",
+      "policy_url": "https://catalog.data.gov/dataset/traffic-counts",
+      "scope": "City GIS dataset publisher lists this exact layer under CC BY 4.0; municipal privacy policy reserves general website material, not this specific data license. Five bounded rows verified HTTP 200; latest nonfuture reading 2026-10-05. These are historical factored weekday two-direction traffic volumes, not live congestion, closures, or safety estimates; do not generalize from the five most recent records to all roads. Validate measurement definition and date with the dataset description and municipal methodology; omit absent, sentinel and noncomparable observations. Geometry suppressed; no personal or private data. Review schema before rolling to a new measurement year. Use at most monthly or after known publication; back off and honor stricter origin directives.",
+      "supporting_urls": [
+        "https://www.siouxfalls.gov/government/privacy",
+        "https://gis.siouxfalls.gov/arcgis/rest/services/Data/Traffic/MapServer/40"
+      ],
+      "minimum_refresh_seconds": 2592000,
+      "raw_content_retention_limit_seconds": 0,
+      "attribution_text": "Source: City of Sioux Falls GIS, Traffic Counts, CC BY 4.0. Link the dataset and license; disclose that the displayed values were filtered and summarized."
+    }
+  ]
+}

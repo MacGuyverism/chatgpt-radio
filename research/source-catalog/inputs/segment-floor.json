@@ -139,6 +139,18 @@
           "supports_etag": false,
           "supports_last_modified": false,
           "extraction_notes": "Public ESA/Hubble press-release text licensed CC BY 4.0 unless otherwise specified. Apply credits and article-level exceptions; do not use marks or third-party media."
+        },
+        {
+          "endpoint_url": "https://feeds.feedburner.com/hubble_news/",
+          "endpoint_type": "RSS",
+          "endpoint_name": "ESA/Hubble official RSS via FeedBurner",
+          "documentation_url": "https://esahubble.org/news/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-09T15:12:51Z",
+          "last_success_at": "2026-12-09T15:12:51Z",
+          "last_http_status": 200,
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Publisher advertises feed via alternate XML link; redirects to exact FeedBurner route. HTTP 200 XML; 10 entries, newest observed Oct 29; Cache-Control no-cache, no-store. Host commercial workflow permission unresolved. No subsequent polling."
         }
       ],
       "categories": [
@@ -213,6 +225,17 @@
           "checked_at": "2026-12-06T03:13:39Z",
           "newest_item_date": "2026-10-29",
           "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        },
+        {
+          "endpoint_url": "https://feeds.feedburner.com/hubble_news/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-09T15:12:51Z",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "evidence_url": "https://feeds.feedburner.com/hubble_news/",
+          "notes": "Publisher advertises feed via alternate XML link; redirects to exact FeedBurner route. HTTP 200 XML; 10 entries, newest observed Oct 29; Cache-Control no-cache, no-store. Host commercial workflow permission unresolved. No subsequent polling.",
+          "newest_item_date": "2026-10-29T14:00:00Z"
         }
       ]
     },
@@ -539,8 +562,8 @@
           "retention_period_seconds": null,
           "publication_timezone": null,
           "verification_status": "VERIFIED",
-          "last_checked_at": "2026-12-06T03:13:39Z",
-          "last_success_at": "2026-12-06T03:13:39Z",
+          "last_checked_at": "2026-12-09T15:12:51Z",
+          "last_success_at": "2026-12-09T15:12:51Z",
           "last_http_status": 200,
           "supports_etag": true,
           "supports_last_modified": true,
@@ -610,6 +633,16 @@
           "checked_at": "2026-12-06T03:13:39Z",
           "newest_item_date": "2026-12-01",
           "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        },
+        {
+          "endpoint_url": "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-09T15:12:51Z",
+          "http_status": 200,
+          "sample_item_count": 6,
+          "evidence_url": "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
+          "notes": "RDF parsed; latest displayed date Dec 9 JST. No content or reproduction clearance inferred."
         }
       ]
     },

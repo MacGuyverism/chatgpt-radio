@@ -3147,6 +3147,20 @@
           "publication_frequency": "IRREGULAR",
           "last_success_at": "2026-12-06T04:59:38Z",
           "last_http_status": 200
+        },
+        {
+          "endpoint_url": "https://gis.siouxfalls.gov/arcgis/rest/services/Data/Traffic/MapServer/40/query?f=json&where=Y2026+IS+NOT+NULL+AND+DATEREAD+%3C%3D+CURRENT_TIMESTAMP&outFields=STATIONID%2CSTREETNAME%2CBETWEENSTREETS%2CDATEREAD%2CY2026%2CY2025&returnGeometry=false&orderByFields=DATEREAD+DESC&resultRecordCount=5",
+          "endpoint_type": "JSON",
+          "endpoint_name": "Sioux Falls traffic counts, five newest nonfuture readings with 2026 values",
+          "documentation_url": "https://gis.siouxfalls.gov/arcgis/rest/services/Data/Traffic/MapServer/40",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-09T15:13:27Z",
+          "last_success_at": "2026-12-09T15:13:27Z",
+          "last_http_status": 200,
+          "refresh_interval_seconds": 2592000,
+          "retention_period_seconds": 0,
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "City GIS dataset publisher lists this exact layer under CC BY 4.0; municipal privacy policy reserves general website material, not this specific data license. Five bounded rows verified HTTP 200; latest nonfuture reading 2026-10-05. These are historical factored weekday two-direction traffic volumes, not live congestion, closures, or safety estimates; do not generalize from the five most recent records to all roads. Validate measurement definition and date with the dataset description and municipal methodology; omit absent, sentinel and noncomparable observations. Geometry suppressed; no personal or private data. Review schema before rolling to a new measurement year. Use at most monthly or after known publication; back off and honor stricter origin directives."
         }
       ],
       "coverage": [
@@ -3194,9 +3208,32 @@
           "checked_at": "2026-12-06T04:59:38Z",
           "evidence_url": "https://www.siouxfalls.gov/news",
           "notes": "An official news listing returned multiple linked items and date indicators. Observed listing dates are not a live delivery guarantee. An item date observed was 2026-12-04."
+        },
+        {
+          "endpoint_url": "https://gis.siouxfalls.gov/arcgis/rest/services/Data/Traffic/MapServer/40/query?f=json&where=Y2026+IS+NOT+NULL+AND+DATEREAD+%3C%3D+CURRENT_TIMESTAMP&outFields=STATIONID%2CSTREETNAME%2CBETWEENSTREETS%2CDATEREAD%2CY2026%2CY2025&returnGeometry=false&orderByFields=DATEREAD+DESC&resultRecordCount=5",
+          "check_type": "PARSING",
+          "checked_at": "2026-12-09T15:13:27Z",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 5,
+          "newest_item_date": "2026-10-05T00:00:00Z",
+          "evidence_url": "https://gis.siouxfalls.gov/arcgis/rest/services/Data/Traffic/MapServer/40/query?f=json&where=Y2026+IS+NOT+NULL+AND+DATEREAD+%3C%3D+CURRENT_TIMESTAMP&outFields=STATIONID%2CSTREETNAME%2CBETWEENSTREETS%2CDATEREAD%2CY2026%2CY2025&returnGeometry=false&orderByFields=DATEREAD+DESC&resultRecordCount=5",
+          "notes": "Five JSON features, geometry excluded and exceededTransferLimit true. This is an intentionally bounded query, not full coverage."
         }
       ],
-      "evidence": []
+      "evidence": [
+        {
+          "endpoint_url": "https://gis.siouxfalls.gov/arcgis/rest/services/Data/Traffic/MapServer/40/query?f=json&where=Y2026+IS+NOT+NULL+AND+DATEREAD+%3C%3D+CURRENT_TIMESTAMP&outFields=STATIONID%2CSTREETNAME%2CBETWEENSTREETS%2CDATEREAD%2CY2026%2CY2025&returnGeometry=false&orderByFields=DATEREAD+DESC&resultRecordCount=5",
+          "evidence_url": "https://catalog.data.gov/dataset/traffic-counts",
+          "document_title": "City of Sioux Falls GIS Traffic Counts metadata and license",
+          "license_name": "CC BY 4.0",
+          "reviewed_at": "2026-12-09T15:13:27Z",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Dataset license supports scoped factual use on exact query; general source rights and production readiness not established.",
+          "attribution_required": "YES",
+          "attribution_text": "Source: City of Sioux Falls GIS, Traffic Counts, CC BY 4.0. Link the dataset and license; disclose that the displayed values were filtered and summarized."
+        }
+      ]
     },
     {
       "source": {
@@ -3300,6 +3337,18 @@
           "extraction_notes": "Lookup and research candidate only. Obtain and reconcile official site and exact-route automation, raw retention, AI processing, commercial reporting and credit terms; no automated intake or corroboration is authorized. Use only non-sensitive civic facts if cleared; exclude third-party material, person-level incident information and speculation.",
           "publication_frequency": "IRREGULAR",
           "last_success_at": "2026-12-06T04:59:38Z"
+        },
+        {
+          "endpoint_url": "https://data.austintexas.gov/resource/qyfh-gwei.json?%24select=road_names%2Cdirection%2Cvehicle_impact%2Cstart_date%2Cend_date%2Cis_start_date_verified%2Cis_end_date_verified&%24order=start_date+DESC%2Cid+ASC&%24limit=100",
+          "endpoint_type": "JSON",
+          "endpoint_name": "Austin roadway work zones: date and public road fields",
+          "documentation_url": "https://data.austintexas.gov/api/views/qyfh-gwei.json",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-09T15:11:53Z",
+          "last_success_at": "2026-12-09T15:11:53Z",
+          "last_http_status": 200,
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Exact bounded route returned 503 then 200 with 100 structured rows. Neither start nor end dates marked verified in sample. Sorted starts ranged from March 31, 2027 to April 3, 2028 UTC. Do not infer an active closure or full coverage; keep unresolved pending a current corroborated and reliable exact scope."
         }
       ],
       "coverage": [
@@ -3346,6 +3395,25 @@
           "checked_at": "2026-12-06T04:59:38Z",
           "evidence_url": "https://www.austintexas.gov/news",
           "notes": "Official listing exposes multiple local notices or stories; dates are observations from the reviewed view, not an independently confirmed latest live item. An item date observed was 2026-12-03."
+        },
+        {
+          "endpoint_url": "https://data.austintexas.gov/resource/qyfh-gwei.json?%24select=road_names%2Cdirection%2Cvehicle_impact%2Cstart_date%2Cend_date%2Cis_start_date_verified%2Cis_end_date_verified&%24order=start_date+DESC%2Cid+ASC&%24limit=100",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-09T15:11:53Z",
+          "http_status": 200,
+          "sample_item_count": 100,
+          "evidence_url": "https://data.austintexas.gov/resource/qyfh-gwei.json?%24select=road_names%2Cdirection%2Cvehicle_impact%2Cstart_date%2Cend_date%2Cis_start_date_verified%2Cis_end_date_verified&%24order=start_date+DESC%2Cid+ASC&%24limit=100",
+          "notes": "Exact bounded route returned 503 then 200 with 100 structured rows. Neither start nor end dates marked verified in sample. Sorted starts ranged from March 31, 2027 to April 3, 2028 UTC. Do not infer an active closure or full coverage; keep unresolved pending a current corroborated and reliable exact scope."
+        },
+        {
+          "endpoint_url": "https://data.austintexas.gov/resource/qyfh-gwei.json?%24select=road_names%2Cdirection%2Cvehicle_impact%2Cstart_date%2Cend_date%2Cis_start_date_verified%2Cis_end_date_verified&%24order=start_date+DESC%2Cid+ASC&%24limit=100",
+          "check_type": "ACCESSIBILITY",
+          "result": "FAILED",
+          "checked_at": "2026-12-09T15:13:27Z",
+          "http_status": 503,
+          "evidence_url": "https://data.austintexas.gov/resource/qyfh-gwei.json?%24select=road_names%2Cdirection%2Cvehicle_impact%2Cstart_date%2Cend_date%2Cis_start_date_verified%2Cis_end_date_verified&%24order=start_date+DESC%2Cid+ASC&%24limit=100",
+          "notes": "Reviewed in this batch: initial request returned 503; one subsequent request succeeded."
         }
       ],
       "evidence": []

@@ -842,8 +842,8 @@
           "retention_period_seconds": 604800,
           "publication_frequency": "IRREGULAR",
           "publication_timezone": "America/New_York",
-          "last_success_at": "2026-12-06T02:30:28Z",
-          "last_checked_at": "2026-12-06T02:30:28Z",
+          "last_success_at": "2026-12-09T15:12:51Z",
+          "last_checked_at": "2026-12-09T15:12:51Z",
           "last_http_status": 200,
           "full_content_available": null,
           "extraction_notes": "RSS parsed; count is distinct title-and-link items. Retention is a research recommendation only, not rights clearance.",
@@ -947,6 +947,17 @@
           "result": "INCONCLUSIVE",
           "evidence_url": "https://ride.ri.gov/",
           "notes": "Public news availability and permitted one-off testing do not establish a grant for automated commercial retrieval, caching, AI analysis or original broadcast distribution."
+        },
+        {
+          "endpoint_url": "https://ride.ri.gov/press-releases.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-09T15:12:51Z",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "evidence_url": "https://ride.ri.gov/press-releases.xml",
+          "notes": "RSS usable for scoped agency metadata. First displayed release Dec 4; HTML was newer. Cache max-age 2764800 noted.",
+          "newest_item_date": "2026-12-04T22:04:14Z"
         }
       ],
       "evidence": [],

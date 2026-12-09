@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-12-09T15:12:51Z",
+  "reviews": [
+    {
+      "slug": "rhode-island-department-of-education",
+      "endpoint_url": "https://ride.ri.gov/press-releases.xml",
+      "status": "AVAILABLE",
+      "policy_url": "https://www.ri.gov/policies/copyright/",
+      "scope": "Agency advertises its exact press RSS for feed readers; state public information policy permits redistribution with credit and item-specific exclusions. Ten RSS items parsed, first displayed Dec 4 22:04:14 UTC; HTML displayed newer Dec 9 items. Public cache max-age 2764800 observed, not proof of publication cadence. Respect origin directives and no more than weekly, serve no stale current-event claim, verify event/grant against official record or second permitted source; exclude student/person data, third-party text, media, and linked-page crawls.",
+      "supporting_urls": [
+        "https://ride.ri.gov/news-feeds"
+      ],
+      "minimum_refresh_seconds": 86400,
+      "raw_content_retention_limit_seconds": 0,
+      "attribution_text": "Source: Rhode Island Department of Education (RIDE). Link the official release."
+    },
+    {
+      "slug": "cornell-chronicle",
+      "endpoint_url": "https://news.cornell.edu/taxonomy/term/24043/feed",
+      "status": "AVAILABLE",
+      "policy_url": "https://news.cornell.edu/about/copyright",
+      "scope": "Publisher advertises this exact RSS for automated readers and grants news/information media permission for Chronicle text separately from graphics and photos. Fifty RSS items parsed; response max-age 180 seconds. Poll every two hours at most or according to stricter directives; pass only selected metadata facts, no prose, headlines, descriptions, images, articles or third-party items. Treat release as Cornell’s announcement; verify scientific result independently before airing as fact.",
+      "supporting_urls": [
+        "https://news.cornell.edu/rss-feeds"
+      ],
+      "minimum_refresh_seconds": 3600,
+      "raw_content_retention_limit_seconds": 0,
+      "attribution_text": "Source: Cornell Chronicle, Cornell University. Link the official item."
+    }
+  ]
+}
