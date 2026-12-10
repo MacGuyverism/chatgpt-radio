@@ -15,9 +15,9 @@ def main():
     station = {
         "name": "Federal Register credit test",
         "minutes": 5,
-        "instructions": ("Report the publication of one presidential document. State its identifier 2026-25041 exactly, the issuing agency and the publication date December 9, 2026.  "
-                         "Use only the catalog facts and omit historical interpretation. "
-                         "Use the Federal Register source credit and only these publication facts. Omit the substance of the document."),
+        "instructions": ("The feature should contain exactly this factual sentence and no other claims: "
+                         "The Federal Register published Presidential Document 2026-25041 from the Executive Office of the President on December 9, 2026. "
+                         "The other segments should only greet listeners and sign off. Avoid speculation about disclosure or follow-up."),
         "segments": [
             {"id": "open", "name": "Opening"},
             {"id": "history", "name": "Government", "endpoint_ids": [endpoint], "duration_seconds": 60},
