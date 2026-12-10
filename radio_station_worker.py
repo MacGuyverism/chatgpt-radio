@@ -1,4 +1,5 @@
 """Process one queued station edition. Invoke periodically as a separate Render job."""
+import base64
 import datetime as dt
 import hashlib
 import json
@@ -7,7 +8,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from threading import Event, Thread
 from urllib.error import HTTPError, URLError
-from uuid import UUID, uuid4
+from uuid import UUID
 from zoneinfo import ZoneInfo
 
 import radio_production
@@ -15,6 +16,7 @@ from radio_production import http, produce
 from radio_audio import validate_chapters
 from radio_storage import supabase_server_headers
 from radio_schedule import due_releases
+from radio_station_research import refresh_selected_collection_record
 
 
 class StationService:
@@ -37,6 +39,11 @@ class StationService:
     def upload(self, path, data, media_type):
         http(self.origin + "/storage/v1/object/briefsona-editions/" + path, data,
              self.headers | {"Content-Type": media_type}, "POST")
+
+    def remove_assets(self, paths):
+        http(self.origin + "/storage/v1/object/briefsona-editions",
+             json.dumps({"prefixes": paths}).encode(),
+             self.headers | {"Content-Type": "application/json"}, "DELETE")
 
     def record_usage(self, rows):
         http(self.origin + "/rest/v1/briefsona_provider_usage", json.dumps(rows).encode(),
@@ -67,14 +74,24 @@ def process(service):
         if lease_lost.is_set() or not service.rpc("heartbeat_briefsona_job", **args):
             raise RuntimeError("Station production lease expired or stopped")
 
+    provider_slot = 0
+
     def provider(endpoint, payload):
+        nonlocal provider_slot
         require_lease()
-        call = {"attempt_id": args["token"], "call_id": str(uuid4()), "edition_id": args["job"],
-                "stage": "narration" if endpoint == "audio/speech" else "script", "model": payload["model"]}
+        provider_slot += 1
+        digest = hashlib.sha256(json.dumps([endpoint, payload], sort_keys=True).encode()).hexdigest()
+        stage = "narration" if endpoint == "audio/speech" else "script"
+        reservation = service.rpc("reserve_station_provider_call", **args, slot=provider_slot,
+                                  digest=digest, stage_name=stage, model_name=payload["model"])
+        if "response" in reservation:
+            return base64.b64decode(reservation["response"])
+        call = reservation["call_id"]
         try:
             response = radio_production.ai(endpoint, payload)
         except (OSError, ValueError):
-            service.record_usage([call | {"unit_type": "failed_call", "units": 1}])
+            service.record_usage([{"attempt_id": args["token"], "call_id": call, "edition_id": args["job"],
+                                   "stage": stage, "model": payload["model"], "unit_type": "failed_call", "units": 1}])
             raise
         if endpoint == "audio/speech":
             units = {"requested_character": len(payload["input"])}
@@ -83,9 +100,15 @@ def process(service):
             units = {kind: usage[field] for kind, field in (
                 ("input_token", "prompt_tokens"), ("output_token", "completion_tokens")
             ) if isinstance(usage.get(field), int) and usage[field] >= 0}
-        service.record_usage([call | {"unit_type": kind, "units": count}
-                              for kind, count in ({"successful_call": 1} | units).items()])
+        service.rpc("finish_station_provider_call", **args, call=call,
+                    encoded_response=base64.b64encode(response).decode("ascii"),
+                    units={"successful_call": 1} | units)
         return response
+
+    def station_facts(endpoint):
+        require_lease()
+        refresh_selected_collection_record(service, endpoint)
+        return service.facts(job["owner_id"], endpoint)
 
     thread = Thread(target=heartbeat, daemon=True)
     thread.start()
@@ -98,8 +121,16 @@ def process(service):
             audio, _ = produce(day, station=job["snapshot"],
                                directory=Path(tmp), order_seed=job["id"],
                                read_cue=lambda cue: service.cue(job["owner_id"], cue),
-                               read_facts=lambda eid: service.facts(job["owner_id"], eid), provider=provider)
+                               read_facts=station_facts, provider=provider)
             metadata = validate_chapters(audio)
+            consulted = json.loads((Path(tmp) / "sources.json").read_text())
+            metadata["source_credits"] = [
+                {"credit": credit, "url": url}
+                for credit, url in dict.fromkeys(
+                    (record["credit"], record["url"]) for record in consulted
+                    if record.get("credit") and record.get("url")
+                )
+            ]
             data = audio.read_bytes()
             metadata.update(bytes=len(data), sha256=hashlib.sha256(data).hexdigest())
             require_lease()
@@ -150,13 +181,25 @@ def dispatch_station_editions(service, now):
         cursor = {"after_owner": schedules[-1]["owner_id"], "after_station": schedules[-1]["station_id"]}
 
 
+def cleanup_archive(service):
+    removed = service.rpc("prune_briefsona_station_archive")
+    assets = service.rpc("briefsona_orphan_edition_assets")
+    if assets:
+        service.remove_assets(assets)
+    if removed or assets:
+        print("Archive cleanup:", removed, "edition records,", len(assets), "assets", flush=True)
+
+
 if __name__ == "__main__":
     if os.environ.get("RADIO_TEST_ONLY") != "0":
         raise SystemExit("Live station worker requires RADIO_TEST_ONLY=0")
     service = StationService()
     release_due_editions(service)
     dispatch_station_editions(service, dt.datetime.now(dt.timezone.utc))
-    process(service)
+    try:
+        process(service)
+    finally:
+        cleanup_archive(service)
     removed = service.rpc("prune_briefsona_provider_usage")
     if removed:
         print("Expired provider usage records removed:", removed, flush=True)
