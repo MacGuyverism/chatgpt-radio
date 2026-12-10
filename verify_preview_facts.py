@@ -66,13 +66,15 @@ def fetch(route):
         status = getattr(error, 'code', '')
         print(f'::warning::{label} {type(error).__name__} {status}', flush=True)
 
+def met(body):
+    record = json_record(body)
+    if record.get('isPublicDomain') is not True or record.get('objectID') != 436535:
+        raise ValueError('unexpected or restricted record')
+    return allowed([record], ['objectNumber','title','artistDisplayName','objectDate','medium','department','objectURL'])
+
 routes = [
-    ('Daily Sutta Reading', 'https://daily.readingfaithfully.org/feed/', sutta),
-    ('islamic.app', 'https://api.islamic.app/v1/verses/today', verse),
-    ('Midvash', 'https://api.midvash.com/v1/votd?language=en&version=web', bible),
-    ('Cleveland', 'https://openaccess-api.clevelandart.org/api/artworks/?cc0&limit=2', cleveland),
-    ('Federal Register', 'https://www.federalregister.gov/api/v1/documents.json?per_page=5', register),
-    ('NSF', 'https://api.nsf.gov/services/v1/awards.json?keyword=manufacturing&printFields=id,title,date&offset=1', nsf),
+    ('NSF authoritative award', 'https://api.nsf.gov/services/v1/awards/2535453.json', nsf),
+    ('Met', 'https://collectionapi.metmuseum.org/public/collection/v1/objects/436535', met),
 ]
 with ThreadPoolExecutor() as pool:
     list(pool.map(fetch, routes))
