@@ -15,9 +15,7 @@ def main():
     station = {
         "name": "Cleveland Museum of Art credit test",
         "minutes": 5,
-        "instructions": ("Introduce a historical museum object, then give the institution, artwork title, artist, medium and approximate date. "
-                         "Use only the catalog facts and omit historical interpretation. "
-                         "Name Nathaniel Hurd verbatim in the feature. State the creator, medium, approximate date and museum credit in a single sentence. Do not discuss style, significance, influence or any other artworks."),
+        "instructions": 'The feature must say exactly: the Cleveland Museum of Art catalogs the artwork titled Nathaniel Hurd as oil on canvas, by John Singleton Copley, dated circa 1765. Treat Nathaniel Hurd as the title and only John Singleton Copley as the artist. The other segments may greet and sign off. Use only the stated catalog facts. Do not add museum opinions, history, style or significance.',
         "segments": [
             {"id": "open", "name": "Opening"},
             {"id": "history", "name": "Design History", "endpoint_ids": [endpoint], "duration_seconds": 60},
