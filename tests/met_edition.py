@@ -17,9 +17,9 @@ def main():
         "minutes": 5,
         "instructions": 'The feature must say exactly: The Metropolitan Museum of Art catalogs the artwork titled Wheat Field with Cypresses as oil on canvas, by Vincent van Gogh, dated 1889. Treat Wheat Field with Cypresses as the title and only Vincent van Gogh as the artist. The other segments may greet and sign off. Use only the stated catalog facts. Do not add museum opinions, history, style or significance.',
         "segments": [
-            {"id": "open", "name": "Opening"},
-            {"id": "history", "name": "Design History", "endpoint_ids": [endpoint], "duration_seconds": 60},
-            {"id": "close", "name": "Closing"},
+            {"id": "open", "name": "Opening", "duration_seconds": 5},
+            {"id": "history", "name": "Design History", "endpoint_ids": [endpoint], "duration_seconds": 13},
+            {"id": "close", "name": "Closing", "duration_seconds": 5},
         ],
     }
     facts = json.loads(Path(os.environ["RUNNER_TEMP"], "met-facts.json").read_text())
