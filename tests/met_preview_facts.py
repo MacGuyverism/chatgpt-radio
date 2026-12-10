@@ -40,7 +40,7 @@ def main():
             values (%s, %s, %s, 'History', %s, %s, now() + interval '15 minutes', true, %s)
             """, (ENDPOINT, owner, "Wheat Field with Cypresses",
                   "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535",
-                  "The The Metropolitan Museum of Art catalogs Wheat Field with Cypresses as an oil on canvas by Vincent van Gogh, dated 1889.",
+                  "The Metropolitan Museum of Art catalogs Wheat Field with Cypresses as an oil on canvas by Vincent van Gogh, dated 1889.",
                   approval))
         db.execute("set local role service_role")
         query = "select * from public.read_station_facts(%s, %s)"
