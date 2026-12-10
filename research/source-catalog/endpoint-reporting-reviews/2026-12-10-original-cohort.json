@@ -1,0 +1,50 @@
+{
+  "as_of": "2026-12-10T15:13:15Z",
+  "scopes": [
+    {
+      "slug": "united-auto-workers",
+      "endpoint_url": "https://uaw.org/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://uaw.org/privacy-policy/",
+      "route_evidence_url": "https://uaw.org/press/",
+      "explanation": "Website acceptable-use terms and the press center noncommercial license do not grant this exact automated commercial intake. No exact feed exception found. Preserve existing technical history; no automated collection, AI or corroboration. NLRB or BLS primary records are separate leads."
+    },
+    {
+      "slug": "providence-college-news",
+      "endpoint_url": "https://news.providence.edu/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.providence.edu/terms-of-use/",
+      "route_evidence_url": "https://news.providence.edu/",
+      "explanation": "College website terms are informational and apply copyright and IT rules. No express automated facts-only workflow grant for this exact feed; a new current retrieval was inconclusive, not a recorded HTTP failure. Do not use for automated corroboration or AI."
+    },
+    {
+      "slug": "new-england-aquarium",
+      "endpoint_url": "https://www.neaq.org/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.neaq.org/privacy-policy/",
+      "route_evidence_url": "https://www.neaq.org/about-us/press-room/press-releases/",
+      "explanation": "The privacy policy addresses personal information on site/API surfaces, and the public press index and media rules do not authorize this feed workflow. No fresh feed retrieval verified. No automated access, retention, AI or corroboration approved."
+    },
+    {
+      "slug": "hindu-american-foundation",
+      "endpoint_url": "https://www.hinduamerican.org/press-statements",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.hinduamerican.org/privacy-policy/",
+      "route_evidence_url": "https://www.hinduamerican.org/community/for-the-media",
+      "explanation": "Public HTML showed November 20 press material. Privacy terms and media resources are not an automated commercial facts grant. Manual source of attributed organization statements only; corroborate claims with independent primary records separately."
+    },
+    {
+      "slug": "international-paralympic-committee",
+      "endpoint_url": "https://www.paralympic.org/news",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.paralympic.org/imprint",
+      "route_evidence_url": "https://www.paralympic.org/media-office",
+      "explanation": "Imprint §59 restricts storage, reproduction and transmission of site content. Separate media/accreditation policies do not authorize automated facts-only use of the exact news listing. Do not retain raw responses or send site content to AI or use as automated corroboration. Look for independently cleared organizer data."
+    }
+  ]
+}

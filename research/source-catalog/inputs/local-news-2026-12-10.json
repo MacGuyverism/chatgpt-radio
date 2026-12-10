@@ -1,0 +1,925 @@
+{
+  "as_of": "2026-12-10T15:13:15Z",
+  "research_area": "Northeast and Plains rural newsroom coverage",
+  "priority": 1,
+  "next_action": "Find permitted exact local facts routes and additional independent local newsrooms in uncovered states.",
+  "records": [
+    {
+      "source": {
+        "slug": "lymeline",
+        "name": "LymeLine",
+        "publisher": "LymeLine Inc.",
+        "homepage_url": "https://lymeline.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://lymeline.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://lymeline.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-10T15:13:15Z",
+          "last_success_at": "2026-12-10T15:13:15Z",
+          "publication_frequency": "CONTINUOUS",
+          "extraction_notes": "Public newsroom listing inspected via human-readable web evidence. No machine poll, HTTP status or automated usability claimed. Terms §§17–18 restrict access and use to personal, private, noncommercial purposes and bar automated scraping, caching and aggregation without permission. No exact exception found. Preserve for manual recognition only."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-CT",
+          "region_name": "Connecticut",
+          "geographic_evidence_url": "https://lymeline.com/about-us/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Lyme"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-CT",
+          "region_name": "Connecticut",
+          "geographic_evidence_url": "https://lymeline.com/about-us/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Old Lyme"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://lymeline.com/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://lymeline.com/",
+          "notes": "Public listing observation only; no direct machine response tested."
+        },
+        {
+          "endpoint_url": "https://lymeline.com/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://lymeline.com/",
+          "notes": "Public listing observation only; no direct machine response tested."
+        },
+        {
+          "endpoint_url": "https://lymeline.com/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://lymeline.com/",
+          "notes": "Public listing observation only; no direct machine response tested.",
+          "newest_item_date": "2026-12-08"
+        },
+        {
+          "endpoint_url": "https://lymeline.com/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://lymeline.com/about-us/",
+          "notes": "Documented municipal/county footprint, no inferred radius."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://lymeline.com/",
+          "evidence_url": "https://lymeline.com/terms-of-use-and-payment-policy/",
+          "document_title": "Publisher site policy evidence",
+          "review_conclusion": "PROHIBITED",
+          "review_notes": "Terms §§17–18 restrict access and use to personal, private, noncommercial purposes and bar automated scraping, caching and aggregation without permission. No exact exception found. Preserve for manual recognition only.",
+          "automated_access_allowed": "NO",
+          "commercial_use_allowed": "NO"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "hardwick-gazette",
+        "name": "The Hardwick Gazette",
+        "publisher": "Northeast Kingdom Public Journalism, Inc.",
+        "homepage_url": "https://hardwickgazette.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://hardwickgazette.org/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://hardwickgazette.org/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-10T15:13:15Z",
+          "last_success_at": "2026-12-10T15:13:15Z",
+          "publication_frequency": "WEEKLY",
+          "extraction_notes": "Public newsroom listing inspected via human-readable web evidence. No machine poll, HTTP status or automated usability claimed. Publisher masthead identifies the named municipalities. Its content-sharing policy concerns a named network, not Briefsona; no permission for this exact automation, raw storage, AI, or corroboration found."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-VT",
+          "region_name": "Vermont",
+          "geographic_evidence_url": "https://hardwickgazette.org/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Hardwick"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-VT",
+          "region_name": "Vermont",
+          "geographic_evidence_url": "https://hardwickgazette.org/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Cabot"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-VT",
+          "region_name": "Vermont",
+          "geographic_evidence_url": "https://hardwickgazette.org/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Calais"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-VT",
+          "region_name": "Vermont",
+          "geographic_evidence_url": "https://hardwickgazette.org/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Craftsbury"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-VT",
+          "region_name": "Vermont",
+          "geographic_evidence_url": "https://hardwickgazette.org/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Greensboro"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-VT",
+          "region_name": "Vermont",
+          "geographic_evidence_url": "https://hardwickgazette.org/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Marshfield"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-VT",
+          "region_name": "Vermont",
+          "geographic_evidence_url": "https://hardwickgazette.org/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Plainfield"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-VT",
+          "region_name": "Vermont",
+          "geographic_evidence_url": "https://hardwickgazette.org/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Stannard"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-VT",
+          "region_name": "Vermont",
+          "geographic_evidence_url": "https://hardwickgazette.org/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Walden"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-VT",
+          "region_name": "Vermont",
+          "geographic_evidence_url": "https://hardwickgazette.org/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Wolcott"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-VT",
+          "region_name": "Vermont",
+          "geographic_evidence_url": "https://hardwickgazette.org/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Woodbury"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://hardwickgazette.org/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://hardwickgazette.org/",
+          "notes": "Public listing observation only; no direct machine response tested."
+        },
+        {
+          "endpoint_url": "https://hardwickgazette.org/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://hardwickgazette.org/",
+          "notes": "Public listing observation only; no direct machine response tested."
+        },
+        {
+          "endpoint_url": "https://hardwickgazette.org/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://hardwickgazette.org/",
+          "notes": "Public listing observation only; no direct machine response tested.",
+          "newest_item_date": "2026-12-08"
+        },
+        {
+          "endpoint_url": "https://hardwickgazette.org/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://hardwickgazette.org/",
+          "notes": "Documented municipal/county footprint, no inferred radius."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://hardwickgazette.org/",
+          "evidence_url": "https://hardwickgazette.org/policies/",
+          "document_title": "Publisher site policy evidence",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Publisher masthead identifies the named municipalities. Its content-sharing policy concerns a named network, not Briefsona; no permission for this exact automation, raw storage, AI, or corroboration found.",
+          "automated_access_allowed": "UNKNOWN",
+          "commercial_use_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "town-line",
+        "name": "The Town Line",
+        "publisher": "The Town Line Inc.",
+        "homepage_url": "https://townline.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://townline.org/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://townline.org/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-10T15:13:15Z",
+          "last_success_at": "2026-12-10T15:13:15Z",
+          "publication_frequency": "WEEKLY",
+          "extraction_notes": "Public newsroom listing inspected via human-readable web evidence. No machine poll, HTTP status or automated usability claimed. Publisher names these eight communities; the December 10 issue was observed. Free public display does not establish automated commercial access, AI or raw retention."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-ME",
+          "region_name": "Maine",
+          "geographic_evidence_url": "https://townline.org/about-us/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "China"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-ME",
+          "region_name": "Maine",
+          "geographic_evidence_url": "https://townline.org/about-us/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Albion"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-ME",
+          "region_name": "Maine",
+          "geographic_evidence_url": "https://townline.org/about-us/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Palermo"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-ME",
+          "region_name": "Maine",
+          "geographic_evidence_url": "https://townline.org/about-us/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Windsor"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-ME",
+          "region_name": "Maine",
+          "geographic_evidence_url": "https://townline.org/about-us/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Vassalboro"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-ME",
+          "region_name": "Maine",
+          "geographic_evidence_url": "https://townline.org/about-us/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Winslow"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-ME",
+          "region_name": "Maine",
+          "geographic_evidence_url": "https://townline.org/about-us/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Unity"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-ME",
+          "region_name": "Maine",
+          "geographic_evidence_url": "https://townline.org/about-us/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Skowhegan"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://townline.org/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://townline.org/",
+          "notes": "Public listing observation only; no direct machine response tested."
+        },
+        {
+          "endpoint_url": "https://townline.org/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://townline.org/",
+          "notes": "Public listing observation only; no direct machine response tested."
+        },
+        {
+          "endpoint_url": "https://townline.org/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://townline.org/",
+          "notes": "Public listing observation only; no direct machine response tested.",
+          "newest_item_date": "2026-12-10"
+        },
+        {
+          "endpoint_url": "https://townline.org/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://townline.org/about-us/",
+          "notes": "Documented municipal/county footprint, no inferred radius."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://townline.org/",
+          "evidence_url": "https://townline.org/about-us/",
+          "document_title": "Publisher site policy evidence",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Publisher names these eight communities; the December 10 issue was observed. Free public display does not establish automated commercial access, AI or raw retention.",
+          "automated_access_allowed": "UNKNOWN",
+          "commercial_use_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "greene-county-news-online",
+        "name": "Greene County News Online",
+        "publisher": "Greene County News Online",
+        "homepage_url": "https://greenecountynewsonline.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://greenecountynewsonline.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://greenecountynewsonline.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-10T15:13:15Z",
+          "last_success_at": "2026-12-10T15:13:15Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Public newsroom listing inspected via human-readable web evidence. No machine poll, HTTP status or automated usability claimed. Original dated county reporting verified by public inspection. Site footer reserves rights; no applicable automation or AI terms found. No inference about the ownership of facts."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-IA",
+          "region_name": "Iowa",
+          "geographic_evidence_url": "https://greenecountynewsonline.com/about-us/",
+          "confidence_level": "HIGH",
+          "coverage_type": "COUNTY",
+          "county_name": "Greene"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://greenecountynewsonline.com/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://greenecountynewsonline.com/",
+          "notes": "Public listing observation only; no direct machine response tested."
+        },
+        {
+          "endpoint_url": "https://greenecountynewsonline.com/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://greenecountynewsonline.com/",
+          "notes": "Public listing observation only; no direct machine response tested."
+        },
+        {
+          "endpoint_url": "https://greenecountynewsonline.com/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://greenecountynewsonline.com/",
+          "notes": "Public listing observation only; no direct machine response tested.",
+          "newest_item_date": "2026-12-09"
+        },
+        {
+          "endpoint_url": "https://greenecountynewsonline.com/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://greenecountynewsonline.com/about-us/",
+          "notes": "Documented municipal/county footprint, no inferred radius."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://greenecountynewsonline.com/",
+          "evidence_url": "https://greenecountynewsonline.com/",
+          "document_title": "Publisher site policy evidence",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Original dated county reporting verified by public inspection. Site footer reserves rights; no applicable automation or AI terms found. No inference about the ownership of facts.",
+          "automated_access_allowed": "UNKNOWN",
+          "commercial_use_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "sabetha-herald",
+        "name": "The Sabetha Herald",
+        "publisher": "The Sabetha Herald",
+        "homepage_url": "https://www.sabethaherald.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.sabethaherald.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.sabethaherald.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-10T15:13:15Z",
+          "last_success_at": "2026-12-10T15:13:15Z",
+          "publication_frequency": "WEEKLY",
+          "extraction_notes": "Public newsroom listing inspected via human-readable web evidence. No machine poll, HTTP status or automated usability claimed. Observed original local reporting. No applicable website permission for automation, retention or AI was found; print advertising policies do not settle those rights."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-KS",
+          "region_name": "Kansas",
+          "geographic_evidence_url": "https://www.sabethaherald.com/home/about-us/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Sabetha"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.sabethaherald.com/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.sabethaherald.com/",
+          "notes": "Public listing observation only; no direct machine response tested."
+        },
+        {
+          "endpoint_url": "https://www.sabethaherald.com/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.sabethaherald.com/",
+          "notes": "Public listing observation only; no direct machine response tested."
+        },
+        {
+          "endpoint_url": "https://www.sabethaherald.com/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.sabethaherald.com/",
+          "notes": "Public listing observation only; no direct machine response tested.",
+          "newest_item_date": "2026-12-09"
+        },
+        {
+          "endpoint_url": "https://www.sabethaherald.com/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.sabethaherald.com/home/about-us/",
+          "notes": "Documented municipal/county footprint, no inferred radius."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.sabethaherald.com/",
+          "evidence_url": "https://www.sabethaherald.com/",
+          "document_title": "Publisher site policy evidence",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Observed original local reporting. No applicable website permission for automation, retention or AI was found; print advertising policies do not settle those rights.",
+          "automated_access_allowed": "UNKNOWN",
+          "commercial_use_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "foster-county-independent",
+        "name": "Foster County Independent",
+        "publisher": "AWE LLC dba Transcript Publishing",
+        "homepage_url": "https://www.fosterconews.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index.",
+        "parent_organization": "AWE LLC dba Transcript Publishing"
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.fosterconews.com/section/news",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.fosterconews.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-10T15:13:15Z",
+          "last_success_at": "2026-12-10T15:13:15Z",
+          "publication_frequency": "WEEKLY",
+          "extraction_notes": "Public newsroom listing inspected via human-readable web evidence. No machine poll, HTTP status or automated usability claimed. Terms §§2–3 limit website use to personal noncommercial purposes and restrict commercial exploitation. Publisher also owns New Rockford Transcript, not independent corroboration. Preserve for manual recognition only."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-ND",
+          "region_name": "North Dakota",
+          "geographic_evidence_url": "https://www.fosterconews.com/about",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Carrington"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-ND",
+          "region_name": "North Dakota",
+          "geographic_evidence_url": "https://www.fosterconews.com/about",
+          "confidence_level": "HIGH",
+          "coverage_type": "COUNTY",
+          "county_name": "Foster"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.fosterconews.com/section/news",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.fosterconews.com/section/news",
+          "notes": "Public listing observation only; no direct machine response tested."
+        },
+        {
+          "endpoint_url": "https://www.fosterconews.com/section/news",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.fosterconews.com/section/news",
+          "notes": "Public listing observation only; no direct machine response tested."
+        },
+        {
+          "endpoint_url": "https://www.fosterconews.com/section/news",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.fosterconews.com/section/news",
+          "notes": "Public listing observation only; no direct machine response tested.",
+          "newest_item_date": "2026-12-07"
+        },
+        {
+          "endpoint_url": "https://www.fosterconews.com/section/news",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.fosterconews.com/about",
+          "notes": "Documented municipal/county footprint, no inferred radius."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.fosterconews.com/section/news",
+          "evidence_url": "https://www.fosterconews.com/terms",
+          "document_title": "Publisher site policy evidence",
+          "review_conclusion": "PROHIBITED",
+          "review_notes": "Terms §§2–3 limit website use to personal noncommercial purposes and restrict commercial exploitation. Publisher also owns New Rockford Transcript, not independent corroboration. Preserve for manual recognition only.",
+          "automated_access_allowed": "NO",
+          "commercial_use_allowed": "NO"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "seward-county-independent",
+        "name": "Seward County Independent",
+        "publisher": "Sweet Tea Media LLC",
+        "homepage_url": "https://www.sewardindependent.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.sewardindependent.com/news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.sewardindependent.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-10T15:13:15Z",
+          "last_success_at": "2026-12-10T15:13:15Z",
+          "publication_frequency": "WEEKLY",
+          "extraction_notes": "Public newsroom listing inspected via human-readable web evidence. No machine poll, HTTP status or automated usability claimed. Public local stories and issue dated December 9; publisher masthead identifies Sweet Tea Media. No applicable commercial automation, raw storage or AI grant found."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-NE",
+          "region_name": "Nebraska",
+          "geographic_evidence_url": "https://www.sewardindependent.com/news/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Seward"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-NE",
+          "region_name": "Nebraska",
+          "geographic_evidence_url": "https://www.sewardindependent.com/news/",
+          "confidence_level": "HIGH",
+          "coverage_type": "COUNTY",
+          "county_name": "Seward"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.sewardindependent.com/news/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.sewardindependent.com/news/",
+          "notes": "Public listing observation only; no direct machine response tested."
+        },
+        {
+          "endpoint_url": "https://www.sewardindependent.com/news/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.sewardindependent.com/news/",
+          "notes": "Public listing observation only; no direct machine response tested."
+        },
+        {
+          "endpoint_url": "https://www.sewardindependent.com/news/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.sewardindependent.com/news/",
+          "notes": "Public listing observation only; no direct machine response tested.",
+          "newest_item_date": "2026-12-09"
+        },
+        {
+          "endpoint_url": "https://www.sewardindependent.com/news/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.sewardindependent.com/news/",
+          "notes": "Documented municipal/county footprint, no inferred radius."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.sewardindependent.com/news/",
+          "evidence_url": "https://www.sewardindependent.com/",
+          "document_title": "Publisher site policy evidence",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Public local stories and issue dated December 9; publisher masthead identifies Sweet Tea Media. No applicable commercial automation, raw storage or AI grant found.",
+          "automated_access_allowed": "UNKNOWN",
+          "commercial_use_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "enid-buzz",
+        "name": "Enid Buzz",
+        "publisher": "BuzzHead Media LLC",
+        "homepage_url": "https://www.enidbuzz.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.enidbuzz.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.enidbuzz.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-10T15:13:15Z",
+          "last_success_at": "2026-12-10T15:13:15Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Public newsroom listing inspected via human-readable web evidence. No machine poll, HTTP status or automated usability claimed. Original Enid community coverage observed; promotions are distinct from reporting. Site privacy policy is not an automation, raw storage or AI grant."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-OK",
+          "region_name": "Oklahoma",
+          "geographic_evidence_url": "https://www.enidbuzz.com/an-interview-with-enid-buzz/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Enid"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.enidbuzz.com/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.enidbuzz.com/",
+          "notes": "Public listing observation only; no direct machine response tested."
+        },
+        {
+          "endpoint_url": "https://www.enidbuzz.com/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.enidbuzz.com/",
+          "notes": "Public listing observation only; no direct machine response tested."
+        },
+        {
+          "endpoint_url": "https://www.enidbuzz.com/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.enidbuzz.com/",
+          "notes": "Public listing observation only; no direct machine response tested.",
+          "newest_item_date": "2026-12-09"
+        },
+        {
+          "endpoint_url": "https://www.enidbuzz.com/",
+          "checked_at": "2026-12-10T15:13:15Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.enidbuzz.com/an-interview-with-enid-buzz/",
+          "notes": "Documented municipal/county footprint, no inferred radius."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.enidbuzz.com/",
+          "evidence_url": "https://www.enidbuzz.com/privacy-policy/",
+          "document_title": "Publisher site policy evidence",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Original Enid community coverage observed; promotions are distinct from reporting. Site privacy policy is not an automation, raw storage or AI grant.",
+          "automated_access_allowed": "UNKNOWN",
+          "commercial_use_allowed": "UNKNOWN"
+        }
+      ]
+    }
+  ]
+}
