@@ -1,10 +1,12 @@
 """Generate one private review artifact with the Cooper Hewitt pilot fact."""
 import datetime as dt
+from zoneinfo import ZoneInfo
 import json
 import os
 from pathlib import Path
 
 from radio_production import produce
+from radio_audio import validate_chapters
 
 
 def main():
@@ -29,8 +31,11 @@ def main():
         ],
     }
     out = Path("build")
-    produce(dt.datetime.now(dt.timezone.utc).date(), station=station, directory=out,
-            read_facts=facts.__getitem__)
+    audio, _ = produce(dt.datetime.now(ZoneInfo("America/New_York")).date(), station=station, directory=out,
+                       read_facts=facts.__getitem__)
+    titles = [chapter["title"] for chapter in validate_chapters(audio)["chapters"]]
+    if not {"Astronomy & Space", "History"}.issubset(titles):
+        raise RuntimeError("Both requested feature segments must be present")
     transcript = (out / "script.txt").read_text()
     print(transcript)
     for names in (("hubble", "southern observatory"), ("cooper hewitt", "whitney", "national gallery")):

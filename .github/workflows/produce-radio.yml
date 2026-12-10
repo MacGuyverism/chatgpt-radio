@@ -5,7 +5,7 @@ permissions:
 jobs:
   astronomy-history:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - name: Install FFmpeg
@@ -18,7 +18,16 @@ jobs:
             echo "$RUNNER_TEMP/audio-bin" >> "$GITHUB_PATH"
           fi
       - run: python3 -m pip install -r requirements.txt
-      - name: Read the scoped fact from Supabase preview
+      - name: Wait for 10:55 p.m. Eastern
+        run: |
+          python3 - <<'PY'
+          from datetime import datetime, timezone
+          from time import sleep
+          target = datetime(2026, 12, 10, 3, 55, tzinfo=timezone.utc)
+          while (remaining := (target - datetime.now(timezone.utc)).total_seconds()) > 0:
+              sleep(min(remaining, 30))
+          PY
+      - name: Read the scoped facts from Supabase preview
         env:
           CATALOG_DATABASE_URL: ${{ secrets.BRIEFSONA_PREVIEW_CATALOG_DATABASE_URL }}
         run: |
