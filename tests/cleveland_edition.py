@@ -17,7 +17,7 @@ def main():
         "minutes": 5,
         "instructions": ("Introduce a historical museum object, then give the institution, artwork title, artist, medium and approximate date. "
                          "Use only the catalog facts and omit historical interpretation. "
-                         "One or two sentences per segment is enough."),
+                         "Name Nathaniel Hurd verbatim in the feature. State the creator, medium, approximate date and museum credit in a single sentence. Do not discuss style, significance, influence or any other artworks."),
         "segments": [
             {"id": "open", "name": "Opening"},
             {"id": "history", "name": "Design History", "endpoint_ids": [endpoint], "duration_seconds": 60},
@@ -30,8 +30,8 @@ def main():
             read_facts=lambda requested: facts if requested == endpoint else [])
     transcript = (out / "script.txt").read_text()
     print(transcript)
-    if "cleveland museum of art" not in transcript.casefold():
-        raise RuntimeError("The rendered script omitted the Cleveland Museum of Art credit")
+    if any(term not in transcript.casefold() for term in ("cleveland museum of art", "nathaniel hurd", "john singleton copley", "oil on canvas", "1765")):
+        raise RuntimeError("The rendered script omitted a required catalog fact or source credit")
 
 
 if __name__ == "__main__":
