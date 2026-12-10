@@ -5,6 +5,7 @@ from radio_feeds import collect_feeds
 import json
 import os
 import random
+import re
 from typing import NamedTuple
 from pathlib import Path
 import urllib.request
@@ -32,6 +33,30 @@ DEFAULT_SECTIONS = [
     ("Closing", 30, "Sign off in one sentence without recap or predictions.")
 ]
 
+SEGMENT_FIELD_LIMITS = {
+    "Segment Title": 20,
+    "Coverage": 500,
+    "Research instructions": 500,
+    "Content priorities": 1000,
+    "Exclusions": 400,
+}
+SEGMENT_FIELD_HEADING = re.compile(
+    r"^#{2,4} (" + "|".join(SEGMENT_FIELD_LIMITS) + r")[ \t]*\n", re.MULTILINE
+)
+
+
+def validate_segment_fields(title, instructions):
+    fields = SEGMENT_FIELD_HEADING.split(instructions.replace("\r\n", "\n"))
+    # Older profiles and the approved International News prompt use free text.
+    if fields[0] or len(fields) == 1 or fields[1] != "Segment Title":
+        return
+    headings = fields[1::2]
+    if headings != list(SEGMENT_FIELD_LIMITS):
+        raise ValueError("Expected the five structured segment fields in order")
+    for heading, value in zip(headings, fields[2::2]):
+        if len(value.strip("\n")) > SEGMENT_FIELD_LIMITS[heading]:
+            raise ValueError(f"{title}: {heading} exceeds {SEGMENT_FIELD_LIMITS[heading]} characters")
+
 
 class Section(NamedTuple):
     title: str
@@ -51,11 +76,21 @@ def station_sections(profile):
     if not isinstance(rows, list) or not 2 <= len(rows) <= 22:
         raise ValueError("Expected Opening, up to 20 custom segments, and Closing")
     templates = {title: (words, guide) for title, words, guide in DEFAULT_SECTIONS}
+    uses_phase4_templates = any(row.get("template_id") for row in rows)
+    seen_titles = set()
     lineup = []
     for index, row in enumerate(rows):
         title = row["name"].strip()
         if not title:
             raise ValueError("Each segment needs a title")
+        if uses_phase4_templates:
+            if len(row["name"]) > SEGMENT_FIELD_LIMITS["Segment Title"]:
+                raise ValueError("Segment Title exceeds 20 characters")
+            if title.casefold() in seen_titles:
+                raise ValueError("Segment titles must be unique")
+            seen_titles.add(title.casefold())
+        instructions = row.get("instructions", "")
+        validate_segment_fields(title, instructions)
         random_position = False
         if index == 0:
             template = "Opening headlines"
@@ -67,13 +102,13 @@ def station_sections(profile):
             random_position = row.get("random_position", profile.get("random", False))
             template = title if title in templates and title not in ("Opening headlines", "Closing") else None
         words, guide = templates.get(template, (250, "Report verified developments relevant to this segment."))
-        lineup.append(Section(title, template, words, " ".join((guide, row.get("instructions", ""), row.get("station_override", ""))).strip(), random_position, row.get("reporter_id"), row.get("id")))
+        lineup.append(Section(title, template, words, " ".join((guide, instructions)).strip(), random_position, row.get("reporter_id"), row.get("id")))
 
     return lineup
 
 
 def reporter_delivery(section, profile):
-    legacy = (*presenters[section.template or "Opening headlines"], 1.0)
+    legacy = (*presenters[section.template or "Opening headlines"], 1.0, 50)
     library = (profile or {}).get("reporters")
     if library is None:
         return legacy
@@ -84,6 +119,9 @@ def reporter_delivery(section, profile):
     speed = float(reporter.get("speaking_speed", 1))
     if not name or voice not in {"nova", "coral", "shimmer", "onyx", "echo", "ash"} or not 0.75 <= speed <= 1.5:
         raise ValueError("Invalid reporter settings")
+    pitch = reporter.get("pitch_percent", 50)
+    if type(pitch) is not int or not 0 <= pitch <= 100:
+        raise ValueError("Invalid reporter pitch")
     style = reporter.get("markdown", "")
     for trait in ("Warmth", "Professionalism", "Humor", "Enthusiasm", "Confidence", "Analytical depth"):
         if trait in reporter:
@@ -91,7 +129,7 @@ def reporter_delivery(section, profile):
             if not isinstance(value, int) or not 0 <= value <= 100:
                 raise ValueError("Invalid reporter trait")
             style += f"\n{trait}: {value}%"
-    return name, voice, style, speed
+    return name, voice, style, speed, pitch
 
 
 def broadcast_order(reports, rng=random):
@@ -111,7 +149,7 @@ def finalize_shuffled_introductions(generated, profile):
     seen = set()
     result = []
     for section, script in generated:
-        presenter, _, _, _ = reporter_delivery(section, profile)
+        presenter, _, _, _, _ = reporter_delivery(section, profile)
         if presenter not in seen:
             script = f"This is {presenter}. {script}"
             seen.add(presenter)
@@ -245,7 +283,7 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
             continue
         if template not in ("Opening headlines", "Closing", "Daily Detour"):
             guidance += ' If none of these articles are suitable for this segment, return exactly OMIT.'
-        presenter, _, style, _ = reporter_delivery(section, profile)
+        presenter, _, style, _, _ = reporter_delivery(section, profile)
         introduction = (
             "You have already appeared in this edition. Do not introduce yourself again."
             if presenter in heard_presenters
