@@ -11,12 +11,12 @@ jobs:
       - name: Check credentials and process one preview station edition
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          SUPABASE_SECRET_KEY: ${{ secrets.BRIEFSONA_PREVIEW_SUPABASE_SECRET_KEY }}
+          SUPABASE_SECRET_KEY: ${{ secrets.BRIEFSONA_PREVIEW_SUPABASE_SECRET_KEY || secrets.BRIEFSONA_PREVIEW_SUPABASE_SERVICE_ROLE_KEY || secrets.SUPABASE_PREVIEW_SECRET_KEY }}
           SUPABASE_URL: https://ajzdjudlckbciipuliyr.supabase.co
           RADIO_TEST_ONLY: '0'
         run: |
-          test -n "$OPENAI_API_KEY" || { echo 'Missing OpenAI credential'; exit 1; }
-          test -n "$SUPABASE_SECRET_KEY" || { echo 'Missing preview Supabase credential'; exit 1; }
+          test -n "$OPENAI_API_KEY" || { echo '::error::Missing OpenAI credential'; exit 1; }
+          test -n "$SUPABASE_SECRET_KEY" || { echo '::error::Missing preview Supabase credential'; exit 1; }
           command -v ffmpeg
           command -v ffprobe
           python3 -m pip install -r requirements.txt
