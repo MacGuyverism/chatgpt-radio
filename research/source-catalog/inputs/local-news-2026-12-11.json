@@ -1,0 +1,872 @@
+{
+  "as_of": "2026-12-11T15:52:42Z",
+  "research_area": "Great Lakes, Mid-Atlantic and Hawaiian local newsrooms",
+  "priority": 1,
+  "next_action": "Document newsroom coverage gaps; independently verify exact local facts routes and source terms.",
+  "records": [
+    {
+      "source": {
+        "slug": "spotlight-delaware",
+        "name": "Spotlight Delaware",
+        "publisher": "Local Journalism Initiative",
+        "homepage_url": "https://spotlightdelaware.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://spotlightdelaware.org/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://spotlightdelaware.org/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-11T15:52:42Z",
+          "last_success_at": "2026-12-11T15:52:42Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Public HTML observed for human lookup; no machine request, response status or recurring automation claimed. Public, dated Wilmington civic coverage observed. Terms restrict methods not intentionally made available and exploitation of site content. Separate community-partner republication agreements do not grant exact automated facts use."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-DE",
+          "region_name": "Delaware",
+          "geographic_evidence_url": "https://spotlightdelaware.org/latest-news/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Wilmington"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://spotlightdelaware.org/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://spotlightdelaware.org/",
+          "notes": "Human-readable observation only; no machine response tested."
+        },
+        {
+          "endpoint_url": "https://spotlightdelaware.org/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://spotlightdelaware.org/",
+          "notes": "Human-readable observation only; no machine response tested."
+        },
+        {
+          "endpoint_url": "https://spotlightdelaware.org/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://spotlightdelaware.org/",
+          "notes": "Human-readable observation only; no machine response tested.",
+          "newest_item_date": "2026-12-09"
+        },
+        {
+          "endpoint_url": "https://spotlightdelaware.org/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://spotlightdelaware.org/latest-news/",
+          "notes": "Named publisher coverage only; no inferred radius."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://spotlightdelaware.org/",
+          "evidence_url": "https://spotlightdelaware.org/terms-and-conditions/",
+          "document_title": "Official site and route policy review",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Public, dated Wilmington civic coverage observed. Terms restrict methods not intentionally made available and exploitation of site content. Separate community-partner republication agreements do not grant exact automated facts use.",
+          "ai_processing_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "manchester-ink-link",
+        "name": "Manchester Ink Link",
+        "publisher": "Ink Link News",
+        "homepage_url": "https://manchester.inklink.news/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://manchester.inklink.news/sections/latest-news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://manchester.inklink.news/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-11T15:52:42Z",
+          "last_success_at": "2026-12-11T15:52:42Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Public HTML observed for human lookup; no machine request, response status or recurring automation claimed. The publisher identifies Manchester as its focus. Public dated local listings observed. General website terms do not establish commercial automated access, retention, corroboration or AI processing on this exact route."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-NH",
+          "region_name": "New Hampshire",
+          "geographic_evidence_url": "https://manchester.inklink.news/about-us/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Manchester"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://manchester.inklink.news/sections/latest-news/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://manchester.inklink.news/sections/latest-news/",
+          "notes": "Human-readable observation only; no machine response tested."
+        },
+        {
+          "endpoint_url": "https://manchester.inklink.news/sections/latest-news/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://manchester.inklink.news/sections/latest-news/",
+          "notes": "Human-readable observation only; no machine response tested."
+        },
+        {
+          "endpoint_url": "https://manchester.inklink.news/sections/latest-news/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://manchester.inklink.news/sections/latest-news/",
+          "notes": "Human-readable observation only; no machine response tested.",
+          "newest_item_date": "2026-12-09"
+        },
+        {
+          "endpoint_url": "https://manchester.inklink.news/sections/latest-news/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://manchester.inklink.news/about-us/",
+          "notes": "Named publisher coverage only; no inferred radius."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://manchester.inklink.news/sections/latest-news/",
+          "evidence_url": "https://manchester.inklink.news/terms-of-service/",
+          "document_title": "Official site and route policy review",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "The publisher identifies Manchester as its focus. Public dated local listings observed. General website terms do not establish commercial automated access, retention, corroboration or AI processing on this exact route.",
+          "ai_processing_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "foothills-forum",
+        "name": "Foothills Forum",
+        "publisher": "Foothills Forum",
+        "homepage_url": "https://foothillsforum.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://foothillsforum.org/topics/education/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://foothillsforum.org/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-11T15:52:42Z",
+          "last_success_at": "2026-12-11T15:52:42Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Public HTML observed for human lookup; no machine request, response status or recurring automation claimed. Nonprofit rural feature and civic coverage; latest referenced dated article is not proof of a daily cadence. CC BY-NC-ND 4.0 terms cover specified republication, not commercial automation. Shared reports with Rappahannock News do not provide independent corroboration."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-VA",
+          "region_name": "Virginia",
+          "geographic_evidence_url": "https://foothillsforum.org/about/",
+          "confidence_level": "HIGH",
+          "coverage_type": "COUNTY",
+          "county_name": "Rappahannock"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://foothillsforum.org/topics/education/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://foothillsforum.org/topics/education/",
+          "notes": "Human-readable observation only; no machine response tested."
+        },
+        {
+          "endpoint_url": "https://foothillsforum.org/topics/education/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://foothillsforum.org/topics/education/",
+          "notes": "Human-readable observation only; no machine response tested."
+        },
+        {
+          "endpoint_url": "https://foothillsforum.org/topics/education/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://foothillsforum.org/topics/education/",
+          "notes": "Human-readable observation only; no machine response tested.",
+          "newest_item_date": "2026-11-15"
+        },
+        {
+          "endpoint_url": "https://foothillsforum.org/topics/education/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://foothillsforum.org/about/",
+          "notes": "Named publisher coverage only; no inferred radius."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://foothillsforum.org/topics/education/",
+          "evidence_url": "https://foothillsforum.org/guidelines-creative-commons/",
+          "document_title": "Official site and route policy review",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Nonprofit rural feature and civic coverage; latest referenced dated article is not proof of a daily cadence. CC BY-NC-ND 4.0 terms cover specified republication, not commercial automation. Shared reports with Rappahannock News do not provide independent corroboration.",
+          "ai_processing_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "door-county-knock",
+        "name": "Door County Knock",
+        "publisher": "Knock Publishing Company",
+        "homepage_url": "https://doorcountyknock.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://doorcountyknock.org/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://doorcountyknock.org/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-11T15:52:42Z",
+          "last_success_at": "2026-12-11T15:52:42Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Public HTML observed for human lookup; no machine request, response status or recurring automation claimed. Independent nonprofit serving Door County; dated local coverage observed. Visitor privacy is not authorization for raw retention, automated collection, AI or commercial reporting."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-WI",
+          "region_name": "Wisconsin",
+          "geographic_evidence_url": "https://doorcountyknock.org/about",
+          "confidence_level": "HIGH",
+          "coverage_type": "COUNTY",
+          "county_name": "Door"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://doorcountyknock.org/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://doorcountyknock.org/",
+          "notes": "Human-readable observation only; no machine response tested."
+        },
+        {
+          "endpoint_url": "https://doorcountyknock.org/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://doorcountyknock.org/",
+          "notes": "Human-readable observation only; no machine response tested."
+        },
+        {
+          "endpoint_url": "https://doorcountyknock.org/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://doorcountyknock.org/",
+          "notes": "Human-readable observation only; no machine response tested.",
+          "newest_item_date": "2026-12-10"
+        },
+        {
+          "endpoint_url": "https://doorcountyknock.org/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://doorcountyknock.org/about",
+          "notes": "Named publisher coverage only; no inferred radius."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://doorcountyknock.org/",
+          "evidence_url": "https://doorcountyknock.org/privacy-policy",
+          "document_title": "Official site and route policy review",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Independent nonprofit serving Door County; dated local coverage observed. Visitor privacy is not authorization for raw retention, automated collection, AI or commercial reporting.",
+          "ai_processing_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "athens-county-independent",
+        "name": "Athens County Independent",
+        "publisher": "Southeast Ohio Independent News",
+        "homepage_url": "https://athensindependent.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://athensindependent.com/news/government/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://athensindependent.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-11T15:52:42Z",
+          "last_success_at": "2026-12-11T15:52:42Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Public HTML observed for human lookup; no machine request, response status or recurring automation claimed. Original community coverage, dated civic listing observed. Noncommercial no-derivatives terms for original wording/photos do not settle automated facts, corroboration, retention or AI."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-OH",
+          "region_name": "Ohio",
+          "geographic_evidence_url": "https://athensindependent.com/about/",
+          "confidence_level": "HIGH",
+          "coverage_type": "COUNTY",
+          "county_name": "Athens"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://athensindependent.com/news/government/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://athensindependent.com/news/government/",
+          "notes": "Human-readable observation only; no machine response tested."
+        },
+        {
+          "endpoint_url": "https://athensindependent.com/news/government/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://athensindependent.com/news/government/",
+          "notes": "Human-readable observation only; no machine response tested."
+        },
+        {
+          "endpoint_url": "https://athensindependent.com/news/government/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://athensindependent.com/news/government/",
+          "notes": "Human-readable observation only; no machine response tested.",
+          "newest_item_date": "2026-12-10"
+        },
+        {
+          "endpoint_url": "https://athensindependent.com/news/government/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://athensindependent.com/about/",
+          "notes": "Named publisher coverage only; no inferred radius."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://athensindependent.com/news/government/",
+          "evidence_url": "https://athensindependent.com/contact/submit-a-correction/",
+          "document_title": "Official site and route policy review",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Original community coverage, dated civic listing observed. Noncommercial no-derivatives terms for original wording/photos do not settle automated facts, corroboration, retention or AI.",
+          "ai_processing_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "the-lakeshore-west-michigan",
+        "name": "The Lakeshore",
+        "publisher": "Issue Media Group",
+        "homepage_url": "https://thelakeshorewm.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://thelakeshorewm.com/featured-post/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://thelakeshorewm.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-11T15:52:42Z",
+          "last_success_at": "2026-12-11T15:52:42Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Public HTML observed for human lookup; no machine request, response status or recurring automation claimed. Publisher states the named county coverage. Public dated local stories were visible; linked privacy policy was unavailable and there is no documented route grant or permission for this workflow."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MI",
+          "region_name": "Michigan",
+          "geographic_evidence_url": "https://thelakeshorewm.com/about/",
+          "confidence_level": "HIGH",
+          "coverage_type": "COUNTY",
+          "county_name": "Ottawa"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-MI",
+          "region_name": "Michigan",
+          "geographic_evidence_url": "https://thelakeshorewm.com/about/",
+          "confidence_level": "HIGH",
+          "coverage_type": "COUNTY",
+          "county_name": "Allegan"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-MI",
+          "region_name": "Michigan",
+          "geographic_evidence_url": "https://thelakeshorewm.com/about/",
+          "confidence_level": "HIGH",
+          "coverage_type": "COUNTY",
+          "county_name": "Muskegon"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://thelakeshorewm.com/featured-post/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://thelakeshorewm.com/featured-post/",
+          "notes": "Human-readable observation only; no machine response tested."
+        },
+        {
+          "endpoint_url": "https://thelakeshorewm.com/featured-post/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://thelakeshorewm.com/featured-post/",
+          "notes": "Human-readable observation only; no machine response tested."
+        },
+        {
+          "endpoint_url": "https://thelakeshorewm.com/featured-post/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://thelakeshorewm.com/featured-post/",
+          "notes": "Human-readable observation only; no machine response tested.",
+          "newest_item_date": "2026-12-08"
+        },
+        {
+          "endpoint_url": "https://thelakeshorewm.com/featured-post/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://thelakeshorewm.com/about/",
+          "notes": "Named publisher coverage only; no inferred radius."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://thelakeshorewm.com/featured-post/",
+          "evidence_url": "https://thelakeshorewm.com/about/",
+          "document_title": "Official site and route policy review",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Publisher states the named county coverage. Public dated local stories were visible; linked privacy policy was unavailable and there is no documented route grant or permission for this workflow.",
+          "ai_processing_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "big-island-video-news",
+        "name": "Big Island Video News",
+        "publisher": "Headline Inc.",
+        "homepage_url": "https://www.bigislandvideonews.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.bigislandvideonews.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.bigislandvideonews.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-11T15:52:42Z",
+          "last_success_at": "2026-12-11T15:52:42Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Public HTML observed for human lookup; no machine request, response status or recurring automation claimed. Publisher identifies Hawaii County and Headline Inc. in the masthead/footer. Dated HTML observed; visitor privacy does not govern this automated commercial workflow. No videos or other original content collected."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-HI",
+          "region_name": "Hawaii",
+          "geographic_evidence_url": "https://www.bigislandvideonews.com/",
+          "confidence_level": "HIGH",
+          "coverage_type": "COUNTY",
+          "county_name": "Hawaii"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.bigislandvideonews.com/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.bigislandvideonews.com/",
+          "notes": "Human-readable observation only; no machine response tested."
+        },
+        {
+          "endpoint_url": "https://www.bigislandvideonews.com/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.bigislandvideonews.com/",
+          "notes": "Human-readable observation only; no machine response tested."
+        },
+        {
+          "endpoint_url": "https://www.bigislandvideonews.com/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.bigislandvideonews.com/",
+          "notes": "Human-readable observation only; no machine response tested.",
+          "newest_item_date": "2026-12-10"
+        },
+        {
+          "endpoint_url": "https://www.bigislandvideonews.com/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.bigislandvideonews.com/",
+          "notes": "Named publisher coverage only; no inferred radius."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.bigislandvideonews.com/",
+          "evidence_url": "https://www.bigislandvideonews.com/privacy-policy/",
+          "document_title": "Official site and route policy review",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Publisher identifies Hawaii County and Headline Inc. in the masthead/footer. Dated HTML observed; visitor privacy does not govern this automated commercial workflow. No videos or other original content collected.",
+          "ai_processing_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "maui-now",
+        "name": "Maui Now",
+        "publisher": "Pacific Media Group",
+        "homepage_url": "https://mauinow.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://mauinow.com/category/maui_news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://mauinow.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-11T15:52:42Z",
+          "last_success_at": "2026-12-11T15:52:42Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Public HTML observed for human lookup; no machine request, response status or recurring automation claimed. Dated locally scoped reports were visible. Some stories are partner or press material and cannot be used as independent corroboration of their origin. No applicable exact commercial automation grant found; lookup only."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-HI",
+          "region_name": "Hawaii",
+          "geographic_evidence_url": "https://mauinow.com/about/",
+          "confidence_level": "HIGH",
+          "coverage_type": "COUNTY",
+          "county_name": "Maui"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://mauinow.com/category/maui_news/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://mauinow.com/category/maui_news/",
+          "notes": "Human-readable observation only; no machine response tested."
+        },
+        {
+          "endpoint_url": "https://mauinow.com/category/maui_news/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://mauinow.com/category/maui_news/",
+          "notes": "Human-readable observation only; no machine response tested."
+        },
+        {
+          "endpoint_url": "https://mauinow.com/category/maui_news/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://mauinow.com/category/maui_news/",
+          "notes": "Human-readable observation only; no machine response tested.",
+          "newest_item_date": "2026-12-10"
+        },
+        {
+          "endpoint_url": "https://mauinow.com/category/maui_news/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://mauinow.com/about/",
+          "notes": "Named publisher coverage only; no inferred radius."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://mauinow.com/category/maui_news/",
+          "evidence_url": "https://mauinow.com/privacy-policy/",
+          "document_title": "Official site and route policy review",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Dated locally scoped reports were visible. Some stories are partner or press material and cannot be used as independent corroboration of their origin. No applicable exact commercial automation grant found; lookup only.",
+          "ai_processing_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "valley-sentinel",
+        "name": "Valley Sentinel",
+        "publisher": "Lower Wisconsin River Valley Sentinel LLC",
+        "homepage_url": "https://valleysentinelnews.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://valleysentinelnews.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://valleysentinelnews.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-11T15:52:42Z",
+          "last_success_at": "2026-12-11T15:52:42Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Public HTML observed for human lookup; no machine request, response status or recurring automation claimed. Section 4 permits credited, linked search and user-directed research in response to a person's request, not routine autonomous commercial audio. Do not extract, store or send content to AI for this scheduled workflow."
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-WI",
+          "region_name": "Wisconsin",
+          "geographic_evidence_url": "https://valleysentinelnews.com/about/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Spring Green"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-WI",
+          "region_name": "Wisconsin",
+          "geographic_evidence_url": "https://valleysentinelnews.com/about/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Arena"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-WI",
+          "region_name": "Wisconsin",
+          "geographic_evidence_url": "https://valleysentinelnews.com/about/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Lone Rock"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-WI",
+          "region_name": "Wisconsin",
+          "geographic_evidence_url": "https://valleysentinelnews.com/about/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Plain"
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://valleysentinelnews.com/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://valleysentinelnews.com/",
+          "notes": "Human-readable observation only; no machine response tested."
+        },
+        {
+          "endpoint_url": "https://valleysentinelnews.com/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://valleysentinelnews.com/",
+          "notes": "Human-readable observation only; no machine response tested."
+        },
+        {
+          "endpoint_url": "https://valleysentinelnews.com/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://valleysentinelnews.com/",
+          "notes": "Human-readable observation only; no machine response tested.",
+          "newest_item_date": "2026-12-05"
+        },
+        {
+          "endpoint_url": "https://valleysentinelnews.com/",
+          "checked_at": "2026-12-11T15:52:42Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://valleysentinelnews.com/about/",
+          "notes": "Named publisher coverage only; no inferred radius."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://valleysentinelnews.com/",
+          "evidence_url": "https://valleysentinelnews.com/terms/",
+          "document_title": "Official site and route policy review",
+          "review_conclusion": "PROHIBITED",
+          "review_notes": "Section 4 permits credited, linked search and user-directed research in response to a person's request, not routine autonomous commercial audio. Do not extract, store or send content to AI for this scheduled workflow.",
+          "ai_processing_allowed": "NO"
+        }
+      ]
+    }
+  ]
+}

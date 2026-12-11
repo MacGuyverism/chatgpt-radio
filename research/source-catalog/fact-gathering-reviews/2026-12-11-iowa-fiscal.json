@@ -1,0 +1,20 @@
+{
+  "as_of": "2026-12-11T15:53:31Z",
+  "reviews": [
+    {
+      "slug": "iowa-department-of-management-local-budget-finance",
+      "endpoint_url": "https://idh-be.iowa.gov/api/v1/datasets/1002/rows.csv",
+      "status": "AVAILABLE",
+      "policy_url": "https://catalog.data.gov/dataset/local-government-tif-expenditures-by-project-debt",
+      "scope": "Department of Management publishes the exact downloadable CSV on its state-managed Iowa Data Hub and licenses the dataset CC BY 4.0. The no-auth exact URL returned HTTP 200; a bounded in-memory parse of its ZIP-wrapped CSV showed 105 fiscal 2025 records, not a full dataset audit. Report dated entries from the Annual Urban Renewal Report as local-government-reported TIF expenditures, not live spending, future commitments or total debt. Confirm surprising claims with the exact official local report before air; do not generalize the bounded sample. Exclude project narrative, payee, debt tracking names and coordinates. At most quarterly and align to actual annual release; respect stricter origin directives and back off on errors. Parse only the expected member in memory with explicit size and entry limits, never extract paths or store raw bytes.",
+      "supporting_urls": [
+        "https://www.iowa.gov/policies",
+        "https://data.iowa.gov/catalog/dataset/1002",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "minimum_refresh_seconds": 7776000,
+      "raw_content_retention_limit_seconds": 0,
+      "attribution_text": "Source: Iowa Department of Management, Local Budget and Finance, Local Government TIF Expenditures By Project & Debt. Link the dataset and CC BY 4.0 license. Identify analysis and narration as Briefsona’s, not the agency’s."
+    }
+  ]
+}

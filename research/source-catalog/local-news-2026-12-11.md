@@ -1,0 +1,11 @@
+# December 11: Local news gaps and Iowa fiscal data
+
+The research catalog has **341 providers, 307 technically verified, and zero production enabled**. This batch adds nine newsroom listings and one state data publisher. Delaware, Hawaii, Michigan, New Hampshire, Ohio, Virginia, and Wisconsin now have an initial verified newsroom footprint. A named town or county is not evidence for coverage of a whole state. Overall, 37 states have at least one verified newsroom listing.
+
+None of the nine public editorial indexes was cleared for automated commercial reporting. Wisconsin's Valley Sentinel explicitly distinguishes limited credited user-directed research from automatic reuse; the scheduled commercial workflow stays disabled. No recurring HTML retrieval or new HTML feed tests were performed.
+
+One exact [Iowa urban-renewal CSV distribution](https://catalog.data.gov/dataset/local-government-tif-expenditures-by-project-debt) is usable within a documented facts-only scope, for dated tax-increment financing entries only. The official CC BY 4.0 dataset's supplied file was parsed in memory; the bounded sample contained fiscal 2025 records. Do not retain raw files or imply current payment status, debt totals, or coverage of unidentified municipalities. Attribute, corroborate and limit refresh as documented. The second Iowa route, for adopted budget figures, remains lookup-only because the latest available fiscal year was not verified. Neither changes any production activation.
+
+The original unresolved cohort now has published re-reviews on **33 of 179** routes: nine scoped available, eight unavailable, and 16 still unresolved; the remaining 146 have no published cohort re-review. This batch found exact restrictions for NBA News, Minnesota Athletics' API RSS, and USOPC press releases. NCAA baseball RSS remains unresolved: its public RSS directory does not grant commercial use, and a fresh full terms-page check could not be completed. The full register has 64 scoped available routes, 30 unavailable, 265 review-required, and six separate original-wording reviews.
+
+Next: close first newsroom gaps, independently verify local coverage and exact route terms, and continue re-review of the original cohort. Research branch only.

@@ -1,0 +1,177 @@
+{
+  "as_of": "2026-12-11T15:53:31Z",
+  "research_area": "Iowa local government fiscal datasets",
+  "priority": 1,
+  "next_action": "Confirm municipal coverage and recent fiscal years from bounded official exports before adding any exact local recommendation.",
+  "records": [
+    {
+      "source": {
+        "slug": "iowa-department-of-management-local-budget-finance",
+        "name": "Iowa Department of Management: Local Budget and Finance",
+        "publisher": "Local Budget and Finance",
+        "parent_organization": "State of Iowa",
+        "homepage_url": "https://data.iowa.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "REGIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Official archival fiscal datasets compiled from local government reporting."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://idh-be.iowa.gov/api/v1/datasets/926/rows.csv",
+          "endpoint_type": "DATASET",
+          "endpoint_name": "City Budget Expenditures by Fund by Fiscal Year",
+          "documentation_url": "https://data.iowa.gov/catalog/dataset/926",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-11T15:53:31Z",
+          "last_success_at": "2026-12-11T15:53:31Z",
+          "last_http_status": 200,
+          "publication_frequency": "OTHER",
+          "publication_schedule": "{\"frequency\": \"annual\", \"trigger\": \"official release\"}",
+          "refresh_interval_seconds": 7776000,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Dataset metadata updated August 4, 2026. Bounded sample began in fiscal 2009; latest represented fiscal year not checked. Annual self-reported beginning-of-year budgets are not expenditures and may be amended. Hold automated reporting until newest years, valid sample scope and local coverage are independently checked."
+        },
+        {
+          "endpoint_url": "https://idh-be.iowa.gov/api/v1/datasets/1002/rows.csv",
+          "endpoint_type": "DATASET",
+          "endpoint_name": "Local Government TIF Expenditures By Project & Debt",
+          "documentation_url": "https://data.iowa.gov/catalog/dataset/1002",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-11T15:53:31Z",
+          "last_success_at": "2026-12-11T15:53:31Z",
+          "last_http_status": 200,
+          "publication_frequency": "OTHER",
+          "publication_schedule": "{\"frequency\": \"annual\", \"trigger\": \"official release\"}",
+          "refresh_interval_seconds": 7776000,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Department of Management publishes the exact downloadable CSV on its state-managed Iowa Data Hub and licenses the dataset CC BY 4.0. The no-auth exact URL returned HTTP 200; a bounded in-memory parse of its ZIP-wrapped CSV showed 105 fiscal 2025 records, not a full dataset audit. Report dated entries from the Annual Urban Renewal Report as local-government-reported TIF expenditures, not live spending, future commitments or total debt. Confirm surprising claims with the exact official local report before air; do not generalize the bounded sample. Exclude project narrative, payee, debt tracking names and coordinates. At most quarterly and align to actual annual release; respect stricter origin directives and back off on errors. Parse only the expected member in memory with explicit size and entry limits, never extract paths or store raw bytes."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "regional-news",
+          "relevance_score": 75
+        },
+        {
+          "category_id": "politics",
+          "relevance_score": 72
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-IA",
+          "region_name": "Iowa",
+          "coverage_type": "REGION",
+          "geographic_evidence_url": "https://catalog.data.gov/dataset/local-government-tif-expenditures-by-project-debt",
+          "confidence_level": "HIGH",
+          "notes": "Reporting Iowa local governments only; no inference about any particular city or county unless the official row and corroborating local source identify it."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://idh-be.iowa.gov/api/v1/datasets/926/rows.csv",
+          "checked_at": "2026-12-11T15:53:31Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": null,
+          "evidence_url": "https://catalog.data.gov/dataset/city-budget-expenditures-by-fund-by-fiscal-year",
+          "notes": "Dataset metadata updated August 4, 2026. Bounded sample began in fiscal 2009; latest represented fiscal year not checked. Annual self-reported beginning-of-year budgets are not expenditures and may be amended. Hold automated reporting until newest years, valid sample scope and local coverage are independently checked."
+        },
+        {
+          "endpoint_url": "https://idh-be.iowa.gov/api/v1/datasets/926/rows.csv",
+          "checked_at": "2026-12-11T15:53:31Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 147,
+          "evidence_url": "https://catalog.data.gov/dataset/city-budget-expenditures-by-fund-by-fiscal-year",
+          "notes": "Dataset metadata updated August 4, 2026. Bounded sample began in fiscal 2009; latest represented fiscal year not checked. Annual self-reported beginning-of-year budgets are not expenditures and may be amended. Hold automated reporting until newest years, valid sample scope and local coverage are independently checked."
+        },
+        {
+          "endpoint_url": "https://idh-be.iowa.gov/api/v1/datasets/926/rows.csv",
+          "checked_at": "2026-12-11T15:53:31Z",
+          "check_type": "FRESHNESS",
+          "result": "INCONCLUSIVE",
+          "http_status": null,
+          "sample_item_count": null,
+          "evidence_url": "https://catalog.data.gov/dataset/city-budget-expenditures-by-fund-by-fiscal-year",
+          "notes": "Dataset metadata updated August 4, 2026. Bounded sample began in fiscal 2009; latest represented fiscal year not checked. Annual self-reported beginning-of-year budgets are not expenditures and may be amended. Hold automated reporting until newest years, valid sample scope and local coverage are independently checked."
+        },
+        {
+          "endpoint_url": "https://idh-be.iowa.gov/api/v1/datasets/926/rows.csv",
+          "checked_at": "2026-12-11T15:53:31Z",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "http_status": null,
+          "sample_item_count": null,
+          "evidence_url": "https://catalog.data.gov/dataset/city-budget-expenditures-by-fund-by-fiscal-year",
+          "notes": "Dataset metadata updated August 4, 2026. Bounded sample began in fiscal 2009; latest represented fiscal year not checked. Annual self-reported beginning-of-year budgets are not expenditures and may be amended. Hold automated reporting until newest years, valid sample scope and local coverage are independently checked."
+        },
+        {
+          "endpoint_url": "https://idh-be.iowa.gov/api/v1/datasets/1002/rows.csv",
+          "checked_at": "2026-12-11T15:53:31Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": null,
+          "evidence_url": "https://catalog.data.gov/dataset/local-government-tif-expenditures-by-project-debt",
+          "notes": "Department of Management publishes the exact downloadable CSV on its state-managed Iowa Data Hub and licenses the dataset CC BY 4.0. The no-auth exact URL returned HTTP 200; a bounded in-memory parse of its ZIP-wrapped CSV showed 105 fiscal 2025 records, not a full dataset audit. Report dated entries from the Annual Urban Renewal Report as local-government-reported TIF expenditures, not live spending, future commitments or total debt. Confirm surprising claims with the exact official local report before air; do not generalize the bounded sample. Exclude project narrative, payee, debt tracking names and coordinates. At most quarterly and align to actual annual release; respect stricter origin directives and back off on errors. Parse only the expected member in memory with explicit size and entry limits, never extract paths or store raw bytes."
+        },
+        {
+          "endpoint_url": "https://idh-be.iowa.gov/api/v1/datasets/1002/rows.csv",
+          "checked_at": "2026-12-11T15:53:31Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 105,
+          "evidence_url": "https://catalog.data.gov/dataset/local-government-tif-expenditures-by-project-debt",
+          "notes": "Department of Management publishes the exact downloadable CSV on its state-managed Iowa Data Hub and licenses the dataset CC BY 4.0. The no-auth exact URL returned HTTP 200; a bounded in-memory parse of its ZIP-wrapped CSV showed 105 fiscal 2025 records, not a full dataset audit. Report dated entries from the Annual Urban Renewal Report as local-government-reported TIF expenditures, not live spending, future commitments or total debt. Confirm surprising claims with the exact official local report before air; do not generalize the bounded sample. Exclude project narrative, payee, debt tracking names and coordinates. At most quarterly and align to actual annual release; respect stricter origin directives and back off on errors. Parse only the expected member in memory with explicit size and entry limits, never extract paths or store raw bytes."
+        },
+        {
+          "endpoint_url": "https://idh-be.iowa.gov/api/v1/datasets/1002/rows.csv",
+          "checked_at": "2026-12-11T15:53:31Z",
+          "check_type": "FRESHNESS",
+          "result": "INCONCLUSIVE",
+          "http_status": null,
+          "sample_item_count": null,
+          "evidence_url": "https://catalog.data.gov/dataset/local-government-tif-expenditures-by-project-debt",
+          "notes": "Department of Management publishes the exact downloadable CSV on its state-managed Iowa Data Hub and licenses the dataset CC BY 4.0. The no-auth exact URL returned HTTP 200; a bounded in-memory parse of its ZIP-wrapped CSV showed 105 fiscal 2025 records, not a full dataset audit. Report dated entries from the Annual Urban Renewal Report as local-government-reported TIF expenditures, not live spending, future commitments or total debt. Confirm surprising claims with the exact official local report before air; do not generalize the bounded sample. Exclude project narrative, payee, debt tracking names and coordinates. At most quarterly and align to actual annual release; respect stricter origin directives and back off on errors. Parse only the expected member in memory with explicit size and entry limits, never extract paths or store raw bytes."
+        },
+        {
+          "endpoint_url": "https://idh-be.iowa.gov/api/v1/datasets/1002/rows.csv",
+          "checked_at": "2026-12-11T15:53:31Z",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "http_status": null,
+          "sample_item_count": null,
+          "evidence_url": "https://catalog.data.gov/dataset/local-government-tif-expenditures-by-project-debt",
+          "notes": "Department of Management publishes the exact downloadable CSV on its state-managed Iowa Data Hub and licenses the dataset CC BY 4.0. The no-auth exact URL returned HTTP 200; a bounded in-memory parse of its ZIP-wrapped CSV showed 105 fiscal 2025 records, not a full dataset audit. Report dated entries from the Annual Urban Renewal Report as local-government-reported TIF expenditures, not live spending, future commitments or total debt. Confirm surprising claims with the exact official local report before air; do not generalize the bounded sample. Exclude project narrative, payee, debt tracking names and coordinates. At most quarterly and align to actual annual release; respect stricter origin directives and back off on errors. Parse only the expected member in memory with explicit size and entry limits, never extract paths or store raw bytes."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://idh-be.iowa.gov/api/v1/datasets/926/rows.csv",
+          "evidence_url": "https://catalog.data.gov/dataset/city-budget-expenditures-by-fund-by-fiscal-year",
+          "document_title": "City Budget Expenditures by Fund by Fiscal Year (official catalog and distribution licence)",
+          "license_name": "CC BY 4.0",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Dataset metadata updated August 4, 2026. Bounded sample began in fiscal 2009; latest represented fiscal year not checked. Annual self-reported beginning-of-year budgets are not expenditures and may be amended. Hold automated reporting until newest years, valid sample scope and local coverage are independently checked."
+        },
+        {
+          "endpoint_url": "https://idh-be.iowa.gov/api/v1/datasets/1002/rows.csv",
+          "evidence_url": "https://catalog.data.gov/dataset/local-government-tif-expenditures-by-project-debt",
+          "document_title": "Local Government TIF Expenditures By Project & Debt (official catalog and distribution licence)",
+          "license_name": "CC BY 4.0",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Department of Management publishes the exact downloadable CSV on its state-managed Iowa Data Hub and licenses the dataset CC BY 4.0. The no-auth exact URL returned HTTP 200; a bounded in-memory parse of its ZIP-wrapped CSV showed 105 fiscal 2025 records, not a full dataset audit. Report dated entries from the Annual Urban Renewal Report as local-government-reported TIF expenditures, not live spending, future commitments or total debt. Confirm surprising claims with the exact official local report before air; do not generalize the bounded sample. Exclude project narrative, payee, debt tracking names and coordinates. At most quarterly and align to actual annual release; respect stricter origin directives and back off on errors. Parse only the expected member in memory with explicit size and entry limits, never extract paths or store raw bytes."
+        }
+      ]
+    }
+  ]
+}

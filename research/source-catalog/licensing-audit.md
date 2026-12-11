@@ -2,16 +2,16 @@
 
 This summary is generated from the current SQLite catalog. Historical batch decisions are linked separately below.
 
-**331** sources cataloged; **297** endpoint-verified; **54** endpoint-verified with documented scoped commercial rights; **0** production-enabled.
+**341** sources cataloged; **307** endpoint-verified; **54** endpoint-verified with documented scoped commercial rights; **0** production-enabled.
 
-**62** source providers have **63** verified endpoints available for [automated fact gathering](exports/endpoint-reporting-decisions.csv) under documented conditions. This separate count does not authorize verbatim reproduction or enable production.
+**63** source providers have **64** verified endpoints available for [automated fact gathering](exports/endpoint-reporting-decisions.csv) under documented conditions. This separate count does not authorize verbatim reproduction or enable production.
 
 | Licensing status | All sources | Endpoint-verified sources |
 |---|---:|---:|
 | APPROVED | 2 | 2 |
 | APPROVED_WITH_CONDITIONS | 52 | 52 |
-| REVIEW_REQUIRED | 245 | 215 |
-| PROHIBITED | 32 | 28 |
+| REVIEW_REQUIRED | 254 | 224 |
+| PROHIBITED | 33 | 29 |
 | PAID_ONLY | 0 | 0 |
 | UNAVAILABLE | 0 | 0 |
 
@@ -36,3 +36,4 @@ This summary is generated from the current SQLite catalog. Historical batch deci
 - [2026-12-06-initial](exports/2026-12-06-initial-licensing-audit.csv) · [Audit narrative](exports/2026-12-06-initial-licensing-audit.md)
 - [2026-12-06-z-ftc-mention](exports/2026-12-06-z-ftc-mention-licensing-audit.csv)
 - [2026-12-06-zz-attribution-review](exports/2026-12-06-zz-attribution-review-licensing-audit.csv)
+- [2026-12-11-sports-route-restrictions](exports/2026-12-11-sports-route-restrictions-licensing-audit.csv)

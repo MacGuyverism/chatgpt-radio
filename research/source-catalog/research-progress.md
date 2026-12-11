@@ -4,15 +4,15 @@ Counts are from the SQLite snapshot. Verified means usable data was checked, not
 
 | Metric | Count |
 |---|---:|
-| Unique sources cataloged | 331 |
-| Endpoint-verified sources | 297 |
+| Unique sources cataloged | 341 |
+| Endpoint-verified sources | 307 |
 | Commercially approved | 2 |
 | Conditionally approved | 52 |
-| Licensing review required | 245 |
-| Prohibited | 32 |
+| Licensing review required | 254 |
+| Prohibited | 33 |
 | Paid only | 0 |
 | Unavailable | 0 |
-| Endpoint verified, excluding known prohibited/paid/unavailable | 269 |
+| Endpoint verified, excluding known prohibited/paid/unavailable | 278 |
 | Production eligible | 0 |
 | Endpoint verified and documented scoped rights | 54 |
 
@@ -32,12 +32,12 @@ Verified candidates exclude known prohibited, paid-only or unavailable workflows
 | History | 15 | 11 | 12 | 0 |
 | Interesting Facts | 13 | 9 | 10 | 0 |
 | International News | 17 | 6 | 7 | 0 |
-| Local News | 109 | 0 | 4 | — |
+| Local News | 117 | 0 | 4 | — |
 | National News | 18 | 8 | 11 | 0 |
 | Personal Finance | 9 | 4 | 6 | 0 |
-| Politics | 35 | 6 | 8 | 0 |
+| Politics | 36 | 6 | 9 | 0 |
 | Positive News | 9 | 2 | 2 | 0 |
-| Regional News | 38 | 2 | 6 | — |
+| Regional News | 39 | 2 | 7 | — |
 | Religion & Faith | 22 | 9 | 5 | 0 |
 | Science | 17 | 5 | 6 | 0 |
 | Sports | 5 | 3 | 3 | 0 |
@@ -71,11 +71,11 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | US / US-CO | 3 |
 | US / US-CT | 10 |
 | US / US-DC | 1 |
-| US / US-DE | 1 |
+| US / US-DE | 2 |
 | US / US-FL | 1 |
 | US / US-GA | 3 |
-| US / US-HI | 1 |
-| US / US-IA | 3 |
+| US / US-HI | 3 |
+| US / US-IA | 4 |
 | US / US-ID | 2 |
 | US / US-IL | 1 |
 | US / US-IN | 1 |
@@ -85,7 +85,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | US / US-MA | 11 |
 | US / US-MD | 2 |
 | US / US-ME | 2 |
-| US / US-MI | 1 |
+| US / US-MI | 2 |
 | US / US-MN | 2 |
 | US / US-MO | 1 |
 | US / US-MS | 2 |
@@ -93,12 +93,12 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | US / US-NC | 2 |
 | US / US-ND | 3 |
 | US / US-NE | 3 |
-| US / US-NH | 1 |
+| US / US-NH | 2 |
 | US / US-NJ | 2 |
 | US / US-NM | 1 |
 | US / US-NV | 2 |
 | US / US-NY | 2 |
-| US / US-OH | 1 |
+| US / US-OH | 2 |
 | US / US-OK | 3 |
 | US / US-OR | 3 |
 | US / US-PA | 2 |
@@ -108,10 +108,10 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | US / US-TN | 2 |
 | US / US-TX | 2 |
 | US / US-UT | 2 |
-| US / US-VA | 1 |
+| US / US-VA | 2 |
 | US / US-VT | 2 |
 | US / US-WA | 5 |
-| US / US-WI | 1 |
+| US / US-WI | 3 |
 | US / US-WV | 2 |
 | US / US-WY | 2 |
 | ZZ / (no subdivision) | 9 |
@@ -147,14 +147,14 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | Geetanjali | <https://geetanjaliapp.com/api/v1/verses/daily> | VERIFIED |
 | GitHub Advisory Database | <https://api.github.com/advisories?per_page=3> | VERIFIED |
 | Internal Revenue Service | <https://www.irs.gov/pub/irs-soi/23zpallnoagi.csv> | VERIFIED |
+| Iowa Department of Management: Local Budget and Finance | <https://idh-be.iowa.gov/api/v1/datasets/926/rows.csv> | VERIFIED |
+| Iowa Department of Management: Local Budget and Finance | <https://idh-be.iowa.gov/api/v1/datasets/1002/rows.csv> | VERIFIED |
 | islamic.app | <https://api.islamic.app/v1/verses/today> | VERIFIED |
-| J. Paul Getty Museum | <https://data.getty.edu/museum/collection/object/c88b3df0-de91-4f5b-a9ef-7b2b9a6d8abb> | VERIFIED |
-| Jolpica F1 | <https://api.jolpi.ca/ergast/f1/current/last/results/> | VERIFIED |
 
 ## Milestone 1 verification
 
 The initial verified discovery target is 100 distinct usable endpoint sources, excluding known prohibited, paid-only or unavailable workflows. This bar is separate from commercial-use clearance and production readiness.
-- Endpoint verification: **269/100** excluding known disqualifiers.
+- Endpoint verification: **278/100** excluding known disqualifiers.
 - Technically verified and supported by scoped commercial-use evidence: **54**.
 - [Editorial citation vs. automated use](integration/editorial-use.md) · [Source-level status matrix](exports/source-workflow-status.csv).
 

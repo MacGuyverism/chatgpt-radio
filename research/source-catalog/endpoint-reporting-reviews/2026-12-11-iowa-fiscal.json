@@ -1,0 +1,37 @@
+{
+  "as_of": "2026-12-11T15:53:31Z",
+  "scopes": [
+    {
+      "slug": "iowa-department-of-management-local-budget-finance",
+      "endpoint_url": "https://idh-be.iowa.gov/api/v1/datasets/926/rows.csv",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.iowa.gov/policies",
+      "route_evidence_url": "https://catalog.data.gov/dataset/city-budget-expenditures-by-fund-by-fiscal-year",
+      "additional_policy_urls": [
+        "https://data.iowa.gov/catalog/dataset/926",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://dom.iowa.gov/fr/node/679"
+      ],
+      "explanation": "Dataset metadata updated August 4, 2026. Bounded sample began in fiscal 2009; latest represented fiscal year not checked. Annual self-reported beginning-of-year budgets are not expenditures and may be amended. Hold automated reporting until newest years, valid sample scope and local coverage are independently checked."
+    },
+    {
+      "slug": "iowa-department-of-management-local-budget-finance",
+      "endpoint_url": "https://idh-be.iowa.gov/api/v1/datasets/1002/rows.csv",
+      "lane": "FACTS",
+      "decision": "ALLOW_SCOPED",
+      "site_policy_url": "https://www.iowa.gov/policies",
+      "route_evidence_url": "https://catalog.data.gov/dataset/local-government-tif-expenditures-by-project-debt",
+      "additional_policy_urls": [
+        "https://data.iowa.gov/catalog/dataset/1002",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://dom.iowa.gov/fr/node/679"
+      ],
+      "explanation": "Department of Management publishes the exact downloadable CSV on its state-managed Iowa Data Hub and licenses the dataset CC BY 4.0. The no-auth exact URL returned HTTP 200; a bounded in-memory parse of its ZIP-wrapped CSV showed 105 fiscal 2025 records, not a full dataset audit. Report dated entries from the Annual Urban Renewal Report as local-government-reported TIF expenditures, not live spending, future commitments or total debt. Confirm surprising claims with the exact official local report before air; do not generalize the bounded sample. Exclude project narrative, payee, debt tracking names and coordinates. At most quarterly and align to actual annual release; respect stricter origin directives and back off on errors. Parse only the expected member in memory with explicit size and entry limits, never extract paths or store raw bytes.",
+      "permitted_facts": "Levy authority code and name; fiscal year; urban renewal area number; numeric reported expenditure; controlled project classification and debt type; paid-in-full year if present. No project names, payee or location coordinates.",
+      "corroboration_code": "RECORD",
+      "credit_text": "Source: Iowa Department of Management, Local Budget and Finance, Local Government TIF Expenditures By Project & Debt. Link the dataset and CC BY 4.0 license. Identify analysis and narration as Briefsona’s, not the agency’s.",
+      "ai_conditions": "Only normalized verified allowed facts reach the model. No raw bytes, archive files, names of natural persons, project prose, training, vendor reuse, persistent raw logging, or reuse of original wording."
+    }
+  ]
+}

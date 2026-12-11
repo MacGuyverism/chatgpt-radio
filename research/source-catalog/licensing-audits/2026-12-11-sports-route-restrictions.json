@@ -1,0 +1,52 @@
+{
+  "reviewed_at": "2026-12-11T15:52:42Z",
+  "expected_sources": 3,
+  "write_readme": false,
+  "reviews": [
+    {
+      "name": "National Basketball Association",
+      "status": "PROHIBITED",
+      "evidence_url": "https://www.nba.com/termsofuse",
+      "document_title": "Official policy restricting the exact commercial route",
+      "notes": "Sections 1, 7 and 9 limit site material, including scores and statistics, to personal noncommercial use unless permitted. The separate limited statistics and RSS provisions do not grant an automated commercial product access to this HTML route. Do not automate, store raw content or use for AI or corroboration. No restriction is inferred on separately obtained facts.",
+      "supporting_urls": [
+        "https://www.nba.com/news"
+      ],
+      "endpoint_urls": [
+        "https://www.nba.com/news"
+      ],
+      "commercial_use_allowed": "NO",
+      "automated_access_allowed": "NO"
+    },
+    {
+      "name": "University of Minnesota Athletics",
+      "status": "PROHIBITED",
+      "evidence_url": "https://sidearmsports.com/sports/2022/12/7/terms-of-service",
+      "document_title": "Official policy restricting the exact commercial route",
+      "notes": "Publisher-linked SIDEARM terms limit service use to noncommercial purposes and restrict copying/storage. Official reader directory points to a distinct RSS URL and carries no exception for paid reporting from this exact API route. No automated access, raw cache, AI or corroboration for this workflow.",
+      "supporting_urls": [
+        "https://gophersports.com/rss_feeds?sidearmRedirect=true"
+      ],
+      "endpoint_urls": [
+        "https://gophersports.com/api/v2/rss/xml?path=general"
+      ],
+      "commercial_use_allowed": "NO",
+      "automated_access_allowed": "NO"
+    },
+    {
+      "name": "US Olympic and Paralympic Committee",
+      "status": "PROHIBITED",
+      "evidence_url": "https://www.teamusa.com/terms-of-use",
+      "document_title": "Official policy restricting the exact commercial route",
+      "notes": "USOPC site links terms covering platforms it operates, and §3 excludes unauthorized automated compiling and harvesting of content or information. Media archive and editorial brand guidance do not grant an exception for exact automated press HTML intake. No automated retrieval or corroboration, no AI text intake, no raw caching.",
+      "supporting_urls": [
+        "https://www.usopc.org/sitemap"
+      ],
+      "endpoint_urls": [
+        "https://www.usopc.org/press-releases"
+      ],
+      "commercial_use_allowed": "NO",
+      "automated_access_allowed": "NO"
+    }
+  ]
+}

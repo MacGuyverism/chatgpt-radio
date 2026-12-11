@@ -33,6 +33,7 @@ source_id,category_id,relevance_score,is_primary_category,notes
 0903e6d9-54f8-5bf3-8455-7b72119b58c9,local-news,90,1,"Documented local geography, not a statewide claim."
 0a98772d-aad5-5547-a578-4d9b773a9dc3,local-news,96,1,
 0a98772d-aad5-5547-a578-4d9b773a9dc3,politics,85,0,
+0dfbef5d-7fc8-5188-b9ac-89e2ea57fee9,local-news,90,1,
 0fb07665-3542-556f-b7e8-a6330b5c92b6,local-news,90,1,
 1048c343-4dc3-5040-b574-898ac6d3457c,local-news,90,1,
 10b40d9d-2f7a-5754-a6f4-fd5e6d67e213,local-news,90,1,"Documented local geography, not a statewide claim."
@@ -47,6 +48,7 @@ source_id,category_id,relevance_score,is_primary_category,notes
 13e5c85c-7269-51cf-9c8f-bb57596a6e27,local-news,96,1,
 13e5c85c-7269-51cf-9c8f-bb57596a6e27,politics,85,0,
 1500e82d-3d96-5b6c-ba87-ffea151ba14a,cybersecurity,90,1,
+156a0e47-7a39-55e4-994b-0020d534a06d,local-news,90,1,
 16388948-5f6f-5e29-b1dd-34c73958b71d,local-news,90,1,"Documented local geography, not a statewide claim."
 16c21617-d669-5312-8ee5-28cb3c69cbef,sports,90,1,
 17798e9c-2dbb-5453-8652-d2d96fe05c0a,local-news,96,1,
@@ -69,6 +71,7 @@ source_id,category_id,relevance_score,is_primary_category,notes
 233545f4-2702-572f-a82e-9de0512cfba4,local-news,90,1,"Documented local geography, not a statewide claim."
 23977248-9f74-5bab-9c9d-fba65097cb46,local-news,96,1,
 23977248-9f74-5bab-9c9d-fba65097cb46,politics,85,0,
+24890bc7-fc63-5077-ae44-645ff7447286,local-news,90,1,
 2595ec2b-d88d-5337-84ff-a1c1cc4c8ed3,religion-faith,90,1,
 26078358-2c3a-5429-8ab0-2d2ef1fbe2e2,local-news,96,1,
 26078358-2c3a-5429-8ab0-2d2ef1fbe2e2,politics,85,0,
@@ -128,6 +131,7 @@ source_id,category_id,relevance_score,is_primary_category,notes
 474c8db6-76ce-5a58-a9fb-efeb29392df9,politics,85,0,
 4759da2b-e607-51d4-95ee-f9fdabd8e4b9,local-news,90,1,
 485f1f5e-b494-5802-9101-9f7c39649fd4,local-news,95,1,
+49ef11c5-000b-5a88-a1d3-0179e2e30c13,local-news,90,1,
 4b14683a-71a4-52b3-8a1b-ca053501b3fb,astronomy-space,95,1,
 4b14683a-71a4-52b3-8a1b-ca053501b3fb,science,90,0,
 4b14683a-71a4-52b3-8a1b-ca053501b3fb,technology,85,0,
@@ -138,6 +142,7 @@ source_id,category_id,relevance_score,is_primary_category,notes
 4eade13d-038f-586c-beae-927ce619f3e8,regional-news,86,0,
 4f34fce8-a722-5b6d-a74f-a7bb132547b5,business-news,95,1,
 4f34fce8-a722-5b6d-a74f-a7bb132547b5,international-news,75,0,
+5002a1e1-9751-5c6f-be1e-07e9f55da681,local-news,90,1,
 5126a877-7eb2-5b97-b747-7941aec8e464,astronomy-space,90,1,
 51288433-2485-5b20-ac37-c68fe75a12ff,regional-news,96,1,
 51c800d5-206b-5513-a3ba-af7a94bccba6,local-news,90,1,
@@ -271,6 +276,9 @@ source_id,category_id,relevance_score,is_primary_category,notes
 8ef79cf6-cfaa-57d3-b4c1-f73c28025b73,politics,85,0,
 8f077799-39a7-538c-b951-652a696ef754,regional-news,85,1,
 8f6cee55-b400-59f0-89e3-0e29b4d7f6b4,religion-faith,90,1,
+8fbaea24-806e-52a4-b0ed-8d6ec5a7cfbe,local-news,90,1,
+90258449-7c0f-5970-89af-dcc8552381a6,local-news,90,1,
+90af0505-f336-51a5-ad87-cf136ec4a715,local-news,90,1,
 91048029-f228-5d90-bd5f-d09d6e1f7081,local-news,96,1,
 91048029-f228-5d90-bd5f-d09d6e1f7081,politics,85,0,
 91aa5e81-31ae-5cf8-8067-ed1e3cbf73a9,international-news,75,0,
@@ -450,6 +458,8 @@ e2e16bfc-9152-502b-98b6-134b5242873e,politics,90,1,
 e51a03d6-9bbb-5af2-b1ed-a1fad5be13c8,local-news,90,1,"Documented local geography, not a statewide claim."
 e565e1ad-af56-5786-a909-bcbb88989495,religion-faith,90,1,
 e59a7134-6236-5880-be82-68bb9f00a94b,religion-faith,90,1,
+e6993a80-0619-54d9-be79-a23c01217ea8,politics,72,0,
+e6993a80-0619-54d9-be79-a23c01217ea8,regional-news,75,0,
 e7898e3b-32f5-557c-bd70-0685cb4cad0e,local-news,88,0,Municipal meetings only; statewide feed is routed by a documented public body.
 e7898e3b-32f5-557c-bd70-0685cb4cad0e,politics,96,1,
 e7898e3b-32f5-557c-bd70-0685cb4cad0e,regional-news,86,0,
@@ -479,6 +489,7 @@ f1615f75-f6c3-5fca-8453-7fc522771289,interesting-facts,85,0,
 f24946bf-0d03-579b-9b35-edaad9ae2cc9,international-news,95,1,
 f3052bdf-5727-5a1d-a8b5-011cea5be984,local-news,90,1,"Documented local geography, not a statewide claim."
 f3ad8e69-0dcb-5410-b528-f0ee98796152,regional-news,95,1,
+f4966a60-0740-5258-926d-6aec23263a4f,local-news,90,1,
 f4b62375-dcdf-5f22-a956-f85ca01d8261,local-news,90,1,"Documented local geography, not a statewide claim."
 f5ab79ef-f31d-50b9-93b2-edc523db959d,local-news,96,1,
 f5ab79ef-f31d-50b9-93b2-edc523db959d,politics,85,0,

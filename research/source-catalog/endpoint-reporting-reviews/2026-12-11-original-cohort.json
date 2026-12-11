@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-12-11T15:52:42Z",
+  "scopes": [
+    {
+      "slug": "national-basketball-association",
+      "endpoint_url": "https://www.nba.com/news",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.nba.com/termsofuse",
+      "route_evidence_url": "https://www.nba.com/news",
+      "explanation": "Sections 1, 7 and 9 limit site material, including scores and statistics, to personal noncommercial use unless permitted. The separate limited statistics and RSS provisions do not grant an automated commercial product access to this HTML route. Do not automate, store raw content or use for AI or corroboration. No restriction is inferred on separately obtained facts."
+    },
+    {
+      "slug": "national-collegiate-athletic-association",
+      "endpoint_url": "https://www.ncaa.com/news/baseball/d1/rss.xml",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.ncaa.com/tos",
+      "route_evidence_url": "https://www.ncaa.com/rss",
+      "explanation": "The indexed official terms restrict commercial use and exploitation of NCAA content; the exact RSS directory is evidence of availability for readers, not a commercial exception. A current full terms lookup hit an access wall. No automated collection, AI, raw cache, or corroboration sanctioned; leave the exact facts workflow unresolved rather than extrapolating a verbatim-use restriction."
+    },
+    {
+      "slug": "university-of-minnesota-athletics",
+      "endpoint_url": "https://gophersports.com/api/v2/rss/xml?path=general",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://sidearmsports.com/sports/2022/12/7/terms-of-service",
+      "route_evidence_url": "https://gophersports.com/rss_feeds?sidearmRedirect=true",
+      "explanation": "Publisher-linked SIDEARM terms limit service use to noncommercial purposes and restrict copying/storage. Official reader directory points to a distinct RSS URL and carries no exception for paid reporting from this exact API route. No automated access, raw cache, AI or corroboration for this workflow."
+    },
+    {
+      "slug": "us-olympic-and-paralympic-committee",
+      "endpoint_url": "https://www.usopc.org/press-releases",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.teamusa.com/terms-of-use",
+      "route_evidence_url": "https://www.usopc.org/sitemap",
+      "explanation": "USOPC site links terms covering platforms it operates, and §3 excludes unauthorized automated compiling and harvesting of content or information. Media archive and editorial brand guidance do not grant an exception for exact automated press HTML intake. No automated retrieval or corroboration, no AI text intake, no raw caching."
+    }
+  ]
+}
