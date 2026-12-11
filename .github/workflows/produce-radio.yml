@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       station_profile:
-        description: Enter run to process the preview queue for 20 minutes. Leave blank to test NWS connectivity.
+        description: Enter run to process the preview queue for 20 minutes. Enter edition to render a test broadcast, or leave blank to test NWS connectivity.
         type: string
         required: false
 permissions:
@@ -52,6 +52,35 @@ jobs:
                       except Exception as error:
                           print(f'::warning::Preview edition failed: {type(error).__name__}', flush=True)
                       sleep(20)
+              elif os.getenv('PREVIEW_WORKER_MODE') == 'edition':
+                  from pathlib import Path
+                  from tempfile import TemporaryDirectory
+                  from zoneinfo import ZoneInfo
+                  from radio_audio import validate_chapters
+                  from radio_production import produce
+                  now = datetime.now(timezone.utc)
+                  facts = nws_forecast({'latitude': 41.824, 'longitude': -71.4128}, now, os.environ['BRIEFSONA_NWS_USER_AGENT'])
+                  station = {
+                      'name': 'Providence Weather Test', 'minutes': 5,
+                      'segments': [
+                          {'id': 'open', 'name': 'Opening', 'duration_seconds': 30},
+                          {'id': 'weather', 'name': 'Weather', 'duration_seconds': 180},
+                          {'id': 'close', 'name': 'Closing', 'duration_seconds': 30},
+                      ],
+                  }
+                  if not facts:
+                      raise RuntimeError('No NWS facts for the test edition')
+                  with TemporaryDirectory() as tmp:
+                      out = Path(tmp)
+                      audio, _ = produce(now.astimezone(ZoneInfo('America/New_York')).date(), station=station,
+                                         weather_facts=facts, read_facts=lambda _: [], directory=out)
+                      chapters = validate_chapters(audio)['chapters']
+                      script = (out / 'script.txt').read_text().casefold()
+                      if not any(chapter['title'] == 'Weather' for chapter in chapters):
+                          raise RuntimeError('Weather chapter missing')
+                      if 'national weather service' not in script:
+                          raise RuntimeError('NWS attribution missing')
+                      print('::notice::Rendered and validated a Providence Weather chapter with NWS attribution.', flush=True)
               else:
                   agent = os.environ['BRIEFSONA_NWS_USER_AGENT']
                   now = datetime.now(timezone.utc)
