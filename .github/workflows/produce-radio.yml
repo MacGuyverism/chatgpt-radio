@@ -20,6 +20,7 @@ jobs:
           SUPABASE_SECRET_KEY: ${{ secrets.BRIEFSONA_PREVIEW_SUPABASE_SECRET_KEY || secrets.BRIEFSONA_PREVIEW_SUPABASE_SERVICE_ROLE_KEY || secrets.SUPABASE_PREVIEW_SECRET_KEY }}
           SUPABASE_URL: https://ajzdjudlckbciipuliyr.supabase.co
           RADIO_TEST_ONLY: '0'
+          RECOVERY_JOB_ID: ${{ inputs.station_profile }}
           BRIEFSONA_NWS_USER_AGENT: 'Briefsona Preview (https://github.com/MacGuyverism/chatgpt-radio/issues)'
           PREVIEW_WORKER_MODE: ${{ inputs.station_profile }}
         run: |
@@ -31,68 +32,13 @@ jobs:
             sudo apt-get install -y ffmpeg
           fi
           python3 -m pip install -r requirements.txt
-          python3 -u - <<'PYTHON'
-          import os
-          import traceback
-          from datetime import datetime, timedelta, timezone
-          from time import sleep
-          from radio_weather import nws_forecast
-          from urllib.error import HTTPError
-          try:
-              if os.getenv('PREVIEW_WORKER_MODE') == 'run':
-                  from radio_station_worker import StationService, dispatch_station_editions, process, release_due_editions
-                  service = StationService()
-                  deadline = datetime.now(timezone.utc) + timedelta(minutes=20)
-                  while datetime.now(timezone.utc) < deadline:
-                      now = datetime.now(timezone.utc)
-                      release_due_editions(service)
-                      dispatch_station_editions(service, now)
-                      try:
-                          process(service)
-                      except Exception as error:
-                          print(f'::warning::Preview edition failed: {type(error).__name__}', flush=True)
-                      sleep(20)
-              elif os.getenv('PREVIEW_WORKER_MODE') == 'edition':
-                  from pathlib import Path
-                  from tempfile import TemporaryDirectory
-                  from zoneinfo import ZoneInfo
-                  from radio_audio import validate_chapters
-                  from radio_production import produce
-                  now = datetime.now(timezone.utc)
-                  facts = nws_forecast({'latitude': 41.824, 'longitude': -71.4128}, now, os.environ['BRIEFSONA_NWS_USER_AGENT'])
-                  station = {
-                      'name': 'Providence Weather Test', 'minutes': 5,
-                      'segments': [
-                          {'id': 'open', 'name': 'Opening', 'duration_seconds': 30},
-                          {'id': 'weather', 'name': 'Weather', 'duration_seconds': 180},
-                          {'id': 'close', 'name': 'Closing', 'duration_seconds': 30},
-                      ],
-                  }
-                  if not facts:
-                      raise RuntimeError('No NWS facts for the test edition')
-                  with TemporaryDirectory() as tmp:
-                      out = Path(tmp)
-                      audio, _ = produce(now.astimezone(ZoneInfo('America/New_York')).date(), station=station,
-                                         weather_facts=facts, read_facts=lambda _: [], directory=out)
-                      chapters = validate_chapters(audio)['chapters']
-                      script = (out / 'script.txt').read_text().casefold()
-                      if not any(chapter['title'] == 'Weather' for chapter in chapters):
-                          raise RuntimeError('Weather chapter missing')
-                      if 'national weather service' not in script:
-                          raise RuntimeError('NWS attribution missing')
-                      print('::notice::Rendered and validated a Providence Weather chapter with NWS attribution.', flush=True)
-              else:
-                  agent = os.environ['BRIEFSONA_NWS_USER_AGENT']
-                  now = datetime.now(timezone.utc)
-                  for city, lat, lon in [('Providence', 41.824, -71.4128), ('Anchorage', 61.2181, -149.9003), ('Honolulu', 21.3069, -157.8583)]:
-                      facts = nws_forecast({'latitude': lat, 'longitude': lon}, now, agent)
-                      print(f'::notice::{city}: {len(facts)} eligible forecast periods', flush=True)
-                      if not facts:
-                          raise RuntimeError('No eligible NWS forecast periods')
-          except Exception as error:
-              frames = traceback.extract_tb(error.__traceback__)
-              location = ' > '.join(f'{f.name}:{f.lineno}' for f in frames if '/radio_' in f.filename)
-              detail = f' HTTP {error.code}' if isinstance(error, HTTPError) else ''
-              print(f'::error::Preview worker {type(error).__name__}{detail} at {location}', flush=True)
-              raise
-          PYTHON
+          set +e
+          python3 -u verify_recovery.py
+          result=$?
+          set -e
+          if [ "$result" = 75 ]; then
+            echo "::notice::Stopped the dedicated worker after its first paid response was saved."
+          else
+            echo "::error::Expected checkpoint interruption, received exit $result."
+            exit 1
+          fi
