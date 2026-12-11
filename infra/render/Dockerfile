@@ -9,3 +9,6 @@ COPY android/app/src/main/assets/station-cues/ android/app/src/main/assets/stati
 COPY master/ master/
 COPY infra/render/run.py ./render_run.py
 CMD ["python", "-u", "render_run.py"]
+COPY infra/render/preview_worker.py ./preview_worker.py
+ENTRYPOINT ["python", "-u", "/app/preview_worker.py"]
+CMD []
