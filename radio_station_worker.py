@@ -12,6 +12,7 @@ from uuid import UUID
 from zoneinfo import ZoneInfo
 
 import radio_production
+from radio_weather import nws_forecast
 from radio_production import http, produce
 from radio_audio import validate_chapters
 from radio_storage import supabase_server_headers
@@ -118,7 +119,14 @@ def process(service):
             if job.get("release_at") and job["snapshot"].get("schedule_zone"):
                 day = dt.datetime.fromisoformat(job["release_at"]).astimezone(
                     ZoneInfo(job["snapshot"]["schedule_zone"])).date()
-            audio, _ = produce(day, station=job["snapshot"],
+            release = (dt.datetime.fromisoformat(job["release_at"]) if job.get("release_at")
+                       else dt.datetime.now(dt.timezone.utc))
+            snapshot = job["snapshot"]
+            weather_facts = []
+            if snapshot.get("weather_point"):
+                require_lease()
+                weather_facts = nws_forecast(snapshot["weather_point"], release, os.getenv("BRIEFSONA_NWS_USER_AGENT"))
+            audio, _ = produce(day, station=snapshot, weather_facts=weather_facts,
                                directory=Path(tmp), order_seed=job["id"],
                                read_cue=lambda cue: service.cue(job["owner_id"], cue),
                                read_facts=station_facts, provider=provider)

@@ -1,11 +1,17 @@
 name: Produce ChatGPT Radio broadcast
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      station_profile:
+        description: Enter run to process the preview queue for 20 minutes. Leave blank to test NWS connectivity.
+        type: string
+        required: false
 permissions:
   contents: read
 jobs:
   preview-station:
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 28
     steps:
       - uses: actions/checkout@v4
       - name: Check credentials and process one preview station edition
@@ -14,6 +20,8 @@ jobs:
           SUPABASE_SECRET_KEY: ${{ secrets.BRIEFSONA_PREVIEW_SUPABASE_SECRET_KEY || secrets.BRIEFSONA_PREVIEW_SUPABASE_SERVICE_ROLE_KEY || secrets.SUPABASE_PREVIEW_SECRET_KEY }}
           SUPABASE_URL: https://ajzdjudlckbciipuliyr.supabase.co
           RADIO_TEST_ONLY: '0'
+          BRIEFSONA_NWS_USER_AGENT: 'Briefsona Preview (https://github.com/MacGuyverism/chatgpt-radio/issues)'
+          PREVIEW_WORKER_MODE: ${{ inputs.station_profile }}
         run: |
           trap 'echo "::error::Preview worker failed at line $LINENO"' ERR
           test -n "$OPENAI_API_KEY" || { echo '::error::Missing OpenAI credential'; exit 1; }
@@ -24,11 +32,34 @@ jobs:
           fi
           python3 -m pip install -r requirements.txt
           python3 -u - <<'PYTHON'
+          import os
           import traceback
+          from datetime import datetime, timedelta, timezone
+          from time import sleep
+          from radio_weather import nws_forecast
           from urllib.error import HTTPError
           try:
-              from radio_station_worker import StationService, process
-              process(StationService())
+              if os.getenv('PREVIEW_WORKER_MODE') == 'run':
+                  from radio_station_worker import StationService, dispatch_station_editions, process, release_due_editions
+                  service = StationService()
+                  deadline = datetime.now(timezone.utc) + timedelta(minutes=20)
+                  while datetime.now(timezone.utc) < deadline:
+                      now = datetime.now(timezone.utc)
+                      release_due_editions(service)
+                      dispatch_station_editions(service, now)
+                      try:
+                          process(service)
+                      except Exception as error:
+                          print(f'::warning::Preview edition failed: {type(error).__name__}', flush=True)
+                      sleep(20)
+              else:
+                  agent = os.environ['BRIEFSONA_NWS_USER_AGENT']
+                  now = datetime.now(timezone.utc)
+                  for city, lat, lon in [('Providence', 41.824, -71.4128), ('Anchorage', 61.2181, -149.9003), ('Honolulu', 21.3069, -157.8583)]:
+                      facts = nws_forecast({'latitude': lat, 'longitude': lon}, now, agent)
+                      print(f'::notice::{city}: {len(facts)} eligible forecast periods', flush=True)
+                      if not facts:
+                          raise RuntimeError('No eligible NWS forecast periods')
           except Exception as error:
               frames = traceback.extract_tb(error.__traceback__)
               location = ' > '.join(f'{f.name}:{f.lineno}' for f in frames if '/radio_' in f.filename)

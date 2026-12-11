@@ -157,12 +157,15 @@ def finalize_shuffled_introductions(generated, profile):
     return result
 
 
-def selected_research(profile, read_facts):
+def selected_research(profile, read_facts, weather_facts=()):
     """read_facts supplies approved, AI-safe fact records for the owner and endpoint."""
     by_segment = {}
     fetched = {}
     for segment in profile["segments"][1:-1]:
         if not segment.get("enabled", True):
+            continue
+        if (weather_facts or profile.get("weather_point")) and (segment.get("template_id") or segment.get("name")) == "Weather":
+            by_segment[segment["id"]] = list(weather_facts)
             continue
         ids = segment.get("endpoint_ids", [])
         if not isinstance(ids, list) or len(ids) > 5 or any(not isinstance(i, str) for i in ids):
@@ -177,7 +180,7 @@ def selected_research(profile, read_facts):
 
 
 def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None, order_seed=None,
-            provider=None):
+            provider=None, weather_facts=()):
     provider = provider or ai
     raw_profile = os.environ.get("RADIO_STATION_PROFILE")
     profile = station if station is not None else json.loads(raw_profile) if raw_profile else None
@@ -193,7 +196,7 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
     if scoped:
         if read_facts is None:
             raise RuntimeError("Station research adapter required")
-        evidence = selected_research(profile, read_facts)
+        evidence = selected_research(profile, read_facts, weather_facts)
         headlines = [record for records in evidence.values() for record in records]
     else:
         headlines = enrich_articles(collect_feeds(http, dt.datetime.now(dt.timezone.utc)))
