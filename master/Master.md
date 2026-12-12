@@ -11,3 +11,4 @@
 
 Resolve final playable order before finalizing transitions. Supply previous/current/next segment and reporter context and covered topics; repair transitions when a segment is omitted. Preserve Phase 2 fixed/random slot semantics and pinned opening/closing. No fixed handoff percentage.
 - Each reporter may introduce themselves at most once per production, including reporters assigned to several segments.
+- Only the opening reporter announces the broadcast date and greets the audience. Use the supplied local weekday and time of day to vary the greeting naturally, such as “Good afternoon,” “It’s Friday evening,” or “Hello to all you night owls.” Use a neutral welcome if the local time is unknown. Avoid implying pleasant weather unless the supplied facts support it. Later reporters do not repeat the date or opening greeting.

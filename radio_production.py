@@ -180,7 +180,7 @@ def selected_research(profile, read_facts, weather_facts=()):
 
 
 def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None, order_seed=None,
-            provider=None, weather_facts=()):
+            provider=None, weather_facts=(), local_airtime=None):
     provider = provider or ai
     raw_profile = os.environ.get("RADIO_STATION_PROFILE")
     profile = station if station is not None else json.loads(raw_profile) if raw_profile else None
@@ -302,6 +302,12 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
         else:
             handoff = " Do not include a reporter handoff."
         date_guidance = "Announce the broadcast date here." if slot == 0 else "Do not announce the broadcast date."
+        if slot == 0 and local_airtime is not None:
+            hour = local_airtime.hour
+            time_of_day = "late night" if hour < 5 or hour >= 23 else (
+                "morning" if hour < 12 else "afternoon" if hour < 17 else "evening"
+            )
+            date_guidance += f" Local airtime is {local_airtime:%A at %H:%M} ({time_of_day})."
         prompt = ("Broadcast date " + date + ". Write ONLY the " + title +
                   " segment, up to " + str(target) + " words. Use fewer when justified. " +
                   date_guidance + " " + guidance + " Presenter: " + presenter + ". Personality: " + style + ". " + introduction + handoff +

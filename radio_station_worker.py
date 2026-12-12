@@ -9,7 +9,7 @@ from tempfile import TemporaryDirectory
 from threading import Event, Thread
 from urllib.error import HTTPError, URLError
 from uuid import UUID
-from zoneinfo import ZoneInfo
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 import radio_production
 from radio_weather import nws_forecast
@@ -115,19 +115,25 @@ def process(service):
     thread.start()
     try:
         with TemporaryDirectory() as tmp:
-            day = dt.date.fromisoformat(job["created_at"][:10])
-            if job.get("release_at") and job["snapshot"].get("schedule_zone"):
-                day = dt.datetime.fromisoformat(job["release_at"]).astimezone(
-                    ZoneInfo(job["snapshot"]["schedule_zone"])).date()
-            release = (dt.datetime.fromisoformat(job["release_at"]) if job.get("release_at")
-                       else dt.datetime.now(dt.timezone.utc))
+            requested = dt.datetime.fromisoformat(job["created_at"])
+            scheduled = dt.datetime.fromisoformat(job["release_at"]) if job.get("release_at") else None
+            release = scheduled or dt.datetime.now(dt.timezone.utc)
             snapshot = job["snapshot"]
+            zone = (snapshot.get("schedule_zone") if scheduled else snapshot.get("request_zone"))
+            zone = zone or (snapshot.get("schedule") or {}).get("zone")
+            local_airtime = None
+            if zone:
+                try:
+                    local_airtime = (scheduled or requested).astimezone(ZoneInfo(zone))
+                except (ZoneInfoNotFoundError, ValueError):
+                    pass
+            day = (local_airtime or requested).date()
             weather_facts = []
             if snapshot.get("weather_point"):
                 require_lease()
                 weather_facts = nws_forecast(snapshot["weather_point"], release, os.getenv("BRIEFSONA_NWS_USER_AGENT"))
             audio, _ = produce(day, station=snapshot, weather_facts=weather_facts,
-                               directory=Path(tmp), order_seed=job["id"],
+                               directory=Path(tmp), order_seed=job["id"], local_airtime=local_airtime,
                                read_cue=lambda cue: service.cue(job["owner_id"], cue),
                                read_facts=station_facts, provider=provider)
             metadata = validate_chapters(audio)
